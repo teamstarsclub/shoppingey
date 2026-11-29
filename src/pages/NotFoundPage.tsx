@@ -18,12 +18,12 @@ export const NotFoundPage: React.FC<NotFoundPageProps> = ({ path }) => {
         robots="noindex, nofollow"
       />
       <div className="max-w-[760px] mx-auto px-4 sm:px-6 py-16 text-center">
-        <div className="bg-white border border-[#E5E7EB] rounded-lg p-8 sm:p-12">
-          <p className="font-mono text-xs font-semibold text-[#B45309]">404 · Page Not Found</p>
-          <h1 className="mt-2 text-2xl sm:text-3xl font-extrabold text-[#111827]">
+        <div className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-8 sm:p-12">
+          <p className="font-mono text-xs font-semibold text-[#B45309] dark:text-[#F59E0B]">404 · Page Not Found</p>
+          <h1 className="mt-2 text-2xl sm:text-3xl font-extrabold text-[#111827] dark:text-[#F3F4F6]">
             We couldn’t find that page
           </h1>
-          <p className="mt-2 text-sm text-[#4B5563]">
+          <p className="mt-2 text-sm text-[#4B5563] dark:text-[#9CA3AF]">
             The review or department URL <code className="font-mono text-xs">{path}</code> may have
             moved. Jump back to our storefront or choose a department below.
           </p>
@@ -38,12 +38,12 @@ export const NotFoundPage: React.FC<NotFoundPageProps> = ({ path }) => {
             </Link>
           </div>
 
-          <div className="mt-8 pt-6 border-t border-[#F3F4F6] flex flex-wrap items-center justify-center gap-3 text-xs font-medium">
+          <div className="mt-8 pt-6 border-t border-[#F3F4F6] dark:border-[#283442] flex flex-wrap items-center justify-center gap-3 text-xs font-medium">
             {CATEGORIES.map((cat) => (
               <Link
                 key={cat.slug}
                 to={`/category/${cat.slug}`}
-                className="px-3 py-1.5 bg-[#F3F4F6] hover:bg-[#E5E7EB] text-[#111827] rounded transition-colors"
+                className="px-3 py-1.5 bg-[#F3F4F6] dark:bg-[#1F2937] hover:bg-[#E5E7EB] dark:hover:bg-[#283442] text-[#111827] dark:text-[#F3F4F6] rounded transition-colors"
               >
                 {cat.name}
               </Link>

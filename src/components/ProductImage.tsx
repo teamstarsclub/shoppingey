@@ -29,11 +29,11 @@ export const ProductImage: React.FC<ProductImageProps> = ({
 
   return (
     <div
-      className={`relative w-full aspect-[4/3] overflow-hidden bg-[#F8F9FA] flex items-center justify-center ${containerClassName}`}
+      className={`relative w-full aspect-[4/3] overflow-hidden bg-[#F8F9FA] dark:bg-[#F3F4F6] flex items-center justify-center ${containerClassName}`}
     >
       {hasError ? (
-        <div className="flex flex-col items-center justify-center gap-2 p-6 text-center text-[#4B5563] bg-[#F9FAFB] w-full h-full">
-          <Package className="w-8 h-8 text-[#9CA3AF]" aria-hidden="true" />
+        <div className="flex flex-col items-center justify-center gap-2 p-6 text-center text-[#4B5563] dark:text-[#9CA3AF] bg-[#F9FAFB] dark:bg-[#18222D] w-full h-full">
+          <Package className="w-8 h-8 text-[#9CA3AF] dark:text-[#6B7280]" aria-hidden="true" />
           <span className="text-xs font-medium max-w-[200px] leading-snug">{alt}</span>
         </div>
       ) : (

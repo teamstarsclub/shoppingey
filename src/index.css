@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
@@ -7,20 +8,42 @@
 
   --color-navy-header: #131921;
   --color-slate-subnav: #232F3E;
-  --color-canvas: #F3F4F6;
+  --color-canvas: var(--theme-canvas);
+  --color-surface: var(--theme-surface);
+  --color-surface-subtle: var(--theme-surface-subtle);
   --color-accent-amber: #F59E0B;
   --color-accent-amber-dark: #D97706;
-  --color-ink-primary: #111827;
-  --color-ink-muted: #4B5563;
-  --color-border-subtle: #E5E7EB;
+  --color-ink-primary: var(--theme-ink-primary);
+  --color-ink-muted: var(--theme-ink-muted);
+  --color-border-subtle: var(--theme-border-subtle);
+}
+
+:root {
+  color-scheme: light;
+  --theme-canvas: #F3F4F6;
+  --theme-surface: #FFFFFF;
+  --theme-surface-subtle: #F9FAFB;
+  --theme-ink-primary: #111827;
+  --theme-ink-muted: #4B5563;
+  --theme-border-subtle: #E5E7EB;
+}
+
+.dark {
+  color-scheme: dark;
+  --theme-canvas: #0B1117;
+  --theme-surface: #131B24;
+  --theme-surface-subtle: #18222D;
+  --theme-ink-primary: #F3F4F6;
+  --theme-ink-muted: #9CA3AF;
+  --theme-border-subtle: #283442;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
     scroll-behavior: smooth;
-    color: #111827;
-    background-color: #F3F4F6;
+    color: var(--theme-ink-primary);
+    background-color: var(--theme-canvas);
   }
 
   h1, h2, h3, h4 {

@@ -19,11 +19,11 @@ export const ReviewCard: React.FC<ReviewCardProps> = ({ review }) => {
   const category = getCategoryBySlug(review.categorySlug);
 
   return (
-    <article className="bg-white border border-[#E5E7EB] rounded-lg overflow-hidden flex flex-col transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md">
+    <article className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg overflow-hidden flex flex-col transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md">
       {/* Studio Image Container */}
       <Link
         to={`/review/${review.slug}`}
-        className="block border-b border-[#F3F4F6] group"
+        className="block border-b border-[#F3F4F6] dark:border-[#283442] group"
         aria-label={`Read full review of ${review.productName}`}
       >
         <ProductImage
@@ -36,13 +36,13 @@ export const ReviewCard: React.FC<ReviewCardProps> = ({ review }) => {
       {/* Card Body */}
       <div className="p-5 flex-1 flex flex-col">
         {/* Quiet Editorial Metadata Line (No pill clutter) */}
-        <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-[#4B5563]">
-          <span className="font-semibold text-[#B45309]">{review.editorialBadge}</span>
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-[#4B5563] dark:text-[#9CA3AF]">
+          <span className="font-semibold text-[#B45309] dark:text-[#F59E0B]">{review.editorialBadge}</span>
           <span aria-hidden="true">·</span>
           {category && (
             <Link
               to={`/category/${category.slug}`}
-              className="hover:text-[#111827] hover:underline transition-colors"
+              className="hover:text-[#111827] dark:hover:text-white hover:underline transition-colors"
             >
               {category.name}
             </Link>
@@ -52,10 +52,10 @@ export const ReviewCard: React.FC<ReviewCardProps> = ({ review }) => {
         </div>
 
         {/* Product Title */}
-        <h3 className="mt-2 text-[17px] font-bold leading-snug text-[#111827]">
+        <h3 className="mt-2 text-[17px] font-bold leading-snug text-[#111827] dark:text-[#F3F4F6]">
           <Link
             to={`/review/${review.slug}`}
-            className="hover:text-[#B45309] transition-colors"
+            className="hover:text-[#B45309] dark:hover:text-[#F59E0B] transition-colors"
           >
             {review.productName}
           </Link>
@@ -67,20 +67,20 @@ export const ReviewCard: React.FC<ReviewCardProps> = ({ review }) => {
         </div>
 
         {/* 3 Quick Scannable Highlights */}
-        <ul className="mt-3.5 space-y-1.5 text-[13px] leading-snug text-[#374151] flex-1">
+        <ul className="mt-3.5 space-y-1.5 text-[13px] leading-snug text-[#374151] dark:text-[#D1D5DB] flex-1">
           {review.highlights.slice(0, 3).map((item, index) => (
             <li key={index} className="flex items-start gap-2">
-              <Check className="w-3.5 h-3.5 text-[#059669] shrink-0 mt-0.5" aria-hidden="true" />
+              <Check className="w-3.5 h-3.5 text-[#059669] dark:text-[#34D399] shrink-0 mt-0.5" aria-hidden="true" />
               <span>{item}</span>
             </li>
           ))}
         </ul>
 
         {/* Actions Footer */}
-        <div className="mt-5 pt-4 border-t border-[#F3F4F6] flex flex-col gap-3">
+        <div className="mt-5 pt-4 border-t border-[#F3F4F6] dark:border-[#283442] flex flex-col gap-3">
           <Link
             to={`/review/${review.slug}`}
-            className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 text-[13px] font-semibold text-[#111827] bg-[#F3F4F6] hover:bg-[#E5E7EB] rounded-md transition-colors whitespace-nowrap"
+            className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 text-[13px] font-semibold text-[#111827] dark:text-[#F3F4F6] bg-[#F3F4F6] dark:bg-[#1F2937] hover:bg-[#E5E7EB] dark:hover:bg-[#283442] rounded-md transition-colors whitespace-nowrap"
           >
             <span>Read Full Review</span>
             <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />

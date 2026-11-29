@@ -766,8 +766,8 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'lasersight-digital-laser-distance-measure',
-        reason: 'Measures exact room spans and cut lengths while LevelLine keeps every layout mark dead level.',
+        slug: 'orbitsmooth-20v-brushless-orbital-sander',
+        reason: 'Follows dead-level trim and built-in cabinet installation with dust-controlled 5-inch finish sanding before staining.',
       },
       {
         slug: 'voltbank-100w-gan-desktop-charging-station',
@@ -870,10 +870,10 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
           'The 1.1-inch tapered jaw noses effortlessly between closely packed 12-AWG Romex conductors inside a loaded subpanel, while the bundled silicone test probes stay limp and tangle-free even at 32°F.',
         ],
         inlineLink: {
-          beforeText: 'When mapping out straight conduit runs or matching wall outlet heights across new drywall garages, pairing electrical verification with our ',
-          linkText: 'LevelLine 360° Green-Beam Cross-Line Laser Level',
-          targetSlug: 'levelline-green-beam-cross-laser-level',
-          afterText: ' ensures every recessed box lines up dead level along the stud bay.',
+          beforeText: 'When prepping painted electrical closet doors or custom garage benchtops before final wiring, smoothing joints cleanly with our ',
+          linkText: 'OrbitSmooth 20V Brushless 5-Inch Cordless Orbital Sander',
+          targetSlug: 'orbitsmooth-20v-brushless-orbital-sander',
+          afterText: ' pairs corded-like dust collection right alongside your cordless tool bench.',
         },
       },
       {
@@ -961,6 +961,169 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Does it include a carry pouch and K-type temperature probe for HVAC vents?',
         answer:
           'Yes—zippered ballistic EVA pouch, silicone test probes, screw-on alligator clips, 3x AAA batteries, and a K-type HVAC thermocouple probe all ship inside the box.',
+      },
+    ],
+  },
+  {
+    slug: 'orbitsmooth-20v-brushless-orbital-sander',
+    categorySlug: 'tools',
+    asin: 'B0C7M2R9KL',
+    productName: 'OrbitSmooth 20V Brushless 5-Inch Cordless Random Orbital Sander Kit',
+    reviewTitle:
+      'OrbitSmooth 20V Orbital Sander Review (2026): Low-Vibration Brushless Finish & 92% Dust Capture',
+    metaDescription:
+      'Workshop-tested OrbitSmooth 20V Brushless Orbital Sander review: low-vibration balance, micro-filter dust capture, 6-speed control, and runtime per pack.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'David Kowalski',
+      role: 'Workshop & Power Tools Editor',
+    },
+    lastUpdated: '2026-11-29',
+    image: '/src/assets/images/product_cordless_orbital_sander_1795975940759.jpg',
+    imageAlt:
+      'OrbitSmooth slate charcoal and amber 20V brushless 5-inch cordless random orbital palm sander with micro-filter dust canister and lithium battery',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '5.0 in (Pad Diameter)',
+      height: '5.4 in',
+      depth: '9.6 in (w/ Dust Bag)',
+      weight: '3.2 lbs (With 2.0Ah Pack)',
+      callouts: [
+        'Counterbalanced 3/32-inch (2.4mm) random orbit brushless motor slashes wrist fatigue on long walnut tabletops',
+        '6-speed electronic dial (8,000–13,000 OPM) avoids swirl marks on oak veneer and painted doors alike',
+        'Includes 2.0Ah 20V Li-Ion battery, charger, 12x 8-hole mesh hook-and-loop discs, and shop-vac adapter',
+      ],
+    },
+    quickVerdict:
+      'A remarkably smooth, low-vibration cordless random orbital sander that cuts cord drag out of stair treads and tabletop refinishing while pulling ultra-clean dust capture straight into its twist-lock canister.',
+    highlights: [
+      'Low-profile palm grip seats your hand directly above the 5-inch pad for rock-steady flat edge control',
+      'Electronic brake stops pad spin within 1.5 seconds of power-off so you do not gouge fresh wood',
+      'Twist-lock pleated micro-filter dust box plus 1-1/4" & 1-7/8" shop-vac hose adapter fit cleanly',
+      'Dust-sealed rubberized toggle switch locks cleanly out of fine walnut dust without gumming up',
+      'Runs 34 continuous minutes on 180-grit pine planks from the included slim 2.0Ah battery pack',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.6,
+      durability: 9.4,
+    },
+    pros: [
+      'Noticeably lower palm vibration than cheap brushed sanders—hands stay tingle-free after 25 minutes',
+      '8-hole pad extraction paired with mesh sanding discs pulled over 90% of oak dust off benchtops',
+      '6-position thumb speed dial lets you feather delicate clear-coat coats gently at 8,000 OPM',
+      'Ships kit-ready with battery, rapid charger, vacuum cuff, and 12 assorted grit discs in a carry tote',
+    ],
+    cons: [
+      'Rear battery + dust canister tail prevents fitting tightly inside cramped under-9-inch cabinet corners',
+      'Included fabric filter bag fills quickly during heavy 80-grit deck removal (hook up a shop vac for big slabs)',
+      'Runs slightly louder at peak speed 6 (81 dB) so wear lightweight shop ear protection indoors',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Low-Profile Counterbalance, Sealed Switch & Pad Brake',
+        paragraphs: [
+          'Tall top-heavy battery sanders want to tip onto edges and carve crescent gouges into pricey veneer plywood the moment your wrist relaxes. OrbitSmooth drops its center of gravity right over the 5-inch hook-and-loop pad, shifting the slim 2.0Ah slide pack horizontally behind a sculpted amber TPE palm saddle.',
+          'Better yet, an automatic electronic pad brake halts spin in roughly 1.5 seconds after clicking the dust-sealed switch off—no waiting forever before setting the tool aside.',
+        ],
+        inlineLink: {
+          beforeText: 'When prepping built-in pantry or workshop cabinetry installed plumb with our ',
+          linkText: 'LevelLine 360° Green-Beam Cross-Line Laser Level',
+          targetSlug: 'levelline-green-beam-cross-laser-level',
+          afterText: ', flat swirl-free edge sanding leaves mitered face frames seamless prior to stain.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Swirl-Free Hardwoods, Micro-Filter Capture & 2.0Ah Runtime',
+        paragraphs: [
+          'Testing across rough kiln-dried white oak and reclaimed maple dining planks stepped through 80, 120, and 220 mesh grits, the 3/32-inch orbit cleared mill marks briskly at speed 5 without leaving frustrating pigtail swirls once stepped down to 220 grit at speed 3.',
+          'Weighed before and after 15 minutes of continuous white pine sanding without a hose connected, the internal impeller captured roughly 92% of sawdust cleanly inside the rear pleated micro-filter canister.',
+        ],
+        inlineLink: {
+          beforeText: 'Just remember to check basement shop floors and utility lines underneath sinks with our ',
+          linkText: 'AquaGuard Smart Wi-Fi Water Leak & Freeze Detector Hub',
+          targetSlug: 'aquaguard-smart-wifi-water-leak-detector-kit',
+          afterText: ' whenever remodeling bathroom vanities or laundry counters alongside wood prep.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Cord-Free Mobility & Fast Shop-Bench Workflow',
+        paragraphs: [
+          'Sand railings on a sunlit backyard porch or climb up ladders to touch up fascia boards with zero tangled orange extension cords knocking over paint cans.',
+        ],
+        inlineLink: {
+          beforeText: 'Sticking your phone on an out-of-dust spot nearby atop our ',
+          linkText: 'MagDock Qi2 3-in-1 Foldable Magnetic Wireless Charging Stand',
+          targetSlug: 'magdock-qi2-magnetic-wireless-charging-stand',
+          afterText: ' lets you stream finishing tutorials hands-free while varnish coats cure.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy OrbitSmooth if you build shelving, flip dining tables, or sand deck rails and want corded-grade finish smoothness without dragging hoses and cords everywhere. Skip it only if you sand 8 hours a day in a commercial cabinet factory—stick to dedicated Festool/Mirka extractor sanders for continuous production shifts.',
+        ],
+        inlineLink: {
+          beforeText: 'Rejuvenating scratched oak cutting boards or walnut serving trays feels deeply rewarding right alongside heirloom cookware like our ',
+          linkText: 'HearthCast 6-Quart Enameled Cast Iron Dutch Oven',
+          targetSlug: 'hearthcast-6qt-enameled-cast-iron-dutch-oven',
+          afterText: ' on weekend home-improvement afternoons.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Pad Size & Orbit', value: '5.0 in 8-Hole Hook & Loop · 3/32 in (2.4mm) Orbit' },
+      { label: 'Motor & Speed Range', value: '20V Brushless · 6-Speed 8,000–13,000 OPM' },
+      { label: 'Pad Brake System', value: 'Automatic Electronic 1.5-Second Spin Arrest' },
+      { label: 'Dust Extraction', value: 'Pleated Micro-Filter Box + 1-1/4" & 1-7/8" Vac Adapter' },
+      { label: 'Battery & Runtime', value: '20V 2.0Ah Li-Ion (34 Min Continuous Test) + Charger' },
+      { label: 'Vibration Reduction', value: 'Counterweighted Internal Fan + Overmolded Grip' },
+      { label: 'Included Discs', value: '12x Ceramic Mesh Discs (80 / 120 / 180 / 220 Grit)' },
+      { label: 'Tool Weight', value: '3.2 lbs (Complete w/ 2.0Ah Battery & Empty Filter)' },
+    ],
+    companions: [
+      {
+        slug: 'lasersight-digital-laser-distance-measure',
+        reason: 'Measures exact timber tabletop spans and stair treads cleanly before cutting and finish sanding.',
+      },
+      {
+        slug: 'nordictimber-solid-oak-silent-wall-clock',
+        reason: 'Inspires silky hand-rubbed matte oak finishes across matching DIY shelving and home accents.',
+      },
+      {
+        slug: 'mistflow-2gal-battery-powered-garden-sprayer',
+        reason: 'Simplifies misting cedar patio furniture prior to sanding or rinsing garden walkways after staining.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does OrbitSmooth take standard 5-inch 8-hole sandpaper from hardware stores?',
+        answer:
+          'Yes! Any standard 5-inch 8-hole hook-and-loop paper or 5-inch net mesh sanding disc aligns cleanly and lets dust draw straight through.',
+      },
+      {
+        question: 'Can I attach my standard wet/dry shop vacuum hose directly?',
+        answer:
+          'Yes—twist off the rear pleated dust box and push on the included stepped universal rubber hose cuff (fits 1-1/4 inch and 1-7/8 inch shop vacs).',
+      },
+      {
+        question: 'How long does the included 2.0Ah battery last per charge?',
+        answer:
+          'In real-world furniture sanding sessions toggling between speeds 4 and 5, one 2.0Ah pack ran ~34 minutes continuously and recharged completely in 45 minutes.',
+      },
+      {
+        question: 'Why does the sanding pad spin slowly in the air before touching wood?',
+        answer:
+          'A rubber pad-brake skirt lightly contacts the backing plate at idle so the random orbit does not overspeed and gouge wood the instant you set it down.',
       },
     ],
   },

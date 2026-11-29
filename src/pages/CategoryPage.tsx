@@ -76,15 +76,15 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
         <Breadcrumbs items={breadcrumbs} className="mb-5" />
 
         {/* Category Hero Header */}
-        <section className="bg-white border border-[#E5E7EB] rounded-lg p-6 sm:p-8 mb-6">
-          <p className="text-xs font-semibold text-[#B45309]">
+        <section className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-6 sm:p-8 mb-6">
+          <p className="text-xs font-semibold text-[#B45309] dark:text-[#F59E0B]">
             Department Buying Guide · {allCategoryReviews.length}{' '}
             {allCategoryReviews.length === 1 ? 'Tested Review' : 'Tested Reviews'}
           </p>
-          <h1 className="mt-1.5 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#111827]">
+          <h1 className="mt-1.5 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#111827] dark:text-[#F3F4F6]">
             Best {category.name} Reviews on Amazon (2026)
           </h1>
-          <p className="mt-3 text-[15px] leading-relaxed text-[#4B5563] max-w-3xl">
+          <p className="mt-3 text-[15px] leading-relaxed text-[#4B5563] dark:text-[#9CA3AF] max-w-3xl">
             {category.seoIntro}
           </p>
         </section>
@@ -92,14 +92,14 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
         {/* Scalable Filter & Sort Toolbar */}
         <section
           aria-label="Filter and sort reviews"
-          className="bg-white border border-[#E5E7EB] rounded-lg px-4 py-3 mb-6 flex flex-col md:flex-row md:items-center justify-between gap-3"
+          className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg px-4 py-3 mb-6 flex flex-col md:flex-row md:items-center justify-between gap-3"
         >
           <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#4B5563] mr-1">
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#4B5563] dark:text-[#9CA3AF] mr-1">
               <SlidersHorizontal className="w-3.5 h-3.5" aria-hidden="true" />
               Price Tier:
             </span>
-            <div className="inline-flex flex-wrap items-center gap-1 p-1 bg-[#F3F4F6] rounded-md">
+            <div className="inline-flex flex-wrap items-center gap-1 p-1 bg-[#F3F4F6] dark:bg-[#0B1117] rounded-md">
               {PRICE_TIERS.map((tier) => {
                 const active = tierFilter === tier;
                 return (
@@ -109,8 +109,8 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                     onClick={() => setTierFilter(tier)}
                     className={`px-3 py-1.5 text-xs font-medium rounded transition-colors whitespace-nowrap cursor-pointer ${
                       active
-                        ? 'bg-white text-[#111827] shadow-xs font-semibold'
-                        : 'text-[#4B5563] hover:text-[#111827]'
+                        ? 'bg-white dark:bg-[#1F2937] text-[#111827] dark:text-[#F3F4F6] shadow-xs font-semibold'
+                        : 'text-[#4B5563] dark:text-[#9CA3AF] hover:text-[#111827] dark:hover:text-[#F3F4F6]'
                     }`}
                   >
                     {tier === 'all' ? 'All Tiers' : tier}
@@ -121,18 +121,18 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
           </div>
 
           <div className="flex items-center justify-between md:justify-end gap-3">
-            <span className="text-xs text-[#4B5563] tabular-nums">
+            <span className="text-xs text-[#4B5563] dark:text-[#9CA3AF] tabular-nums">
               Showing {displayedReviews.length} of {allCategoryReviews.length}
             </span>
             <div className="flex items-center gap-2">
-              <label htmlFor="category-sort-select" className="text-xs font-semibold text-[#4B5563]">
+              <label htmlFor="category-sort-select" className="text-xs font-semibold text-[#4B5563] dark:text-[#9CA3AF]">
                 Sort by:
               </label>
               <select
                 id="category-sort-select"
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value as SortOption)}
-                className="text-xs font-medium text-[#111827] bg-[#F9FAFB] border border-[#E5E7EB] rounded-md px-2.5 py-1.5 cursor-pointer hover:border-[#D1D5DB]"
+                className="text-xs font-medium text-[#111827] dark:text-[#F3F4F6] bg-[#F9FAFB] dark:bg-[#18222D] border border-[#E5E7EB] dark:border-[#283442] rounded-md px-2.5 py-1.5 cursor-pointer hover:border-[#D1D5DB] dark:hover:border-[#3A4A5C]"
               >
                 <option value="rating">Highest Rated</option>
                 <option value="newest">Newest Updated</option>
@@ -152,17 +152,17 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
 
         {/* Product Review Listing Cards */}
         {displayedReviews.length === 0 ? (
-          <div className="bg-white border border-[#E5E7EB] rounded-lg p-10 text-center">
-            <p className="text-base font-semibold text-[#111827]">
+          <div className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-10 text-center">
+            <p className="text-base font-semibold text-[#111827] dark:text-[#F3F4F6]">
               No {tierFilter} reviews published in {category.name} yet.
             </p>
-            <p className="text-sm text-[#4B5563] mt-1">
+            <p className="text-sm text-[#4B5563] dark:text-[#9CA3AF] mt-1">
               Reset the Price Tier filter to view our tested flagship pick in this department.
             </p>
             <button
               type="button"
               onClick={() => setTierFilter('all')}
-              className="mt-4 px-4 py-2 text-xs font-semibold text-white bg-[#131921] hover:bg-[#232F3E] rounded-md transition-colors cursor-pointer"
+              className="mt-4 px-4 py-2 text-xs font-semibold text-white bg-[#131921] hover:bg-[#232F3E] dark:bg-[#F59E0B] dark:text-[#131921] dark:hover:bg-[#D97706] rounded-md transition-colors cursor-pointer"
             >
               Show All {category.name} Reviews
             </button>
@@ -172,13 +172,13 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
             {displayedReviews.map((review, idx) => (
               <React.Fragment key={review.slug}>
                 <article
-                  className="bg-white border border-[#E5E7EB] rounded-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12"
+                  className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12"
                 >
                 {/* Product Image Column */}
-                <div className="lg:col-span-4 border-b lg:border-b-0 lg:border-r border-[#F3F4F6] flex flex-col justify-between bg-white p-4">
+                <div className="lg:col-span-4 border-b lg:border-b-0 lg:border-r border-[#F3F4F6] dark:border-[#283442] flex flex-col justify-between bg-white dark:bg-[#131B24] p-4">
                   <div className="flex items-center justify-between text-xs mb-2">
-                    <span className="font-semibold text-[#B45309]">{review.editorialBadge}</span>
-                    <span className="font-mono font-semibold text-[#111827] tabular-nums">
+                    <span className="font-semibold text-[#B45309] dark:text-[#F59E0B]">{review.editorialBadge}</span>
+                    <span className="font-mono font-semibold text-[#111827] dark:text-[#F3F4F6] tabular-nums">
                       Score {review.scoreOutOf10.toFixed(1)}/10
                     </span>
                   </div>
@@ -194,24 +194,24 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                       className="group-hover:scale-[1.03]"
                     />
                   </Link>
-                  <p className="mt-2 text-[11px] text-[#4B5563] text-center">
+                  <p className="mt-2 text-[11px] text-[#4B5563] dark:text-[#9CA3AF] text-center">
                     Updated {formatDisplayDate(review.lastUpdated)} · By {review.author.name}
                   </p>
                 </div>
 
                 {/* Details, Specs Preview & Pros/Cons Snapshot */}
-                <div className="lg:col-span-5 p-6 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-[#F3F4F6]">
+                <div className="lg:col-span-5 p-6 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-[#F3F4F6] dark:border-[#283442]">
                   <div>
-                    <div className="flex flex-wrap items-center gap-x-2 text-xs text-[#4B5563]">
+                    <div className="flex flex-wrap items-center gap-x-2 text-xs text-[#4B5563] dark:text-[#9CA3AF]">
                       <span>{category.name}</span>
                       <span aria-hidden="true">·</span>
-                      <span className="font-medium text-[#111827]">{review.priceTier}</span>
+                      <span className="font-medium text-[#111827] dark:text-[#F3F4F6]">{review.priceTier}</span>
                     </div>
 
-                    <h2 className="mt-1.5 text-xl font-bold text-[#111827] leading-snug">
+                    <h2 className="mt-1.5 text-xl font-bold text-[#111827] dark:text-[#F3F4F6] leading-snug">
                       <Link
                         to={`/review/${review.slug}`}
-                        className="hover:text-[#B45309] transition-colors"
+                        className="hover:text-[#B45309] dark:hover:text-[#F59E0B] transition-colors"
                       >
                         {review.productName}
                       </Link>
@@ -225,40 +225,40 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                       />
                     </div>
 
-                    <p className="mt-3 text-sm leading-relaxed text-[#374151]">
+                    <p className="mt-3 text-sm leading-relaxed text-[#374151] dark:text-[#D1D5DB]">
                       {review.quickVerdict}
                     </p>
 
                     {/* Key Specs Preview */}
-                    <dl className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 pt-3 border-t border-[#F3F4F6] text-xs">
+                    <dl className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 pt-3 border-t border-[#F3F4F6] dark:border-[#283442] text-xs">
                       {review.specs.slice(0, 4).map((spec) => (
                         <div key={spec.label}>
-                          <dt className="text-[#4B5563]">{spec.label}</dt>
-                          <dd className="font-semibold text-[#111827] mt-0.5">{spec.value}</dd>
+                          <dt className="text-[#4B5563] dark:text-[#9CA3AF]">{spec.label}</dt>
+                          <dd className="font-semibold text-[#111827] dark:text-[#F3F4F6] mt-0.5">{spec.value}</dd>
                         </div>
                       ))}
                     </dl>
                   </div>
 
                   {/* Mini Pros / Cons Snapshot */}
-                  <div className="mt-5 pt-4 border-t border-[#F3F4F6] grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                  <div className="mt-5 pt-4 border-t border-[#F3F4F6] dark:border-[#283442] grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                     <div>
-                      <p className="font-bold text-[#065F46] mb-1.5">What We Liked</p>
-                      <ul className="space-y-1 text-[#374151]">
+                      <p className="font-bold text-[#065F46] dark:text-[#34D399] mb-1.5">What We Liked</p>
+                      <ul className="space-y-1 text-[#374151] dark:text-[#D1D5DB]">
                         {review.pros.slice(0, 2).map((pro, idx) => (
                           <li key={idx} className="flex items-start gap-1.5">
-                            <Check className="w-3.5 h-3.5 text-[#059669] shrink-0 mt-0.5" aria-hidden="true" />
+                            <Check className="w-3.5 h-3.5 text-[#059669] dark:text-[#34D399] shrink-0 mt-0.5" aria-hidden="true" />
                             <span>{pro}</span>
                           </li>
                         ))}
                       </ul>
                     </div>
                     <div>
-                      <p className="font-bold text-[#991B1B] mb-1.5">Worth Knowing</p>
-                      <ul className="space-y-1 text-[#374151]">
+                      <p className="font-bold text-[#991B1B] dark:text-[#F87171] mb-1.5">Worth Knowing</p>
+                      <ul className="space-y-1 text-[#374151] dark:text-[#D1D5DB]">
                         {review.cons.slice(0, 2).map((con, idx) => (
                           <li key={idx} className="flex items-start gap-1.5">
-                            <X className="w-3.5 h-3.5 text-[#DC2626] shrink-0 mt-0.5" aria-hidden="true" />
+                            <X className="w-3.5 h-3.5 text-[#DC2626] dark:text-[#F87171] shrink-0 mt-0.5" aria-hidden="true" />
                             <span>{con}</span>
                           </li>
                         ))}
@@ -268,21 +268,21 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                 </div>
 
                 {/* Right Conversion Box */}
-                <div className="lg:col-span-3 p-6 bg-[#FAFAFA] flex flex-col justify-center gap-4">
+                <div className="lg:col-span-3 p-6 bg-[#FAFAFA] dark:bg-[#18222D] flex flex-col justify-center gap-4">
                   <div className="space-y-1">
-                    <p className="text-xs font-semibold text-[#4B5563]">Shoppingey Verdict</p>
-                    <p className="text-2xl font-extrabold text-[#111827] tabular-nums">
+                    <p className="text-xs font-semibold text-[#4B5563] dark:text-[#9CA3AF]">Shoppingey Verdict</p>
+                    <p className="text-2xl font-extrabold text-[#111827] dark:text-[#F3F4F6] tabular-nums">
                       {review.scoreOutOf10.toFixed(1)}
-                      <span className="text-sm font-normal text-[#4B5563]"> / 10</span>
+                      <span className="text-sm font-normal text-[#4B5563] dark:text-[#9CA3AF]"> / 10</span>
                     </p>
-                    <p className="text-xs text-[#4B5563]">
-                      Price Tier: <strong className="text-[#111827]">{review.priceTier}</strong>
+                    <p className="text-xs text-[#4B5563] dark:text-[#9CA3AF]">
+                      Price Tier: <strong className="text-[#111827] dark:text-[#F3F4F6]">{review.priceTier}</strong>
                     </p>
                   </div>
 
                   <Link
                     to={`/review/${review.slug}`}
-                    className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 text-sm font-semibold text-white bg-[#131921] hover:bg-[#232F3E] rounded-md transition-colors whitespace-nowrap"
+                    className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 text-sm font-semibold text-white bg-[#131921] hover:bg-[#232F3E] dark:bg-[#F59E0B] dark:text-[#131921] dark:hover:bg-[#D97706] rounded-md transition-colors whitespace-nowrap"
                   >
                     <span>Read Full Review</span>
                     <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -312,11 +312,11 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
         {/* More Categories to Explore (Internal Crawlability Strip) */}
         <section
           aria-labelledby="more-categories-heading"
-          className="mt-12 pt-8 border-t border-[#E5E7EB]"
+          className="mt-12 pt-8 border-t border-[#E5E7EB] dark:border-[#283442]"
         >
           <h2
             id="more-categories-heading"
-            className="text-lg font-bold text-[#111827] mb-4"
+            className="text-lg font-bold text-[#111827] dark:text-[#F3F4F6] mb-4"
           >
             More Categories to Explore
           </h2>
@@ -327,7 +327,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                 <Link
                   key={other.slug}
                   to={`/category/${other.slug}`}
-                  className="bg-white border border-[#E5E7EB] rounded-lg p-4 flex items-center gap-3.5 hover:border-[#D1D5DB] hover:shadow-sm transition-all group"
+                  className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-4 flex items-center gap-3.5 hover:border-[#D1D5DB] dark:hover:border-[#3A4A5C] hover:shadow-sm transition-all group"
                 >
                   <img
                     src={resolveAssetUrl(other.featuredImage)}
@@ -336,17 +336,17 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                     height={48}
                     loading="lazy"
                     referrerPolicy="no-referrer"
-                    className="w-16 h-12 object-contain bg-white border border-[#F3F4F6] rounded p-0.5 shrink-0"
+                    className="w-16 h-12 object-contain bg-white dark:bg-[#F3F4F6] border border-[#F3F4F6] dark:border-[#283442] rounded p-0.5 shrink-0"
                   />
                   <div className="min-w-0 flex-1">
-                    <p className="text-sm font-bold text-[#111827] group-hover:text-[#B45309] transition-colors truncate">
+                    <p className="text-sm font-bold text-[#111827] dark:text-[#F3F4F6] group-hover:text-[#B45309] dark:group-hover:text-[#F59E0B] transition-colors truncate">
                       {other.name}
                     </p>
-                    <p className="text-xs text-[#4B5563] mt-0.5 tabular-nums">
+                    <p className="text-xs text-[#4B5563] dark:text-[#9CA3AF] mt-0.5 tabular-nums">
                       {count} {count === 1 ? 'Review' : 'Reviews'}
                     </p>
                   </div>
-                  <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#111827] shrink-0" aria-hidden="true" />
+                  <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#111827] dark:group-hover:text-[#F3F4F6] shrink-0" aria-hidden="true" />
                 </Link>
               );
             })}

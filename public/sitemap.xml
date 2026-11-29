@@ -2,25 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.shoppingey.com/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.shoppingey.com/about</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.shoppingey.com/how-we-review</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-tech</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-electronics</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -40,7 +40,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-kitchen</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-decor</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -60,7 +60,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/tools</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -70,7 +70,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/gardening-gadgets</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -189,6 +189,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.shoppingey.com/review/aquaguard-smart-wifi-water-leak-detector-kit</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_smart_water_leak_kit_1795975938181.jpg</image:loc>
+      <image:title>AquaGuard matte white Wi-Fi smart water leak base hub alongside three IP66 waterproof floor drip sensors with stainless steel probes</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.shoppingey.com/review/soundpulse-dolby-atmos-soundbar-subwoofer</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -259,6 +269,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.shoppingey.com/review/magdock-qi2-magnetic-wireless-charging-stand</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_qi2_wireless_charger_1795975939063.jpg</image:loc>
+      <image:title>MagDock space-gray CNC anodized aluminum Qi2 3-in-1 foldable magnetic wireless charging stand for phone, smartwatch, and wireless earbuds</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.shoppingey.com/review/brewcraft-precision-gooseneck-electric-kettle</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -316,6 +336,16 @@
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_burr_coffee_grinder_1795947072452.jpg</image:loc>
       <image:title>MillStone matte obsidian and brushed stainless steel 48-setting electric conical burr coffee grinder with tinted bean hopper and dosing cup</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/hearthcast-6qt-enameled-cast-iron-dutch-oven</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_enameled_dutch_oven_1795975939196.jpg</image:loc>
+      <image:title>HearthCast matte sage-olive 6-quart enameled cast iron Dutch oven pot with creamy porcelain interior, oversized loop handles, and brushed steel lid knob</image:title>
     </image:image>
   </url>
   <url>
@@ -379,6 +409,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.shoppingey.com/review/nordictimber-solid-oak-silent-wall-clock</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_solid_oak_wall_clock_1795975940686.jpg</image:loc>
+      <image:title>NordicTimber 12-inch round kiln-dried white oak minimalist wall clock with warm cream dial, carved oak baton indices, and matte charcoal hands</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.shoppingey.com/review/lasersight-digital-laser-distance-measure</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -439,6 +479,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.shoppingey.com/review/orbitsmooth-20v-brushless-orbital-sander</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_cordless_orbital_sander_1795975940759.jpg</image:loc>
+      <image:title>OrbitSmooth slate charcoal and amber 20V brushless 5-inch cordless random orbital palm sander with micro-filter dust canister and lithium battery</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.shoppingey.com/review/terraprobe-4in1-digital-soil-moisture-meter</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -496,6 +546,16 @@
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_tumbling_composter_1795947073593.jpg</image:loc>
       <image:title>BioSpin dark forest green and matte charcoal 43-gallon dual-chamber insulated tumbling garden composter on powder-coated steel stand</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/mistflow-2gal-battery-powered-garden-sprayer</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_battery_garden_sprayer_1795975941088.jpg</image:loc>
+      <image:title>MistFlow 2-gallon translucent matte sage rechargeable USB-C battery-powered garden pump sprayer with black coiled hose and brushed brass nozzle wand</image:title>
     </image:image>
   </url>
 </urlset>

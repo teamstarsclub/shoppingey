@@ -24,13 +24,13 @@ class AppErrorBoundary extends React.Component<
   render() {
     if (this.state.hasError) {
       return (
-        <div className="min-h-screen flex items-center justify-center bg-[#F3F4F6] px-4 text-[#111827]">
-          <div className="max-w-md w-full bg-white border border-[#E5E7EB] rounded-lg p-6 text-center space-y-3">
+        <div className="min-h-screen flex items-center justify-center bg-[#F3F4F6] dark:bg-[#0B1117] px-4 text-[#111827] dark:text-[#F3F4F6]">
+          <div className="max-w-md w-full bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-6 text-center space-y-3">
             <h1 className="text-lg font-bold">Shoppingey.com</h1>
-            <p className="text-sm text-[#4B5563]">
+            <p className="text-sm text-[#4B5563] dark:text-[#9CA3AF]">
               Something went wrong while loading this page. Please reload to try again.
             </p>
-            <p className="text-xs font-mono text-[#6B7280] break-words">
+            <p className="text-xs font-mono text-[#6B7280] dark:text-[#9CA3AF] break-words">
               {this.state.message}
             </p>
             <button

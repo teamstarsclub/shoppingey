@@ -318,7 +318,7 @@ export const AdContainer: React.FC<AdContainerProps> = ({
       {...(placement ? { 'data-ad-placement': placement } : {})}
       {...(fallback ? { 'data-ad-has-fallback': 'true' } : {})}
       hidden={shouldHideShell}
-      className={`ad-slot-shell bg-[#FAFAFA] border border-[#E5E7EB] rounded-lg px-3 py-2.5 sm:px-4 sm:py-3 ${
+      className={`ad-slot-shell bg-[#FAFAFA] dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg px-3 py-2.5 sm:px-4 sm:py-3 ${
         shouldHideShell ? 'hidden' : ''
       } ${className}`}
     >
@@ -326,7 +326,7 @@ export const AdContainer: React.FC<AdContainerProps> = ({
         <div className="w-full text-center">{fallback}</div>
       ) : (
         <>
-          <p className="text-[10px] font-semibold uppercase tracking-wider text-[#9CA3AF] text-center mb-1.5 select-none">
+          <p className="text-[10px] font-semibold uppercase tracking-wider text-[#9CA3AF] dark:text-[#6B7280] text-center mb-1.5 select-none">
             {label}
           </p>
           <div className={`w-full overflow-hidden text-center ${isEmpty ? '' : minHeightClass}`}>

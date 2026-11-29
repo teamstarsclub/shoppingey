@@ -34,23 +34,23 @@ export const StarRating: React.FC<StarRatingProps> = ({
           if (isHalf) {
             return (
               <span key={index} className={`relative inline-block ${iconSize}`}>
-                <Star className={`${iconSize} text-[#D1D5DB]`} />
+                <Star className={`${iconSize} text-[#D1D5DB] dark:text-[#4B5563]`} />
                 <span className="absolute inset-0 overflow-hidden w-1/2">
                   <Star className={`${iconSize} fill-[#F59E0B] text-[#F59E0B]`} />
                 </span>
               </span>
             );
           }
-          return <Star key={index} className={`${iconSize} text-[#D1D5DB]`} />;
+          return <Star key={index} className={`${iconSize} text-[#D1D5DB] dark:text-[#4B5563]`} />;
         })}
       </div>
       {showNumeric && (
-        <span className="text-[13px] font-semibold text-[#111827] tabular-nums">
+        <span className="text-[13px] font-semibold text-[#111827] dark:text-[#F3F4F6] tabular-nums">
           {rating.toFixed(1)}
-          <span className="font-normal text-[#4B5563]"> / 5</span>
+          <span className="font-normal text-[#4B5563] dark:text-[#9CA3AF]"> / 5</span>
           {scoreOutOf10 !== undefined && (
-            <span className="ml-1.5 text-[#4B5563] font-normal">
-              · <strong className="font-semibold text-[#111827]">{scoreOutOf10.toFixed(1)}/10</strong>
+            <span className="ml-1.5 text-[#4B5563] dark:text-[#9CA3AF] font-normal">
+              · <strong className="font-semibold text-[#111827] dark:text-[#F3F4F6]">{scoreOutOf10.toFixed(1)}/10</strong>
             </span>
           )}
         </span>

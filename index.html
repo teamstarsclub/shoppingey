@@ -85,6 +85,20 @@
       {"@context":"https://schema.org","@type":"WebSite","@id":"https://www.shoppingey.com/#website","name":"Shoppingey.com","url":"https://www.shoppingey.com","inLanguage":"en-US","publisher":{"@id":"https://www.shoppingey.com/#organization"},"potentialAction":{"@type":"SearchAction","target":"https://www.shoppingey.com/?q={search_term_string}","query-input":"required name=search_term_string"}}
     </script>
     <script>
+      // Initialize saved light/dark theme before first paint to prevent flash
+      (function () {
+        try {
+          var saved = window.localStorage.getItem('shoppingey-theme');
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = saved ? saved === 'dark' : prefersDark;
+          var root = document.documentElement;
+          root.classList.toggle('dark', isDark);
+          root.dataset.theme = isDark ? 'dark' : 'light';
+          root.style.colorScheme = isDark ? 'dark' : 'light';
+        } catch (e) {}
+      })();
       // Restore clean path-based SPA URLs when redirected from GitHub Pages 404.html
       (function (l) {
         if (l.search[1] === '/') {
@@ -104,7 +118,7 @@
       })(window.location);
     </script>
   </head>
-  <body class="bg-[#F3F4F6] text-[#111827] antialiased selection:bg-[#F59E0B]/25 selection:text-[#111827]">
+  <body class="bg-[#F3F4F6] dark:bg-[#0B1117] text-[#111827] dark:text-[#F3F4F6] antialiased selection:bg-[#F59E0B]/25 selection:text-[#111827] dark:selection:text-white transition-colors duration-150">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

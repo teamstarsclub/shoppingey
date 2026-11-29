@@ -15,14 +15,14 @@ export const Footer: React.FC = () => {
       <button
         type="button"
         onClick={scrollToTop}
-        className="w-full bg-[#37475A] hover:bg-[#485769] text-white text-[13px] font-medium py-3 flex items-center justify-center gap-2 transition-colors cursor-pointer"
+        className="w-full bg-[#37475A] hover:bg-[#485769] dark:bg-[#1F2937] dark:hover:bg-[#283442] text-white text-[13px] font-medium py-3 flex items-center justify-center gap-2 transition-colors cursor-pointer"
       >
         <ArrowUp className="w-4 h-4" aria-hidden="true" />
         <span>Back to top</span>
       </button>
 
       {/* Main Multi-Column Navigation */}
-      <div className="bg-[#232F3E] border-b border-white/10">
+      <div className="bg-[#232F3E] dark:bg-[#131B24] border-b border-white/10 dark:border-[#283442]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10">
           {/* Column 1: Brand Summary */}
           <div>
@@ -166,7 +166,7 @@ export const Footer: React.FC = () => {
       </div>
 
       {/* Bottom Legal & Amazon Associates Non-Affiliation Disclaimer (#131921) */}
-      <div className="bg-[#131921] text-[#9CA3AF]">
+      <div className="bg-[#131921] dark:bg-[#0B1117] text-[#9CA3AF]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 py-6 space-y-3 text-center">
           <p className="text-xs leading-relaxed max-w-4xl mx-auto">
             <strong className="text-[#E5E7EB]">Amazon Associates &amp; Non-Affiliation Disclaimer:</strong>{' '}

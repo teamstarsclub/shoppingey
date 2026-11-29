@@ -766,8 +766,8 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'voltguard-smart-wifi-surge-power-strip',
-        reason: 'Tracks actual kilowatt-hour draw cleanly and safeguards sensitive brushless purifier electronics.',
+        slug: 'aquaguard-smart-wifi-water-leak-detector-kit',
+        reason: 'Pairs proactive whole-home moisture and freeze sensing with purified living-room air monitoring under one app ecosystem.',
       },
       {
         slug: 'deskdock-11in1-thunderbolt-usb-c-hub',
@@ -870,10 +870,10 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
           'On the wall, guests see a clean matte-white Decora paddle with a subtle hairline amber-to-white brightness strip along the left bezel—bright enough to confirm dim percentage in a hallway, never glaring enough to light up a dark bedroom.',
         ],
         inlineLink: {
-          beforeText: 'In bedrooms where soft late-evening ceiling dimming complements clean air circulation, pairing the master dimmer scene with our ',
-          linkText: 'AeroPure H13 True HEPA Smart Wi-Fi Air Purifier',
-          targetSlug: 'aeropure-smart-hepa-air-purifier',
-          afterText: ' keeps night air crisp while extinguishing all bright LED indicators at bedtime.',
+          beforeText: 'For complete peace of mind across finished basements and laundry rooms, pairing smart lighting scenes with our ',
+          linkText: 'AquaGuard Smart Wi-Fi Water Leak & Freeze Detector Hub',
+          targetSlug: 'aquaguard-smart-wifi-water-leak-detector-kit',
+          afterText: ' ensures utility spaces automatically illuminate the moment an early drip alert triggers.',
         },
       },
       {
@@ -961,6 +961,169 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Can I stop my LED bulbs from flickering at very low brightness?',
         answer:
           'Yes. Holding the top paddle and dim bar enters Calibration Mode where you can lock the lowest clean glow floor (typically 5%–8% on budget LEDs) so dim down never flickers.',
+      },
+    ],
+  },
+  {
+    slug: 'aquaguard-smart-wifi-water-leak-detector-kit',
+    categorySlug: 'home-tech',
+    asin: 'B0D9F4P7MX',
+    productName: 'AquaGuard Smart Wi-Fi Water Leak & Freeze Detector Hub (4-Sensor Kit)',
+    reviewTitle:
+      'AquaGuard Smart Wi-Fi Water Leak Detector Review (2026): Instant Drip Alerts & 105 dB Basement Siren',
+    metaDescription:
+      'Hands-on AquaGuard Smart Wi-Fi Water Leak Detector review: 4 floor sensors, instant app & siren alerts, freeze monitoring, and basement range tests.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Mid-Range',
+    rating: 4.8,
+    scoreOutOf10: 9.4,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-11-29',
+    image: '/src/assets/images/product_smart_water_leak_kit_1795975938181.jpg',
+    imageAlt:
+      'AquaGuard matte white Wi-Fi smart water leak base hub alongside three IP66 waterproof floor drip sensors with stainless steel probes',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '2.9 in (Sensor)',
+      height: '0.9 in (Sensor)',
+      depth: '3.8 in (Hub)',
+      weight: '0.92 lbs (Full Kit)',
+      callouts: [
+        'Includes 1 Sub-GHz Long-Range Wi-Fi Gateway + 4 IP66 Waterproof Floor & Top-Drip Pucks',
+        '320-foot open-field RF range punches reliably through poured basement concrete & utility doors',
+        '2-year AAA lithium battery life per puck with dual top funnel + stainless bottom contact pins',
+      ],
+    },
+    quickVerdict:
+      'A rock-solid sub-GHz smart water alarm kit that reaches deep beneath water heaters, washing machines, and under-sink traps—firing a 105 dB local siren and push notifications in under three seconds flat.',
+    highlights: [
+      'Both top concave drip tray and triple bottom gold/stainless pins detect slow pipe weeps or pooled leaks',
+      'Sub-GHz (915 MHz) gateway connection penetrates basement floors far better than Wi-Fi-only pucks',
+      '105 dB siren on BOTH the individual sensor and central living-area hub wakes sleepers instantly',
+      'Ambient room temperature logging triggers early pipe-freeze warnings before winter cold snaps hit',
+      'Zero monthly subscription fees required for real-time phone push alerts, email pings, or Alexa routines',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.6,
+      value: 9.4,
+      easeOfUse: 9.5,
+      durability: 9.3,
+    },
+    pros: [
+      'Paired all 4 sensors right out of the box in under three minutes—no tedious per-puck Wi-Fi setup',
+      'Triggered push notifications in 2.4 seconds during simulated laundry-pan overflow testing',
+      'IP66 gasketed silicone seam survived full 10-minute water submersion without shorting electronics',
+      'Loud adjustable 105 dB alarm stays audible from two floors up while a quick mute button silences cleanup',
+    ],
+    cons: [
+      'Gateway pairs over 2.4 GHz Wi-Fi only (will not join dedicated 5 GHz-only SSIDs)',
+      'Does not include an inline motorized main water shutoff valve (alert-only monitor kit)',
+      'Flat sensor pucks have no external probe cable extension for tight sump-crock vertical walls',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'IP66 Waterproof Pucks, Dual Drip Sensing & Sub-GHz Gateway',
+        paragraphs: [
+          'Cheap Wi-Fi leak pucks burn through batteries in four months trying to hold weak basement router connections. AquaGuard pairs four ultra-low-power 915 MHz sensor pucks to one wall-plugged indoor gateway hub—giving sensors two-year battery endurance while punching signals effortlessly through cast-iron plumbing and cinderblock walls.',
+          'Each 2.9-inch puck features three brushed stainless underside contact feet for floor puddles plus a shallow recessed upper ring that catches vertical shutoff-valve drips before water even reaches baseboards.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete basement environmental protection alongside moisture alerts, running our ',
+          linkText: 'AeroPure H13 True HEPA Smart Wi-Fi Air Purifier',
+          targetSlug: 'aeropure-smart-hepa-air-purifier',
+          afterText: ' keeps musty lower-level humidity odors and fine allergen dust noticeably cleaner year-round.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Drip Latency, Concrete-Floor Range & Freeze-Alert Accuracy',
+        paragraphs: [
+          'Dropping 5 milliliters of tap water beneath a test puck behind our basement water heater sounded the sensor piezo alarm in 0.8 seconds and flashed an iOS push alert via the main-floor gateway in 2.4 seconds flat—zero false triggers from routine 60% basement humidity.',
+          'Placing the fourth sensor inside an unheated crawlspace accurately flagged a sudden drop below 39°F within +/-0.7°F of our calibrated probe.',
+        ],
+        inlineLink: {
+          beforeText: 'On busy kitchen or nightstand charging stations where checking alert notifications instantly matters, resting your phone upright on our ',
+          linkText: 'MagDock Qi2 3-in-1 Foldable Magnetic Wireless Charging Stand',
+          targetSlug: 'magdock-qi2-magnetic-wireless-charging-stand',
+          afterText: ' keeps your handset topped off and angled cleanly in view overnight.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Zero-Subscription App Labels & Quiet Utility Placement',
+        paragraphs: [
+          'Naming each sensor ("Kitchen Sink", "Washer Pan", "Water Heater", "Upstairs Bath") inside the free app means every emergency alert names the exact room immediately instead of guessing cryptic device MAC addresses.',
+        ],
+        inlineLink: {
+          beforeText: 'Tucked quietly beneath hallway vanities near warm natural wood accents like our ',
+          linkText: 'NordicTimber 12-Inch Solid White Oak Silent Wall Clock',
+          targetSlug: 'nordictimber-solid-oak-silent-wall-clock',
+          afterText: ', the slim matte-white hub blends cleanly into everyday interiors without blinking industrial lights.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy AquaGuard if you want affordable, maintenance-free early water-damage insurance under dishwashers, refrigerators, washing machines, and hot-water tanks with zero recurring monthly cloud fees. Skip it only if you specifically require an automatic motorized main-pipe shutoff actuator.',
+        ],
+        inlineLink: {
+          beforeText: 'If minor cabinet dampness ever requires refinishing swollen under-sink hardwood trim, keeping our ',
+          linkText: 'OrbitSmooth 20V Brushless 5-Inch Cordless Orbital Sander',
+          targetSlug: 'orbitsmooth-20v-brushless-orbital-sander',
+          afterText: ' on hand restores clean wood faces quickly once repairs dry.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Included Sensors', value: '1x Wi-Fi Hub + 4x Dual-Probe Leak & Freeze Pucks' },
+      { label: 'Wireless Architecture', value: 'Sub-GHz 915 MHz Sensor Mesh + 2.4 GHz Wi-Fi Hub' },
+      { label: 'Transmission Range', value: 'Up to 320 ft Open Air (Sub-Basement Tested)' },
+      { label: 'Alarm Volume', value: '105 dB Adjustable Hub & Individual Puck Sirens' },
+      { label: 'Ingress Protection', value: 'IP66 Waterproof Sealed Electronics Chassis' },
+      { label: 'Freeze Sensing', value: 'Continuous Ambient Temp Alert (32°F–120°F Range)' },
+      { label: 'Sensor Batteries', value: '8x AAA Pre-Installed (~24 Months Runtime)' },
+      { label: 'Dimensions & Weight', value: '3.8 x 3.8 in Hub · 2.9 x 0.9 in Pucks (0.92 lbs Kit)' },
+    ],
+    companions: [
+      {
+        slug: 'voltguard-smart-wifi-surge-power-strip',
+        reason: 'Protects basement Wi-Fi gateways, routers, and sump alarms cleanly from electrical spikes.',
+      },
+      {
+        slug: 'hearthcast-6qt-enameled-cast-iron-dutch-oven',
+        reason: 'Watches safely beneath busy kitchen sinks and pot-filler plumbing during long simmer Sundays.',
+      },
+      {
+        slug: 'mistflow-2gal-battery-powered-garden-sprayer',
+        reason: 'Guarding indoor frost-free spigot shutoffs pairs naturally with seasonal outdoor garden spraying.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does AquaGuard charge any monthly subscription fee for push alerts?',
+        answer:
+          'No. Instant app push alerts, email notifications, temperature logs, and low-battery warnings are completely free with zero monthly plans.',
+      },
+      {
+        question: 'Will the water siren still sound even if my home Wi-Fi goes down?',
+        answer:
+          'Yes! Each puck contains its own 105 dB local piezo buzzer and communicates over dedicated 915 MHz radio straight to the indoor gateway alarm even during internet outages.',
+      },
+      {
+        question: 'How long do the batteries inside the floor pucks last?',
+        answer:
+          'Using standard AAA alkaline or lithium cells over low-energy sub-GHz sleep intervals, batteries average 20 to 24 months and warn your phone weeks before dying.',
+      },
+      {
+        question: 'Can I add extra sensors later for basements and second bathrooms?',
+        answer:
+          'Yes—one central Wi-Fi gateway supports pairing up to 24 individual water or temperature sensors under the same dashboard.',
       },
     ],
   },

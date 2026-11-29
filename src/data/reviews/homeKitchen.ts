@@ -766,8 +766,8 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'brewcraft-precision-gooseneck-electric-kettle',
-        reason: 'Brings exact water temperature control to blanching garden produce and steeping vacuum-sealed teas.',
+        slug: 'hearthcast-6qt-enameled-cast-iron-dutch-oven',
+        reason: 'Seals batch-braised short ribs, Sunday sauces, and rich bone broths cooked inside your cast iron oven cleanly for the freezer.',
       },
       {
         slug: 'soundpulse-dolby-atmos-soundbar-subwoofer',
@@ -870,10 +870,10 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
           'Better yet, twin anti-static plasma emitters sit right inside the angled grounds chute, stripping static charge off dry winter beans so flaky silver chaff falls smoothly into the cup instead of clinging to your counters.',
         ],
         inlineLink: {
-          beforeText: 'For single-origin specialty bags bought on sale, dividing beans into weekly portions with our ',
-          linkText: 'SealPro Stainless Vacuum Food Sealer System',
-          targetSlug: 'sealpro-stainless-vacuum-food-sealer',
-          afterText: ' locks volatile floral aromatics fresh until the morning you grind.',
+          beforeText: 'For unhurried Sunday brunches where fresh sourdough boules rise inside our ',
+          linkText: 'HearthCast 6-Quart Enameled Cast Iron Dutch Oven',
+          targetSlug: 'hearthcast-6qt-enameled-cast-iron-dutch-oven',
+          afterText: ', pulling aromatic medium-roast espresso alongside warm artisan crust transforms your kitchen ritual.',
         },
       },
       {
@@ -961,6 +961,169 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
         question: 'How do I clean the burrs and adjust retention?',
         answer:
           'Turn the adjustment ring past 48 to Unlock, lift out the upper burr carrier with zero screws, and sweep it clean with the included stiff-bristle brush—takes under two minutes.',
+      },
+    ],
+  },
+  {
+    slug: 'hearthcast-6qt-enameled-cast-iron-dutch-oven',
+    categorySlug: 'home-kitchen',
+    asin: 'B0C9L5T2WQ',
+    productName: 'HearthCast 6-Quart Enameled Cast Iron Dutch Oven with Stainless Knob',
+    reviewTitle:
+      'HearthCast 6-Qt Enameled Dutch Oven Review (2026): Heirloom Heat Retention & Crisp Sourdough Baking',
+    metaDescription:
+      'Kitchen-tested HearthCast 6-Quart Enameled Cast Iron Dutch Oven review: heat retention, enamel chip resistance, sourdough baking, and braising performance.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Elena Vance',
+      role: 'Lead Kitchen & Culinary Editor',
+    },
+    lastUpdated: '2026-11-29',
+    image: '/src/assets/images/product_enameled_dutch_oven_1795975939196.jpg',
+    imageAlt:
+      'HearthCast matte sage-olive 6-quart enameled cast iron Dutch oven pot with creamy porcelain interior, oversized loop handles, and brushed steel lid knob',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '10.6 in (Diameter)',
+      height: '5.1 in (Body / 7.3 in Lid)',
+      depth: '13.5 in (Handle-to-Handle)',
+      weight: '13.2 lbs (With Lid)',
+      callouts: [
+        'Three-coat vitrified French-style porcelain glaze over thick virgin sand-cast iron (oven safe to 500°F)',
+        'Wide flat 9.1-inch sear floor browns 4 pounds of beef chuck cleanly without crowding or steaming',
+        'Precision-machined self-basting underside lid dimples + brushed 304 stainless steel knob',
+      ],
+    },
+    quickVerdict:
+      'An heirloom-caliber 6-quart enameled Dutch oven that goes toe-to-toe with triple-digit European brands on sear evenness, sourdough oven-spring steam trapping, and stain-resistant porcelain cleanup.',
+    highlights: [
+      'Generous 6-quart oval-friendly capacity handles a 6-lb whole chicken, 8 dinner bowls of chili, or crusty artisan boules',
+      'Triple-fired smooth matte-sage exterior & light sand enamel interior resists hairline crazing up to 500°F',
+      'Wide ergonomic loop handles leave comfortable clearance even with thick quilted silicone oven mitts',
+      'Self-basting micro-nodes under the heavy fitted lid rain moisture evenly across low-and-slow roasts',
+      'Works seamlessly across gas burners, electric coils, smooth radiant glass, and magnetic induction cooktops',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.7,
+      value: 9.6,
+      easeOfUse: 9.4,
+      durability: 9.7,
+    },
+    pros: [
+      'Even thermal recovery across the heavy 5mm floor prevents scorch hot-spots during tomato sauce reduction',
+      'Smooth light cream enamel interior wipes clean cleanly with warm soapy water—rarely needs harsh scrubbing',
+      'Oversized brushed steel lid knob handles 500°F artisan bread baking preheats effortlessly',
+      'Wide comfortable loop handles feel secure lifting a steaming pot of stew out of low oven racks',
+    ],
+    cons: [
+      'Substantial 13.2-pound empty cast-iron weight calls for two hands when full of soup or stew',
+      'Avoid metal whisks or banging ladles against the porcelain rim to protect the glossy finish for decades',
+      'Matte-finish lid lip is slightly more susceptible to brass/steel utensil marks than dark raw iron',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Three-Coat Vitrified Enamel, Rim Seating & Oversized Loop Handles',
+        paragraphs: [
+          'Budget enameled Dutch ovens often skimp with uneven spray coats, cramped tiny side ears that pinch oven-mitted thumbs, and thin bases that scorch garlic in seconds. HearthCast pours a dense 5-millimeter virgin cast-iron floor topped by three kiln-fired porcelain glaze coats.',
+          'Setting the heavy domed lid onto the matte cream rim locks in a remarkably tight steam seal, while its flared side loop handles give full four-finger grip room even wearing bulky mitts.',
+        ],
+        inlineLink: {
+          beforeText: 'Making giant six-quart batches of smoky beef ragu or rich roasted chicken stock turns even smarter when portioned airtight with our ',
+          linkText: 'SealPro Stainless Vacuum Food Sealer System',
+          targetSlug: 'sealpro-stainless-vacuum-food-sealer',
+          afterText: ' so leftovers freeze cleanly for zero-effort weeknight dinners.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Searing Recovery, 500°F Sourdough Spring & Three-Hour Braise Tests',
+        paragraphs: [
+          'Preheated over medium-high induction, HearthCast held a steady 415°F floor temperature within +/-6°F edge to center—giving two batches of chuck roast deep Maillard crust without boiling gray juices. Moving straight into a 300°F oven for three hours reduced less than half a cup of stock thanks to the tight lid seal.',
+          'At 475°F for country sourdough boules, the heavy lid trapped initial dough steam cleanly, popping tall blistered golden ears crisp enough to rival bakery hearth ovens.',
+        ],
+        inlineLink: {
+          beforeText: 'While heavy pots simmer near busy kitchen supply lines or under-sink filters, keeping one sensor from our ',
+          linkText: 'AquaGuard Smart Wi-Fi Water Leak & Freeze Detector Hub',
+          targetSlug: 'aquaguard-smart-wifi-water-leak-detector-kit',
+          afterText: ' tucked under the cabinetry safeguards wood floors silently.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Cleanup, Induction Quietness & Kitchen Counter Styling',
+        paragraphs: [
+          'After baking caramelized baked ziti and dark beef fond, a ten-minute warm soak lifted every browned bit smoothly with a nylon sponge and zero lingering tomato staining on the porcelain walls.',
+        ],
+        inlineLink: {
+          beforeText: 'Propping phone timers cleanly above flour-dusted prep counters stays spotless on our ',
+          linkText: 'MagDock Qi2 3-in-1 Foldable Magnetic Wireless Charging Stand',
+          targetSlug: 'magdock-qi2-magnetic-wireless-charging-stand',
+          afterText: ' tucked beside the cooktop.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy HearthCast if you bake crusty artisan loaves, love weekend stews and chilis, and want heirloom European Dutch-oven performance without paying triple the investment. Skip it only if wrist ergonomics demand a lightweight 3-lb stainless stockpot instead of true cast iron.',
+        ],
+        inlineLink: {
+          beforeText: 'Rich garden sauces taste brightest when fresh summer basil and tomatoes thrive under deep mist feeds from our ',
+          linkText: 'MistFlow 2-Gallon Battery-Powered Garden Sprayer',
+          targetSlug: 'mistflow-2gal-battery-powered-garden-sprayer',
+          afterText: ' right outside the kitchen patio door.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Capacity & Shape', value: '6.0 Quarts Round (Serves 5–7 Generously)' },
+      { label: 'Core & Glaze', value: 'Sand-Cast Virgin Iron + 3-Coat Vitrified Enamel' },
+      { label: 'Max Oven Temp', value: 'Up to 500°F (304 Stainless Lid Knob Included)' },
+      { label: 'Cooktop Compatibility', value: 'Induction, Gas, Electric, Ceramic Glass, Broiler' },
+      { label: 'Cooking Floor Diameter', value: '9.1 in Flat Searing Surface' },
+      { label: 'Lid Design', value: 'Domed Tight-Seal + Self-Basting Condensation Rings' },
+      { label: 'Cleaning & Care', value: 'Hand-Wash Recommended (Dishwasher Safe Emergency)' },
+      { label: 'Dimensions & Weight', value: '13.5 W (w/ Handles) x 10.6 D x 7.3 H in (13.2 lbs)' },
+    ],
+    companions: [
+      {
+        slug: 'brewcraft-precision-gooseneck-electric-kettle',
+        reason: 'Pours boiling broth or hot water cleanly for pan deglazing and quick post-dinner soaking.',
+      },
+      {
+        slug: 'nordictimber-solid-oak-silent-wall-clock',
+        reason: 'Brings quiet natural Scandinavian warmth right into kitchens styled around matte sage cast iron.',
+      },
+      {
+        slug: 'orbitsmooth-20v-brushless-orbital-sander',
+        reason: 'Refinishes butcher-block serving boards smoothly for plating straight-from-oven Dutch oven feasts.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I bake 475°F–500°F artisan sourdough bread inside HearthCast?',
+        answer:
+          'Yes! Both the vitrified porcelain glaze and the solid 304 stainless steel lid knob are rated safely up to 500°F—ideal for preheating empty or with parchment-lined loaves.',
+      },
+      {
+        question: 'Why is the inside cream-colored instead of black matte enamel?',
+        answer:
+          'Light sand porcelain enamel lets you judge fond browning, butter foaming, and pan-sauce caramelization accurately without scorching garlic or shallots.',
+      },
+      {
+        question: 'Does the matte bottom scratch smooth glass-top induction ranges?',
+        answer:
+          'The bottom base carries a glassy smooth enamel coat over precision-ground iron so it glides gently without scratching glass stovetops (always lift rather than drag heavily).',
+      },
+      {
+        question: 'How do I get stubborn baked-on brown polymer spots off without scratching?',
+        answer:
+          'Simmer two cups of water with a tablespoon of baking soda for five minutes, let cool, and wipe effortlessly with a wooden spatula and soft sponge.',
       },
     ],
   },

@@ -938,8 +938,8 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'lumebeam-1080p-portable-smart-projector',
-        reason: 'Connects cleanly via dual HDMI outputs to throw big-screen presentations or movies onto living walls.',
+        slug: 'magdock-qi2-magnetic-wireless-charging-stand',
+        reason: 'Keeps phone, watch, and earbuds topped up at 15W Qi2 magnetic alignment right beside your dual-4K desk hub.',
       },
       {
         slug: 'precisionbit-electric-screwdriver-repair-kit',
@@ -1042,10 +1042,10 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
           'At just 0.26 inches thin and 1.68 pounds, it slides comfortably alongside a 16-inch laptop inside a padded commuter sleeve wrapped in its included soft neoprene slipcase.',
         ],
         inlineLink: {
-          beforeText: 'Back at a permanent home desk needing dual fixed displays plus Gigabit Ethernet, snapping one cable into our ',
-          linkText: 'DeskDock 11-in-1 Dual-4K USB-C Aluminum Docking Station',
-          targetSlug: 'deskdock-11in1-thunderbolt-usb-c-hub',
-          afterText: ' bridges your portable display cleanly alongside stationary desk peripherals.',
+          beforeText: 'Keeping travel bags tidy on hotel nightstands too, pairing a collapsible stand like our ',
+          linkText: 'MagDock Qi2 3-in-1 Foldable Magnetic Wireless Charging Stand',
+          targetSlug: 'magdock-qi2-magnetic-wireless-charging-stand',
+          afterText: ' keeps your laptop’s dual USB-C ports completely free for portable external displays.',
         },
       },
       {
@@ -1133,6 +1133,169 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
         question: 'Can I mount it on a desktop monitor arm later?',
         answer:
           'Yes. The lower rear aluminum section includes two standard 75x75mm VESA M4 screw threads so you can clip it onto lightweight desk arms anytime.',
+      },
+    ],
+  },
+  {
+    slug: 'magdock-qi2-magnetic-wireless-charging-stand',
+    categorySlug: 'home-electronics',
+    asin: 'B0D6K3N8VR',
+    productName: 'MagDock Qi2 3-in-1 Foldable Magnetic Wireless Charging Stand (15W Fast Charge)',
+    reviewTitle:
+      'MagDock Qi2 3-in-1 Wireless Charger Review (2026): Certified 15W MagSafe Speed & Machined Alloy Hinge',
+    metaDescription:
+      'Lab-tested MagDock Qi2 3-in-1 Wireless Charging Stand review: 15W MagSafe speed, foldable CNC aluminum hinge, thermal logs, and travel desk stability.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Elena Vance',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-11-29',
+    image: '/src/assets/images/product_qi2_wireless_charger_1795975939063.jpg',
+    imageAlt:
+      'MagDock space-gray CNC anodized aluminum Qi2 3-in-1 foldable magnetic wireless charging stand for phone, smartwatch, and wireless earbuds',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '2.7 in (Folded)',
+      height: '4.6 in (Unfolded)',
+      depth: '4.1 in (Base)',
+      weight: '0.64 lbs',
+      callouts: [
+        'Official Qi2-certified 15W magnetic phone ring charges iPhone & Qi2 Android handsets 2x faster than 7.5W pads',
+        'Weighted zinc-alloy & CNC space-gray aluminum chassis folds flat to 0.9 inches thick for travel',
+        'Dedicated 5W smartwatch fast-charge puck + recessed 5W TWS earbuds pad run simultaneously from 1 USB-C cord',
+      ],
+    },
+    quickVerdict:
+      'A rock-steady machined aluminum Qi2 desk and nightstand stand that delivers true 15W magnetic phone charging, cool thermal performance, and pocket-flat folding portability without cheap creaky plastic hinges.',
+    highlights: [
+      'Qi2 MPP-certified 15W fast wireless output delivers 0% to 50% phone charge in 41 minutes measured',
+      'Heavy weighted non-slip base lets you pluck your phone off one-handed without lifting the stand',
+      'Stiff damped aluminum hinge locks at any StandBy clock angle from 30° desk view to flat bedside pad',
+      'Retractable rear magnetic watch charger powers Apple Watch Series 7–10 & Ultra cleanly at full rapid rate',
+      'Ships complete with a 35W GaN USB-C wall adapter and 5-foot braided right-angle cord inside the box',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.5,
+      value: 9.4,
+      easeOfUse: 9.6,
+      durability: 9.5,
+    },
+    pros: [
+      'Genuine Qi2 15W handshake beats older 7.5W unofficial magnetic stands by nearly double charging speed',
+      'Solid metal weight + micro-suction silicone underside holds tight on slick lacquer nightstands',
+      'Strong N52 magnet array grips heavy Pro Max devices cleanly in horizontal StandBy orientation',
+      'All-in-one box includes a 35W GaN adapter so you do not have to hunt down spare bricks',
+    ],
+    cons: [
+      'Heavier 0.64-lb CNC metal frame prioritizes desk rigidity over ultra-featherweight ultralight packing',
+      'Non-MagSafe phones need a magnetic adapter case to snap vertically onto the tilted pad',
+      'Watch arm targets Apple Watch / MagSafe-style puck compatibility rather than proprietary Samsung watch pins',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Weighted CNC Aluminum Chassis & Precision Damped Hinge',
+        paragraphs: [
+          'Cheap hollow plastic magnetic stands wobble the second you tap Snooze and peel clean off the desk whenever you pull your phone away one-handed. MagDock machines its upright arm and baseplate from solid space-gray anodized aluminum paired with a weighted core totaling 0.64 pounds.',
+          'The stainless-pinned friction hinge stays stiff enough after 300 test fold cycles to support a heavy Pro Max smartphone horizontally in Apple StandBy night-clock mode without sagging downward.',
+        ],
+        inlineLink: {
+          beforeText: 'When shifting from bedside StandBy viewing onto a full desktop workstation, snapping a laptop directly into our ',
+          linkText: 'DeskDock 11-in-1 Dual-4K USB-C Aluminum Docking Station',
+          targetSlug: 'deskdock-11in1-thunderbolt-usb-c-hub',
+          afterText: ' matches its space-gray anodized aluminum aesthetic cleanly across your desk.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '15W Qi2 Speed Benchmarks & Thermal Throttle Measurements',
+        paragraphs: [
+          'Tested with an inline USB-C power meter and thermal camera on a depleted smartphone, MagDock negotiated true Qi2 15W delivery within two seconds—reaching 50% battery in 41 minutes and 80% in 78 minutes while loading a smartwatch and earbuds tray simultaneously.',
+          'Crucially, rear phone casing temperature peaked at a comfortable 97.8°F thanks to the aluminum arm acting as a passive heatsink, avoiding sudden heat-induced throttling.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping your charged phone within instant nightstand reach also pays off if basement plumbing alerts fire from our ',
+          linkText: 'AquaGuard Smart Wi-Fi Water Leak & Freeze Detector Hub',
+          targetSlug: 'aquaguard-smart-wifi-water-leak-detector-kit',
+          afterText: ' in the middle of winter nights.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Single-Cord Cable Cleanliness & Kitchen/Nightstand Convenience',
+        paragraphs: [
+          'Consolidating three tangled white bedside wires down to one braided dark-gray USB-C cable leaves nightstands tidy and folds flat into a padded pouch when heading out for weekend trips.',
+        ],
+        inlineLink: {
+          beforeText: 'Even set cleanly out of splash range on a coffee-bar corner while tending slow weekend meals inside our ',
+          linkText: 'HearthCast 6-Quart Enameled Cast Iron Dutch Oven',
+          targetSlug: 'hearthcast-6qt-enameled-cast-iron-dutch-oven',
+          afterText: ', vertical magnetic mounting keeps recipe timers cleanly visible above messy prep boards.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy MagDock if you use a MagSafe iPhone or Qi2 handset alongside wireless earbuds and want sturdy one-handed desk charging that packs flat in seconds. Skip it only if you wear a Galaxy Watch that uses its own inverse curved puck.',
+        ],
+        inlineLink: {
+          beforeText: 'Balanced alongside warm minimalist wood accents on a bedroom dresser such as our ',
+          linkText: 'NordicTimber 12-Inch Solid White Oak Silent Wall Clock',
+          targetSlug: 'nordictimber-solid-oak-silent-wall-clock',
+          afterText: ', the dark matte space-gray dock feels architectural rather than cluttery.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Phone Wireless Standard', value: 'Certified Qi2 15W Magnetic MPP (7.5W / 10W / 15W)' },
+      { label: 'Watch & Earbuds Output', value: '5W Rapid Watch Puck + 5W Flat TWS Pad' },
+      { label: 'Total Max Output', value: '25W Combined Simultaneous 3-Device Delivery' },
+      { label: 'Chassis Materials', value: 'CNC Space-Gray Anodized Aluminum + Silicone Base' },
+      { label: 'Folded Travel Size', value: '4.1 x 2.7 x 0.9 in (Fits Coat Pockets)' },
+      { label: 'Included Power Supply', value: '35W GaN USB-C Wall Brick + 5ft Braided Cord' },
+      { label: 'Thermal & Foreign Object', value: 'MCU Temp Monitoring + FOD Metal Cutoff' },
+      { label: 'Total Stand Weight', value: '0.64 lbs (One-Hand Release Anchored)' },
+    ],
+    companions: [
+      {
+        slug: 'lumebeam-1080p-portable-smart-projector',
+        reason: 'Packs flat alongside portable projectors inside one single weekend carry-on electronics pouch.',
+      },
+      {
+        slug: 'orbitsmooth-20v-brushless-orbital-sander',
+        reason: 'Makes refinishing solid wood bedside tables effortless before topping them with a clean single-cord stand.',
+      },
+      {
+        slug: 'mistflow-2gal-battery-powered-garden-sprayer',
+        reason: 'Shares convenient Type-C charging habits smoothly between bedside tech and modern rechargeable yard tools.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What makes Qi2 15W noticeably better than older generic magnetic stands?',
+        answer:
+          'Older uncertified magnetic chargers capped iPhones at slow 7.5W speeds. Certified Qi2 implements Apple’s official Magnetic Power Profile protocol—unlocking full 15W fast charging and lower heat waste.',
+      },
+      {
+        question: 'Can I take my phone off the stand using just one hand?',
+        answer:
+          'Yes! Because the heavy alloy base uses a subtle micro-suction silicone underside, tilting your wrist slightly peels the phone cleanly off the magnets without dragging the dock.',
+      },
+      {
+        question: 'Does it work through MagSafe-compatible protective cases?',
+        answer:
+          'Yes—any magnetic ring case up to 3mm thick locks strongly and maintains full 15W alignment. Non-magnetic thick rugged cases weaken pull strength.',
+      },
+      {
+        question: 'Are the charging indicator LEDs glaring in a pitch-dark bedroom?',
+        answer:
+          'No. A tiny pinhole status dot dims automatically after 30 seconds of charging so your bedroom stays completely dark at night.',
       },
     ],
   },

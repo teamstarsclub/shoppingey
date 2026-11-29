@@ -38,7 +38,7 @@ export interface HomePageProps {
 }
 
 function CategoryIcon({ name }: { name: Category['iconName'] }) {
-  const cls = 'w-4 h-4 text-[#D97706] shrink-0';
+  const cls = 'w-4 h-4 text-[#D97706] dark:text-[#F59E0B] shrink-0';
   switch (name) {
     case 'cpu':
       return <Cpu className={cls} aria-hidden="true" />;
@@ -97,39 +97,39 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
       {!initialQuery && <SchemaMarkup id="home" schemas={buildHomePageJsonLd()} />}
 
       {/* Compact Trust Hero Strip */}
-      <section className="bg-white border-b border-[#E5E7EB]">
+      <section className="bg-white dark:bg-[#131B24] border-b border-[#E5E7EB] dark:border-[#283442]">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 py-8 md:py-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold tracking-wide text-[#B45309]">
+            <p className="text-xs font-semibold tracking-wide text-[#B45309] dark:text-[#F59E0B]">
               Independent Product Testing · Updated November 2026
             </p>
-            <h1 className="mt-2 text-2xl sm:text-3xl lg:text-[34px] font-extrabold tracking-tight text-[#111827] leading-[1.18]">
+            <h1 className="mt-2 text-2xl sm:text-3xl lg:text-[34px] font-extrabold tracking-tight text-[#111827] dark:text-[#F3F4F6] leading-[1.18]">
               Honest Amazon Product Reviews — Tested, Compared &amp; Organized by Department
             </h1>
-            <p className="mt-3 text-[15px] leading-relaxed text-[#4B5563]">
+            <p className="mt-3 text-[15px] leading-relaxed text-[#4B5563] dark:text-[#9CA3AF]">
               We buy, bench-test, and live with everyday home, kitchen, workshop, and garden
               products so you skip sponsored hype and pick gear that lasts.
             </p>
           </div>
 
-          <div className="flex flex-wrap sm:flex-nowrap items-center gap-6 lg:gap-8 pt-2 lg:pt-0 border-t lg:border-t-0 border-[#F3F4F6] text-sm">
+          <div className="flex flex-wrap sm:flex-nowrap items-center gap-6 lg:gap-8 pt-2 lg:pt-0 border-t lg:border-t-0 border-[#F3F4F6] dark:border-[#283442] text-sm">
             <div>
-              <p className="text-xl font-extrabold text-[#111827] tabular-nums">
+              <p className="text-xl font-extrabold text-[#111827] dark:text-[#F3F4F6] tabular-nums">
                 {REVIEWS.length}
               </p>
-              <p className="text-xs text-[#4B5563]">Tested Reviews</p>
+              <p className="text-xs text-[#4B5563] dark:text-[#9CA3AF]">Tested Reviews</p>
             </div>
-            <div className="h-8 w-px bg-[#E5E7EB] hidden sm:block" aria-hidden="true" />
+            <div className="h-8 w-px bg-[#E5E7EB] dark:bg-[#283442] hidden sm:block" aria-hidden="true" />
             <div>
-              <p className="text-xl font-extrabold text-[#111827] tabular-nums">
+              <p className="text-xl font-extrabold text-[#111827] dark:text-[#F3F4F6] tabular-nums">
                 {CATEGORIES.length}
               </p>
-              <p className="text-xs text-[#4B5563]">Core Departments</p>
+              <p className="text-xs text-[#4B5563] dark:text-[#9CA3AF]">Core Departments</p>
             </div>
-            <div className="h-8 w-px bg-[#E5E7EB] hidden sm:block" aria-hidden="true" />
+            <div className="h-8 w-px bg-[#E5E7EB] dark:bg-[#283442] hidden sm:block" aria-hidden="true" />
             <div>
-              <p className="text-xl font-extrabold text-[#111827] tabular-nums">100%</p>
-              <p className="text-xs text-[#4B5563]">Editorial Independence</p>
+              <p className="text-xl font-extrabold text-[#111827] dark:text-[#F3F4F6] tabular-nums">100%</p>
+              <p className="text-xs text-[#4B5563] dark:text-[#9CA3AF]">Editorial Independence</p>
             </div>
           </div>
         </div>
@@ -148,11 +148,11 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
             <div>
               <h2
                 id="browse-categories-heading"
-                className="text-xl sm:text-2xl font-bold tracking-tight text-[#111827]"
+                className="text-xl sm:text-2xl font-bold tracking-tight text-[#111827] dark:text-[#F3F4F6]"
               >
                 Browse by Category
               </h2>
-              <p className="text-sm text-[#4B5563] mt-1">
+              <p className="text-sm text-[#4B5563] dark:text-[#9CA3AF] mt-1">
                 Explore hands-on buying guides across all six Shoppingey.com departments.
               </p>
             </div>
@@ -165,9 +165,9 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
                 <Link
                   key={category.slug}
                   to={`/category/${category.slug}`}
-                  className="group bg-white border border-[#E5E7EB] rounded-lg overflow-hidden flex flex-col transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md hover:border-[#D1D5DB]"
+                  className="group bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg overflow-hidden flex flex-col transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md hover:border-[#D1D5DB] dark:hover:border-[#3A4A5C]"
                 >
-                  <div className="aspect-[4/3] w-full bg-[#F8F9FA] border-b border-[#F3F4F6] flex items-center justify-center p-3 overflow-hidden">
+                  <div className="aspect-[4/3] w-full bg-[#F8F9FA] dark:bg-[#F3F4F6] border-b border-[#F3F4F6] dark:border-[#283442] flex items-center justify-center p-3 overflow-hidden">
                     <img
                       src={resolveAssetUrl(category.featuredImage)}
                       alt={`${category.name} featured product`}
@@ -181,19 +181,19 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
                   </div>
                   <div className="p-4 flex-1 flex flex-col">
                     <div className="flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1.5 text-[15px] font-bold text-[#111827] group-hover:text-[#B45309] transition-colors">
+                      <span className="inline-flex items-center gap-1.5 text-[15px] font-bold text-[#111827] dark:text-[#F3F4F6] group-hover:text-[#B45309] dark:group-hover:text-[#F59E0B] transition-colors">
                         <CategoryIcon name={category.iconName} />
                         <span>{category.name}</span>
                       </span>
                     </div>
-                    <p className="mt-1.5 text-xs leading-relaxed text-[#4B5563] flex-1">
+                    <p className="mt-1.5 text-xs leading-relaxed text-[#4B5563] dark:text-[#9CA3AF] flex-1">
                       {category.shortDescription}
                     </p>
-                    <div className="mt-3 pt-2.5 border-t border-[#F3F4F6] flex items-center justify-between text-xs font-semibold">
-                      <span className="text-[#4B5563] tabular-nums">
+                    <div className="mt-3 pt-2.5 border-t border-[#F3F4F6] dark:border-[#283442] flex items-center justify-between text-xs font-semibold">
+                      <span className="text-[#4B5563] dark:text-[#9CA3AF] tabular-nums">
                         {count} {count === 1 ? 'Review' : 'Reviews'}
                       </span>
-                      <span className="text-[#111827] group-hover:text-[#B45309] inline-flex items-center gap-1 transition-colors">
+                      <span className="text-[#111827] dark:text-[#F3F4F6] group-hover:text-[#B45309] dark:group-hover:text-[#F59E0B] inline-flex items-center gap-1 transition-colors">
                         Explore
                         <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                       </span>
@@ -217,7 +217,7 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
             <div>
               <h2
                 id="featured-reviews-heading"
-                className="text-xl sm:text-2xl font-bold tracking-tight text-[#111827]"
+                className="text-xl sm:text-2xl font-bold tracking-tight text-[#111827] dark:text-[#F3F4F6]"
               >
                 {initialQuery
                   ? `Search Results for "${initialQuery}"`
@@ -225,7 +225,7 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
                     ? `${selectedCategoryObj.name} — Top Tested Reviews`
                     : 'Latest Featured Reviews'}
               </h2>
-              <p className="text-sm text-[#4B5563] mt-1">
+              <p className="text-sm text-[#4B5563] dark:text-[#9CA3AF] mt-1">
                 {initialQuery
                   ? `Showing ${orderedReviews.length} matching tested review${orderedReviews.length === 1 ? '' : 's'}.`
                   : selectedCategoryObj
@@ -236,14 +236,14 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
             {initialQuery ? (
               <Link
                 to="/"
-                className="text-sm font-semibold text-[#B45309] hover:underline whitespace-nowrap"
+                className="text-sm font-semibold text-[#B45309] dark:text-[#F59E0B] hover:underline whitespace-nowrap"
               >
                 Clear search filter
               </Link>
             ) : selectedCategoryObj ? (
               <Link
                 to={`/category/${selectedCategoryObj.slug}`}
-                className="inline-flex items-center gap-1 text-sm font-semibold text-[#B45309] hover:underline whitespace-nowrap"
+                className="inline-flex items-center gap-1 text-sm font-semibold text-[#B45309] dark:text-[#F59E0B] hover:underline whitespace-nowrap"
               >
                 <span>Open {selectedCategoryObj.name} Hub</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -265,8 +265,8 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
                 onClick={() => setSelectedDepartment('all')}
                 className={`px-3.5 py-2 text-xs font-semibold rounded-md border whitespace-nowrap transition-colors cursor-pointer ${
                   selectedDepartment === 'all'
-                    ? 'bg-[#131921] text-white border-[#131921]'
-                    : 'bg-white text-[#374151] border-[#E5E7EB] hover:border-[#D1D5DB] hover:text-[#111827]'
+                    ? 'bg-[#131921] text-white border-[#131921] dark:bg-[#F59E0B] dark:text-[#131921] dark:border-[#F59E0B]'
+                    : 'bg-white text-[#374151] border-[#E5E7EB] hover:border-[#D1D5DB] hover:text-[#111827] dark:bg-[#131B24] dark:text-[#D1D5DB] dark:border-[#283442] dark:hover:border-[#3A4A5C] dark:hover:text-[#F3F4F6]'
                 }`}
               >
                 All Departments ({REVIEWS.length})
@@ -283,8 +283,8 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
                     onClick={() => setSelectedDepartment(category.slug)}
                     className={`px-3.5 py-2 text-xs font-semibold rounded-md border whitespace-nowrap transition-colors cursor-pointer ${
                       isSelected
-                        ? 'bg-[#131921] text-white border-[#131921]'
-                        : 'bg-white text-[#374151] border-[#E5E7EB] hover:border-[#D1D5DB] hover:text-[#111827]'
+                        ? 'bg-[#131921] text-white border-[#131921] dark:bg-[#F59E0B] dark:text-[#131921] dark:border-[#F59E0B]'
+                        : 'bg-white text-[#374151] border-[#E5E7EB] hover:border-[#D1D5DB] hover:text-[#111827] dark:bg-[#131B24] dark:text-[#D1D5DB] dark:border-[#283442] dark:hover:border-[#3A4A5C] dark:hover:text-[#F3F4F6]'
                     }`}
                   >
                     {category.name} ({count})
@@ -295,16 +295,16 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
           )}
 
           {visibleReviews.length === 0 ? (
-            <div className="bg-white border border-[#E5E7EB] rounded-lg p-10 text-center">
-              <p className="text-base font-semibold text-[#111827]">
+            <div className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-10 text-center">
+              <p className="text-base font-semibold text-[#111827] dark:text-[#F3F4F6]">
                 No reviews found matching &ldquo;{initialQuery}&rdquo;
               </p>
-              <p className="text-sm text-[#4B5563] mt-1">
+              <p className="text-sm text-[#4B5563] dark:text-[#9CA3AF] mt-1">
                 Browse one of our six product departments above or view all tested reviews.
               </p>
               <Link
                 to="/"
-                className="mt-4 inline-flex items-center gap-1.5 px-4 py-2 text-sm font-semibold text-white bg-[#131921] hover:bg-[#232F3E] rounded-md transition-colors"
+                className="mt-4 inline-flex items-center gap-1.5 px-4 py-2 text-sm font-semibold text-white bg-[#131921] hover:bg-[#232F3E] dark:bg-[#F59E0B] dark:text-[#131921] dark:hover:bg-[#D97706] rounded-md transition-colors"
               >
                 View All Featured Reviews
               </Link>
@@ -322,7 +322,7 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
                   <button
                     type="button"
                     onClick={() => setShowAllReviews((prev) => !prev)}
-                    className="px-5 py-2.5 text-sm font-semibold text-[#111827] bg-white border border-[#D1D5DB] hover:border-[#131921] hover:bg-[#F9FAFB] rounded-md transition-colors cursor-pointer"
+                    className="px-5 py-2.5 text-sm font-semibold text-[#111827] dark:text-[#F3F4F6] bg-white dark:bg-[#131B24] border border-[#D1D5DB] dark:border-[#283442] hover:border-[#131921] dark:hover:border-[#F59E0B] hover:bg-[#F9FAFB] dark:hover:bg-[#18222D] rounded-md transition-colors cursor-pointer"
                   >
                     {showAllReviews
                       ? 'Show Top 9 Featured Picks'
@@ -343,16 +343,16 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
         {/* Section 3: Why Trust Shoppingey.com (E-E-A-T 3-Column Trust Section) */}
         <section
           aria-labelledby="why-trust-heading"
-          className="bg-white border border-[#E5E7EB] rounded-lg p-6 sm:p-8 lg:p-10"
+          className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-6 sm:p-8 lg:p-10"
         >
           <div className="max-w-2xl mb-8">
             <h2
               id="why-trust-heading"
-              className="text-xl sm:text-2xl font-bold tracking-tight text-[#111827]"
+              className="text-xl sm:text-2xl font-bold tracking-tight text-[#111827] dark:text-[#F3F4F6]"
             >
               Why Trust {SITE_CONFIG.name}
             </h2>
-            <p className="text-sm text-[#4B5563] mt-1.5 leading-relaxed">
+            <p className="text-sm text-[#4B5563] dark:text-[#9CA3AF] mt-1.5 leading-relaxed">
               We built Shoppingey.com to deliver clear, unvarnished product verdicts with zero
               sponsored placements and zero inflated star ratings.
             </p>
@@ -360,18 +360,18 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="space-y-2.5">
-              <div className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FEF3C7] text-[#B45309]">
+              <div className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FEF3C7] dark:bg-[#F59E0B]/15 text-[#B45309] dark:text-[#F59E0B]">
                 <Scale className="w-5 h-5" aria-hidden="true" />
               </div>
-              <h3 className="text-base font-bold text-[#111827]">Independent Research</h3>
-              <p className="text-sm leading-relaxed text-[#4B5563]">
+              <h3 className="text-base font-bold text-[#111827] dark:text-[#F3F4F6]">Independent Research</h3>
+              <p className="text-sm leading-relaxed text-[#4B5563] dark:text-[#9CA3AF]">
                 Brands cannot buy a recommendation or preview our scores before publication. Every
                 review includes genuine drawbacks alongside strengths so you know when to skip a
                 product too.
               </p>
               <Link
                 to="/about"
-                className="inline-flex items-center gap-1 text-xs font-semibold text-[#111827] hover:text-[#B45309] pt-1"
+                className="inline-flex items-center gap-1 text-xs font-semibold text-[#111827] dark:text-[#F3F4F6] hover:text-[#B45309] dark:hover:text-[#F59E0B] pt-1"
               >
                 <span>About our editorial team</span>
                 <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -379,18 +379,18 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
             </div>
 
             <div className="space-y-2.5">
-              <div className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FEF3C7] text-[#B45309]">
+              <div className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FEF3C7] dark:bg-[#F59E0B]/15 text-[#B45309] dark:text-[#F59E0B]">
                 <FlaskConical className="w-5 h-5" aria-hidden="true" />
               </div>
-              <h3 className="text-base font-bold text-[#111827]">Transparent Testing Criteria</h3>
-              <p className="text-sm leading-relaxed text-[#4B5563]">
+              <h3 className="text-base font-bold text-[#111827] dark:text-[#F3F4F6]">Transparent Testing Criteria</h3>
+              <p className="text-sm leading-relaxed text-[#4B5563] dark:text-[#9CA3AF]">
                 Every reviewed item is graded on our consistent 5-point rubric—Build Quality,
                 Performance, Value, Ease of Use, and Long-Term Durability—using measurable home
                 and workshop benchmarks.
               </p>
               <Link
                 to="/how-we-review"
-                className="inline-flex items-center gap-1 text-xs font-semibold text-[#111827] hover:text-[#B45309] pt-1"
+                className="inline-flex items-center gap-1 text-xs font-semibold text-[#111827] dark:text-[#F3F4F6] hover:text-[#B45309] dark:hover:text-[#F59E0B] pt-1"
               >
                 <span>See our 5-point testing process</span>
                 <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -398,18 +398,18 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
             </div>
 
             <div className="space-y-2.5">
-              <div className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FEF3C7] text-[#B45309]">
+              <div className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#FEF3C7] dark:bg-[#F59E0B]/15 text-[#B45309] dark:text-[#F59E0B]">
                 <ShieldCheck className="w-5 h-5" aria-hidden="true" />
               </div>
-              <h3 className="text-base font-bold text-[#111827]">Reader-Supported Disclosure</h3>
-              <p className="text-sm leading-relaxed text-[#4B5563]">
+              <h3 className="text-base font-bold text-[#111827] dark:text-[#F3F4F6]">Reader-Supported Disclosure</h3>
+              <p className="text-sm leading-relaxed text-[#4B5563] dark:text-[#9CA3AF]">
                 Shoppingey.com is reader-supported. When you click through our Amazon links and make
                 a qualifying purchase, we may earn a small affiliate commission at no extra cost to
                 you.
               </p>
               <Link
                 to="/affiliate-disclosure"
-                className="inline-flex items-center gap-1 text-xs font-semibold text-[#111827] hover:text-[#B45309] pt-1"
+                className="inline-flex items-center gap-1 text-xs font-semibold text-[#111827] dark:text-[#F3F4F6] hover:text-[#B45309] dark:hover:text-[#F59E0B] pt-1"
               >
                 <span>Read full FTC &amp; Associates disclosure</span>
                 <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -417,13 +417,13 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
             </div>
           </div>
 
-          <div className="mt-8 pt-5 border-t border-[#F3F4F6] flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#4B5563]">
+          <div className="mt-8 pt-5 border-t border-[#F3F4F6] dark:border-[#283442] flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#4B5563] dark:text-[#9CA3AF]">
             <span className="inline-flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#059669]" aria-hidden="true" />
+              <CheckCircle2 className="w-4 h-4 text-[#059669] dark:text-[#34D399]" aria-hidden="true" />
               Zero static hardcoded prices—always check live Amazon availability
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#059669]" aria-hidden="true" />
+              <CheckCircle2 className="w-4 h-4 text-[#059669] dark:text-[#34D399]" aria-hidden="true" />
               Regularly audited for discontinued models and updated firmware
             </span>
           </div>

@@ -30,7 +30,7 @@ export const AmazonAffiliateButton: React.FC<AmazonAffiliateButtonProps> = ({
   return (
     <div className={`flex flex-col ${alignmentClass} ${className}`}>
       {showHelperText && (
-        <span className="mb-1.5 text-[12px] font-medium text-[#4B5563]">
+        <span className="mb-1.5 text-[12px] font-medium text-[#4B5563] dark:text-[#9CA3AF]">
           Check live price &amp; availability on Amazon
         </span>
       )}

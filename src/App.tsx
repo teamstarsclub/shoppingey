@@ -19,7 +19,7 @@ export default function App({ initialPathname }: AppProps) {
   const { pathname, route } = useRouter(initialPathname);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F3F4F6] text-[#111827]">
+    <div className="min-h-screen flex flex-col bg-[#F3F4F6] dark:bg-[#0B1117] text-[#111827] dark:text-[#F3F4F6] transition-colors duration-150">
       {/* Sitewide Organization & WebSite SearchAction JSON-LD */}
       <SchemaMarkup id="sitewide" schemas={SITEWIDE_SCHEMAS} />
 

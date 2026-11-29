@@ -766,8 +766,8 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'oakridge-floating-walnut-wall-shelves-set',
-        reason: 'Balances warm brushed brass curves against crisp horizontal solid walnut wall grain.',
+        slug: 'nordictimber-solid-oak-silent-wall-clock',
+        reason: 'Echoes natural Nordic wood tones warmly beneath crisp warm-white architectural arc floor illumination.',
       },
       {
         slug: 'lumebeam-1080p-portable-smart-projector',
@@ -870,10 +870,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Its 1.2-inch flat-felled mitered borders frame the throw crisply so it drapes purposefully across sofa arms rather than looking rumpled, and the included pair of 20-inch pillow covers hide seamless YKK antique-brass zippers inside deep fabric plackets.',
         ],
         inlineLink: {
-          beforeText: 'For warm architectural harmony in calm reading spaces, layering textured sage and terracotta linen directly beside our ',
-          linkText: 'LumaArc Brushed Brass & Linen Arc Floor Lamp',
-          targetSlug: 'lumaarc-brass-linen-floor-lamp',
-          afterText: ' ties matching woven natural fibers across lighting and seating.',
+          beforeText: 'Above a relaxed sofa draped in natural flax textiles, anchoring the plaster wall with our ',
+          linkText: 'NordicTimber 12-Inch Solid White Oak Silent Wall Clock',
+          targetSlug: 'nordictimber-solid-oak-silent-wall-clock',
+          afterText: ' extends tactile organic materiality from upholstery straight to eye level without noisy ticking.',
         },
       },
       {
@@ -960,6 +960,169 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
         question: 'How does linen regulate temperature compared to cotton or polyester?',
         answer:
           'Hollow flax fibers wick away humidity far quicker than polyester microfiber and ventilate effortlessly through the 3D waffle pockets—warm without feeling stifling.',
+      },
+    ],
+  },
+  {
+    slug: 'nordictimber-solid-oak-silent-wall-clock',
+    categorySlug: 'home-decor',
+    asin: 'B0D3H7W5JP',
+    productName: 'NordicTimber 12-Inch Solid White Oak Silent Sweeping Wall Clock',
+    reviewTitle:
+      'NordicTimber Solid Oak Wall Clock Review (2026): Dead-Silent Quartz Sweep & Warm Architectural Grain',
+    metaDescription:
+      'Detailed NordicTimber Solid White Oak Wall Clock review: silent continuous quartz sweep, kiln-dried oak bezel craftsmanship, time accuracy, and wall hanging.',
+    editorialBadge: 'Editor Tested',
+    priceTier: 'Mid-Range',
+    rating: 4.8,
+    scoreOutOf10: 9.4,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-11-29',
+    image: '/src/assets/images/product_solid_oak_wall_clock_1795975940686.jpg',
+    imageAlt:
+      'NordicTimber 12-inch round kiln-dried white oak minimalist wall clock with warm cream dial, carved oak baton indices, and matte charcoal hands',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '12.0 in (Diameter)',
+      height: '12.0 in (Diameter)',
+      depth: '1.65 in (Depth)',
+      weight: '2.35 lbs',
+      callouts: [
+        'Precision CNC-turned kiln-dried European solid white oak bezel—zero veneer tape or MDF plastic foil',
+        'Whisper-quiet (<15 dB) continuous sweeping Japanese quartz movement—zero audible second-hand tick',
+        'Raised solid oak baton hour markers against low-glare matte warm-ivory mineral dial face',
+      ],
+    },
+    quickVerdict:
+      'An understated Scandinavian wall timepiece carved from real solid white oak with a whisper-silent sweep motor—bringing genuine architectural warmth to studies, dining rooms, and bedrooms without plastic tick noise.',
+    highlights: [
+      'Real finger-jointed solid European white oak frame sealed in soft hand-rubbed matte hardwax oil',
+      'Ultra-silent sweeping second/minute quartz movement registers zero audible tick even two feet away',
+      'Anti-reflective matte warm-ivory face with dark matte-charcoal hands stays readable from sharp angles',
+      'Recessed steel keyhole slot sits flush against drywall using a single included picture anchor or screw',
+      'Accurate within +/-4 seconds per month over 30-day continuous quartz accuracy comparison testing',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.5,
+      value: 9.2,
+      easeOfUse: 9.5,
+      durability: 9.5,
+    },
+    pros: [
+      'Zero ticking sound makes it completely serene for quiet bedrooms, nurseries, and focused home studies',
+      'Genuine oiled solid oak rim has unmistakable natural grain variation rather than printed vinyl plastic',
+      'Raised walnut-and-oak baton indices cast subtle crisp dimensional shadows under afternoon sun',
+      'Open non-glass matte dial avoids harsh mirror glare opposite bright south-facing living room windows',
+    ],
+    cons: [
+      'Exposed delicate metal hands sit unshielded (handle thoughtfully when lifting to swap batteries annually)',
+      'Runs on one AA alkaline battery (do not use 1.6V heavy-duty rechargeable NiZn cells on sweep movements)',
+      'No glowing lume paint for checking time in pitch darkness without a bedside light',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Kiln-Dried White Oak Frame, Hardwax Finish & Carved Dial Markers',
+        paragraphs: [
+          'Most mid-priced wall clocks masquerade as wood using hollow ABS plastic wrapped in blurry fake-grain vinyl stickers. NordicTimber builds its 1.65-inch-deep cylindrical housing out of genuine kiln-dried European white oak finished in matte breathable hardwax oil.',
+          'Rather than flat stamped decals, twelve slender carved oak hour batons rise proud of the warm-ivory matte face—creating quiet shadow relief underneath crisp anodized matte-charcoal hands.',
+        ],
+        inlineLink: {
+          beforeText: 'In sunlit living corners or evening reading nooks, pairing warm natural oak texture alongside our ',
+          linkText: 'LumaArc Brushed Brass & Linen Arc Floor Lamp',
+          targetSlug: 'lumaarc-brass-linen-floor-lamp',
+          afterText: ' washes curved plaster walls and solid grain in soft 2700K architectural glow.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Decibel Meter Silence Test & 30-Day Quartz Drift Accuracy',
+        paragraphs: [
+          'Pressing a calibrated sound-level meter six inches from the rear quartz housing inside a 26 dB quiet night studio registered no perceptible tick pulse—only faint continuous gear hum below normal breathing volume from across a room.',
+          'Synchronized against atomic time on day one, NordicTimber drifted just +2.8 seconds across an entire 30-day run on one standard AA cell.',
+        ],
+        inlineLink: {
+          beforeText: 'Mounted near utility closets or mudroom hooks keeping subtle home monitoring neat beside our ',
+          linkText: 'AquaGuard Smart Wi-Fi Water Leak & Freeze Detector Hub',
+          targetSlug: 'aquaguard-smart-wifi-water-leak-detector-kit',
+          afterText: ', every functional detail stays quiet, thoughtful, and visually serene.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Glare-Free Angle Readability & Kitchen/Bedroom Harmony',
+        paragraphs: [
+          'Skip mirrored glass domes that blind eyes opposite sunny patio doors: the open anti-reflective dial ensures every hour baton stays legible even from steep sofa side angles.',
+        ],
+        inlineLink: {
+          beforeText: 'Across open-concept dining walls overlooking simmering soups inside our ',
+          linkText: 'HearthCast 6-Quart Enameled Cast Iron Dutch Oven',
+          targetSlug: 'hearthcast-6qt-enameled-cast-iron-dutch-oven',
+          afterText: ', solid oak tones complement matte sage cookware seamlessly for calm culinary spaces.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy NordicTimber if ticking clocks drive you crazy, mirrored wall glass reflects glare across your room, and you love honest natural white oak craftsmanship. Skip it only if you need backlit digital glowing digits visible across pitch-dark bedrooms.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping fresh herbs watered outside beneath sunlit garden walls using our ',
+          linkText: 'MistFlow 2-Gallon Battery-Powered Garden Sprayer',
+          targetSlug: 'mistflow-2gal-battery-powered-garden-sprayer',
+          afterText: ' echoes the same uncluttered matte organic harmony from indoor dining walls to patio planters.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Diameter & Profile', value: '12.0 in Diameter x 1.65 in Depth' },
+      { label: 'Frame Material', value: 'Solid Kiln-Dried European White Oak (Hardwax Oil)' },
+      { label: 'Movement Type', value: 'Whisper-Silent Continuous Sweep Quartz (<15 dB)' },
+      { label: 'Dial & Hands', value: 'Matte Warm Ivory + Carved Wood Batons + Metal Hands' },
+      { label: 'Cover Style', value: 'Open Glare-Free Architectural Face (No Glass)' },
+      { label: 'Accuracy Drift', value: 'Measured +2.8s / Month (+/-15s Spec)' },
+      { label: 'Power Source', value: '1x Standard AA Alkaline Battery (Included)' },
+      { label: 'Mounting & Weight', value: 'Recessed Steel Keyhole + Wall Anchor (2.35 lbs)' },
+    ],
+    companions: [
+      {
+        slug: 'oakridge-floating-walnut-wall-shelves-set',
+        reason: 'Creates cohesive warm architectural hardwood walls over desks and sofas.',
+      },
+      {
+        slug: 'magdock-qi2-magnetic-wireless-charging-stand',
+        reason: 'Matches clean clutter-free nightstand styling alongside space-gray aluminum charging.',
+      },
+      {
+        slug: 'orbitsmooth-20v-brushless-orbital-sander',
+        reason: 'Lets DIY woodworkers prep custom oak wall wainscoting smoothly behind minimalist decor.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is the clock truly completely silent in a bedroom?',
+        answer:
+          'Yes! Unlike traditional step-tick clocks that clack 60 times every minute, the smooth continuous sweep motor glides effortlessly with zero audible tick from normal sleeping distance.',
+      },
+      {
+        question: 'Why is there no glass cover over the wooden hands?',
+        answer:
+          'Leaving the dial open eliminates harsh window reflections and preserves the sculptural shadow play of the carved oak baton markers—and you can still dust it gently with a dry microfiber cloth.',
+      },
+      {
+        question: 'Can I hang it securely on standard drywall without hitting a stud?',
+        answer:
+          'Yes. Weighing only 2.35 pounds, the included drywall screw anchor supports the solid oak frame rock-steady in seconds.',
+      },
+      {
+        question: 'What kind of AA battery should I avoid in sweep clocks?',
+        answer:
+          'Stick to standard 1.5V alkaline (Duracell/Energizer) AA cells rather than lower-voltage 1.2V NiMH rechargeables so sweep torque stays crisp and accurate.',
       },
     ],
   },
