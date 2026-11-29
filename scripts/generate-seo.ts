@@ -131,6 +131,7 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
     description: string;
     changefreq: 'monthly' | 'yearly';
     priority: string;
+    lastmod?: string;
     indexable: boolean;
   }> = [
     {
@@ -143,6 +144,7 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
         'Learn about Shoppingey.com, our independent editorial mission, and how we review everyday Amazon products without brand sponsorships.',
       changefreq: 'monthly',
       priority: '0.6',
+      lastmod: '2026-11-18',
       indexable: true,
     },
     {
@@ -155,6 +157,7 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
         'Discover Shoppingey.com’s transparent 5-point product testing rubric covering Build Quality, Performance, Value, Ease of Use, and Durability.',
       changefreq: 'monthly',
       priority: '0.7',
+      lastmod: '2026-11-18',
       indexable: true,
     },
     {
@@ -216,7 +219,7 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
     imageAlt: `${page.heading} — ${SITE_CONFIG.name}`,
     changefreq: page.changefreq,
     priority: page.priority,
-    lastmod: latestDate,
+    lastmod: page.lastmod ?? latestDate,
     indexable: page.indexable,
     robots: page.indexable ? INDEX_ROBOTS : NOINDEX_ROBOTS,
     schemaGroupId: `legal-${page.pageKey}`,
@@ -310,8 +313,23 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
   return [homeRoute, ...editorialRoutes, ...categoryRoutes, ...reviewRoutes];
 }
 
+function routeSitemapOrderWeight(routePath: string): number {
+  if (routePath === '/') return 0;
+  if (routePath.startsWith('/category/')) return 1;
+  if (routePath.startsWith('/review/')) return 2;
+  return 3;
+}
+
 export function buildSitemapRoutes(): StaticRouteSpec[] {
-  return buildAllSeoRoutes().filter((route) => route.indexable);
+  return buildAllSeoRoutes()
+    .filter((route) => route.indexable)
+    .sort((a, b) => {
+      const groupDiff = routeSitemapOrderWeight(a.path) - routeSitemapOrderWeight(b.path);
+      if (groupDiff !== 0) return groupDiff;
+      const dateDiff = b.lastmod.localeCompare(a.lastmod);
+      if (dateDiff !== 0) return dateDiff;
+      return a.path.localeCompare(b.path);
+    });
 }
 
 export function generateSitemapXml(): string {
@@ -324,22 +342,40 @@ export function generateSitemapXml(): string {
     if (seen.has(loc)) {
       throw new Error(`Duplicate URL detected while generating sitemap: ${loc}`);
     }
+    if (!loc.startsWith('https://') || loc.includes('?') || loc.includes('#')) {
+      throw new Error(`Invalid non-canonical URL in sitemap: ${loc}`);
+    }
+    if (route.path !== '/' && route.path.endsWith('/')) {
+      throw new Error(`Non-root sitemap URL must not end with trailing slash: ${loc}`);
+    }
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(route.lastmod)) {
+      throw new Error(`Invalid ISO 8601 lastmod date "${route.lastmod}" for ${loc}`);
+    }
     seen.add(loc);
 
     const includeImageTag =
       route.path.startsWith('/review/') || route.path.startsWith('/category/');
+    if (includeImageTag && route.image.startsWith(SITE_CONFIG.domain)) {
+      const localImageRel = route.image.slice(SITE_CONFIG.domain.length).replace(/^\/+/, '');
+      const localImageAbs = path.join(ROOT_DIR, localImageRel);
+      if (!fs.existsSync(localImageAbs)) {
+        throw new Error(`Sitemap image asset missing on disk: ${localImageAbs}`);
+      }
+    }
+
     const imageXml = includeImageTag
       ? `\n    <image:image>\n      <image:loc>${escapeXml(route.image)}</image:loc>\n      <image:title>${escapeXml(route.imageAlt)}</image:title>\n    </image:image>`
       : '';
 
     urlBlocks.push(
-      `  <url>\n    <loc>${escapeXml(loc)}</loc>\n    <lastmod>${escapeXml(route.lastmod)}</lastmod>\n    <changefreq>${route.changefreq}</changefreq>\n    <priority>${route.priority}</priority>${imageXml}\n  </url>`
+      `  <url>\n    <loc>${escapeXml(loc)}</loc>\n    <lastmod>${escapeXml(route.lastmod)}</lastmod>${imageXml}\n  </url>`
     );
   }
 
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
+    '<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">',
     ...urlBlocks,
     '</urlset>',
     '',

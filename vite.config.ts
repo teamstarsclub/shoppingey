@@ -57,7 +57,7 @@ export default defineConfig(() => {
     plugins: [
       react(),
       tailwindcss(),
-      // Automated root /ads.txt middleware for dev & preview servers
+      // Automated root /ads.txt & XML sitemap MIME middleware for dev & preview servers
       {
         name: 'serve-root-ads-txt',
         configureServer(server) {
@@ -67,13 +67,37 @@ export default defineConfig(() => {
             res.setHeader('Cache-Control', 'public, max-age=3600');
             res.end(generateAdsTxt());
           });
+          server.middlewares.use('/sitemap.xml', (_req, res) => {
+            res.statusCode = 200;
+            res.setHeader('Content-Type', 'application/xml; charset=utf-8');
+            res.setHeader('Cache-Control', 'public, max-age=3600');
+            res.end(fs.readFileSync(path.resolve(ROOT_DIR, 'public/sitemap.xml'), 'utf8'));
+          });
+          server.middlewares.use('/sitemap.xsl', (_req, res) => {
+            res.statusCode = 200;
+            res.setHeader('Content-Type', 'text/xsl; charset=utf-8');
+            res.setHeader('Cache-Control', 'public, max-age=3600');
+            res.end(fs.readFileSync(path.resolve(ROOT_DIR, 'public/sitemap.xsl'), 'utf8'));
+          });
         },
         configurePreviewServer(server) {
           server.middlewares.use('/ads.txt', (_req, res) => {
             res.statusCode = 200;
             res.setHeader('Content-Type', 'text/plain; charset=utf-8');
             res.setHeader('Cache-Control', 'public, max-age=3600');
-            res.end(generateAdsTxt());
+            res.end(fs.readFileSync(path.resolve(ROOT_DIR, 'public/ads.txt'), 'utf8'));
+          });
+          server.middlewares.use('/sitemap.xml', (_req, res) => {
+            res.statusCode = 200;
+            res.setHeader('Content-Type', 'application/xml; charset=utf-8');
+            res.setHeader('Cache-Control', 'public, max-age=3600');
+            res.end(fs.readFileSync(path.resolve(ROOT_DIR, 'dist/sitemap.xml'), 'utf8'));
+          });
+          server.middlewares.use('/sitemap.xsl', (_req, res) => {
+            res.statusCode = 200;
+            res.setHeader('Content-Type', 'text/xsl; charset=utf-8');
+            res.setHeader('Cache-Control', 'public, max-age=3600');
+            res.end(fs.readFileSync(path.resolve(ROOT_DIR, 'dist/sitemap.xsl'), 'utf8'));
           });
         },
       } satisfies Plugin,

@@ -411,8 +411,36 @@ test('Technical SEO: sitemap includes ONLY the 57 indexable URLs and excludes no
     );
   }
   assert.ok(xml.includes('xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"'));
+  assert.ok(xml.includes('xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9'));
+  assert.ok(xml.includes('<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>'));
+  assert.equal(xml.includes('<changefreq>'), false, 'Google ignores <changefreq>; keep sitemap lean');
+  assert.equal(xml.includes('<priority>'), false, 'Google ignores <priority>; keep sitemap lean');
+  const lastmods = [...xml.matchAll(/<lastmod>(.*?)<\/lastmod>/g)].map((m) => m[1]);
+  assert.equal(lastmods.length, 57, 'Every <url> must include an accurate ISO <lastmod>');
+  for (const d of lastmods) {
+    assert.match(d, /^\d{4}-\d{2}-\d{2}$/, `Invalid ISO lastmod format: ${d}`);
+  }
+  assert.equal(
+    indexableRoutes.find((r) => r.path === '/about')?.lastmod,
+    '2026-11-18',
+    'Static editorial /about lastmod must not falsely bump when new reviews publish'
+  );
+  assert.equal(
+    indexableRoutes.find((r) => r.path === '/how-we-review')?.lastmod,
+    '2026-11-18',
+    'Static editorial /how-we-review lastmod must not falsely bump when new reviews publish'
+  );
+  assert.ok(locs[0] === 'https://www.shoppingey.com/', 'Homepage must appear first in sitemap');
+  assert.ok(
+    locs[1].startsWith('https://www.shoppingey.com/category/'),
+    'Department hubs must follow homepage before individual articles'
+  );
   const imageLocs = [...xml.matchAll(/<image:loc>(.*?)<\/image:loc>/g)].map((m) => m[1]);
   assert.equal(imageLocs.length, 54, 'Expected Image Sitemap tags for all 6 categories + 48 reviews');
+  assert.ok(
+    fs.existsSync(path.resolve(process.cwd(), 'public/sitemap.xsl')),
+    'public/sitemap.xsl must exist for browser stylesheet rendering'
+  );
 });
 
 test('Technical SEO: enriched Organization PNG logo, Product/Review E-E-A-T, unique titles, and meta descriptions meet Google guidelines', async () => {

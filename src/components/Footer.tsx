@@ -160,6 +160,14 @@ export const Footer: React.FC = () => {
                   Contact Editorial Team
                 </Link>
               </li>
+              <li>
+                <a
+                  href={resolveAssetUrl('/sitemap.xml')}
+                  className="text-[#D1D5DB] hover:text-[#F59E0B] hover:underline transition-colors"
+                >
+                  XML Sitemap
+                </a>
+              </li>
             </ul>
           </div>
         </div>
