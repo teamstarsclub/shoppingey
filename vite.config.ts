@@ -3,7 +3,8 @@ import react from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
 import {fileURLToPath} from 'url';
-import {defineConfig} from 'vite';
+import {defineConfig, type Plugin} from 'vite';
+import {generateAdsTxt} from './src/config/adsense.ts';
 
 const ROOT_DIR = path.dirname(fileURLToPath(import.meta.url));
 
@@ -56,6 +57,26 @@ export default defineConfig(() => {
     plugins: [
       react(),
       tailwindcss(),
+      // Automated root /ads.txt middleware for dev & preview servers
+      {
+        name: 'serve-root-ads-txt',
+        configureServer(server) {
+          server.middlewares.use('/ads.txt', (_req, res) => {
+            res.statusCode = 200;
+            res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+            res.setHeader('Cache-Control', 'public, max-age=3600');
+            res.end(generateAdsTxt());
+          });
+        },
+        configurePreviewServer(server) {
+          server.middlewares.use('/ads.txt', (_req, res) => {
+            res.statusCode = 200;
+            res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+            res.setHeader('Cache-Control', 'public, max-age=3600');
+            res.end(generateAdsTxt());
+          });
+        },
+      } satisfies Plugin,
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.
@@ -73,6 +94,8 @@ export default defineConfig(() => {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
           if (fs.existsSync(distDir)) {
+            // Automatically emit root ads.txt for Google AdSense verification
+            fs.writeFileSync(path.join(distDir, 'ads.txt'), generateAdsTxt(), 'utf8');
             // Copy root CNAME into dist/ so GitHub Pages retains the custom domain on deploy
             const rootCname = path.resolve(ROOT_DIR, 'CNAME');
             const distCname = path.join(distDir, 'CNAME');

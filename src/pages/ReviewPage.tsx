@@ -386,8 +386,8 @@ export const ReviewPage: React.FC<ReviewPageProps> = ({ slug }) => {
           </div>
         </section>
 
-        {/* High-Viewability Post-Hero Responsive Banner (Safely separated from Hero Buy Box) */}
-        <AdSlot placement="reviewPostHero" routeKey={review.slug} className="mt-6" />
+        {/* Ad Slot #7: High-Viewability Post-Hero Responsive Banner (Safely separated from Hero Buy Box) */}
+        <AdSlot slotNumber={7} routeKey={review.slug} className="mt-6" />
 
         {/* Mobile Collapsible Table of Contents */}
         <details className="lg:hidden mt-6 bg-white border border-[#E5E7EB] rounded-lg overflow-hidden">
@@ -457,8 +457,8 @@ export const ReviewPage: React.FC<ReviewPageProps> = ({ slug }) => {
                 <AmazonAffiliateButton asin={review.asin} align="left" />
               </div>
             </div>
-            {/* Sticky Sidebar Ad (Highest Desktop Active View Time) */}
-            <AdSlot placement="reviewSidebarSticky" routeKey={review.slug} />
+            {/* Ad Slot #8: Sticky Sidebar Ad (Highest Desktop Active View Time) */}
+            <AdSlot slotNumber={8} routeKey={review.slug} />
           </aside>
 
           {/* Editorial Review Main Column */}
@@ -587,7 +587,7 @@ export const ReviewPage: React.FC<ReviewPageProps> = ({ slug }) => {
                     )}
                   </div>
                   {sectionIdx === 1 && (
-                    <AdSlot placement="reviewInArticle" routeKey={review.slug} className="my-2" />
+                    <AdSlot slotNumber={9} routeKey={review.slug} className="my-2" />
                   )}
                 </React.Fragment>
               ))}
@@ -738,8 +738,8 @@ export const ReviewPage: React.FC<ReviewPageProps> = ({ slug }) => {
               </div>
             </section>
 
-            {/* Post-Verdict Sponsored Comparison Slot (High Purchase-Intent Exit Capture) */}
-            <AdSlot placement="reviewPostVerdict" routeKey={review.slug} />
+            {/* Ad Slot #10: Post-Verdict Comparison Slot (High Purchase-Intent Exit Capture) */}
+            <AdSlot slotNumber={10} routeKey={review.slug} />
 
             {/* 7. Buyer FAQ Accordion (Native HTML <details>/<summary> for Google Crawlability) */}
             <section

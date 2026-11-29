@@ -15,6 +15,7 @@ import { fileURLToPath } from 'node:url';
 import React from 'react';
 import { renderToString } from 'react-dom/server';
 import App from '../src/App';
+import { generateAdsTxt } from '../src/config/adsense';
 import { CATEGORIES, REVIEWS, SITE_CONFIG } from '../src/data/reviews';
 import {
   buildBreadcrumbJsonLd,
@@ -36,6 +37,7 @@ const PUBLIC_SITEMAP_PATH = path.join(ROOT_DIR, 'public', 'sitemap.xml');
 const PUBLIC_LLMS_PATH = path.join(ROOT_DIR, 'public', 'llms.txt');
 const PUBLIC_LLMS_FULL_PATH = path.join(ROOT_DIR, 'public', 'llms-full.txt');
 const PUBLIC_AI_CATALOG_PATH = path.join(ROOT_DIR, 'public', 'ai-catalog.json');
+const PUBLIC_ADS_TXT_PATH = path.join(ROOT_DIR, 'public', 'ads.txt');
 const DIST_DIR = path.join(ROOT_DIR, 'dist');
 const DEFAULT_OG_IMAGE = `${SITE_CONFIG.domain}/src/assets/images/product_dual_basket_air_fryer_1795195713278.jpg`;
 
@@ -624,22 +626,25 @@ function writeSitemap(): void {
   const llmsTxt = generateLlmsTxt();
   const llmsFullTxt = generateLlmsFullTxt();
   const aiCatalogJson = generateAiCatalogJson();
+  const adsTxt = generateAdsTxt();
 
   fs.mkdirSync(path.dirname(PUBLIC_SITEMAP_PATH), { recursive: true });
   fs.writeFileSync(PUBLIC_SITEMAP_PATH, xml, 'utf8');
   fs.writeFileSync(PUBLIC_LLMS_PATH, llmsTxt, 'utf8');
   fs.writeFileSync(PUBLIC_LLMS_FULL_PATH, llmsFullTxt, 'utf8');
   fs.writeFileSync(PUBLIC_AI_CATALOG_PATH, aiCatalogJson, 'utf8');
+  fs.writeFileSync(PUBLIC_ADS_TXT_PATH, adsTxt, 'utf8');
 
   if (fs.existsSync(DIST_DIR)) {
     fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), xml, 'utf8');
     fs.writeFileSync(path.join(DIST_DIR, 'llms.txt'), llmsTxt, 'utf8');
     fs.writeFileSync(path.join(DIST_DIR, 'llms-full.txt'), llmsFullTxt, 'utf8');
     fs.writeFileSync(path.join(DIST_DIR, 'ai-catalog.json'), aiCatalogJson, 'utf8');
+    fs.writeFileSync(path.join(DIST_DIR, 'ads.txt'), adsTxt, 'utf8');
   }
   const indexableRoutes = buildSitemapRoutes();
   console.log(
-    `Generated sitemap.xml (${indexableRoutes.length} URLs), llms.txt, llms-full.txt, and ai-catalog.json (${CATEGORIES.length} categories, ${REVIEWS.length} reviews).`
+    `Generated sitemap.xml (${indexableRoutes.length} URLs), ads.txt, llms.txt, llms-full.txt, and ai-catalog.json (${CATEGORIES.length} categories, ${REVIEWS.length} reviews).`
   );
 }
 
@@ -665,8 +670,10 @@ function prerenderDistRoutes(): void {
     fs.writeFileSync(outFile, renderedHtml, 'utf8');
   }
 
+  fs.writeFileSync(path.join(DIST_DIR, 'ads.txt'), generateAdsTxt(), 'utf8');
+
   console.log(
-    `Pre-rendered ${routes.length} static SEO HTML pages into dist/ with full metadata, JSON-LD, and semantic markup.`
+    `Pre-rendered ${routes.length} static SEO HTML pages and root ads.txt into dist/ with full metadata, JSON-LD, and semantic markup.`
   );
 }
 

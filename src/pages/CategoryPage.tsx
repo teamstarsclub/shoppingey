@@ -143,9 +143,9 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
           </div>
         </section>
 
-        {/* High-Intent Category Top Responsive Ad */}
+        {/* Ad Slot #4: High-Intent Category Top Responsive Banner */}
         <AdSlot
-          placement="categoryTopBanner"
+          slotNumber={4}
           routeKey={`${category.slug}-${tierFilter}`}
           className="mb-6"
         />
@@ -293,7 +293,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
               </article>
                 {(idx === 2 || (displayedReviews.length <= 3 && idx === displayedReviews.length - 1)) && (
                   <AdSlot
-                    placement="categoryInFeed"
+                    slotNumber={5}
                     routeKey={`${category.slug}-${tierFilter}-${sortBy}`}
                   />
                 )}
@@ -301,6 +301,13 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
             ))}
           </div>
         )}
+
+        {/* Ad Slot #6: Category Bottom Display Ad below product listings */}
+        <AdSlot
+          slotNumber={6}
+          routeKey={`${category.slug}-bottom-${tierFilter}`}
+          className="mt-8"
+        />
 
         {/* More Categories to Explore (Internal Crawlability Strip) */}
         <section

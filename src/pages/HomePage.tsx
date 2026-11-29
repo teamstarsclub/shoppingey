@@ -136,7 +136,13 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
       </section>
 
       <div className="max-w-[1360px] mx-auto px-4 sm:px-6 py-10 space-y-14">
-        {/* Section 1: Browse by Category — 5-Card Visual Grid */}
+        {/* Ad Slot #2: Above-the-fold Top Leaderboard above Browse by Category */}
+        <AdSlot
+          slotNumber={2}
+          routeKey={initialQuery ? `home-top-q-${initialQuery}` : 'home-top-above-categories'}
+        />
+
+        {/* Section 1: Browse by Category — 6-Card Visual Grid */}
         <section aria-labelledby="browse-categories-heading">
           <div className="flex items-end justify-between gap-4 mb-5">
             <div>
@@ -199,10 +205,10 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
           </div>
         </section>
 
-        {/* Below-Fold Discovery Leaderboard (Preserves Instant Hero LCP) */}
+        {/* Ad Slot #1 (LIVE 7534528283): Below Browse by Category */}
         <AdSlot
-          placement="homeLeaderboard"
-          routeKey={initialQuery ? `q-${initialQuery}` : selectedDepartment}
+          slotNumber={1}
+          routeKey={initialQuery ? `home-q-${initialQuery}` : 'home-browse-categories'}
         />
 
         {/* Section 2: Latest Featured Reviews Product Grid */}
@@ -328,9 +334,9 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
           )}
         </section>
 
-        {/* Mid-Content Comparison Display Ad */}
+        {/* Ad Slot #3: Mid-Content Display Ad below Latest Featured Reviews */}
         <AdSlot
-          placement="homeMidBanner"
+          slotNumber={3}
           routeKey={initialQuery ? `q-${initialQuery}` : `${selectedDepartment}-${showAllReviews}`}
         />
 

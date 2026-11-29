@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
+import { AdContainer } from '../components/AdContainer';
 import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
 import { CATEGORIES, REVIEWS, SITE_CONFIG, type ProductReview } from '../data/reviews';
 import {
@@ -764,15 +765,102 @@ test('Breadcrumb navigation trail renders Home > Category on CategoryPage and Ho
 test('AdSense monetization: Auto Ads script in head, high-CTR ad slots across pages, and Privacy Policy cookie disclosure', async () => {
   const fs = await import('node:fs');
   const path = await import('node:path');
-  const { ADSENSE_CLIENT_ID, ADSENSE_SLOTS } = await import('../config/adsense');
+  const {
+    ADSENSE_CLIENT_ID,
+    ADSENSE_SLOTS,
+    AD_SLOT_BY_NUMBER,
+    ADS_TXT_RECORD,
+    generateAdsTxt,
+    getAdSlotByNumber,
+  } = await import('../config/adsense');
   const { HomePage } = await import('../pages/HomePage');
   const { CategoryPage } = await import('../pages/CategoryPage');
   const { ReviewPage } = await import('../pages/ReviewPage');
   const { LegalPages } = await import('../pages/LegalPages');
 
   assert.equal(ADSENSE_CLIENT_ID, 'ca-pub-5379808297296166');
-  const slotIds = Object.values(ADSENSE_SLOTS).map((s) => s.slotId);
+  assert.equal(ADS_TXT_RECORD, 'google.com, pub-5379808297296166, DIRECT, f08c47fec0942fa0');
+  assert.equal(generateAdsTxt(), 'google.com, pub-5379808297296166, DIRECT, f08c47fec0942fa0\n');
+
+  const slotEntries = Object.values(ADSENSE_SLOTS);
+  assert.equal(slotEntries.length, 10, 'Expected 10 dedicated numbered AdSense slots');
+  assert.deepEqual(
+    slotEntries.map((s) => s.slotNumber).sort((a, b) => a - b),
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  );
+  assert.equal(Object.keys(AD_SLOT_BY_NUMBER).length, 10);
+  assert.equal(getAdSlotByNumber(1).placement, 'homeLeaderboard');
+
+  const slotIds = slotEntries.map((s) => s.slotId);
   assert.equal(new Set(slotIds).size, slotIds.length, 'Every AdSense slotId must be unique');
+  assert.equal(ADSENSE_SLOTS.homeLeaderboard.slotId, '7534528283');
+  assert.equal(ADSENSE_SLOTS.homeLeaderboard.format, 'auto');
+  assert.equal(ADSENSE_SLOTS.homeLeaderboard.fullWidthResponsive, true);
+  assert.equal(ADSENSE_SLOTS.homeLeaderboard.isConfigured, true);
+
+  assert.equal(ADSENSE_SLOTS.homeTopAboveCategories.slotNumber, 2);
+  assert.equal(ADSENSE_SLOTS.homeTopAboveCategories.slotId, '9774690575');
+  assert.equal(ADSENSE_SLOTS.homeTopAboveCategories.format, undefined);
+  assert.equal(ADSENSE_SLOTS.homeTopAboveCategories.fullWidthResponsive, false);
+  assert.deepEqual(ADSENSE_SLOTS.homeTopAboveCategories.insStyle, {
+    display: 'inline-block',
+    width: '728px',
+    height: '90px',
+  });
+  assert.equal(ADSENSE_SLOTS.homeTopAboveCategories.isConfigured, true);
+
+  assert.equal(ADSENSE_SLOTS.homeMidBanner.slotNumber, 3);
+  assert.equal(ADSENSE_SLOTS.homeMidBanner.slotId, '7891625043');
+  assert.equal(ADSENSE_SLOTS.homeMidBanner.format, 'autorelaxed');
+  assert.equal(ADSENSE_SLOTS.homeMidBanner.fullWidthResponsive, false);
+  assert.equal(ADSENSE_SLOTS.homeMidBanner.isConfigured, true);
+
+  assert.equal(ADSENSE_SLOTS.categoryTopBanner.slotNumber, 4);
+  assert.equal(ADSENSE_SLOTS.categoryTopBanner.slotId, '3066560428');
+  assert.equal(ADSENSE_SLOTS.categoryTopBanner.format, undefined);
+  assert.equal(ADSENSE_SLOTS.categoryTopBanner.fullWidthResponsive, false);
+  assert.deepEqual(ADSENSE_SLOTS.categoryTopBanner.insStyle, {
+    display: 'inline-block',
+    width: '728px',
+    height: '90px',
+  });
+  assert.equal(ADSENSE_SLOTS.categoryTopBanner.isConfigured, true);
+
+  assert.equal(ADSENSE_SLOTS.categoryInFeed.slotNumber, 5);
+  assert.equal(ADSENSE_SLOTS.categoryInFeed.slotId, '3880291839');
+  assert.equal(ADSENSE_SLOTS.categoryInFeed.format, 'fluid');
+  assert.equal(ADSENSE_SLOTS.categoryInFeed.layoutKey, '-fb+5w+4e-db+86');
+  assert.equal(ADSENSE_SLOTS.categoryInFeed.layout, undefined);
+  assert.equal(ADSENSE_SLOTS.categoryInFeed.fullWidthResponsive, false);
+  assert.equal(ADSENSE_SLOTS.categoryInFeed.isConfigured, true);
+
+  assert.equal(ADSENSE_SLOTS.reviewPostHero.slotNumber, 7);
+  assert.equal(ADSENSE_SLOTS.reviewPostHero.slotId, '8685169873');
+  assert.equal(ADSENSE_SLOTS.reviewPostHero.format, 'auto');
+  assert.equal(ADSENSE_SLOTS.reviewPostHero.fullWidthResponsive, true);
+  assert.equal(ADSENSE_SLOTS.reviewPostHero.isConfigured, true);
+
+  for (const [key, slot] of Object.entries(ADSENSE_SLOTS)) {
+    if (
+      key === 'homeLeaderboard' ||
+      key === 'homeTopAboveCategories' ||
+      key === 'homeMidBanner' ||
+      key === 'categoryTopBanner' ||
+      key === 'categoryInFeed' ||
+      key === 'reviewPostHero'
+    ) {
+      continue;
+    }
+    assert.equal(
+      slot.isConfigured,
+      false,
+      `Placeholder slot ${key} (#${slot.slotNumber}) must remain dormant until real AdSense unit ID is supplied`
+    );
+  }
+
+  const robotsTxt = fs.readFileSync(path.resolve(process.cwd(), 'public/robots.txt'), 'utf8');
+  assert.ok(robotsTxt.includes('User-agent: Mediapartners-Google'));
+  assert.ok(robotsTxt.includes('User-agent: AdsBot-Google'));
 
   const indexHtml = fs.readFileSync(path.resolve(process.cwd(), 'index.html'), 'utf8');
   const headHtml = indexHtml.slice(0, indexHtml.indexOf('</head>'));
@@ -785,28 +873,71 @@ test('AdSense monetization: Auto Ads script in head, high-CTR ad slots across pa
   assert.ok(headHtml.includes('crossorigin="anonymous"'));
 
   const homeHtml = renderToStaticMarkup(React.createElement(HomePage, {}));
+  assert.ok(homeHtml.includes('data-ad-slot-number="1"'));
+  assert.ok(homeHtml.includes('data-ad-slot-number="2"'));
+  assert.ok(homeHtml.includes('data-ad-slot-number="3"'));
   assert.ok(homeHtml.includes('data-ad-placement="homeLeaderboard"'));
+  assert.ok(homeHtml.includes('data-ad-placement="homeTopAboveCategories"'));
   assert.ok(homeHtml.includes('data-ad-placement="homeMidBanner"'));
+  assert.ok(homeHtml.includes('data-ad-slot="7534528283"'));
+  assert.ok(homeHtml.includes('data-ad-slot="9774690575"'));
+  assert.ok(homeHtml.includes('data-ad-slot="7891625043"'));
+  assert.ok(homeHtml.includes('display:inline-block;width:728px;height:90px'));
+  assert.ok(homeHtml.includes('data-ad-format="auto"'));
+  assert.ok(homeHtml.includes('data-ad-format="autorelaxed"'));
+  assert.ok(homeHtml.includes('data-full-width-responsive="true"'));
+  assert.ok(homeHtml.includes('data-ad-configured="true"'));
   assert.ok(homeHtml.includes('data-ad-client="ca-pub-5379808297296166"'));
+  // Ensure Slot #2 sits above Browse by Category, Slot #1 below it, and Slot #3 below Featured Reviews
+  const slot2Idx = homeHtml.indexOf('data-ad-slot-number="2"');
+  const slot977Idx = homeHtml.indexOf('data-ad-slot="9774690575"');
+  const browseEndIdx = homeHtml.indexOf('id="browse-categories-heading"');
+  const adIdx = homeHtml.indexOf('data-ad-slot-number="1"');
+  const featuredIdx = homeHtml.indexOf('id="featured-reviews"');
+  const slot3Idx = homeHtml.indexOf('data-ad-slot-number="3"');
+  const slot789Idx = homeHtml.indexOf('data-ad-slot="7891625043"');
+  assert.ok(
+    slot2Idx > 0 &&
+      slot977Idx > slot2Idx &&
+      browseEndIdx > slot977Idx &&
+      adIdx > browseEndIdx &&
+      featuredIdx > adIdx &&
+      slot3Idx > featuredIdx &&
+      slot789Idx > slot3Idx
+  );
 
   const catHtml = renderToStaticMarkup(React.createElement(CategoryPage, { slug: 'home-tech' }));
+  assert.ok(catHtml.includes('data-ad-slot-number="4"'));
+  assert.ok(catHtml.includes('data-ad-slot="3066560428"'));
+  assert.ok(catHtml.includes('display:inline-block;width:728px;height:90px'));
+  assert.ok(catHtml.includes('data-ad-slot-number="5"'));
+  assert.ok(catHtml.includes('data-ad-slot="3880291839"'));
+  assert.ok(catHtml.includes('data-ad-format="fluid"'));
+  assert.ok(catHtml.includes('data-ad-layout-key="-fb+5w+4e-db+86"'));
+  assert.ok(catHtml.includes('data-ad-slot-number="6"'));
   assert.ok(catHtml.includes('data-ad-placement="categoryTopBanner"'));
   assert.ok(catHtml.includes('data-ad-placement="categoryInFeed"'));
+  assert.ok(catHtml.includes('data-ad-placement="categoryBottomBanner"'));
 
   const reviewHtml = renderToStaticMarkup(
     React.createElement(ReviewPage, { slug: REVIEWS[0].slug })
   );
-  for (const placement of [
-    'reviewPostHero',
-    'reviewSidebarSticky',
-    'reviewInArticle',
-    'reviewPostVerdict',
-  ]) {
+  for (const [slotNumber, placement] of [
+    [7, 'reviewPostHero'],
+    [8, 'reviewSidebarSticky'],
+    [9, 'reviewInArticle'],
+    [10, 'reviewPostVerdict'],
+  ] as const) {
+    assert.ok(
+      reviewHtml.includes(`data-ad-slot-number="${slotNumber}"`),
+      `ReviewPage must include Slot #${slotNumber}`
+    );
     assert.ok(
       reviewHtml.includes(`data-ad-placement="${placement}"`),
       `ReviewPage must include ${placement} AdSense slot`
     );
   }
+  assert.ok(reviewHtml.includes('data-ad-slot="8685169873"'));
   assert.ok(reviewHtml.includes('data-ad-layout="in-article"'));
 
   const privacyHtml = renderToStaticMarkup(
@@ -816,4 +947,45 @@ test('AdSense monetization: Auto Ads script in head, high-CTR ad slots across pa
     privacyHtml.includes('Google AdSense') && privacyHtml.includes('myadcenter.google.com'),
     'Privacy Policy must disclose Google AdSense cookies and ad personalization opt-out'
   );
+});
+
+test('AdContainer renders div.ad-slot-shell and handles empty and fallback states gracefully', () => {
+  const activeHtml = renderToStaticMarkup(
+    React.createElement(AdContainer, {
+      adSlot: '7534528283',
+      placement: 'homeLeaderboard',
+    })
+  );
+  assert.ok(activeHtml.startsWith('<div '), 'AdContainer must render a <div> root element');
+  assert.ok(activeHtml.includes('class="ad-slot-shell '), 'AdContainer must have ad-slot-shell class');
+  assert.ok(activeHtml.includes('data-ad-state="loading"'));
+  assert.ok(activeHtml.includes('data-ad-configured="true"'));
+  assert.ok(activeHtml.includes('data-ad-slot="7534528283"'));
+  assert.ok(activeHtml.includes('class="adsbygoogle block w-full"'));
+  assert.ok(!activeHtml.includes(' hidden=""'));
+
+  const placeholderEmptyHtml = renderToStaticMarkup(
+    React.createElement(AdContainer, {
+      adSlot: '5379801002',
+      placement: 'homeMidBanner',
+    })
+  );
+  assert.ok(placeholderEmptyHtml.startsWith('<div '));
+  assert.ok(placeholderEmptyHtml.includes('class="ad-slot-shell '));
+  assert.ok(placeholderEmptyHtml.includes('data-ad-state="empty"'));
+  assert.ok(placeholderEmptyHtml.includes('data-ad-configured="false"'));
+  assert.ok(placeholderEmptyHtml.includes('hidden=""'), 'Empty AdContainer without fallback must collapse');
+  assert.ok(!placeholderEmptyHtml.includes('class="adsbygoogle '));
+
+  const fallbackHtml = renderToStaticMarkup(
+    React.createElement(AdContainer, {
+      adSlot: '',
+      fallback: React.createElement('span', null, 'Explore our tested buying guides'),
+    })
+  );
+  assert.ok(fallbackHtml.startsWith('<div '));
+  assert.ok(fallbackHtml.includes('data-ad-state="empty"'));
+  assert.ok(fallbackHtml.includes('data-ad-has-fallback="true"'));
+  assert.ok(!fallbackHtml.includes('hidden=""'), 'AdContainer with fallback must remain visible');
+  assert.ok(fallbackHtml.includes('Explore our tested buying guides'));
 });
