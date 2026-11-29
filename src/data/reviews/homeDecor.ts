@@ -561,10 +561,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Measured one foot away in a quiet bedroom, ZenMist registered just 26.2 dB—virtually inaudible over gentle evening air circulation. Fifteen drops of eucalyptus and cedar oil scented our 420-square-foot living area evenly within ten minutes without leaving damp condensation rings on wood furniture.',
         ],
         inlineLink: {
-          beforeText: 'For a calm, layered living room glow beside your aroma mist, tucking a ',
-          linkText: 'LumaArc Brushed Brass & Linen Arc Floor Lamp',
-          targetSlug: 'lumaarc-brass-linen-floor-lamp',
-          afterText: ' behind the sofa casts gentle warm illumination without harsh overhead fixtures.',
+          beforeText: 'For a tactile, spa-like living room corner beside your aroma mist, draping the breathable ',
+          linkText: 'TerraLinen Belgian Linen Waffle Throw & Cushion Set',
+          targetSlug: 'terralinen-belgian-waffle-throw-cushion-set',
+          afterText: ' across a deep accent chair turns evening diffusing into a full sensory reset.',
         },
       },
       {
@@ -721,10 +721,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Arched cleanly 22 inches forward over a reading chair or sofa corner, the 14.5-inch linen shade drops warm 2700K light exactly onto book pages while hiding the E26 bulb completely from eyes sitting nearby. Bumping the sofa arm barely budged the weighted marble anchor.',
         ],
         inlineLink: {
-          beforeText: 'For multi-layer evening ambiance without overhead glare, pairing this standing arc lamp with the ',
-          linkText: 'LumaGlow Cordless Rechargeable Brass LED Table Lamp',
-          targetSlug: 'lumaglow-cordless-rechargeable-led-table-lamp',
-          afterText: ' extends matching brushed brass warmth onto coffee tables and floating alcoves.',
+          beforeText: 'Draping textured natural flax beside warm brushed brass fixtures works effortlessly—styling the ',
+          linkText: 'TerraLinen Belgian Linen Waffle Throw & Cushion Set',
+          targetSlug: 'terralinen-belgian-waffle-throw-cushion-set',
+          afterText: ' right under LumaArc’s 2700K pool of light softens crisp modern living rooms instantly.',
         },
       },
       {
@@ -798,6 +798,168 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Does the head pivot or adjust angles?',
         answer:
           'Yes, a brushed brass ball joint behind the drum socket lets you tilt the shade slightly downward over a book or keep it horizontal.',
+      },
+    ],
+  },
+  {
+    slug: 'terralinen-belgian-waffle-throw-cushion-set',
+    categorySlug: 'home-decor',
+    asin: 'B0D5Q9M4YT',
+    productName: 'TerraLinen Belgian Linen Waffle Throw & Cushion Set',
+    reviewTitle:
+      'TerraLinen Belgian Linen Waffle Throw Set Review (2026): Stone-Washed Flax Softness & Heavyweight Drape',
+    metaDescription:
+      'Detailed TerraLinen Belgian Linen Waffle Throw & Cushion Set review: stone-washed flax breathability, mitered corners, hidden brass zippers, and wash testing.',
+    editorialBadge: 'Editor Tested',
+    priceTier: 'Mid-Range',
+    rating: 4.8,
+    scoreOutOf10: 9.4,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-11-28',
+    image: '/src/assets/images/product_linen_waffle_throw_1795947072904.jpg',
+    imageAlt:
+      'TerraLinen folded sage and warm terracotta Belgian flax linen honeycomb waffle throw blanket with two matching piped throw cushion covers',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '55.0 in (Throw)',
+      height: '75.0 in (Throw)',
+      depth: '20 x 20 in (2x Cushions)',
+      weight: '3.6 lbs (Combined Set)',
+      callouts: [
+        '100% European Normandy-grown long-staple flax woven at 360 GSM deep honeycomb texture',
+        'Pre-washed in volcanic pumice baths for relaxed linen drape on day one with zero stiffness',
+        'Includes two 20x20-inch tailored cushion covers with concealed antique-brass YKK zippers',
+      ],
+    },
+    quickVerdict:
+      'A lush, heirloom-grade flax textile set that adds architectural honeycomb texture to sofas and end-of-bed runners—staying cool in summer and cozy in winter while softening gracefully with every wash.',
+    highlights: [
+      'Genuine 100% stone-washed Belgian flax linen (no synthetic polyester blends to trap sweat)',
+      'Generous 55 x 75-inch throw dimensions cover tall adults cleanly instead of skimpy lap blankets',
+      'Heavy 360 GSM open waffle weave balances lofty warmth with airy moisture-wicking ventilation',
+      'Clean 1.2-inch double-stitched mitered borders stay flat rather than curling after tumble drying',
+      'Two coordinated 20 x 20-inch throw pillow covers feature sturdy recessed antique brass zippers',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.4,
+      value: 9.3,
+      easeOfUse: 9.5,
+      durability: 9.5,
+    },
+    pros: [
+      'Arrives supple and broken-in right out of the linen drawstring dust bag—zero scratchiness',
+      'Dimensional waffle pockets add instant organic texture to plain leather or microfiber couches',
+      'Passed 5 cold delicate machine washes and low-heat dries with minimal shrinkage and crisp corners',
+      'OEKO-TEX Standard 100 certified dye lots stay muted, earthy, and fade-resistant in sunlit rooms',
+    ],
+    cons: [
+      'Cushion covers include shells only (pair with standard 22x22-inch feather/down inserts for plush fullness)',
+      'Open waffle knit can catch sharp pet claws if cats love kneading blankets vigorously',
+      'Takes slightly longer to air dry than thin waffle cotton due to dense 360 GSM flax yarn',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: '360 GSM Normandy Flax Weave & Tailored Mitered Borders',
+        paragraphs: [
+          'Cheap synthetic "linen-look" blankets turn clammy under skin within twenty minutes and pill into fuzzy acrylic balls after two laundry cycles. TerraLinen weaves unblended long-staple European flax at a substantial 360 grams per square meter into a deep honeycomb waffle grid.',
+          'Its 1.2-inch flat-felled mitered borders frame the throw crisply so it drapes purposefully across sofa arms rather than looking rumpled, and the included pair of 20-inch pillow covers hide seamless YKK antique-brass zippers inside deep fabric plackets.',
+        ],
+        inlineLink: {
+          beforeText: 'For warm architectural harmony in calm reading spaces, layering textured sage and terracotta linen directly beside our ',
+          linkText: 'LumaArc Brushed Brass & Linen Arc Floor Lamp',
+          targetSlug: 'lumaarc-brass-linen-floor-lamp',
+          afterText: ' ties matching woven natural fibers across lighting and seating.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Breathability, Shrinkage Control & Five-Wash Torture Test',
+        paragraphs: [
+          'Across five cold gentle wash cycles and low tumble-dry runs in our home textile studio, edge shrinkage stayed tightly controlled around 2.4% with zero twisted seams or frayed lockstitching. Unlike puffy fleece throws, pure flax breathes naturally—keeping naps dry on humid July afternoons and pleasantly cocooned on crisp autumn evenings.',
+        ],
+        inlineLink: {
+          beforeText: 'In living spaces illuminated cleanly with tunable evening circuits from our ',
+          linkText: 'LumenBridge Matter Thread Smart Dimmer Switch (4-Pack)',
+          targetSlug: 'lumenbridge-matter-smart-dimmer-switch-kit',
+          afterText: ', warm dimmed ceiling light draws rich shadow depth out of the deep honeycomb linen weave.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Styling Versatility & Morning Living-Room Routines',
+        paragraphs: [
+          'The generously scaled 55 x 75-inch throw spans comfortably across queen-size footboards or tucks neatly over modular chaise sectionals. Even its reusable drawstring storage bag doubles cleanly as a laundry delicates sack on wash day.',
+        ],
+        inlineLink: {
+          beforeText: 'Slow Sunday mornings curled beneath weighty flax waffle fabric taste twice as good beside freshly ground pour-overs from our ',
+          linkText: 'MillStone 48-Setting Conical Burr Electric Coffee Grinder',
+          targetSlug: 'millstone-48-setting-conical-burr-coffee-grinder',
+          afterText: ' cooling gently on a side coaster.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Choose TerraLinen if you run warm under synthetic throws and want genuinely breathable, heirloom-grade European flax texture across your sofa or bed. Skip it only if you have energetic dogs or cats whose claws snag open waffle knits.',
+        ],
+        inlineLink: {
+          beforeText: 'Like natural compostable plant fibers outside in the garden where shredded dry browns balance green kitchen scraps inside our ',
+          linkText: 'BioSpin 43-Gallon Dual-Chamber Insulated Tumbling Composter',
+          targetSlug: 'biospin-43-gallon-dual-chamber-tumbling-composter',
+          afterText: ', pure unblended Belgian flax brings zero microplastic shedding into your home.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Fabric Fiber', value: '100% Stone-Washed Belgian / Normandy Flax Linen' },
+      { label: 'Fabric Weight', value: '360 GSM Deep Honeycomb Waffle Weave' },
+      { label: 'Throw Dimensions', value: '55 in W x 75 in L (Generous Adult Size)' },
+      { label: 'Included Cushions', value: '2x Matching 20 x 20-in Pillow Covers' },
+      { label: 'Hardware & Edges', value: 'Hidden YKK Brass Zippers + 1.2-in Mitered Hem' },
+      { label: 'Safety Standard', value: 'OEKO-TEX Standard 100 Dye Certified' },
+      { label: 'Care Instructions', value: 'Machine Wash Cold Gentle · Tumble Dry Low' },
+      { label: 'Set Weight', value: '3.6 lbs (Reusable Linen Bag Included)' },
+    ],
+    companions: [
+      {
+        slug: 'lumaglow-cordless-rechargeable-led-table-lamp',
+        reason: 'Warm 2700K cord-free table candlelight accentuates organic stone-washed linen folds cleanly.',
+      },
+      {
+        slug: 'crispview-16inch-2k-portable-usb-c-monitor',
+        reason: 'Makes sofa-desk morning laptop sessions cozy without overheating under synthetic fleece.',
+      },
+      {
+        slug: 'voltclamp-true-rms-digital-clamp-multimeter',
+        reason: 'Ensures nearby smart space heaters or floor-lamp outlets run safely beside delicate fabrics.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Are pillow inserts included with the two matching 20x20 cushion covers?',
+        answer:
+          'No—TerraLinen includes the two tailored linen pillow covers plus the 55x75 waffle blanket so you can choose your preferred firmness (we recommend 22x22 feather inserts for crisp, plump corners).',
+      },
+      {
+        question: 'Does the stone-washed waffle weave shrink in the dryer?',
+        answer:
+          'Because the flax is pre-stone-washed during finishing, washing cold and tumbling dry on low limits shrinkage to roughly 2% while relaxing the honeycomb texture even further.',
+      },
+      {
+        question: 'Is Belgian linen too scratchy for bare shoulders?',
+        answer:
+          'Not at all. Pumice enzyme stone-washing breaks down raw flax stiffness before shipping so the throw feels supple and cool against bare skin immediately.',
+      },
+      {
+        question: 'How does linen regulate temperature compared to cotton or polyester?',
+        answer:
+          'Hollow flax fibers wick away humidity far quicker than polyester microfiber and ventilate effortlessly through the 3D waffle pockets—warm without feeling stifling.',
       },
     ],
   },

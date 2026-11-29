@@ -561,10 +561,10 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
           'In our lab validation across reverse-seared ribeyes, spatchcock roast chicken, and pork tenderloin, HeatWave stayed within ±1°F of a calibrated instant-read probe. Its best trick is automatic carryover compensation: pulling a roast chicken five degrees early so it rests right at 165°F instead of drying out.',
         ],
         inlineLink: {
-          beforeText: 'For precision bulk-buy steaks and weekend meal prep before cooking, sealing portions beforehand with our ',
-          linkText: 'SealPro Stainless Vacuum Food Sealer System',
-          targetSlug: 'sealpro-stainless-vacuum-food-sealer',
-          afterText: ' preserves butcher-counter juiciness without freezer burn for up to a year.',
+          beforeText: 'While dinner proteins slow-cook to target core temperature, dialing in fresh espresso beans for affogato dessert with our ',
+          linkText: 'MillStone 48-Setting Conical Burr Electric Coffee Grinder',
+          targetSlug: 'millstone-48-setting-conical-burr-coffee-grinder',
+          afterText: ' rounds out weekend hosting effortlessly.',
         },
       },
       {
@@ -721,10 +721,10 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
           'Measured against our vacuum gauge, SealPro pulled a tight -75 kPa vacuum cleanly without crushing delicate baked brioche or fresh strawberries when feathering the Gentle Pulse button. Testing juicy soy-marinated chicken thighs on Moist mode yielded tight, dry thermal welds with zero liquid sucked past the drip trough.',
         ],
         inlineLink: {
-          beforeText: 'Once frozen steaks or pre-seasoned chicken thighs thaw for weeknight dinners, popping them straight into the ',
-          linkText: 'AeroVanc CrispDuo 8-Quart Dual-Basket Air Fryer',
-          targetSlug: 'aerovanc-crispduo-8qt-dual-basket-air-fryer',
-          afterText: ' delivers crisp outer browning with deep marinated flavor right out of the bag.',
+          beforeText: 'Beyond freezer proteins, vacuum-sealing extra bags of whole single-origin roasts preserves peak crema aromatics before dosing through the ',
+          linkText: 'MillStone 48-Setting Conical Burr Electric Coffee Grinder',
+          targetSlug: 'millstone-48-setting-conical-burr-coffee-grinder',
+          afterText: ' weeks later.',
         },
       },
       {
@@ -798,6 +798,169 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Can I heat-seal Mylar or snack chip bags without vacuuming?',
         answer:
           'Yes. Press Seal-Only to reseal potato chip bags, coffee pouches, or dry-goods bags without running the vacuum pump.',
+      },
+    ],
+  },
+  {
+    slug: 'millstone-48-setting-conical-burr-coffee-grinder',
+    categorySlug: 'home-kitchen',
+    asin: 'B0D2P6L8WX',
+    productName: 'MillStone 48-Setting Conical Burr Electric Coffee Grinder',
+    reviewTitle:
+      'MillStone Conical Burr Coffee Grinder Review (2026): Espresso-Grade Uniformity & Zero Static Retention',
+    metaDescription:
+      'Hands-on MillStone 48-Setting Conical Burr Coffee Grinder review: 40mm steel burrs, low-retention dosing chute, digital timer, and espresso-to-pour-over tests.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Elena Vance',
+      role: 'Lead Kitchen & Culinary Editor',
+    },
+    lastUpdated: '2026-11-28',
+    image: '/src/assets/images/product_burr_coffee_grinder_1795947072452.jpg',
+    imageAlt:
+      'MillStone matte obsidian and brushed stainless steel 48-setting electric conical burr coffee grinder with tinted bean hopper and dosing cup',
+    detailZoomOrigin: '50% 42%',
+    dimensionsSummary: {
+      width: '5.1 in',
+      height: '13.4 in',
+      depth: '7.5 in',
+      weight: '6.85 lbs',
+      callouts: [
+        '40mm precision CNC-hardened 5-axis stainless steel conical burrs run at cool 420 RPM',
+        'Built-in plasma anti-static ionizer eliminates messy coffee chaff cling around the chute',
+        '48 micro-stepped clicks cover true espresso fine, V60 pour-over, drip, and coarse French press',
+      ],
+    },
+    quickVerdict:
+      'A remarkably quiet, low-retention conical burr grinder that delivers sweet, uniform grinds from rich 9-bar espresso all the way to clean French press—without spraying chaff across your kitchen counter.',
+    highlights: [
+      '40mm hardened stainless steel conical burrs grind 18g double shots uniformly without scorching oils',
+      'Integrated chute anti-static generator drops ground retention down to 0.1–0.2 grams per dose',
+      '48 distinct click stops dial seamlessly between espresso crema, AeroPress, Chemex, and cold brew',
+      'Precision 0.1-second digital OLED timer plus magnetic stainless 54mm/58mm portafilter cradle',
+      'Removable tool-free upper burr carrier and included bellows hopper swap between single-dose & full bean storage',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.7,
+      value: 9.5,
+      easeOfUse: 9.6,
+      durability: 9.4,
+    },
+    pros: [
+      'Almost zero static mess—grounds drop cleanly straight into the stainless dosing cup or portafilter',
+      'Low 420 RPM planetary gear motor is noticeably quieter and less shrill than whiny plastic grinders',
+      'Stepless-feel fine zone (settings 1–14) dialed in medium and light espresso roasts in two shots',
+      'Includes both a 10-oz UV-tinted hopper and a single-dose silicone bellows cap for freshness',
+    ],
+    cons: [
+      'Needs regular monthly dry-brush sweeping around the chute flapper when using very oily dark roasts',
+      'Heavier 6.85-lb die-cast metal footprint stays parked on your coffee bar rather than living in a drawer',
+      'Does not include an internal weight scale (times down to 0.1s rather than weighing grams)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Die-Cast Metal Chassis, 40mm Steel Burrs & Anti-Static Ionizer',
+        paragraphs: [
+          'Entry-level blade choppers and cheap ceramic burr mills produce bitter boulders mixed with dusty fines—ruining both espresso shots and crisp pour-overs. MillStone houses a 40mm CNC-machined stainless conical burr set driven by a high-torque, low-speed 420 RPM DC motor inside a weighted matte-black metal frame.',
+          'Better yet, twin anti-static plasma emitters sit right inside the angled grounds chute, stripping static charge off dry winter beans so flaky silver chaff falls smoothly into the cup instead of clinging to your counters.',
+        ],
+        inlineLink: {
+          beforeText: 'For single-origin specialty bags bought on sale, dividing beans into weekly portions with our ',
+          linkText: 'SealPro Stainless Vacuum Food Sealer System',
+          targetSlug: 'sealpro-stainless-vacuum-food-sealer',
+          afterText: ' locks volatile floral aromatics fresh until the morning you grind.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Particle Uniformity, Espresso Dial-In & Retention Measurements',
+        paragraphs: [
+          'Using a scale before and after grinding twenty 18.0-gram single doses of washed Colombian coffee, output landed consistently between 17.8g and 18.0g after one quick tap of the silicone bellows—virtually zero stale trapped grounds left inside.',
+          'At setting #7, 18g of beans pulled a syrupy 36g espresso double in 28 seconds with zero channeling; jumping up to setting #26 yielded sweet, sediment-free V60 pour-overs free of muddy bitterness.',
+        ],
+        inlineLink: {
+          beforeText: 'Quiet 6:00 AM espresso routines feel calmer under softly ramped kitchen lighting from our ',
+          linkText: 'LumenBridge Matter Thread Smart Dimmer Switch (4-Pack)',
+          targetSlug: 'lumenbridge-matter-smart-dimmer-switch-kit',
+          afterText: ' before bright morning daylight fills the counter.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '0.1-Second Digital Dosing, Cleaning & Desk Bar Utility',
+        paragraphs: [
+          'Spinning the knurled aluminum collar clicks affirmatively across 48 numbered notches, while a recessed magnetic cup ring keeps your dosing tumbler centered automatically. Unlocking the upper burr takes a 15-degree twist with zero tools whenever switching roasts.',
+        ],
+        inlineLink: {
+          beforeText: 'Checking extraction charts or dial-in ratios right beside the grinder stays clutter-free on a slim ',
+          linkText: 'CrispView 16-Inch 2.5K IPS Portable USB-C Monitor',
+          targetSlug: 'crispview-16inch-2k-portable-usb-c-monitor',
+          afterText: ' tucked neatly on the breakfast bar.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Choose MillStone if you brew both espresso and filter coffee at home and want quiet, virtually static-free uniformity without paying commercial cafe prices. Skip it only if you demand an integrated load-cell scale built into the portafilter fork.',
+        ],
+        inlineLink: {
+          beforeText: 'Best of all, spent espresso pucks and paper filters never go to waste—tossing daily coffee grounds directly into our ',
+          linkText: 'BioSpin 43-Gallon Dual-Chamber Insulated Tumbling Composter',
+          targetSlug: 'biospin-43-gallon-dual-chamber-tumbling-composter',
+          afterText: ' feeds nitrogen-rich warmth directly into garden compost batches.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Burr Geometry', value: '40mm 5-Axis Hardened Stainless Steel Conical Burrs' },
+      { label: 'Grind Adjustments', value: '48 Click Steps (Espresso, Pour-Over, Drip, Press)' },
+      { label: 'Motor Speed & Power', value: '180W Low-Speed 420 RPM High-Torque DC Motor' },
+      { label: 'Static Control', value: 'Integrated Dual-Ion Plasma Anti-Static Chute' },
+      { label: 'Dosing Control', value: '0.1s Digital OLED Timer + Continuous Pulse' },
+      { label: 'Hopper Options', value: '10-oz UV-Tinted Hopper + Single-Dose Bellows Lid' },
+      { label: 'Included Accessories', value: 'Magnetic Grounds Cup, Portafilter Fork, Brush' },
+      { label: 'Dimensions & Weight', value: '7.5 D x 5.1 W x 13.4 H in (6.85 lbs)' },
+    ],
+    companions: [
+      {
+        slug: 'aerovanc-crispduo-8qt-dual-basket-air-fryer',
+        reason: 'Pairs barista-fresh morning lattes with crispy air-fried breakfast pastries and hash browns in minutes.',
+      },
+      {
+        slug: 'terralinen-belgian-waffle-throw-cushion-set',
+        reason: 'Brings cozy Sunday coffee-in-bed comfort together with breathable flax linen throws.',
+      },
+      {
+        slug: 'voltclamp-true-rms-digital-clamp-multimeter',
+        reason: 'Verifies clean kitchen counter GFCI circuit voltage and draw when running espresso boilers and grinders.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can MillStone grind fine enough for a real unpressurized espresso portafilter?',
+        answer:
+          'Yes! Settings 1 through 14 cover true fine espresso range—we consistently dialed 1:2 ratios in 26–30 seconds on an unpressurized 58mm bottomless portafilter with zero motor stalling.',
+      },
+      {
+        question: 'How messy is the static coffee dust around the exit chute?',
+        answer:
+          'Virtually nonexistent. Dual anti-static plasma emitters inside the chute drop static cling dramatically even in dry winter kitchens without needing RDT water sprays.',
+      },
+      {
+        question: 'Can I single-dose one cup at a time instead of filling the whole hopper?',
+        answer:
+          'Yes—swap in the included silicone bellows lid over the hopper throat to weigh exact 18g doses and pump every last 0.1g through the burrs.',
+      },
+      {
+        question: 'How do I clean the burrs and adjust retention?',
+        answer:
+          'Turn the adjustment ring past 48 to Unlock, lift out the upper burr carrier with zero screws, and sweep it clean with the included stiff-bristle brush—takes under two minutes.',
       },
     ],
   },
