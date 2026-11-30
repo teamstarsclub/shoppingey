@@ -206,6 +206,14 @@ export const AdContainer: React.FC<AdContainerProps> = ({
       if (iframe && iframe.getBoundingClientRect().height > 0) {
         return 'filled';
       }
+      // Google's "unfill-optimized" (Related Search / Ad Intents fallback) renders a non-iframe <div> inside <ins>
+      if (
+        status === 'unfill-optimized' &&
+        insEl.children.length > 0 &&
+        insEl.getBoundingClientRect().height > 0
+      ) {
+        return 'filled';
+      }
       return 'loading';
     };
 
@@ -263,8 +271,9 @@ export const AdContainer: React.FC<AdContainerProps> = ({
       });
       mutationObserver.observe(insEl, {
         attributes: true,
-        attributeFilter: ['data-ad-status', 'data-adsbygoogle-status'],
+        attributeFilter: ['data-ad-status', 'data-adsbygoogle-status', 'style'],
         childList: true,
+        subtree: true,
       });
     }
 
