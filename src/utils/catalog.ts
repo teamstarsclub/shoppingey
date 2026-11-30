@@ -218,15 +218,31 @@ export interface BreadcrumbItem {
   path: string;
 }
 
+function normalizePathForUrl(pathInput: string): string {
+  if (!pathInput || pathInput === '/') return '/';
+  const withLeading = pathInput.startsWith('/') ? pathInput : `/${pathInput}`;
+  return withLeading.replace(/\/+$/, '') || '/';
+}
+
+function slugifyFragment(value: string): string {
+  return value
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
 export function buildBreadcrumbJsonLd(items: BreadcrumbItem[]): Record<string, unknown> {
+  const lastItem = items[items.length - 1];
+  const lastPath = lastItem ? normalizePathForUrl(lastItem.path) : '/';
   return {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
+    '@id': `${SITE_CONFIG.domain}${lastPath}#breadcrumb`,
     itemListElement: items.map((item, idx) => ({
       '@type': 'ListItem',
       position: idx + 1,
       name: item.name,
-      item: `${SITE_CONFIG.domain}${item.path}`,
+      item: `${SITE_CONFIG.domain}${normalizePathForUrl(item.path)}`,
     })),
   };
 }
@@ -277,7 +293,7 @@ export function buildWebPageJsonLd(options: {
   description: string;
   path: string;
 }): Record<string, unknown> {
-  const cleanPath = options.path === '/' ? '/' : options.path.replace(/\/+$/, '');
+  const cleanPath = normalizePathForUrl(options.path);
   const url = `${SITE_CONFIG.domain}${cleanPath}`;
   return {
     '@context': 'https://schema.org',
@@ -289,6 +305,9 @@ export function buildWebPageJsonLd(options: {
     inLanguage: 'en-US',
     isPartOf: {
       '@id': `${SITE_CONFIG.domain}/#website`,
+    },
+    breadcrumb: {
+      '@id': `${url}#breadcrumb`,
     },
   };
 }
@@ -317,6 +336,9 @@ export function buildCategoryCollectionJsonLd(
     isPartOf: {
       '@id': `${SITE_CONFIG.domain}/#website`,
     },
+    breadcrumb: {
+      '@id': `${categoryUrl}#breadcrumb`,
+    },
     mainEntity: {
       '@type': 'ItemList',
       numberOfItems: categoryReviews.length,
@@ -340,8 +362,9 @@ export function buildProductReviewJsonLd(
   const reviewUrl = `${SITE_CONFIG.domain}/review/${review.slug}`;
   const imageUrl = review.image.startsWith('http')
     ? review.image
-    : `${SITE_CONFIG.domain}${review.image}`;
+    : `${SITE_CONFIG.domain}${review.image.startsWith('/') ? '' : '/'}${review.image}`;
   const brandName = review.productName.split(' ')[0] || SITE_CONFIG.name;
+  const authorId = `${SITE_CONFIG.domain}/about#${slugifyFragment(review.author.name)}`;
 
   const relatedBySlug = new Map<string, ProductReview>();
   for (const sameCat of getSameCategoryCrossLinks(review, REVIEWS, { minLinks: 3, maxLinks: 3 })) {
@@ -353,13 +376,19 @@ export function buildProductReviewJsonLd(
     }
   }
 
-  const companionProducts = Array.from(relatedBySlug.values()).map((related) => ({
-    '@type': 'Product',
+  // Use @type: 'Thing' here so Google Product Snippets evaluates ONLY the single primary Product
+  // on this page instead of flagging companion links for missing offers/review/aggregateRating.
+  const relatedItems = Array.from(relatedBySlug.values()).map((related) => ({
+    '@type': 'Thing',
     name: related.productName,
-    sku: related.asin,
+    identifier: related.asin,
+    image: related.image.startsWith('http')
+      ? related.image
+      : `${SITE_CONFIG.domain}${related.image.startsWith('/') ? '' : '/'}${related.image}`,
     category: getCategoryBySlug(related.categorySlug, CATEGORIES)?.name ?? related.categorySlug,
     url: `${SITE_CONFIG.domain}/review/${related.slug}`,
   }));
+  const relatedLinks = relatedItems.map((item) => item.url);
 
   return {
     '@context': 'https://schema.org',
@@ -381,12 +410,26 @@ export function buildProductReviewJsonLd(
       '@type': 'WebPage',
       '@id': `${reviewUrl}#webpage`,
       url: reviewUrl,
+      inLanguage: 'en-US',
+      isPartOf: {
+        '@id': `${SITE_CONFIG.domain}/#website`,
+      },
+      breadcrumb: {
+        '@id': `${reviewUrl}#breadcrumb`,
+      },
+      primaryImageOfPage: {
+        '@type': 'ImageObject',
+        url: imageUrl,
+        width: 1200,
+        height: 896,
+      },
+      ...(relatedLinks.length > 0 ? { relatedLink: relatedLinks } : {}),
       speakable: {
         '@type': 'SpeakableSpecification',
         cssSelector: ['h1', '#verdict-scores', '#final-verdict'],
       },
     },
-    ...(companionProducts.length > 0 ? { isRelatedTo: companionProducts } : {}),
+    ...(relatedItems.length > 0 ? { isRelatedTo: relatedItems } : {}),
     additionalProperty: review.specs.map((spec) => ({
       '@type': 'PropertyValue',
       name: spec.label,
@@ -407,6 +450,7 @@ export function buildProductReviewJsonLd(
       inLanguage: 'en-US',
       author: {
         '@type': 'Person',
+        '@id': authorId,
         name: review.author.name,
         jobTitle: review.author.role,
         url: `${SITE_CONFIG.domain}/about`,

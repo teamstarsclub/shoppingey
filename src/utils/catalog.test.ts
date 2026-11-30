@@ -755,9 +755,10 @@ test('Social head configuration: all 48 review pages emit comprehensive dynamic 
   assert.equal(homeHead.includes('twitter:label1'), false);
 });
 
-test('Breadcrumb navigation trail renders Home > Category on CategoryPage and Home > Category > Product on ReviewPage', async () => {
+test('Breadcrumb navigation trail renders Home > Category on CategoryPage and Home > Category > Product on ReviewPage without duplicate Microdata', async () => {
   const { CategoryPage } = await import('../pages/CategoryPage');
   const { ReviewPage } = await import('../pages/ReviewPage');
+  const { buildAllSeoRoutes } = await import('../../scripts/generate-seo');
 
   for (const cat of CATEGORIES) {
     const categoryHtml = renderToStaticMarkup(
@@ -767,10 +768,10 @@ test('Breadcrumb navigation trail renders Home > Category on CategoryPage and Ho
       categoryHtml.includes('aria-label="Breadcrumb"'),
       `CategoryPage ${cat.slug} must render Breadcrumb nav`
     );
-    assert.ok(
-      categoryHtml.includes('itemType="https://schema.org/BreadcrumbList"') ||
-        categoryHtml.includes('itemtype="https://schema.org/BreadcrumbList"'),
-      `CategoryPage ${cat.slug} must emit BreadcrumbList microdata`
+    assert.equal(
+      categoryHtml.includes('https://schema.org/BreadcrumbList'),
+      false,
+      `CategoryPage ${cat.slug} must not duplicate BreadcrumbList in HTML Microdata alongside JSON-LD`
     );
     const escapedCatName = cat.name.replace(/&/g, '&amp;');
     assert.ok(
@@ -788,6 +789,11 @@ test('Breadcrumb navigation trail renders Home > Category on CategoryPage and Ho
       reviewHtml.includes('aria-label="Breadcrumb"'),
       `ReviewPage ${rev.slug} must render Breadcrumb nav`
     );
+    assert.equal(
+      reviewHtml.includes('https://schema.org/BreadcrumbList'),
+      false,
+      `ReviewPage ${rev.slug} must not duplicate BreadcrumbList in HTML Microdata alongside JSON-LD`
+    );
     assert.ok(
       reviewHtml.includes(`href="/category/${cat.slug}"`),
       `ReviewPage ${rev.slug} breadcrumb must link back to /category/${cat.slug}`
@@ -796,6 +802,82 @@ test('Breadcrumb navigation trail renders Home > Category on CategoryPage and Ho
       reviewHtml.includes('aria-current="page"'),
       `ReviewPage ${rev.slug} breadcrumb must mark current product page`
     );
+  }
+
+  // Google Rich Results Audit: Product snippets, Review snippets, and Breadcrumbs across ALL routes
+  function collectNodesByType(node: unknown, targetType: string, acc: Record<string, any>[] = []) {
+    if (Array.isArray(node)) {
+      for (const item of node) collectNodesByType(item, targetType, acc);
+    } else if (node && typeof node === 'object') {
+      const obj = node as Record<string, any>;
+      if (obj['@type'] === targetType) {
+        acc.push(obj);
+      }
+      for (const val of Object.values(obj)) {
+        collectNodesByType(val, targetType, acc);
+      }
+    }
+    return acc;
+  }
+
+  const allRoutes = buildAllSeoRoutes();
+  for (const route of allRoutes) {
+    const breadcrumbNodes = collectNodesByType(route.schemas, 'BreadcrumbList');
+    if (route.path === '/') {
+      assert.equal(breadcrumbNodes.length, 0, 'Homepage should not emit BreadcrumbList');
+    } else {
+      assert.equal(
+        breadcrumbNodes.length,
+        1,
+        `Route ${route.path} must emit exactly 1 canonical BreadcrumbList JSON-LD`
+      );
+      const list = breadcrumbNodes[0].itemListElement as Array<Record<string, any>>;
+      assert.ok(list.length >= 2, `Route ${route.path} BreadcrumbList must have >= 2 items`);
+      list.forEach((item, idx) => {
+        assert.equal(item.position, idx + 1);
+        assert.ok(typeof item.name === 'string' && item.name.trim().length > 0);
+        assert.ok(
+          typeof item.item === 'string' && item.item.startsWith('https://www.shoppingey.com/'),
+          `Breadcrumb item on ${route.path} must use canonical https URL (got ${item.item})`
+        );
+      });
+    }
+
+    const productNodes = collectNodesByType(route.schemas, 'Product');
+    const reviewNodes = collectNodesByType(route.schemas, 'Review');
+
+    if (route.path.startsWith('/review/')) {
+      assert.equal(
+        productNodes.length,
+        1,
+        `Review route ${route.path} must emit exactly 1 Product entity (no incomplete nested Product nodes in isRelatedTo)`
+      );
+      assert.equal(
+        reviewNodes.length,
+        1,
+        `Review route ${route.path} must emit exactly 1 Review entity`
+      );
+      const prod = productNodes[0];
+      const revNode = reviewNodes[0];
+      assert.ok(Array.isArray(prod.image) && prod.image.length >= 1);
+      assert.ok(prod.brand?.name);
+      assert.ok(revNode.author?.name && revNode.author['@type'] === 'Person');
+      assert.equal(revNode.itemReviewed['@id'], prod['@id']);
+      assert.ok(Number(revNode.reviewRating?.ratingValue) >= 1 && Number(revNode.reviewRating?.ratingValue) <= 5);
+      assert.equal(revNode.reviewRating?.bestRating, '5');
+      assert.equal(revNode.reviewRating?.worstRating, '1');
+      assert.ok(
+        revNode.positiveNotes?.itemListElement?.length >= 2,
+        `Review ${route.path} positiveNotes must have >= 2 pros for Google Pros/Cons snippet`
+      );
+      assert.ok(
+        revNode.negativeNotes?.itemListElement?.length >= 2,
+        `Review ${route.path} negativeNotes must have >= 2 cons for Google Pros/Cons snippet`
+      );
+    } else {
+      assert.equal(productNodes.length, 0, `Non-review route ${route.path} must not emit Product snippets`);
+      assert.equal(reviewNodes.length, 0, `Non-review route ${route.path} must not emit Review snippets`);
+    }
   }
 });
 
