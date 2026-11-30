@@ -986,7 +986,16 @@ test('AdSense monetization: Auto Ads script in head, high-CTR ad slots across pa
   );
 });
 
-test('AdContainer renders div.ad-slot-shell and handles empty and fallback states gracefully', () => {
+test('AdContainer renders div.ad-slot-shell and handles empty and fallback states gracefully', async () => {
+  const { ADSENSE_SLOTS } = await import('../config/adsense');
+  const { ensureAdSenseScript, resetAdSenseScriptCacheForTests } = await import(
+    '../components/AdContainer'
+  );
+
+  assert.equal(ADSENSE_SLOTS.homeTopAboveCategories.shellClassName, 'hidden min-[820px]:block');
+  assert.equal(ADSENSE_SLOTS.categoryTopBanner.shellClassName, 'hidden min-[820px]:block');
+  assert.equal(ADSENSE_SLOTS.categoryInFeed.shellClassName, 'col-span-full');
+
   const activeHtml = renderToStaticMarkup(
     React.createElement(AdContainer, {
       adSlot: '7534528283',
@@ -995,6 +1004,8 @@ test('AdContainer renders div.ad-slot-shell and handles empty and fallback state
   );
   assert.ok(activeHtml.startsWith('<div '), 'AdContainer must render a <div> root element');
   assert.ok(activeHtml.includes('class="ad-slot-shell '), 'AdContainer must have ad-slot-shell class');
+  assert.ok(activeHtml.includes('overflow-x-auto overflow-y-visible'));
+  assert.ok(!activeHtml.includes('overflow-hidden text-center'));
   assert.ok(activeHtml.includes('data-ad-state="loading"'));
   assert.ok(activeHtml.includes('data-ad-configured="true"'));
   assert.ok(activeHtml.includes('data-ad-slot="7534528283"'));
@@ -1025,6 +1036,44 @@ test('AdContainer renders div.ad-slot-shell and handles empty and fallback state
   assert.ok(fallbackHtml.includes('data-ad-has-fallback="true"'));
   assert.ok(!fallbackHtml.includes('hidden=""'), 'AdContainer with fallback must remain visible');
   assert.ok(fallbackHtml.includes('Explore our tested buying guides'));
+
+  // Verify ensureAdSenseScript works cleanly in SSR (no window) and never poisons existing <head> script
+  assert.equal(await ensureAdSenseScript(), false);
+  const originalWindow = (globalThis as { window?: unknown }).window;
+  const originalDocument = (globalThis as { document?: unknown }).document;
+  try {
+    resetAdSenseScriptCacheForTests();
+    const fakeScript = {
+      dataset: {} as Record<string, string>,
+      addEventListener: () => {},
+      removeEventListener: () => {},
+    };
+    (globalThis as { window?: unknown }).window = {
+      adsbygoogle: Object.assign([], { loaded: true }),
+      setInterval: globalThis.setInterval.bind(globalThis),
+      clearInterval: globalThis.clearInterval.bind(globalThis),
+      setTimeout: globalThis.setTimeout.bind(globalThis),
+      clearTimeout: globalThis.clearTimeout.bind(globalThis),
+    };
+    (globalThis as { document?: unknown }).document = {
+      querySelector: () => fakeScript,
+    };
+    const resolved = await ensureAdSenseScript('ca-pub-5379808297296166');
+    assert.equal(resolved, true);
+    assert.notEqual(fakeScript.dataset.adsenseStatus, 'error');
+  } finally {
+    resetAdSenseScriptCacheForTests();
+    if (originalWindow === undefined) {
+      delete (globalThis as { window?: unknown }).window;
+    } else {
+      (globalThis as { window?: unknown }).window = originalWindow;
+    }
+    if (originalDocument === undefined) {
+      delete (globalThis as { document?: unknown }).document;
+    } else {
+      (globalThis as { document?: unknown }).document = originalDocument;
+    }
+  }
 });
 
 test('global dark mode config, pre-paint index.html init, SSR theme helpers, and Header toggle button are intact', () => {

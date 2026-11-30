@@ -35,13 +35,17 @@ export interface AdContainerProps {
 const ADSENSE_SCRIPT_BASE = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js';
 const scriptLoadPromises = new Map<string, Promise<boolean>>();
 
-function isAdSenseScriptReady(): boolean {
+export function isAdSenseScriptReady(): boolean {
   if (typeof window === 'undefined' || !window.adsbygoogle) return false;
   return (
     Boolean(window.adsbygoogle.loaded) ||
     typeof window.adsbygoogle.push !== 'function' ||
     window.adsbygoogle.push !== Array.prototype.push
   );
+}
+
+export function resetAdSenseScriptCacheForTests(): void {
+  scriptLoadPromises.clear();
 }
 
 export function ensureAdSenseScript(adClient: string = ADSENSE_CLIENT_ID): Promise<boolean> {
@@ -64,23 +68,27 @@ export function ensureAdSenseScript(adClient: string = ADSENSE_CLIENT_ID): Promi
     );
 
     if (existingScript) {
+      if (existingScript.dataset.adsenseStatus === 'error') {
+        resolve(false);
+        return;
+      }
       if (existingScript.dataset.adsenseStatus === 'loaded' || isAdSenseScriptReady()) {
         existingScript.dataset.adsenseStatus = 'loaded';
         resolve(true);
         return;
       }
-      if (existingScript.dataset.adsenseStatus === 'error') {
-        resolve(false);
-        return;
-      }
 
       let settled = false;
+      let pollInterval: number | undefined;
+      let fallbackTimer: number | undefined;
+
       const finish = (ok: boolean) => {
         if (settled) return;
         settled = true;
         existingScript.removeEventListener('load', onLoad);
         existingScript.removeEventListener('error', onError);
-        window.clearTimeout(readyFallbackTimer);
+        if (pollInterval !== undefined) window.clearInterval(pollInterval);
+        if (fallbackTimer !== undefined) window.clearTimeout(fallbackTimer);
         resolve(ok);
       };
 
@@ -96,12 +104,21 @@ export function ensureAdSenseScript(adClient: string = ADSENSE_CLIENT_ID): Promi
       existingScript.addEventListener('load', onLoad);
       existingScript.addEventListener('error', onError);
 
-      // If <head> async script already settled before hydration, inspect actual readiness
-      const readyFallbackTimer = window.setTimeout(() => {
-        const ready = isAdSenseScriptReady();
-        existingScript.dataset.adsenseStatus = ready ? 'loaded' : 'error';
-        finish(ready);
-      }, 1500);
+      // If <head> async script already finished downloading before hydration, poll readiness cleanly
+      pollInterval = window.setInterval(() => {
+        if (isAdSenseScriptReady()) {
+          existingScript.dataset.adsenseStatus = 'loaded';
+          finish(true);
+        }
+      }, 250);
+
+      // Do not falsely mark existing <head> script as 'error' if 'load' already fired pre-hydration
+      fallbackTimer = window.setTimeout(() => {
+        if (isAdSenseScriptReady()) {
+          existingScript.dataset.adsenseStatus = 'loaded';
+        }
+        finish(true);
+      }, 8000);
       return;
     }
 
@@ -150,7 +167,7 @@ export const AdContainer: React.FC<AdContainerProps> = ({
   placement,
   routeKey = '',
   isConfigured,
-  collapseTimeoutMs = 6000,
+  collapseTimeoutMs = 0,
   fallback,
   className = '',
 }) => {
@@ -159,6 +176,7 @@ export const AdContainer: React.FC<AdContainerProps> = ({
     effectiveConfigured ? 'loading' : 'empty'
   );
   const insRef = useRef<HTMLModElement>(null);
+  const instanceKey = `${adSlot}-${routeKey}`;
 
   useEffect(() => {
     setAdState(effectiveConfigured ? 'loading' : 'empty');
@@ -178,6 +196,7 @@ export const AdContainer: React.FC<AdContainerProps> = ({
     let resizeObserver: ResizeObserver | undefined;
     let mutationObserver: MutationObserver | undefined;
     let collapseTimer: number | undefined;
+    let blockerCheckTimer: number | undefined;
 
     const inspectInsState = (): AdLoadState => {
       const status = insEl.getAttribute('data-ad-status');
@@ -190,31 +209,50 @@ export const AdContainer: React.FC<AdContainerProps> = ({
       return 'loading';
     };
 
-    const startCollapseTimer = () => {
-      if (collapseTimeoutMs <= 0 || collapseTimer !== undefined) return;
-      collapseTimer = window.setTimeout(() => {
-        if (cancelled) return;
-        const current = inspectInsState();
-        if (current === 'loading') {
-          setAdState('empty');
-        }
-      }, collapseTimeoutMs);
+    const clearTimers = () => {
+      if (collapseTimer !== undefined) {
+        window.clearTimeout(collapseTimer);
+        collapseTimer = undefined;
+      }
+      if (blockerCheckTimer !== undefined) {
+        window.clearTimeout(blockerCheckTimer);
+        blockerCheckTimer = undefined;
+      }
+    };
+
+    const startOptionalCollapseTimer = () => {
+      if (collapseTimeoutMs > 0 && collapseTimer === undefined) {
+        collapseTimer = window.setTimeout(() => {
+          if (cancelled) return;
+          if (inspectInsState() === 'loading') {
+            setAdState('empty');
+          }
+        }, collapseTimeoutMs);
+      }
+
+      // Collapse only if AdSense script itself was silently blocked and never upgraded window.adsbygoogle
+      if (blockerCheckTimer === undefined) {
+        blockerCheckTimer = window.setTimeout(() => {
+          if (cancelled) return;
+          if (
+            inspectInsState() === 'loading' &&
+            !insEl.getAttribute('data-adsbygoogle-status') &&
+            !isAdSenseScriptReady()
+          ) {
+            setAdState('empty');
+          }
+        }, 15000);
+      }
     };
 
     const syncObservedState = () => {
       if (cancelled) return;
       const observed = inspectInsState();
       if (observed === 'filled') {
-        if (collapseTimer !== undefined) {
-          window.clearTimeout(collapseTimer);
-          collapseTimer = undefined;
-        }
+        clearTimers();
         setAdState('filled');
       } else if (observed === 'empty') {
-        if (collapseTimer !== undefined) {
-          window.clearTimeout(collapseTimer);
-          collapseTimer = undefined;
-        }
+        clearTimers();
         setAdState('empty');
       }
     };
@@ -242,13 +280,21 @@ export const AdContainer: React.FC<AdContainerProps> = ({
 
       if (insEl.getAttribute('data-adsbygoogle-status')) {
         pushed = true;
-        startCollapseTimer();
+        startOptionalCollapseTimer();
         return;
       }
 
-      // Prevent AdSense availableWidth=0 errors when hidden (e.g., lg-only sidebar on mobile)
+      // Prevent AdSense availableWidth=0 errors when hidden (e.g., 728x90 on narrow screens)
       const width = insEl.getBoundingClientRect().width;
       if (insEl.offsetParent === null || width <= 0) {
+        return;
+      }
+
+      const scriptEl = document.querySelector<HTMLScriptElement>(
+        `script[src*="${ADSENSE_SCRIPT_BASE}"]`
+      );
+      if (scriptEl?.dataset.adsenseStatus === 'error') {
+        setAdState('empty');
         return;
       }
 
@@ -259,9 +305,10 @@ export const AdContainer: React.FC<AdContainerProps> = ({
       }
 
       try {
+        // Official AdSense async queue: works both before and after adsbygoogle.js executes
         window.adsbygoogle = window.adsbygoogle || [];
         window.adsbygoogle.push({});
-        startCollapseTimer();
+        startOptionalCollapseTimer();
       } catch {
         setAdState('empty');
       }
@@ -270,25 +317,25 @@ export const AdContainer: React.FC<AdContainerProps> = ({
     ensureAdSenseScript(adClient).then((loaded) => {
       if (cancelled) return;
       if (!loaded) {
+        clearTimers();
         setAdState('empty');
-        return;
       }
+    });
 
-      rafId = window.requestAnimationFrame(() => {
-        tryPushAd();
-        if (!pushed && typeof ResizeObserver !== 'undefined') {
-          resizeObserver = new ResizeObserver(() => {
-            tryPushAd();
-          });
-          resizeObserver.observe(insEl);
-        }
-      });
+    rafId = window.requestAnimationFrame(() => {
+      tryPushAd();
+      if (!pushed && typeof ResizeObserver !== 'undefined') {
+        resizeObserver = new ResizeObserver(() => {
+          tryPushAd();
+        });
+        resizeObserver.observe(insEl);
+      }
     });
 
     return () => {
       cancelled = true;
       if (rafId) window.cancelAnimationFrame(rafId);
-      if (collapseTimer !== undefined) window.clearTimeout(collapseTimer);
+      clearTimers();
       if (resizeObserver) resizeObserver.disconnect();
       if (mutationObserver) mutationObserver.disconnect();
     };
@@ -309,7 +356,6 @@ export const AdContainer: React.FC<AdContainerProps> = ({
 
   return (
     <div
-      key={`${placement ?? adSlot}-${routeKey}`}
       role="complementary"
       aria-label={label}
       data-ad-state={adState}
@@ -329,8 +375,9 @@ export const AdContainer: React.FC<AdContainerProps> = ({
           <p className="text-[10px] font-semibold uppercase tracking-wider text-[#9CA3AF] dark:text-[#6B7280] text-center mb-1.5 select-none">
             {label}
           </p>
-          <div className={`w-full overflow-hidden text-center ${isEmpty ? '' : minHeightClass}`}>
+          <div className={`w-full overflow-x-auto overflow-y-visible text-center ${isEmpty ? '' : minHeightClass}`}>
             <ins
+              key={instanceKey}
               ref={insRef}
               className={insClassName}
               style={

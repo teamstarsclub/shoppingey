@@ -126,7 +126,7 @@ export const ADSENSE_SLOTS: Record<AdPlacementId, AdSlotConfig> = {
       locationDescription: 'Homepage — Above "Browse by Category" (LIVE 728x90)',
       fullWidthResponsive: false,
       insStyle: { display: 'inline-block', width: '728px', height: '90px' },
-      shellClassName: 'hidden min-[800px]:block',
+      shellClassName: 'hidden min-[820px]:block',
       minHeightClass: 'min-h-[90px]',
       label: 'Advertisement',
     }
@@ -156,7 +156,7 @@ export const ADSENSE_SLOTS: Record<AdPlacementId, AdSlotConfig> = {
       locationDescription: 'Category Page — Top banner below Price/Sort filters (LIVE 728x90)',
       fullWidthResponsive: false,
       insStyle: { display: 'inline-block', width: '728px', height: '90px' },
-      shellClassName: 'hidden min-[800px]:block',
+      shellClassName: 'hidden min-[820px]:block',
       minHeightClass: 'min-h-[90px]',
       label: 'Advertisement',
     }
@@ -173,6 +173,7 @@ export const ADSENSE_SLOTS: Record<AdPlacementId, AdSlotConfig> = {
       format: 'fluid',
       layoutKey: '-fb+5w+4e-db+86',
       fullWidthResponsive: false,
+      shellClassName: 'col-span-full',
       minHeightClass: 'min-h-[180px] sm:min-h-[220px]',
       label: 'Sponsored Recommendation',
     }
