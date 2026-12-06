@@ -167,6 +167,45 @@ export function formatDisplayDate(isoDate: string): string {
 // GOOGLE RICH RESULTS JSON-LD BUILDERS
 // ============================================================================
 
+/**
+ * Serializes JSON-LD safely for inline HTML <script> tags without breaking on '<'.
+ */
+export function serializeJsonLd(data: unknown): string {
+  return JSON.stringify(data).replace(/</g, '\\u003c');
+}
+
+/**
+ * Combines multiple Schema.org nodes into a single connected JSON-LD @graph
+ * document so all intra-page @id references (#webpage, #breadcrumb, #product,
+ * #faq, #organization, #website) resolve unambiguously within one block.
+ */
+export function buildSchemaGraphJsonLd(
+  nodes: Record<string, unknown>[]
+): Record<string, unknown> {
+  const flattenedNodes: Record<string, unknown>[] = [];
+
+  for (const node of nodes) {
+    if (Array.isArray(node['@graph'])) {
+      for (const inner of node['@graph']) {
+        if (inner && typeof inner === 'object') {
+          const cleanInner = { ...(inner as Record<string, unknown>) };
+          delete cleanInner['@context'];
+          flattenedNodes.push(cleanInner);
+        }
+      }
+    } else {
+      const cleanNode = { ...node };
+      delete cleanNode['@context'];
+      flattenedNodes.push(cleanNode);
+    }
+  }
+
+  return {
+    '@context': 'https://schema.org',
+    '@graph': flattenedNodes,
+  };
+}
+
 export function buildSitewideJsonLd(): Record<string, unknown>[] {
   return [
     {
@@ -376,20 +415,22 @@ export function buildProductReviewJsonLd(
     }
   }
 
-  // Use @type: 'Thing' here so Google Product Snippets evaluates ONLY the single primary Product
-  // on this page instead of flagging companion links for missing offers/review/aggregateRating.
-  const relatedItems = Array.from(relatedBySlug.values()).map((related) => ({
+  // Emit related companion items as valid Schema.org Thing mentions on WebPage (never as incomplete
+  // Product nodes or invalid Thing.category fields) so Google Product Snippets evaluates ONLY the
+  // single primary Product on this review page.
+  const relatedMentions = Array.from(relatedBySlug.values()).map((related) => ({
     '@type': 'Thing',
     name: related.productName,
     identifier: related.asin,
     image: related.image.startsWith('http')
       ? related.image
       : `${SITE_CONFIG.domain}${related.image.startsWith('/') ? '' : '/'}${related.image}`,
-    category: getCategoryBySlug(related.categorySlug, CATEGORIES)?.name ?? related.categorySlug,
     url: `${SITE_CONFIG.domain}/review/${related.slug}`,
   }));
-  const relatedLinks = relatedItems.map((item) => item.url);
+  const relatedLinks = relatedMentions.map((item) => item.url);
 
+  // Per Google Search Central Product & Review Snippet guidelines, when Review is nested inside
+  // Product.review, itemReviewed MUST be omitted to avoid circular graph references.
   return {
     '@context': 'https://schema.org',
     '@type': 'Product',
@@ -410,6 +451,7 @@ export function buildProductReviewJsonLd(
       '@type': 'WebPage',
       '@id': `${reviewUrl}#webpage`,
       url: reviewUrl,
+      name: review.reviewTitle,
       inLanguage: 'en-US',
       isPartOf: {
         '@id': `${SITE_CONFIG.domain}/#website`,
@@ -424,12 +466,12 @@ export function buildProductReviewJsonLd(
         height: 896,
       },
       ...(relatedLinks.length > 0 ? { relatedLink: relatedLinks } : {}),
+      ...(relatedMentions.length > 0 ? { mentions: relatedMentions } : {}),
       speakable: {
         '@type': 'SpeakableSpecification',
         cssSelector: ['h1', '#verdict-scores', '#final-verdict'],
       },
     },
-    ...(relatedItems.length > 0 ? { isRelatedTo: relatedItems } : {}),
     additionalProperty: review.specs.map((spec) => ({
       '@type': 'PropertyValue',
       name: spec.label,
@@ -441,9 +483,6 @@ export function buildProductReviewJsonLd(
       name: review.reviewTitle,
       headline: review.reviewTitle,
       url: reviewUrl,
-      itemReviewed: {
-        '@id': `${reviewUrl}#product`,
-      },
       reviewBody: review.quickVerdict,
       datePublished: review.lastUpdated,
       dateModified: review.lastUpdated,
@@ -494,7 +533,6 @@ export function buildFaqJsonLd(review: ProductReview): Record<string, unknown> {
     '@type': 'FAQPage',
     '@id': `${reviewUrl}#faq`,
     mainEntityOfPage: {
-      '@type': 'WebPage',
       '@id': `${reviewUrl}#webpage`,
     },
     mainEntity: review.faqs.map((faq) => ({

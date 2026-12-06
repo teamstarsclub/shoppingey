@@ -16,6 +16,7 @@ import {
   buildProductReviewJsonLd,
   buildReviewSocialMeta,
   buildSameCategoryCrossLinkMap,
+  buildSchemaGraphJsonLd,
   buildSitewideJsonLd,
   containsStaticDollarPrice,
   getAmazonAffiliateUrl,
@@ -285,7 +286,11 @@ test('JSON-LD schema builders emit valid Home CollectionPage, Product, Review, P
   );
   assert.equal(productSchema.review['@type'], 'Review');
   assert.equal(productSchema.review.headline, review.reviewTitle);
-  assert.equal(productSchema.review.itemReviewed['@id'], productSchema['@id']);
+  assert.equal(
+    'itemReviewed' in productSchema.review,
+    false,
+    'Nested Product.review must omit itemReviewed to prevent circular @id loops'
+  );
   assert.equal(productSchema.review.reviewRating.bestRating, '5');
   assert.equal(productSchema.review.reviewRating.worstRating, '1');
   assert.equal(productSchema.review.positiveNotes.itemListElement.length, review.pros.length);
@@ -529,14 +534,38 @@ test('Googlebot & AI readiness: robots.txt, llms.txt, llms-full.txt, ai-catalog.
     REVIEWS[0],
     getCategoryBySlug(REVIEWS[0].categorySlug)
   ) as Record<string, any>;
-  assert.ok(sampleSchema.isRelatedTo.length >= 5, 'Expected merged same-category cluster + cross-category related products');
-  const relatedUrls = sampleSchema.isRelatedTo.map((item: { url: string }) => item.url);
-  assert.equal(new Set(relatedUrls).size, relatedUrls.length, 'Product.isRelatedTo must not contain duplicates');
-  const sampleCategoryName = getCategoryBySlug(REVIEWS[0].categorySlug)?.name;
-  const sameCategoryRelatedCount = sampleSchema.isRelatedTo.filter(
-    (item: { category?: string }) => item.category === sampleCategoryName
+  assert.equal(
+    'isRelatedTo' in sampleSchema,
+    false,
+    'Product must not emit isRelatedTo Thing entries that trigger Schema.org type warnings'
+  );
+  assert.ok(
+    sampleSchema.mainEntityOfPage.mentions.length >= 5,
+    'Expected merged same-category cluster + cross-category related mentions on WebPage'
+  );
+  const relatedUrls = sampleSchema.mainEntityOfPage.mentions.map(
+    (item: { url: string }) => item.url
+  );
+  assert.equal(
+    new Set(relatedUrls).size,
+    relatedUrls.length,
+    'WebPage.mentions must not contain duplicate URLs'
+  );
+  for (const mention of sampleSchema.mainEntityOfPage.mentions) {
+    assert.equal(mention['@type'], 'Thing');
+    assert.equal(
+      'category' in mention,
+      false,
+      'Schema.org Thing must not emit invalid category property'
+    );
+  }
+  const sameCategorySlugSet = new Set(
+    getReviewsByCategory(REVIEWS[0].categorySlug).map((r) => `https://www.shoppingey.com/review/${r.slug}`)
+  );
+  const sameCategoryRelatedCount = relatedUrls.filter((url: string) =>
+    sameCategorySlugSet.has(url)
   ).length;
-  assert.ok(sameCategoryRelatedCount >= 3, 'Product.isRelatedTo must include at least 3 same-category products');
+  assert.ok(sameCategoryRelatedCount >= 3, 'WebPage.mentions must include at least 3 same-category products');
   assert.equal(sampleSchema.mainEntityOfPage.speakable['@type'], 'SpeakableSpecification');
 
   const { generateLlmsTxt, generateLlmsFullTxt, generateAiCatalogJson } = await import(
@@ -861,8 +890,13 @@ test('Breadcrumb navigation trail renders Home > Category on CategoryPage and Ho
       const revNode = reviewNodes[0];
       assert.ok(Array.isArray(prod.image) && prod.image.length >= 1);
       assert.ok(prod.brand?.name);
+      assert.equal(prod.review['@id'], revNode['@id']);
+      assert.equal(
+        'itemReviewed' in revNode,
+        false,
+        `Review ${route.path} nested inside Product must omit itemReviewed to avoid circular graph references`
+      );
       assert.ok(revNode.author?.name && revNode.author['@type'] === 'Person');
-      assert.equal(revNode.itemReviewed['@id'], prod['@id']);
       assert.ok(Number(revNode.reviewRating?.ratingValue) >= 1 && Number(revNode.reviewRating?.ratingValue) <= 5);
       assert.equal(revNode.reviewRating?.bestRating, '5');
       assert.equal(revNode.reviewRating?.worstRating, '1');
@@ -874,6 +908,14 @@ test('Breadcrumb navigation trail renders Home > Category on CategoryPage and Ho
         revNode.negativeNotes?.itemListElement?.length >= 2,
         `Review ${route.path} negativeNotes must have >= 2 cons for Google Pros/Cons snippet`
       );
+
+      // Verify unified @graph wraps all route schemas cleanly with zero inner @context leaks
+      const graph = buildSchemaGraphJsonLd(route.schemas) as Record<string, any>;
+      assert.equal(graph['@context'], 'https://schema.org');
+      assert.ok(Array.isArray(graph['@graph']) && graph['@graph'].length === 3);
+      for (const node of graph['@graph']) {
+        assert.equal('@context' in node, false, 'Inner @graph nodes must not duplicate @context');
+      }
     } else {
       assert.equal(productNodes.length, 0, `Non-review route ${route.path} must not emit Product snippets`);
       assert.equal(reviewNodes.length, 0, `Non-review route ${route.path} must not emit Review snippets`);

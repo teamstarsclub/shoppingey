@@ -24,11 +24,13 @@ import {
   buildHomePageJsonLd,
   buildProductReviewJsonLd,
   buildReviewSocialMeta,
+  buildSchemaGraphJsonLd,
   buildSitewideJsonLd,
   buildWebPageJsonLd,
   getCategoryBySlug,
   getReviewsByCategory,
   getSameCategoryCrossLinks,
+  serializeJsonLd,
 } from '../src/utils/catalog';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -637,17 +639,17 @@ export function renderRouteHtml(baseTemplate: string, route: StaticRouteSpec): s
     ''
   );
 
-  const sitewideScripts = buildSitewideJsonLd().map(
-    (schema) =>
-      `<script type="application/ld+json" data-prerendered-schema="sitewide">${JSON.stringify(schema)}</script>`
-  );
-  const routeScripts = route.schemas.map(
-    (schema) =>
-      `<script type="application/ld+json" data-prerendered-schema="${escapeHtml(route.schemaGroupId)}">${JSON.stringify(schema)}</script>`
-  );
+  const sitewideGraph = buildSchemaGraphJsonLd(buildSitewideJsonLd());
+  const sitewideScript = `<script type="application/ld+json" data-prerendered-schema="sitewide">${serializeJsonLd(sitewideGraph)}</script>`;
+  const routeScripts =
+    route.schemas.length > 0
+      ? [
+          `<script type="application/ld+json" data-prerendered-schema="${escapeHtml(route.schemaGroupId)}">${serializeJsonLd(buildSchemaGraphJsonLd(route.schemas))}</script>`,
+        ]
+      : [];
   html = html.replace(
     '</head>',
-    `    ${[...sitewideScripts, ...routeScripts].join('\n    ')}\n  </head>`
+    `    ${[sitewideScript, ...routeScripts].join('\n    ')}\n  </head>`
   );
 
   // Inject server-rendered semantic HTML inside #root so Googlebot & zero-JS bots see complete content immediately

@@ -94,7 +94,10 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
             : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
         }
       />
-      {!initialQuery && <SchemaMarkup id="home" schemas={buildHomePageJsonLd()} />}
+      <SchemaMarkup
+        id={initialQuery ? 'home-search' : 'home'}
+        schemas={initialQuery ? [] : buildHomePageJsonLd()}
+      />
 
       {/* Compact Trust Hero Strip */}
       <section className="bg-white dark:bg-[#131B24] border-b border-[#E5E7EB] dark:border-[#283442]">
