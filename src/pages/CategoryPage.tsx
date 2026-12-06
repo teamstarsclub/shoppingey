@@ -288,7 +288,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                     <ArrowRight className="w-4 h-4" aria-hidden="true" />
                   </Link>
 
-                  <AmazonAffiliateButton asin={review.asin} align="left" />
+                  <AmazonAffiliateButton asin={review.asin} productName={review.productName} align="left" />
                 </div>
               </article>
                 {(idx === 2 || (displayedReviews.length <= 3 && idx === displayedReviews.length - 1)) && (

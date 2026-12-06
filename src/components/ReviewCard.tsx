@@ -86,7 +86,7 @@ export const ReviewCard: React.FC<ReviewCardProps> = ({ review }) => {
             <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
           </Link>
 
-          <AmazonAffiliateButton asin={review.asin} align="center" />
+          <AmazonAffiliateButton asin={review.asin} productName={review.productName} align="center" />
         </div>
       </div>
     </article>

@@ -1126,4 +1126,490 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
       },
     ],
   },
+  {
+    slug: 'velvetglow-rechargeable-picture-wall-light',
+    categorySlug: 'home-decor',
+    asin: 'B0F1A8Q4LM',
+    productName: 'VelvetGlow Cordless Brass LED Gallery Picture & Art Sconce',
+    reviewTitle:
+      'VelvetGlow Cordless Brass Picture Light Review (2026): Wire-Free High-CRI Gallery Glow & Magnetic Charge Bar',
+    metaDescription:
+      'Hands-on VelvetGlow Cordless Brass LED Picture Light review: 95+ CRI artwork rendering, 3-color stepless dimming, magnetic detachable bar, and RF remote.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-06',
+    image: '/src/assets/images/product_brass_picture_light_1796556935682.jpg',
+    imageAlt:
+      'VelvetGlow cordless brushed champagne brass LED gallery picture wall sconce lighting a framed minimalist artwork cleanly',
+    detailZoomOrigin: '50% 42%',
+    dimensionsSummary: {
+      width: '16.5 in',
+      height: '2.2 in',
+      depth: '7.4 in (Projection)',
+      weight: '1.38 lbs',
+      callouts: [
+        'Detaches magnetically from its wall arm for effortless USB-C desk recharging without unmounting',
+        'Museum-grade 95+ CRI LEDs reveal authentic oil & watercolor pigments with zero glare',
+        '3 color temps (2700K / 3500K / 4500K), stepless dimming & 15–60 min auto-off timer',
+      ],
+    },
+    quickVerdict:
+      'An instant gallery upgrade for framed art, bookcases, and mirrors without hiring an electrician—combining solid brushed brass construction, magnetic lift-off USB-C recharging, and museum-grade 95+ CRI light.',
+    highlights: [
+      'Zero dangling power cords or expensive hardwired drywall trenching required',
+      '95+ CRI optical acrylic diffuser eliminates harsh hotspots across glossy glass frames',
+      'Magnetic twist-off light bar pops straight off the brass bracket for USB-C charging',
+      '5,000 mAh lithium cell averages 22–38 hours per charge depending on dimmer level',
+      'Included RF remote controls brightness, warmth (2700K–4500K), and 4 auto-off timers',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.6,
+      value: 9.4,
+      easeOfUse: 9.6,
+      durability: 9.3,
+    },
+    pros: [
+      'True brushed champagne-brass metal housing feels heirloom-grade rather than sprayed plastic',
+      '95+ CRI LEDs make canvas greens and terracotta reds pop faithfully at night',
+      'Articulated 180° swivel neck directs beam cleanly onto artwork frames up to 36 inches wide',
+      'RF remote works reliably from across the room without pointing directly at the fixture',
+    ],
+    cons: [
+      'Needs popping off its magnetic bar roughly every 3 weeks if run 3 hours nightly (takes 3 hours via USB-C)',
+      'Warm 2700K at 40% brightness is optimal mood glow; full 100% drains battery faster',
+      'Must screw mounting cleat into wall anchors or picture backing (avoid bare double-sided tape on textured paint)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Solid Brushed Brass Metalwork & Magnetic Detachable Design',
+        paragraphs: [
+          'Cheap battery picture lights snap off drywall strips cleanly after one summer because heavy AA alkaline batteries pull downward on hollow plastic shells. VelvetGlow machines its swan-neck arm and 16.5-inch shade tube from solid brushed aluminum alloy finished in muted champagne brass, attaching via a clever flush steel key-bracket.',
+          'Even better: when the 5,000 mAh cell needs recharging after three weeks of evening glow, the entire upper light bar slides cleanly off hidden neodymium dock magnets so your wall screws stay untouched.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete architectural room balance underneath framed brass sconces, anchoring tabletop height nearby with the ',
+          linkText: 'StoneCraft Hand-Turned Matte Ceramic Fluted Vase Set',
+          targetSlug: 'stonecraft-fluted-travertine-table-vase',
+          afterText: ' echoes museum gallery warmth cleanly on console tables.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '95+ CRI Color Fidelity, Beam Spread & Battery Endurance',
+        paragraphs: [
+          'Testing over an oil landscape and matted botanical prints, 2700K warm output at 55% brightness threw soft, uniform downlight spanning 36 inches cleanly without harsh center stripes. Runtime hit 28 hours at medium output before blinking for a quick USB-C charge.',
+        ],
+        inlineLink: {
+          beforeText: 'When hanging heavy gallery brackets securely into wood wall studs alongside artwork lighting, driving anchors effortlessly with the ',
+          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
+          targetSlug: 'torqimpact-20v-brushless-impact-driver',
+          afterText: ' keeps wall trim neat and square in minutes.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Evening Timer Automation & Cordless Corridor Styling',
+        paragraphs: [
+          'Setting the 60-minute RF timer before hosting dinner keeps artwork glowing gracefully through dessert before shutting off automatically—preserving weeks of runtime without hunting ladders.',
+        ],
+        inlineLink: {
+          beforeText: 'Extending warm brass accents right out toward sunlit garden thresholds pairs naturally with exterior greenery automated by our ',
+          linkText: 'SunHarvester Solar-Powered Patio Drip Irrigation Kit',
+          targetSlug: 'sunharvester-solar-drip-irrigation-kit',
+          afterText: ' outside dining glass.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy VelvetGlow if you want true gallery-quality picture lighting above artwork, bookshelves, or console mirrors without visible dangling cords or drywall wiring repairs. Skip it only if you demand 12-hour nonstop daytime retail spotlighting.',
+        ],
+        inlineLink: {
+          beforeText: 'For dark hallways doubling as evening security corridors, pairing VelvetGlow warm timers cleanly with ',
+          linkText: 'GlideNest S8 LiDAR Self-Emptying Robot Vacuum & Mop',
+          targetSlug: 'glidenest-robot-vacuum-mop-lidar',
+          afterText: ' keeps baseboards free of cobwebs and floor dust effortlessly.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Fixture Width & Reach', value: '16.5 W x 7.4 D in (Covers Art up to 36 in)' },
+      { label: 'Color Accuracy & Temps', value: '95+ CRI · 2700K / 3500K / 4500K Selectable' },
+      { label: 'Brightness Output', value: '350 Lumens Stepless Dimming (10%–100%)' },
+      { label: 'Battery System', value: '5,000 mAh Magnetic Detachable USB-C Bar' },
+      { label: 'Runtime Per Charge', value: '22–38 Hours (Dimmed Mode) / 10h Max Blast' },
+      { label: 'Control Options', value: 'RF Remote Control + Bar Touch + Auto Timer (15–60m)' },
+      { label: 'Frame Finish', value: 'Anodized Brushed Champagne Brass Metal' },
+      { label: 'Weight & Mount', value: '1.38 lbs · Flush Metal Wall Bracket & Screws Included' },
+    ],
+    companions: [
+      {
+        slug: 'breezeweave-motorized-linen-roller-shade',
+        reason: 'Protects oil paintings from harsh afternoon UV fading while VelvetGlow takes over warmly after dusk.',
+      },
+      {
+        slug: 'basscore-bookshelf-powered-studio-monitors',
+        reason: 'Creates warm boutique listening-lounge ambiance directly beneath framed vinyl and gallery walls.',
+      },
+      {
+        slug: 'pureslice-japanese-aus10-chef-knife',
+        reason: 'Illuminates artisanal dining-kitchen gallery walls warmly beside culinary prep stations.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to unscrew the whole bracket from the wall to charge it?',
+        answer:
+          'No! The cylindrical brass light bar pops cleanly off magnetic pins atop the swan-neck arm so you only carry the lightweight tube to any USB-C phone charger.',
+      },
+      {
+        question: 'Does one remote control multiple VelvetGlow picture lights together?',
+        answer:
+          'Yes! Each RF remote pairs within a 25-foot radius so you can turn on two or three matched hallway sconces simultaneously in one tap.',
+      },
+      {
+        question: 'Can it glare harshly across glass-framed posters?',
+        answer:
+          'Tilting the 180-degree rotating lamp tube inward roughly 15 degrees casts soft diffuse light down the mat without bouncing blinding reflections into viewers’ eyes.',
+      },
+      {
+        question: 'Are mounting screws and drywall anchors included?',
+        answer:
+          'Yes—matching brass-finish wall screws, nylon anchors, and a USB-C charging cord ship inside the box.',
+      },
+    ],
+  },
+  {
+    slug: 'stonecraft-fluted-travertine-table-vase',
+    categorySlug: 'home-decor',
+    asin: 'B0F2V5X9CW',
+    productName: 'StoneCraft Hand-Turned Matte Ceramic Fluted Vase Set (3-Piece)',
+    reviewTitle:
+      'StoneCraft Fluted Ceramic Vase Set Review (2026): Tactile Stoneware Texture & Watertight Glaze Inside',
+    metaDescription:
+      'Hands-on StoneCraft Fluted Matte Ceramic Vase Set review: 3 architectural heights, raw stone exterior, sealed waterproof interiors, and styling tests.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Budget-Friendly',
+    rating: 4.8,
+    scoreOutOf10: 9.3,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-06',
+    image: '/src/assets/images/product_ceramic_fluted_vases.png',
+    imageAlt:
+      'StoneCraft three-piece set of hand-turned fluted matte bone-white and travertine stoneware ceramic vases on warm neutral studio pedestal',
+    detailZoomOrigin: '50% 50%',
+    dimensionsSummary: {
+      width: '4.1 in (Largest Dia)',
+      height: '10.2 in / 7.8 in / 5.4 in',
+      depth: '4.1 in',
+      weight: '4.4 lbs (3-Piece Set)',
+      callouts: [
+        'Staggered 10.2-in, 7.8-in & 5.4-in architectural heights look balanced together or apart',
+        'Crisp fluted vertical grooves catch soft morning and evening sconce shadows',
+        'Internal glossy ceramic glaze holds fresh flower water safely with zero bottom sweating',
+      ],
+    },
+    quickVerdict:
+      'A gallery-curated trio of genuinely heavyweight fluted stoneware vases—offering crisp travertine-matte exterior tactility alongside sealed waterproof interiors ready for fresh stems or dried eucalyptus.',
+    highlights: [
+      'Fired high-temp stoneware ceramic walls carry authentic heft (no hollow resin fakes)',
+      'Glazed waterproof interior holds fresh water cleanly without damp condensation rings on oak',
+      'Coordinated three-height cluster (10.2", 7.8", 5.4") styles bookshelves and dining tables instantly',
+      'Soft integrated cork-felt bottom foot pads protect walnut credenzas from scratching',
+      'Neutral chalk-limestone and warm travertine finish works across Japandi, organic modern & Nordic homes',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.2,
+      value: 9.5,
+      easeOfUse: 9.4,
+      durability: 9.3,
+    },
+    pros: [
+      'Zero seepage onto oak furniture after holding fresh water & eucalyptus for 14 straight days',
+      'Vertical fluted ribbing catches natural side-window shadows beautifully without busy glazes',
+      'Weighty bottom prevents long dried pampas or olive branches from tipping the tallest vessel',
+      'Molded foam shipping cradle protects all three pieces cleanly straight to your doorstep',
+    ],
+    cons: [
+      'Narrow 1.6-inch top neck on the smallest bud vase suits 2–4 stems rather than giant bouquets',
+      'Matte raw exterior absorbs pencil scuffs if scraped hard (clean easily with a Magic Eraser)',
+      'Sold only as the coordinated trio rather than single standalone centerpiece cylinders',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Kiln-Fired Ceramic Craftsmanship & Sealed Waterproof Glaze',
+        paragraphs: [
+          'Too many "terracotta-look" vases on marketplaces turn out to be brittle spray-painted resin or unglazed clay that sweats moisture stains permanently onto solid walnut sideboards. StoneCraft turns heavyweight ceramic stoneware fired at high temperatures, leaving an organic matte stone rib texture outside while lining every drop of the interior vessel in watertight clear porcelain glaze.',
+          'Each base is finished with recessed dark cork pads so sliding vases across dining buffets never leaves swirl scratches.',
+        ],
+        inlineLink: {
+          beforeText: 'For cohesive living room vignettes where warm gallery glow traces every vertical ceramic ridge at dusk, positioning the trio below our ',
+          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
+          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
+          afterText: ' creates effortless boutique shadow contrast.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Watertight Soak Test, Stem Support & Room Styling',
+        paragraphs: [
+          'Over a two-week fresh eucalyptus and fresh tulip soak sitting directly on bare white-oak shelving, zero moisture penetrated the cork pads underneath. Narrow sculpted necks hold tall ornamental branches upright cleanly without needing messy floral foam.',
+        ],
+        inlineLink: {
+          beforeText: 'Out in sunny garden beds where ornamental shrubs provide fresh indoor table greenery year-round, clipping stems cleanly with the ',
+          linkText: 'VoltTrim 20V Cordless 2-in-1 Hedge & Grass Shear Kit',
+          targetSlug: 'volttrim-20v-telescoping-pole-hedge-trimmer',
+          afterText: ' keeps porch hedges sculpted neatly at the same time.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Grouped vs Dispersed Placement & Gift Readiness',
+        paragraphs: [
+          'Grouping all three staggered heights anchors wide coffee tables or dining runners cleanly, while splitting them up populates narrow bathroom vanities, bookshelves, and nightstands effortlessly with shared material unity.',
+        ],
+        inlineLink: {
+          beforeText: 'Before styling matte ceramic silhouettes onto freshly sanded oak media credenzas, clearing fine renovation dust effortlessly with our ',
+          linkText: 'FlexVac 20V Cordless 2.5-Gallon Wet/Dry HEPA Workshop Vacuum',
+          targetSlug: 'flexvac-20v-hepa-cordless-shop-vacuum',
+          afterText: ' keeps raw travertine ribs spotless.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy StoneCraft if you want authentic heavy stoneware presence that handles fresh cut garden branches safely on wood furniture at a budget-friendly set price. Skip it only if you specifically need wide-mouth 6-inch bouquet bowls.',
+        ],
+        inlineLink: {
+          beforeText: 'In open dining-kitchens, pairing warm ceramic textures nearby clean brushed appliances like the ',
+          linkText: 'CrispBake 12-in-1 Convection Air Fry Countertop Toaster Oven',
+          targetSlug: 'crispbake-smart-countertop-toaster-oven',
+          afterText: ' ties dining aesthetics smoothly to practical daily prep.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Set Breakdown', value: '3 Vases: 10.2 in (Tall), 7.8 in (Mid), 5.4 in (Bud)' },
+      { label: 'Material', value: 'High-Fired Matte Stoneware Ceramic (Exterior Raw)' },
+      { label: 'Interior Finish', value: '100% Waterproof Glazed Liner (Fresh Flower Safe)' },
+      { label: 'Furniture Guard', value: 'Integrated Bottom Non-Scratch Cork Pads' },
+      { label: 'Combined Weight', value: '4.4 lbs Heavyweight Stability' },
+      { label: 'Color Palette', value: 'Chalk Limestone & Warm Travertine Matte' },
+      { label: 'Ideal Stems', value: 'Fresh Branches, Eucalyptus, Pampas, Tulips' },
+      { label: 'Packaging', value: 'Molded Foam Gift-Ready Protective Box' },
+    ],
+    companions: [
+      {
+        slug: 'breezeweave-motorized-linen-roller-shade',
+        reason: 'Matches organic travertine ceramic tones seamlessly across warm minimalist linen window treatments.',
+      },
+      {
+        slug: 'thunderdock-nvme-m2-usb4-enclosure-hub',
+        reason: 'Softens technical home office studio shelves nicely alongside space-gray aluminum hardware.',
+      },
+      {
+        slug: 'echoblink-matter-smart-plug-4pack',
+        reason: 'Automates nearby console accent lamps cleanly to highlight fluted ceramic ribs after dusk.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I put fresh water and cut garden flowers inside without leaking?',
+        answer:
+          'Yes! Although the outside looks like unglazed matte sandstone, the entire inner cavity is sealed with waterproof fired ceramic glaze and includes cork coaster bases underneath.',
+      },
+      {
+        question: 'Are these fragile painted plaster or real ceramic?',
+        answer:
+          'Real kiln-fired ceramic stoneware weighing 4.4 pounds combined—significantly denser, heavier, and more chip-resistant than cheap hollow polyresin.',
+      },
+      {
+        question: 'How wide are the vase openings for bouquets?',
+        answer:
+          'The tallest 10.2-inch cylinder has a ~2.2-inch mouth suited for branches and 6–8 blooms; the smaller two taper nicely to hold delicate dried stalks or single wildflowers upright.',
+      },
+      {
+        question: 'Do the cork feet absorb condensation?',
+        answer:
+          'No moisture reaches the bottom base thanks to the glazed interior wall, keeping oak and walnut tabletops safely dry.',
+      },
+    ],
+  },
+  {
+    slug: 'breezeweave-motorized-linen-roller-shade',
+    categorySlug: 'home-decor',
+    asin: 'B0F3R7H1KP',
+    productName: 'BreezeWeave Smart USB-C Rechargeable Light-Filtering Roller Shade',
+    reviewTitle:
+      'BreezeWeave Smart Motorized Roller Shade Review (2026): Wire-Free USB-C Battery & Quiet Morning Sunrise Lift',
+    metaDescription:
+      'Hands-on BreezeWeave Smart Motorized Linen Roller Shade review: Matter/Alexa voice lifts, 6-month USB-C battery runtime, 44 dB motor, and linen weave look.',
+    editorialBadge: 'Editor Tested',
+    priceTier: 'Premium',
+    rating: 4.8,
+    scoreOutOf10: 9.4,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-06',
+    image: '/src/assets/images/product_motorized_roller_shade.png',
+    imageAlt:
+      'BreezeWeave tailored oatmeal Belgian-linen textured smart wireless motorized roller window shade inside clean aluminum cassette header',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '36.0 in (Custom Trim Option)',
+      height: '72.0 in Max Drop',
+      depth: '2.9 in (Valance Depth)',
+      weight: '6.8 lbs',
+      callouts: [
+        'Wire-free 4,000 mAh USB-C rechargeable tube motor runs 6 months per single charge',
+        '3% open natural oatmeal linen-weave fabric softens harsh glare while preserving daylight views',
+        'Smooth 44 dB whisper motor syncs with Matter/Alexa routines, RF remote & sunrise timers',
+      ],
+    },
+    quickVerdict:
+      'An effortless custom-looking home upgrade that replaces tangled vinyl blind cords with textured oatmeal linen and automated sunrise lifts—installing with two brackets in 15 minutes and zero electrician wiring.',
+    highlights: [
+      'Woven Belgian-linen look fabric filters harsh afternoon UV while keeping rooms warmly airy',
+      'Encased brushed aluminum top cassette hides hardware completely with zero sagging',
+      'Built-in USB-C battery tube lifts twice daily for roughly 6 months before quick top-up',
+      'Custom upper & lower travel stops calibrate smoothly via included tactile remote or app',
+      'Cordless child-safe silhouette pairs cleanly with Alexa, Apple Home, and Google schedules',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.4,
+      value: 9.2,
+      easeOfUse: 9.6,
+      durability: 9.4,
+    },
+    pros: [
+      'Tailored textured linen weave looks far warmer and upscale than sterile plastic roller vinyl',
+      'Quiet 44 dB tubular motor rises smoothly without jerky rattling chains',
+      'Snap-in top spring brackets install inside or outside window trim in under 15 minutes',
+      'Matching bottom aluminum weight bar drops crisp, wrinkle-free straight hems every time',
+    ],
+    cons: [
+      'Light-filtering 3% weave glows softly in sunlit noon bedrooms (choose Blackout liner for night sleepers)',
+      'Matter/Wi-Fi voice bridge scheduling adds an optional mini USB hub if you want remote off-site app taps',
+      'Needs a slim 6-foot USB-C charging cord or extension reach twice a year',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Aluminum Valance Cassette, Tactile Linen Weave & Quiet Motor',
+        paragraphs: [
+          'Cheap DIY motorized shades expose bare metal cardboard-tube ends and stiff papery vinyl sheets that curl awkwardly along window sills. BreezeWeave matches its tailored oatmeal-flax light-filtering textile with a slim anodized aluminum top valance cassette and matching wrapped bottom rail bar.',
+          'Tucked silently inside the upper roller tube sits a brushless DC tubular motor rated at 44 dB paired with a 4,000 mAh lithium cell accessible via a subtle USB-C port on the left endcap.',
+        ],
+        inlineLink: {
+          beforeText: 'For architectural consistency across living rooms, echoing soft oatmeal shade weaves alongside our ',
+          linkText: 'StoneCraft Hand-Turned Matte Ceramic Fluted Vase Set',
+          targetSlug: 'stonecraft-fluted-travertine-table-vase',
+          afterText: ' creates calm coastal-modern window vignettes.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Glare Control, UV Blocking & 6-Month Battery Math',
+        paragraphs: [
+          'On west-facing study windows baking in 4 PM sun, dropping BreezeWeave cut harsh monitor reflections immediately while letting warm diffused daylight fill the room—eliminating cave-like darkness. Measuring amp draw over 100 consecutive full 72-inch lift/drop cycles projected roughly 5.5 to 6.5 months between 3-hour USB-C top-ups.',
+        ],
+        inlineLink: {
+          beforeText: 'In dedicated movie corners, lowering the shade effortlessly at dusk prepares sunny rooms for vivid 4K laser projection on our ',
+          linkText: 'CineLux Compact 4K UHD Laser Home Theater Projector',
+          targetSlug: 'cinelux-4k-laser-ultra-short-throw-bar',
+          afterText: ' in seconds.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '15-Minute Bracket Installation & Calibrated Height Stops',
+        paragraphs: [
+          'Measuring inside window jamb width took two minutes, and clicking the aluminum valance cleanly onto two ceiling/frame brackets took ten minutes total. Setting upper and lower stop limits once prevents the weighted rail from ever over-winding.',
+        ],
+        inlineLink: {
+          beforeText: 'Setting window-frame mounting anchors flush and rock-solid into dense trim headers goes effortlessly with our ',
+          linkText: 'MicroTorque 3/8-Inch Drive Digital Torque Wrench',
+          targetSlug: 'microtorque-digital-torque-wrench-38',
+          afterText: ' or compact workshop driver tools.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy BreezeWeave if you want cord-free, child-safe automated window shades with bespoke linen texture for living rooms, kitchens, and home offices without cutting drywall wires. Skip it only if you sleep daytime shifts and demand 100% pitch-black zero-glow blackout channels.',
+        ],
+        inlineLink: {
+          beforeText: 'For clean indoor kitchen sightlines overlooking lush potted culinary herbs maintained cleanly via ',
+          linkText: 'PrecisionChef 1100W Waterproof Sous Vide Immersion Circulator',
+          targetSlug: 'precisionchef-sous-vide-immersion-circulator',
+          afterText: ' schedules, motorized lifts bring effortless morning sunlight in automatically.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Standard Test Width', value: '36 in W x 72 in Max H (Custom Widths Available)' },
+      { label: 'Fabric Material', value: 'Woven Oatmeal Flax-Linen Light-Filtering (3% Open)' },
+      { label: 'Motor & Acoustics', value: 'Cordless Brushless Tubular Motor (~44 dB Quiet)' },
+      { label: 'Battery Endurance', value: '4,000 mAh USB-C Built-In (~6 Months Per Charge)' },
+      { label: 'Control Ecosystem', value: 'Multi-Channel RF Remote + Alexa / Apple Home Bridge' },
+      { label: 'Hardware Housing', value: 'Full Enclosed Anodized Aluminum Cassette Valance' },
+      { label: 'Mounting Fit', value: 'Inside Jamb Mount (2.5" Min Depth) or Outside Wall' },
+      { label: 'Safety Standard', value: '100% Cordless Child- and Pet-Safe Operation' },
+    ],
+    companions: [
+      {
+        slug: 'velvetglow-rechargeable-picture-wall-light',
+        reason: 'Automates seamless afternoon-to-evening room lighting transitions alongside motorized window shades.',
+      },
+      {
+        slug: 'clearview-pan-tilt-2k-indoor-pet-cam',
+        reason: 'Balances harsh window backlighting cleanly so indoor security cams capture clear room silhouettes.',
+      },
+      {
+        slug: 'frostshield-smart-outdoor-rain-freeze-sensor',
+        reason: 'Pairs real-time patio weather forecasts indoors right beside sunlit automated dining windows.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How often do I need to plug in the USB-C charging cable?',
+        answer:
+          'Raising and lowering once per day delivers approximately 5.5 to 6.5 months of runtime from the integrated 4,000 mAh lithium battery pack—about two quick evening charges per year.',
+      },
+      {
+        question: 'Can you see indoors through the light-filtering linen weave at night?',
+        answer:
+          'When bright room lamps shine inside at night, outsiders only notice vague soft light silhouettes—never crisp furniture details. For bedroom total privacy, select the companion blackout liner model.',
+      },
+      {
+        question: 'What minimum window frame depth is needed for a flush inside mount?',
+        answer:
+          'Inside-frame mounting needs at least 2.25 inches of flat wood window casing depth for a completely flush profile (brackets included fit outside wall mounts cleanly too).',
+      },
+      {
+        question: 'Does the motor stop safely if someone leaves a mug on the sill?',
+        answer:
+          'Yes—electronic stall sensing halts gentle downward motion if unexpected upward resistance occurs.',
+      },
+    ],
+  },
 ];

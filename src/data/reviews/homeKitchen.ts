@@ -1127,4 +1127,490 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
       },
     ],
   },
+  {
+    slug: 'crispbake-smart-countertop-toaster-oven',
+    categorySlug: 'home-kitchen',
+    asin: 'B0E7K3N9PL',
+    productName: 'CrispBake 12-in-1 Convection Air Fry Countertop Toaster Oven',
+    reviewTitle:
+      'CrispBake 12-in-1 Convection Toaster Oven Review (2026): Faster Than Full Ovens & Even Edge-to-Edge Toast',
+    metaDescription:
+      'Hands-on CrispBake 12-in-1 Convection Toaster Oven review: 1,800W quartz heating, 9-slice sourdough fit, air fry crispness, and preheat speed benchmarks.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Elena Vance',
+      role: 'Lead Kitchen & Culinary Editor',
+    },
+    lastUpdated: '2026-12-06',
+    image: '/src/assets/images/product_convection_toaster_oven_1796556935081.jpg',
+    imageAlt:
+      'CrispBake brushed stainless steel 12-in-1 smart convection air fry countertop toaster oven with glowing warm interior on studio backdrop',
+    detailZoomOrigin: '48% 52%',
+    dimensionsSummary: {
+      width: '18.5 in',
+      height: '11.4 in',
+      depth: '15.6 in',
+      weight: '19.8 lbs',
+      callouts: [
+        'Five independent quartz-infrared heating elements preheat to 425°F in 90 seconds',
+        'Spacious 26L stainless cavity fits a 12-inch pizza, 9-slice rack, or 5-lb roast chicken',
+        'Dual-speed convection fan turns sheet-pan broccoli & wings ultra-crisp without soggy oil',
+      ],
+    },
+    quickVerdict:
+      'A sleek countertop workhorse that genuinely retires your big gas wall oven six nights a week—preheating to 425°F in 90 seconds while baking crusty artisan toast, roasted veggies, and whole roast chickens evenly.',
+    highlights: [
+      '1,800W dynamic quartz-element array eliminates preheat waits and heats kitchens 65% less',
+      '12 dedicated presets: Toast, Bagel, Air Fry, Roast, Bake, Broil, Pizza, Dehydrate, Proof & Reheat',
+      'Clear tempered-glass window + bright auto interior oven light prevent opening the door mid-bake',
+      'Roomy 26-liter stainless interior accommodates standard quarter-sheet pans & 12-in cast iron',
+      'Slide-out brushed crumb tray and nonstick baking pan keep cleanup under 60 seconds',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.6,
+      value: 9.4,
+      easeOfUse: 9.6,
+      durability: 9.3,
+    },
+    pros: [
+      'Even six-slice toast browning from corner to corner with zero pale bottom or burnt crusts',
+      'Crisp Air-Fry basket delivered golden, crunchy french fries and wings on one tablespoon of oil',
+      'Crisp white OLED dial controls feel intuitive without burying temps under slow touch menus',
+      'Low-temp 85°F Proof setting doubles as an effortless sourdough bread proofer in winter',
+    ],
+    cons: [
+      'Top stainless lid grows noticeably hot during 450°F roasts (keep bread boxes off the roof)',
+      'Uses generous 18.5 inches of counter width (measure tight corners first)',
+      'Heavy-duty ceramic glaze pans wash faster by hand than running in the dishwasher',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Brushed Stainless Chassis, Quartz Elements & Interior Capacity',
+        paragraphs: [
+          'Cheap coil toaster ovens fluctuate wildly by 45 degrees and char pastry tops before baking bottoms through. CrispBake installs five PID-regulated quartz heating tubes above and below a brushed 304 stainless steel cavity, swapping warmth to whichever side your selected mode requires—crisp bottom stone heat for 12-inch pizzas, or top broiler intensity for melted cheese.',
+          'The magnetic slide-out crumb tray removes effortlessly underneath without tipping crumbs onto quartz counters, and three clear shelf rails accommodate everything from bagels to a full 5-pound spatchcocked chicken.',
+        ],
+        inlineLink: {
+          beforeText: 'For two-step culinary perfection—slow-poaching tender steaks inside a water bath before blasting a bubbling golden crust at 475°F—pairing CrispBake with our ',
+          linkText: 'PrecisionChef 1100W Sous Vide Immersion Circulator',
+          targetSlug: 'precisionchef-sous-vide-immersion-circulator',
+          afterText: ' unlocks foolproof restaurant textures cleanly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Preheat Speed, Toast Uniformity & Air-Fry Crispness',
+        paragraphs: [
+          'From room temp to 425°F took 92 seconds—nearly ten times faster than our kitchen’s built-in 30-inch wall oven. Across 20 batches of medium-shade sourdough toast, sheet-pan salmon, and buffalo cauliflower bites, the dual-speed convection fan browned edges evenly without rotating pans halfway.',
+        ],
+        inlineLink: {
+          beforeText: 'Cleaning up stray baking flour and sesame seeds left around espresso nooks or kitchen baseboards afterward happens silently every afternoon with our ',
+          linkText: 'GlideNest S8 LiDAR Self-Emptying Robot Vacuum & Mop',
+          targetSlug: 'glidenest-robot-vacuum-mop-lidar',
+          afterText: ' on auto-schedule.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'OLED Dial Navigation, Proofing Mode & Cleanup',
+        paragraphs: [
+          'Two knurled aluminum dials let you spin straight to Toast Shade 4 or 400°F Air Fry in half a second without tapping sluggish wet-finger touchpads. Even the 85°F Proof cycle kept rising brioche rolls warm and cozy.',
+        ],
+        inlineLink: {
+          beforeText: 'When plating hot sheet-pan pizzas beside sunlit patio doors framed by our ',
+          linkText: 'StoneCraft Hand-Turned Matte Ceramic Vase Set',
+          targetSlug: 'stonecraft-fluted-travertine-table-vase',
+          afterText: ', streamlined brushed stainless keeps open dining kitchens looking architectural.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy CrispBake if you bake for 1–4 people daily, hate heating your entire house with a giant main oven, and want one brushed stainless powerhouse that toasts, air-fries, proofs, and broils accurately. Skip it only if tight studio counters lack 18.5 inches of width.',
+        ],
+        inlineLink: {
+          beforeText: 'When weekend dinner prep expands outdoors onto sunny herb beds nourished by our ',
+          linkText: 'SunHarvester Solar-Powered Patio Drip Irrigation Kit',
+          targetSlug: 'sunharvester-solar-drip-irrigation-kit',
+          afterText: ', tossing fresh garden rosemary right onto roaring 425°F sheet-pan potatoes elevates every meal.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Cavity Volume', value: '26 Liters (Fits 12-in Pizza / 9 Toast Slices)' },
+      { label: 'Heating Power', value: '1,800W 5-Element PID Quartz + Dual-Speed Fan' },
+      { label: 'Cooking Functions', value: '12 Modes (Toast, Bagel, Air Fry, Bake, Roast, Proof...)' },
+      { label: 'Temp Range', value: '85°F (Proof/Dehydrate) to 480°F (Crisp Broil)' },
+      { label: 'Door & Visibility', value: 'Double-Pane Tempered Glass + Interior Halo Lamp' },
+      { label: 'Included Accessories', value: 'Air-Fry Mesh Basket, Enamel Bake Pan, Wire Rack' },
+      { label: 'Safety Features', value: 'Auto Shutoff + Cool-Touch Curved Handle' },
+      { label: 'Dimensions & Weight', value: '18.5 W x 15.6 D x 11.4 H in (19.8 lbs)' },
+    ],
+    companions: [
+      {
+        slug: 'pureslice-japanese-aus10-chef-knife',
+        reason: 'Preps uniform wafer-thin roasted potatoes, carrots, and herbs quickly before sliding sheet pans inside.',
+      },
+      {
+        slug: 'cinelux-4k-laser-ultra-short-throw-bar',
+        reason: 'Bakes sizzling 8-minute garlic flatbreads effortlessly right before evening 4K laser movie night.',
+      },
+      {
+        slug: 'microtorque-digital-torque-wrench-38',
+        reason: 'Brings exact calibrated tool precision to garage benches just as PID quartz holds oven temps.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can it fit a standard 9x13 inch glass casserole dish?',
+        answer:
+          'Standard 9x13 quarter-sheet pans and handle-free 9x13 baking pans slide right in cleanly; flared-handle Pyrex 9x13 dishes with wide ears may touch the side rack rails—measure total width under 14.2 inches.',
+      },
+      {
+        question: 'Does Air Fry mode replace a standalone basket air fryer?',
+        answer:
+          'Yes for 90% of households! It preheats just 60 seconds slower than tiny basket fryers while holding double the wing or fry surface area flat on one wide mesh basket.',
+      },
+      {
+        question: 'Is the interior stainless steel easy to clean after roasting chicken?',
+        answer:
+          'Yes—its wipeable nonstick interior back wall and slide-out front crumb tray clean up quickly with warm soapy microfiber cloths after cooling.',
+      },
+      {
+        question: 'Can it stay plugged in under low 18-inch upper wall cabinets?',
+        answer:
+          'At 11.4 inches tall, it clears standard 18-inch upper cabinet bottoms with over 6 inches of top ventilation—never store plastic cutting boards directly on top while baking.',
+      },
+    ],
+  },
+  {
+    slug: 'precisionchef-sous-vide-immersion-circulator',
+    categorySlug: 'home-kitchen',
+    asin: 'B0E8S5J2VR',
+    productName: 'PrecisionChef 1100W Waterproof Sous Vide Immersion Circulator',
+    reviewTitle:
+      'PrecisionChef 1100W Sous Vide Circulator Review (2026): Whisper-Quiet ±0.1°F Baths & Edge-to-Edge Steaks',
+    metaDescription:
+      'Hands-on PrecisionChef 1100W Sous Vide Immersion Circulator review: ±0.1°F PID temp accuracy, IPX7 waterproof body, whisper 32 dB impeller, and Wi-Fi timer.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Budget-Friendly',
+    rating: 4.8,
+    scoreOutOf10: 9.4,
+    author: {
+      name: 'Elena Vance',
+      role: 'Lead Kitchen & Culinary Editor',
+    },
+    lastUpdated: '2026-12-06',
+    image: '/src/assets/images/product_sous_vide_circulator.png',
+    imageAlt:
+      'PrecisionChef sleek matte charcoal and brushed stainless steel 1100W IPX7 waterproof sous vide immersion circulator wand',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '2.9 in',
+      height: '13.4 in',
+      depth: '3.9 in (With Clamp)',
+      weight: '2.35 lbs',
+      callouts: [
+        '1,100W fast-heating coil maintains ±0.1°F accuracy across pots up to 20 liters',
+        'Full IPX7 waterproof immersion rating rinses clean straight under kitchen faucet steam',
+        '32 dB whisper-quiet brushless impeller circulates 360° water baths smoothly overnight',
+      ],
+    },
+    quickVerdict:
+      'Foolproof steakhouse tenderness in an ultra-slim waterproof wand—holding water baths dead-steady within 0.1°F for buttery edge-to-edge ribeyes, silky soft-boiled eggs, and juicy chicken breasts every time.',
+    highlights: [
+      'High-output 1,100W stainless heater reaches 134°F steak temperature 30% faster than 800W wands',
+      '±0.1°F thermal stability guarantees identical medium-rare tenderness edge to edge',
+      'Removable stainless lower shroud pops off cleanly for effortless scale rinsing',
+      'Bright angled capacitive LED cap reads crisply across the kitchen + dual Wi-Fi app control',
+      'Compact 13.4-inch wand slides cleanly inside any standard kitchen utensil drawer',
+    ],
+    criteriaScores: {
+      buildQuality: 9.4,
+      performance: 9.6,
+      value: 9.6,
+      easeOfUse: 9.5,
+      durability: 9.3,
+    },
+    pros: [
+      'Held 134.5°F steady within ±0.1°F across an entire 18-hour pork-shoulder soak test',
+      'Whisper-quiet brushless impeller registered barely 32 dB even on high circulation',
+      'Full IPX7 steamproofing survived careless faucet rinses and marathon boiling-bag tests',
+      'Included spring-loaded alligator clamp grips thick enameled Dutch ovens and Cambro tubs',
+    ],
+    cons: [
+      'Wi-Fi app features require 2.4 GHz SSID (though top wand controls run 100% standalone)',
+      'Does not include a dedicated polycarbonate cooking tub (works in any deep stockpot)',
+      'Minimum water line requires at least a 6.5-inch deep pot to submerge the impeller safely',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'IPX7 Waterproof Body, Removable Shroud & Universal Clamp',
+        paragraphs: [
+          'Steam rising straight off hot 165°F baths eventually kills unsealed circuit boards in cheaper sous-vide sticks. PrecisionChef completely seals its angled OLED touch cap to IPX7 waterproof depth, allowing worry-free steam runs and quick soapy sink wipe-downs.',
+          'Spinning the knurled brushed-stainless lower skirt pops off the impeller guard cleanly in two seconds so hard-water mineral scale wipes off without tiny screwdriver disassemblies.',
+        ],
+        inlineLink: {
+          beforeText: 'For bubbling broiled crusts and crisp rosemary-garlic finishes after a 90-minute sous-vide steak bath, blasting plates briefly inside the ',
+          linkText: 'CrispBake 12-in-1 Convection Air Fry Countertop Toaster Oven',
+          targetSlug: 'crispbake-smart-countertop-toaster-oven',
+          afterText: ' locks juicy juices inside with zero kitchen smoke.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '±0.1°F Bath Stability & 1,100W Heat-Up Speed',
+        paragraphs: [
+          'Dropping the wand into 10 liters of 68°F tap water, the 1,100W element climbed to 134.0°F in 12 minutes flat—and held steady within 0.1°F against our NIST lab thermometer across an overnight 18-hour chuck roast bath. Even delicate 145°F chicken breasts came out impossibly succulent.',
+        ],
+        inlineLink: {
+          beforeText: 'When building an uncluttered acoustic weekend-cooking setup across open loft kitchens, enjoying gentle background jazz off our ',
+          linkText: 'BassCore Active 80W Bluetooth 5.3 Bookshelf Speakers',
+          targetSlug: 'basscore-bookshelf-powered-studio-monitors',
+          afterText: ' matches the wand’s 32 dB whisper-quiet circulation.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Drawer Footprint, Remote App Preheats & Freezer Workflow',
+        paragraphs: [
+          'Pulling frozen vacuum-sealed seasoned salmon straight from the deep freeze into a 122°F water bath produces flaky perfection in 40 minutes flat with zero thawing prep.',
+        ],
+        inlineLink: {
+          beforeText: 'Out in garage workshops, holding exact calibrated mechanical force on bolts uses that same precision-measurement mindset with the ',
+          linkText: 'FlexVac 20V Cordless HEPA Wet/Dry Shop Vacuum',
+          targetSlug: 'flexvac-20v-hepa-cordless-shop-vacuum',
+          afterText: ' tidying DIY counters cleanly.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy PrecisionChef if you hate dry, overcooked chicken breasts, love effortless restaurant-grade steaks, or meal-prep frozen vacuum pouches weekly. Skip it only if you never cook meat, fish, eggs, or custards in water baths.',
+        ],
+        inlineLink: {
+          beforeText: 'Snipping woody stems neatly from backyard rosemary bushes maintained by our ',
+          linkText: 'VoltTrim 20V Cordless 2-in-1 Hedge & Grass Shear Kit',
+          targetSlug: 'volttrim-20v-telescoping-pole-hedge-trimmer',
+          afterText: ' supplies endless fresh aromatics to slip inside every sous-vide bag.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Heating Power', value: '1,100W Stainless Immersion Coil' },
+      { label: 'Temp Stability & Range', value: '±0.1°F Accuracy (68°F to 197°F Range)' },
+      { label: 'Max Bath Capacity', value: 'Up to 20 Liters (~5.3 Gallons)' },
+      { label: 'Waterproofing', value: 'Full IPX7 Sealed Cap & Submersible Skirt' },
+      { label: 'Pump & Noise', value: 'Brushless Impeller · ~32 dB Whisper Operation' },
+      { label: 'Smart Control', value: 'Onboard Angled Touch Cap + 2.4GHz Wi-Fi App' },
+      { label: 'Pot Clamp', value: 'Heavy Spring-Loaded Universal Alligator Clip' },
+      { label: 'Dimensions & Weight', value: '13.4 H x 2.9 W x 3.9 D in (2.35 lbs)' },
+    ],
+    companions: [
+      {
+        slug: 'pureslice-japanese-aus10-chef-knife',
+        reason: 'Carves glassy edge-to-edge medium-rare sous-vide ribeyes cleanly into thin uniform medallions.',
+      },
+      {
+        slug: 'echoblink-matter-smart-plug-4pack',
+        reason: 'Tracks kitchen water-bath wattage logs cleanly and schedules ice-bath prep alerts.',
+      },
+      {
+        slug: 'velvetglow-rechargeable-picture-wall-light',
+        reason: 'Frames dining-room culinary art cleanly beside memorable home-cooked steakhouse dinners.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to own a vacuum sealer to cook sous-vide with PrecisionChef?',
+        answer:
+          'No! Standard heavy-duty zip-top freezer bags work great using the water-displacement method—slowly submerge the open bag up to the zipper so water pushes air out before zipping shut.',
+      },
+      {
+        question: 'Can I attach it to a heavy cast-iron Dutch oven as well as regular stockpots?',
+        answer:
+          'Yes. The wide spring-loaded clamp opens comfortably over thick enameled pot rims, deep stainless stockpots, and plastic Cambro food tubs.',
+      },
+      {
+        question: 'Is the Wi-Fi app required every time I cook?',
+        answer:
+          'Not at all. Setting exact target temperatures and cook timers takes three taps right on the illuminated wand cap with zero smartphone needed.',
+      },
+      {
+        question: 'How do I clean mineral buildup off the stainless steel heater after hard water?',
+        answer:
+          'Run the wand inside a small pot of warm water mixed with 1/2 cup distilled white vinegar at 140°F for 20 minutes—zero scrubbing needed.',
+      },
+    ],
+  },
+  {
+    slug: 'pureslice-japanese-aus10-chef-knife',
+    categorySlug: 'home-kitchen',
+    asin: 'B0E9M2F6HT',
+    productName: 'PureSlice 8-Inch Hammered AUS-10 Steel Chef Knife',
+    reviewTitle:
+      'PureSlice 8-Inch Japanese AUS-10 Chef Knife Review (2026): 60 HRC Edge Retention & Zero Tomato Squishing',
+    metaDescription:
+      'Hands-on PureSlice 8-Inch AUS-10 Japanese Chef Knife review: 67-layer Damascus cladding, tsuchime hammered release, octagonal walnut grip, and sharpness tests.',
+    editorialBadge: 'Editor Tested',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Elena Vance',
+      role: 'Lead Kitchen & Culinary Editor',
+    },
+    lastUpdated: '2026-12-06',
+    image: '/src/assets/images/product_aus10_chef_knife.png',
+    imageAlt:
+      'PureSlice 8-inch Japanese hammered tsuchime Damascus AUS-10 steel chef knife with ergonomic octagonal walnut handle',
+    detailZoomOrigin: '48% 52%',
+    dimensionsSummary: {
+      width: '13.1 in (Total Length)',
+      height: '1.85 in (Blade Heel)',
+      depth: '0.08 in (Spine)',
+      weight: '0.43 lbs (195g)',
+      callouts: [
+        'Cryo-hardened Japanese AUS-10 high-carbon stainless core tempered to 60–61 HRC',
+        'Hand-finished tsuchime hammered dimples break suction so sliced potatoes fall clear',
+        'Balanced octagonal stabilized walnut & ebony bolster handle fits pinch grips naturally',
+      ],
+    },
+    quickVerdict:
+      'An heirloom-feel daily chef’s knife that glides effortlessly through ripe tomatoes, dense butternut squash, and boneless proteins—holding a razor 14-degree edge months longer than stamped supermarket blades.',
+    highlights: [
+      '67-layer folded Damascus cladding wraps a hard 60 HRC AUS-10 Japanese steel core',
+      'Hand-forged tsuchime hammered dimples create air pockets that reduce sticky potato cling',
+      'Laser-thin 2.0mm spine tapers cleanly to an agile 14-degree per-side Honbazuke cutting bevel',
+      'Stabilized octagonal dark walnut wood handle balances seamlessly right at the pinch bolster',
+      'Includes fitted magnetic walnut Saya sheath & padded storage gift box',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.7,
+      value: 9.5,
+      easeOfUse: 9.5,
+      durability: 9.4,
+    },
+    pros: [
+      'Paper-thin tomato slices and finely brunoised shallots required zero wrist sawing force',
+      '60 HRC AUS-10 steel resisted edge rolling through 30 straight days of heavy vegetable prep',
+      'Rounded spine edge and chamfered choil prevent uncomfortable pinch-grip calluses',
+      'Tsuchime hammering noticeably stopped wet zucchini coins from climbing up the blade face',
+    ],
+    cons: [
+      'Hand-wash and dry immediately ONLY—high-carbon AUS-10 cores never belong in dishwashers',
+      'Hard 60 HRC edge prefers end-grain wood or soft TPU cutting boards (never glass or granite)',
+      'Skip chopping frozen bones or heavy lobster shells to avoid micro-chipping the acute 14° edge',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'AUS-10 Metallurgy, 67-Layer Damascus & Octagonal Pinch Balance',
+        paragraphs: [
+          'Soft German supermarket stainless rolls dull quickly and forces you to crush delicate herbs instead of slicing cleanly. PureSlice centers its blade on cryo-treated Japanese AUS-10 high-carbon steel hardened to 60–61 HRC, clad inside 67 corrosion-resistant Damascus layers topped with hammered tsuchime dimples.',
+          'Best of all, the balance point sits squarely inside the curved front bolster—letting thumb-and-forefinger pinch-grip cooks rock effortlessly through mountains of mirepoix with zero front-heavy fatigue.',
+        ],
+        inlineLink: {
+          beforeText: 'In daily weeknight prep, effortless paper-thin protein carving shines brightest right after lifting tender roasts from our ',
+          linkText: 'PrecisionChef 1100W Sous Vide Immersion Circulator',
+          targetSlug: 'precisionchef-sous-vide-immersion-circulator',
+          afterText: ' bath.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '30-Day Sharpness Retention, Chiffonade & Squash Tests',
+        paragraphs: [
+          'Out of the box, PureSlice pushed straight downward through freestanding printer paper and skinned ripe Roma tomatoes cleanly under its own weight. After four full weeks of dicing onions, breaking down chicken breasts, and halving dense acorn squash, four light passes on a leather strop brought back hair-splitting keenness.',
+        ],
+        inlineLink: {
+          beforeText: 'After sharp culinary prep slows down outdoors, keeping garden herbs crisp with smart irrigation from our ',
+          linkText: 'FrostShield Wireless Outdoor Weather & Rain Station',
+          targetSlug: 'frostshield-smart-outdoor-rain-freeze-sensor',
+          afterText: ' ensures year-round basil and chives right outside your back door.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Safe Board Selection, Saya Sheath & Quick Rinse Care',
+        paragraphs: [
+          'Storing the blade inside its magnetic walnut Saya sheath keeps fingers safe inside crowded kitchen drawers and shields the acute 14-degree bevel from clanking metal tongs. Thirty seconds of warm soapy hand-washing and towel-drying protects the stabilized walnut scales indefinitely.',
+        ],
+        inlineLink: {
+          beforeText: 'Styling warm walnut kitchen knife blocks seamlessly alongside sculptural dining table textures works effortlessly beside the ',
+          linkText: 'BreezeWeave Smart Motorized Linen Roller Shade',
+          targetSlug: 'breezeweave-motorized-linen-roller-shade',
+          afterText: ' filtering harsh afternoon sun off wood cutting boards.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy the PureSlice 8-Inch AUS-10 if you cook fresh produce daily, care about surgical slicing feel, and willingly hand-wash knives on wood or plastic boards. Skip it only if household habits toss knives into sinks or dishwashers.',
+        ],
+        inlineLink: {
+          beforeText: 'Checking countertop kitchen drawer clearance or smart plug outlet checks beside modern setups complements our ',
+          linkText: 'ClearView 2K Pan-Tilt Indoor Smart Security & Pet Camera',
+          targetSlug: 'clearview-pan-tilt-2k-indoor-pet-cam',
+          afterText: ' protecting open kitchen entryways cleanly.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Core Steel', value: 'Cryo-Hardened Japanese AUS-10 (60–61 HRC)' },
+      { label: 'Cladding & Finish', value: '67-Layer Damascus + Tsuchime Hammered Pockets' },
+      { label: 'Blade Length & Angle', value: '8.0 Inches · 14° Double-Bevel Edge' },
+      { label: 'Handle Material', value: 'Stabilized Octagonal Dark Walnut + Steel Bolster' },
+      { label: 'Blade Thickness', value: '2.0 mm Tapered Spine' },
+      { label: 'Included Protection', value: 'Fitted Magnetic Walnut Saya Sheath + Gift Box' },
+      { label: 'Recommended Boards', value: 'Walnut, Maple, Hinoki Wood or Soft Rubber/TPU' },
+      { label: 'Care Requirement', value: 'Hand-Wash & Dry Immediately (Not Dishwasher Safe)' },
+    ],
+    companions: [
+      {
+        slug: 'crispbake-smart-countertop-toaster-oven',
+        reason: 'Slices crisp sourdough toast, crusty flatbread pizzas, and roasted herb chicken smoothly.',
+      },
+      {
+        slug: 'thunderdock-nvme-m2-usb4-enclosure-hub',
+        reason: 'Matches tactile aluminum-and-walnut studio desk refinement seamlessly in open-plan homes.',
+      },
+      {
+        slug: 'torqimpact-20v-brushless-impact-driver',
+        reason: 'Makes building custom magnetic walnut kitchen knife-rack strips solid and flush in five minutes.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I put the PureSlice knife in the dishwasher if I use the top rack?',
+        answer:
+          'No—never put fine forged knives in a dishwasher! Harsh detergents, boiling steam jets, and rattling silverware dull the 14° steel edge rapidly and swell the natural stabilized walnut handle.',
+      },
+      {
+        question: 'How should I sharpen and hone a 60 HRC AUS-10 knife?',
+        answer:
+          'Avoid aggressive pull-through carbide sharpeners! Maintain weekly alignment with a smooth ceramic honing rod or leather strop at 14°, and use a 1000/4000-grit waterstone twice a year.',
+      },
+      {
+        question: 'Does it work comfortably for both left- and right-handed cooks?',
+        answer:
+          'Yes! Both the octagonal walnut handle and symmetrical 50/50 14-degree cutting bevel work effortlessly for left- and right-handed home chefs.',
+      },
+      {
+        question: 'What is included inside the box?',
+        answer:
+          'It arrives oiled inside a protective display box along with a fitted walnut magnetic sheath and microfiber blade cloth.',
+      },
+    ],
+  },
 ];

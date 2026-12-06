@@ -365,7 +365,7 @@ export const ReviewPage: React.FC<ReviewPageProps> = ({ slug }) => {
 
             {/* Above-the-Fold Affiliate CTA Box */}
             <div className="mt-6 pt-5 border-t border-[#E5E7EB] dark:border-[#283442] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-              <AmazonAffiliateButton asin={review.asin} align="left" />
+              <AmazonAffiliateButton asin={review.asin} productName={review.productName} align="left" />
               <div className="text-xs text-[#4B5563] dark:text-[#9CA3AF] space-y-1 sm:text-right">
                 <p>
                   Category:{' '}
@@ -454,7 +454,7 @@ export const ReviewPage: React.FC<ReviewPageProps> = ({ slug }) => {
               </p>
               <StarRating rating={review.rating} scoreOutOf10={review.scoreOutOf10} />
               <div className="pt-2">
-                <AmazonAffiliateButton asin={review.asin} align="left" />
+                <AmazonAffiliateButton asin={review.asin} productName={review.productName} align="left" />
               </div>
             </div>
             {/* Ad Slot #8: Sticky Sidebar Ad (Highest Desktop Active View Time) */}
@@ -738,7 +738,7 @@ export const ReviewPage: React.FC<ReviewPageProps> = ({ slug }) => {
               </div>
 
               <div className="bg-white rounded-lg p-4 shrink-0 self-start md:self-center">
-                <AmazonAffiliateButton asin={review.asin} align="center" />
+                <AmazonAffiliateButton asin={review.asin} productName={review.productName} align="center" />
               </div>
             </section>
 
@@ -858,6 +858,7 @@ export const ReviewPage: React.FC<ReviewPageProps> = ({ slug }) => {
         </div>
         <AmazonAffiliateButton
           asin={review.asin}
+          productName={review.productName}
           showHelperText={false}
           compact={true}
           align="center"

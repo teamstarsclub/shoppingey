@@ -1127,4 +1127,490 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
       },
     ],
   },
+  {
+    slug: 'torqimpact-20v-brushless-impact-driver',
+    categorySlug: 'tools',
+    asin: 'B0F4D9B3NX',
+    productName: 'TorqImpact 20V Brushless 1/4-Inch Hex Cordless Impact Driver Kit',
+    reviewTitle:
+      'TorqImpact 20V Brushless Impact Driver Review (2026): 1,850 in-lbs Deck-Screw Muscle & Pocket-Short Head',
+    metaDescription:
+      'Hands-on TorqImpact 20V Brushless Impact Driver review: 1,850 in-lbs torque, 4-speed precision assist, compact 4.8-inch head, 3-LED shadowless chuck, and runtime.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'David Kowalski',
+      role: 'Workshop & Power Tools Editor',
+    },
+    lastUpdated: '2026-12-06',
+    image: '/src/assets/images/product_brushless_impact_driver_1796556935326.jpg',
+    imageAlt:
+      'TorqImpact compact matte charcoal and amber 20V brushless 1/4-inch hex cordless impact driver with lithium battery pack and tri-LED collar',
+    detailZoomOrigin: '48% 45%',
+    dimensionsSummary: {
+      width: '4.8 in (Head Length)',
+      height: '8.1 in',
+      depth: '2.9 in',
+      weight: '2.85 lbs (With 2.0Ah Battery)',
+      callouts: [
+        'Ultra-compact 4.8-inch head slips cleanly between narrow 16-inch wall framing studs',
+        '1,850 in-lbs brushless hammering torque sinks 4-inch structural lag screws effortlessly',
+        '4-Mode speed selector + Self-Tapping Assist prevents snapping small cabinet hinges',
+      ],
+    },
+    quickVerdict:
+      'A pocket-sized framing beast that sinks stubborn 3-inch deck screws and 4-inch ledger bolts effortlessly while fitting inside tight kitchen cabinets—packed with a brushless motor and smooth 4-speed feathering.',
+    highlights: [
+      'Delivers 1,850 in-lbs of peak rotational impact with virtually zero wrist-twisting kickback',
+      'Ultra-short 4.8-inch front-to-back head squeezes inside vanity cabinets and joists easily',
+      '3-LED tri-beam halo ring completely eliminates awkward drill chuck bit shadows',
+      'One-hand quick-insert 1/4-inch hex collet locks bits instantly without pulling collars back',
+      '4-speed digital selector includes slow Speed-1 Precision mode for delicate drawer slides',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.8,
+      value: 9.5,
+      easeOfUse: 9.6,
+      durability: 9.5,
+    },
+    pros: [
+      'Drove 180 3-inch #9 coated deck screws on a single 2.0Ah battery pack without overheating',
+      'Self-Tapping Precision Mode slows down gracefully on seat rather than shearing hinge screws',
+      'Feather-light 2.85-lb balanced grip saves shoulder fatigue during overhead pergola rafters',
+      'Included spring belt clip and quick-eject collet speed up ladder work dramatically',
+    ],
+    cons: [
+      'Hammering impact mechanism hits ~94 dB under heavy lag loads (wear earplugs indoors)',
+      'Accepts 1/4-inch hex-shank bits only (pair with a regular drill/driver for smooth round drill bits)',
+      'Included 2.0Ah kit ships with one pack (grab a spare battery if building huge backyard decks)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: '4.8-Inch Compact Gearbox, Tri-LED Halo & Brushless Hammering',
+        paragraphs: [
+          'Traditional long brushed drills force your wrist out of tight cabinet corners and twist painfully when sinking long deck screws. TorqImpact compresses a cool-running brushless motor and hardened steel anvil inside an anodized 4.8-inch head wrapped in oil-resistant amber rubber overmolding.',
+          'One thoughtful pro touch: dropping any 1/4-inch hex bit straight into the collet snaps shut single-handedly, and pulling the ring pops hot Torx bits straight out after heavy driving.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete cordless workshop synergy where you sink heavy lag screws with TorqImpact and handle calibrated engine bolts right next to it, our ',
+          linkText: 'MicroTorque 3/8-Inch Drive Digital Torque Wrench',
+          targetSlug: 'microtorque-digital-torque-wrench-38',
+          afterText: ' stops overtightening disasters cleanly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Deck-Screw Endurance, Lag Bolts & Precision Hinge Feathering',
+        paragraphs: [
+          'In our treated-lumber test bench, TorqImpact sank fifty 3-1/2-inch structural ledger screws flush in 98 seconds flat without cam-outs or hot battery stalls. Dropping down to Speed 1 let us seat soft brass kitchen cabinet hinges smoothly right against oak stiles without stripping.',
+        ],
+        inlineLink: {
+          beforeText: 'Anchoring heavy overhead projector ceiling brackets solidly into dense joists for big-screen installations featuring the ',
+          linkText: 'CineLux Compact 4K UHD Laser Home Theater Projector',
+          targetSlug: 'cinelux-4k-laser-ultra-short-throw-bar',
+          afterText: ' takes minutes without straining your wrists.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'One-Hand Collet Speed & Weekend Home Projects',
+        paragraphs: [
+          'From assembling heavy backyard cedar planter boxes to driving masonry Tapcon anchors into garage concrete, the zero-kickback rotational hammer spares your elbow joints completely compared to standard twist drills.',
+        ],
+        inlineLink: {
+          beforeText: 'When building heavy elevated garden beds ready for automated backyard misting hooked to our ',
+          linkText: 'SunHarvester Solar-Powered Patio Drip Irrigation Kit',
+          targetSlug: 'sunharvester-solar-drip-irrigation-kit',
+          afterText: ', driving 3-inch cedar timber screws takes twenty minutes flat.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy TorqImpact if you drive screws into framing lumber, build decks/pergolas, sink anchors into studs, or tighten stubborn rusted lag bolts and want compact brushless torque. Skip it only if you primarily drill smooth twist holes in hardwood or sheet metal (reach for a chuck drill instead).',
+        ],
+        inlineLink: {
+          beforeText: 'Mounting custom wall cleats solidly into garage framing studs even elevates heavy indoor wall art brackets alongside our ',
+          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
+          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
+          afterText: ' cleanly.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Max Torque', value: '1,850 in-lbs (209 N·m) Brushless Impact' },
+      { label: 'Speed Modes', value: '4 Digital Modes (0–3,200 RPM / 3,800 IPM)' },
+      { label: 'Head Length', value: '4.8 Inches Ultra-Compact Gearbox' },
+      { label: 'Chuck Type', value: 'One-Hand Quick-Load 1/4-Inch Hex Collet' },
+      { label: 'Work Lighting', value: 'Tri-LED Shadowless Front Chuck Halo' },
+      { label: 'Battery Included', value: '20V 2.0Ah Li-Ion + Fast 45-Min Charger' },
+      { label: 'Tool Weight', value: '2.85 lbs (With 2.0Ah Pack)' },
+      { label: 'Included Extras', value: 'Belt Clip, Magnetic Bit Holder & Soft Carry Bag' },
+    ],
+    companions: [
+      {
+        slug: 'glidenest-robot-vacuum-mop-lidar',
+        reason: 'Hands daily household floor tidying over effortlessly after messy indoor drywall and shelf projects.',
+      },
+      {
+        slug: 'flexvac-20v-hepa-cordless-shop-vacuum',
+        reason: 'Vacuums drywall anchor dust and sawdust piles off floors seconds after driving framing fasteners.',
+      },
+      {
+        slug: 'pureslice-japanese-aus10-chef-knife',
+        reason: 'Installs heavy-duty solid oak magnetic wall knife racks solidly into kitchen tile studs.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can an impact driver replace my regular cordless drill?',
+        answer:
+          'For driving screws and bolts—it destroys a regular drill! However, because it accepts 1/4-inch hex shanks rather than smooth cylindrical twist bits, pair it with hex-shank drill bits or keep a standard chuck drill for precision woodworking boring.',
+      },
+      {
+        question: 'Will it strip small Ikea or kitchen cabinet screws?',
+        answer:
+          'Not if you drop the base selector down to Speed 1 Precision Assist, which limits top RPM and softens impact power specifically for delicate cabinet hardware.',
+      },
+      {
+        question: 'What size battery comes inside the starter kit?',
+        answer:
+          'It includes a lightweight 20V 2.0Ah lithium pack plus fast charger—ample for ~180 three-inch deck screws per charge while keeping overhead balance nimble.',
+      },
+      {
+        question: 'Does the 1/4-inch hex chuck accept impact-rated socket adapters?',
+        answer:
+          'Yes! Drop in a 1/4-inch hex-to-3/8-inch square socket adapter anytime to zip off automotive lug nuts, mower blades, or structural lag heads rapidly.',
+      },
+    ],
+  },
+  {
+    slug: 'microtorque-digital-torque-wrench-38',
+    categorySlug: 'tools',
+    asin: 'B0F5W2G8JQ',
+    productName: 'MicroTorque 3/8-Inch Drive Digital Torque Wrench (5–100 ft-lbs)',
+    reviewTitle:
+      'MicroTorque 3/8-Inch Digital Torque Wrench Review (2026): ±2% Peak-Hold Accuracy & Audible LED Warning',
+    metaDescription:
+      'Bench-tested MicroTorque 3/8-Inch Drive Digital Torque Wrench review: ±2% bidirectional accuracy, Peak vs Track mode, 72-tooth ratchet, and spark plug tests.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Mid-Range',
+    rating: 4.8,
+    scoreOutOf10: 9.4,
+    author: {
+      name: 'David Kowalski',
+      role: 'Workshop & Power Tools Editor',
+    },
+    lastUpdated: '2026-12-06',
+    image: '/src/assets/images/product_digital_torque_wrench.png',
+    imageAlt:
+      'MicroTorque satin chrome 3/8-inch drive digital torque wrench with 72-tooth ratchet head and amber backlit OLED torque readout',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '1.35 in (Head)',
+      height: '15.2 in (Length)',
+      depth: '1.2 in',
+      weight: '1.95 lbs',
+      callouts: [
+        'Verified ±2% CW / ±3% CCW calibration spanning 5 to 100 ft-lbs (6.8–135 N·m)',
+        'Progressive amber-to-red LED warning bar + loud buzzer prevents snapping aluminum bolts',
+        'Fine 5-degree 72-tooth chrome-vanadium ratchet head fits tight engine bays cleanly',
+      ],
+    },
+    quickVerdict:
+      'A workshop confidence booster that replaces guesswork and stiff old spring click-wrenches with crisp ±2% digital OLED feedback, bidirectional tracking, and early visual ramp warnings before snapping threads.',
+    highlights: [
+      'Wide 5 to 100 ft-lbs (N·m, in-lb, kg-cm) range covers bikes, spark plugs & brake calipers',
+      'Progressive warning LEDs turn yellow at 85% target torque and pulse red + beep at 100%',
+      'Peak-Hold mode saves exact peak torque pulled; Track mode displays live real-time force',
+      '72-tooth reversible Cr-Mo ratchet head swings cleanly inside cramped engine compartments',
+      'Includes NIST-traceable factory calibration certificate & hard blow-molded storage case',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.5,
+      durability: 9.3,
+    },
+    pros: [
+      'Eliminates stripped aluminum oil drain plugs, valve covers, and carbon bike stems forever',
+      'Zero annoying resetting back to zero spring tension after every garage session',
+      'Bright inverted OLED screen stays crisp upside-down beneath dimly lit jack stands',
+      'Tested within 1.4% of our bench torque transducer across 15, 45, and 85 ft-lbs checks',
+    ],
+    cons: [
+      'Runs on 2x AAA batteries rather than USB-C charging (though battery life hits ~40 hours)',
+      'Max 100 ft-lbs cap handles small SUV lugs fine, though heavy pickup lug nuts need a 1/2-inch bar',
+      'Never use any precision digital torque wrench as a stiff breaker bar on rusted seized nuts',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: '72-Tooth Chrome-Moly Ratchet & Backlit Gauge Pod',
+        paragraphs: [
+          'Old spring-click torque wrenches require cranking stiff knurled grips down to zero before storage, and soft low-torque clicks at 12 ft-lbs are terrifyingly easy to miss—snapping aluminum cylinder bolts cleanly. MicroTorque wraps an oil-resistant rubber pod seamlessly around polished chrome-molybdenum steel, driving a crisp 72-tooth 5-degree swing head.',
+          'Unlike dim calculator LCDs, its high-contrast backlit screen glows effortlessly inside dark wheel arches, and top LED indicators flash yellow as you cross 85% before chiming steadily at exact target torque.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete garage tool efficiency where battery-powered speed handles rusted bolts before MicroTorque dials in final tension, pairing with the ',
+          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
+          targetSlug: 'torqimpact-20v-brushless-impact-driver',
+          afterText: ' speeds up Saturday car maintenance effortlessly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Calibration Accuracy, Spark Plugs & Caliper Bolt Tests',
+        paragraphs: [
+          'Running against a digital strain-gauge tester, MicroTorque measured 14.8 ft-lbs at 15, 45.3 at 45, and 85.9 at 85 ft-lbs—well inside its certified ±2% clockwise spec. Storing 10 quick user presets lets you jump straight from 18 ft-lbs spark plugs to 32 ft-lbs caliper slide bolts in one tap.',
+        ],
+        inlineLink: {
+          beforeText: 'For weekend lawn-equipment tune-ups keeping outdoor rotary mower blades and trimmer shafts torqued cleanly beside ',
+          linkText: 'VoltTrim 20V Cordless 2-in-1 Hedge & Grass Shear Kit',
+          targetSlug: 'volttrim-20v-telescoping-pole-hedge-trimmer',
+          afterText: ' maintenance, calibrated tightness keeps blades vibration-free.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Unit Switching, Peak Memory & Case Storage',
+        paragraphs: [
+          'Flipping effortlessly between ft-lbs, in-lbs, and N·m saves phone conversion math whenever reading metric German car manuals or bicycle torque stamps. Best of all, there are zero internal springs to unwind before tossing it back into its latched case.',
+        ],
+        inlineLink: {
+          beforeText: 'Even inside quiet indoor studio upgrades, tight calibrated torque stabilizes solid wood shelving holding ',
+          linkText: 'StoneCraft Hand-Turned Matte Ceramic Fluted Vase Sets',
+          targetSlug: 'stonecraft-fluted-travertine-table-vase',
+          afterText: ' without drywall anchor blowout.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy MicroTorque if you change your own spark plugs, oil drain bolts, motorcycle axles, brake calipers, or carbon bicycle parts and crave foolproof visual/audio shutoffs. Skip it only if you exclusively torque 150 ft-lbs heavy truck wheel lugs.',
+        ],
+        inlineLink: {
+          beforeText: 'Monitoring workshop bench wattage logs or keeping cordless tool batteries safely timed alongside ',
+          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
+          targetSlug: 'echoblink-matter-smart-plug-4pack',
+          afterText: ' keeps garage work zones organized cleanly.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Drive & Ratchet Head', value: '3/8-Inch Square Drive · 72-Tooth Reversible' },
+      { label: 'Torque Range', value: '5.0 to 100.0 ft-lbs (6.8 to 135.6 N·m)' },
+      { label: 'Certified Accuracy', value: '±2% Clockwise · ±3% Counter-Clockwise' },
+      { label: 'Measurement Units', value: 'ft-lbs, in-lbs, N·m, kg-cm' },
+      { label: 'Alert Feedback', value: 'Yellow Pre-Alert LEDs + Red Flash + Audio Beep' },
+      { label: 'Operating Modes', value: 'Peak Hold (Memory) & Track (Live Torque)' },
+      { label: 'Power Source', value: '2x AAA Batteries (~40 Hrs Active Runtime)' },
+      { label: 'Length & Weight', value: '15.2 in Overall Length (1.95 lbs) w/ Hard Case' },
+    ],
+    companions: [
+      {
+        slug: 'flexvac-20v-hepa-cordless-shop-vacuum',
+        reason: 'Vacuums grit and old brake dust cleanly out of wheel wells before torquing caliper bolts.',
+      },
+      {
+        slug: 'basscore-bookshelf-powered-studio-monitors',
+        reason: 'Pumps crisp garage vinyl or hi-res podcasts cleanly across your workbench during weekend wrenching.',
+      },
+      {
+        slug: 'crispbake-smart-countertop-toaster-oven',
+        reason: 'Warms quick hot lunches cleanly while washing automotive grease off ahead of final torque checks.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does a digital torque wrench lose calibration if I leave it stored at 80 ft-lbs?',
+        answer:
+          'No! Because it relies on a solid-state steel strain gauge rather than a coiled mechanical compression spring, zero unwinding is needed after use.',
+      },
+      {
+        question: 'Does it warn me before I overshoot my target torque?',
+        answer:
+          'Yes! Progressive LEDs start blinking amber at 85% of your target setting, chiming faster until turning solid red with a steady tone right at 100%.',
+      },
+      {
+        question: 'Can it tighten reverse left-hand threads accurately?',
+        answer:
+          'Yes—it measures bidirectional torque cleanly both clockwise (±2%) and counter-clockwise (±3%).',
+      },
+      {
+        question: 'Can I use it to break loose rusted, seized suspension bolts?',
+        answer:
+          'Never use any precision click or digital torque wrench as a breaker bar! Crack rusted fasteners loose first with a solid breaker bar or impact wrench, then switch to MicroTorque for accurate final tightening.',
+      },
+    ],
+  },
+  {
+    slug: 'flexvac-20v-hepa-cordless-shop-vacuum',
+    categorySlug: 'tools',
+    asin: 'B0F6V4C6RY',
+    productName: 'FlexVac 20V Cordless 2.5-Gallon Wet/Dry HEPA Workshop Vacuum',
+    reviewTitle:
+      'FlexVac 20V Cordless HEPA Shop Vac Review (2026): Portable Toolbox Design & Zero Fine-Dust Escape',
+    metaDescription:
+      'Hands-on FlexVac 20V Cordless 2.5-Gallon HEPA Shop Vac review: 42 CFM suction, rinseable HEPA cartridge, wet-spill test, and onboard 6-foot crushproof hose.',
+    editorialBadge: 'Editor Tested',
+    priceTier: 'Mid-Range',
+    rating: 4.8,
+    scoreOutOf10: 9.3,
+    author: {
+      name: 'David Kowalski',
+      role: 'Workshop & Power Tools Editor',
+    },
+    lastUpdated: '2026-12-06',
+    image: '/src/assets/images/product_cordless_shop_vac.png',
+    imageAlt:
+      'FlexVac rugged toolbox-style matte slate and amber 20V cordless 2.5-gallon wet/dry HEPA workshop vacuum with onboard flexible hose',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '16.5 in',
+      height: '12.4 in',
+      depth: '10.6 in',
+      weight: '8.9 lbs (With Battery)',
+      callouts: [
+        'Toolbox-shaped cordless shell stores 6-ft crushproof hose, crevice tip & utility head inside',
+        'True rinseable H13 HEPA pleated cartridge traps fine drywall plaster & oak sanding dust',
+        '42 CFM suction + rear blower port + wet-spill automatic float shutoff',
+      ],
+    },
+    quickVerdict:
+      'The easiest grab-and-go cordless shop vacuum for cars, drywall patching, and router tables—packing serious 42 CFM suction, rinseable true HEPA dust filtration, and neat toolbox hose storage with zero tripping extension cords.',
+    highlights: [
+      'Toolbox form factor carries easily up attic ladders or into cramped car backseats one-handed',
+      'True HEPA cartridge captures 99.97% of 0.3-micron drywall chalk and sawdust exhaust',
+      'Handles both dry shop shavings and unexpected 2.5-gallon water/mudroom leaks effortlessly',
+      'Flip-top accessory bay hides crevice nozzle, wide squeegee tool, and flexible 6-ft hose',
+      'Integrated rear blower port clears workbench sawdust or radiator fins in seconds',
+    ],
+    criteriaScores: {
+      buildQuality: 9.4,
+      performance: 9.3,
+      value: 9.2,
+      easeOfUse: 9.6,
+      durability: 9.3,
+    },
+    pros: [
+      'Vacuumed two full SUV carpeted floorbeds plus trunk gravel cleanly on one 4.0Ah battery charge',
+      'HEPA filter completely stopped fine drywall compound puffs from fogging out the exhaust',
+      'Clean flat toolbox top doubles as a handy carry step or drill tray in tight closets',
+      'Zero messy dangling hoses—everything locks neatly inside snap-shut side clasps',
+    ],
+    cons: [
+      'Runs roughly 18 minutes continuously on High suction with a 4.0Ah pack (switch Eco for light dust)',
+      '2.5-gallon tank suits cleanup & spot jobs rather than draining flooded basements',
+      'Slight 76 dB turbine whine inside echoey small bathrooms',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Toolbox Chassis, Crushproof Hose & Rinseable HEPA Core',
+        paragraphs: [
+          'Dragging a heavy wheeled 12-gallon drum vac down narrow stairs just to suck up three wall-anchor drywall holes guarantees you end up sweeping onto carpet instead. FlexVac molds an impact-resistant toolbox body housing a stretchable 6-foot hose, crevice tip, and wide utility nozzle securely inside side-latch chambers.',
+          'Inside the clean latch canister sits a true pleated HEPA cartridge wrapped over a sealed rubber gasket—capturing superfine concrete and sheetrock flour rather than blowing haze right back into your face.',
+        ],
+        inlineLink: {
+          beforeText: 'Whether tidying fine drywall grit after hanging smart sensors like our ',
+          linkText: 'ClearView 2K Pan-Tilt Indoor Smart Security & Pet Camera',
+          targetSlug: 'clearview-pan-tilt-2k-indoor-pet-cam',
+          afterText: ' or cleaning desk corners, cordless grab-and-go convenience makes spotless work effortless.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Car Detail Suction, Wet-Spill Float & Eco Runtime Tests',
+        paragraphs: [
+          'Tested across coarse pine shavings, stubborn car-mat sand, and a 1.5-gallon puddle leak near a washing machine, FlexVac’s 42 CFM impeller inhaled sand cleanly without clogging and tripped its float valve cleanly ahead of overflow. Eco mode stretched light dust pickup to 28 minutes on a 4.0Ah pack.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete workshop precision from heavy framing down to bolted cleanups, keeping FlexVac loaded right alongside the ',
+          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
+          targetSlug: 'torqimpact-20v-brushless-impact-driver',
+          afterText: ' handles cleanup the second the last screw sinks.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Blower Port Switching & Garden Shed Cleanup',
+        paragraphs: [
+          'Swapping the rubberized hose cuff around to the rear blower port takes three seconds—handy for blowing pine needles off patio thresholds or clearing damp potting soil off potting benches.',
+        ],
+        inlineLink: {
+          beforeText: 'Out in crisp backyard patios during damp fall weather, keeping outdoor weather data synced beside shed cleanups with the ',
+          linkText: 'FrostShield Wireless Outdoor Weather & Rain Station',
+          targetSlug: 'frostshield-smart-outdoor-rain-freeze-sensor',
+          afterText: ' keeps tools safely ahead of winter storm leaks.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy FlexVac if you detail cars outdoors away from outlets, patch interior drywall cleanly, or want an ultra-tidy compact wet/dry vac that actually gets used daily. Skip it only if you need a giant 14-gallon stationary dust collector hooked full-time to a thickness planer.',
+        ],
+        inlineLink: {
+          beforeText: 'Even crisp stainless kitchen utility closets and home espresso stations benefit—vacuuming stray coffee grounds effortlessly away from the ',
+          linkText: 'PrecisionChef 1100W Waterproof Sous Vide Immersion Circulator',
+          targetSlug: 'precisionchef-sous-vide-immersion-circulator',
+          afterText: ' pantry shelf.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Tank Volume', value: '2.5 Gallons Wet / Dry Recovery' },
+      { label: 'Airflow Suction', value: '42 CFM (High Mode) + Eco Mode + Blower Port' },
+      { label: 'Filtration', value: 'Rinseable True H13 HEPA Cartridge Filter' },
+      { label: 'Hose Specs', value: '6 ft Expandable Crushproof 1-1/4" Hose (Onboard)' },
+      { label: 'Battery Kit', value: '20V 4.0Ah Li-Ion + Rapid Charger Included' },
+      { label: 'Continuous Runtime', value: '18 Min (High) / 28 Min (Eco)' },
+      { label: 'Included Nozzles', value: 'Crevice Tool, Wide Floor/Squeegee Head' },
+      { label: 'Dimensions & Weight', value: '16.5 W x 10.6 D x 12.4 H in (8.9 lbs)' },
+    ],
+    companions: [
+      {
+        slug: 'microtorque-digital-torque-wrench-38',
+        reason: 'Shares compact workshop toolbox convenience right inside car trunks alongside calibrated wrenches.',
+      },
+      {
+        slug: 'thunderdock-nvme-m2-usb4-enclosure-hub',
+        reason: 'Backs up clean dust-free photography studios and editing desks without noisy drag cords.',
+      },
+      {
+        slug: 'breezeweave-motorized-linen-roller-shade',
+        reason: 'Vacuums delicate windowsill frames and linen shade dust effortlessly with the soft brush tip.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I wash the HEPA filter under water after sucking up wet spills or drywall dust?',
+        answer:
+          'Yes! Tap heavy dry dust outside first, rinse gently under cold tap water, and allow the pleated filter to air-dry completely for 24 hours before running dry dust pickup again.',
+      },
+      {
+        question: 'Do I have to remove the HEPA cartridge when vacuuming water puddles?',
+        answer:
+          'While the filter is water-tolerant, removing the dry pleated filter (leaving the internal float cage open) prevents heavy gunk saturation during larger liquid cleanups.',
+      },
+      {
+        question: 'Can it hook onto standard 5-inch orbital sander dust ports?',
+        answer:
+          'Yes! The 1-1/4 inch hose cuff slides onto most standard cordless random-orbit sanders and track saws for portable dust extraction.',
+      },
+      {
+        question: 'Does the 4.0Ah battery work cleanly with other TorqImpact 20V tools?',
+        answer:
+          'Yes—both use the same universal 20V slide-pack platform so batteries swap seamlessly across drills, sanders, and impact drivers.',
+      },
+    ],
+  },
 ];

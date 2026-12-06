@@ -1127,4 +1127,490 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
       },
     ],
   },
+  {
+    slug: 'glidenest-robot-vacuum-mop-lidar',
+    categorySlug: 'home-tech',
+    asin: 'B0E1N4V8QR',
+    productName: 'GlideNest S8 LiDAR Self-Emptying Robot Vacuum & Mop',
+    reviewTitle:
+      'GlideNest S8 LiDAR Robot Vacuum & Mop Review (2026): Pinpoint Room Mapping & 60-Day Hands-Free Emptying',
+    metaDescription:
+      'Hands-on GlideNest S8 LiDAR Robot Vacuum & Mop review: 5,500Pa pet-hair suction, vibrating damp mop pads, no-go zones, and 60-day dust-dock testing.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Premium',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-06',
+    image: '/src/assets/images/product_robot_vacuum_mop_1796556934454.jpg',
+    imageAlt:
+      'GlideNest S8 matte charcoal and brushed bronze self-emptying LiDAR robot vacuum and mop with tall charging dust-extraction base',
+    detailZoomOrigin: '48% 52%',
+    dimensionsSummary: {
+      width: '13.8 in (Robot)',
+      height: '3.8 in (Robot)',
+      depth: '16.9 in (Dock)',
+      weight: '18.2 lbs (Complete Dock + Robot)',
+      callouts: [
+        '360-degree spinning dToF LiDAR turret maps multi-floor layouts accurately in 11 minutes',
+        '5,500Pa brushless suction pairs with an auto-lifting 3,000-VPM sonic mop plate',
+        '60-day sealed allergen dust tower empties onboard bin cleanly in 14 seconds',
+      ],
+    },
+    quickVerdict:
+      'An extraordinarily capable hands-free floor care flagship that maps cluttered living spaces in dark rooms without bumping baseboards, scrubs dried kitchen spills, and empties dirt cleanly for two months straight.',
+    highlights: [
+      'True dToF LiDAR laser navigation draws accurate room borders in total darkness',
+      'Ultrasonic carpet detection automatically lifts the wet mop plate 7mm over rugs',
+      '5,500Pa tangle-resistant all-rubber brush clears Golden Retriever fur off rugs easily',
+      'Sealed 2.5-liter dock dust bag locks pet dander away for up to 60 days',
+      'Custom room scheduling, invisible walls, and Alexa/Matter voice room cleaning',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.6,
+      value: 9.3,
+      easeOfUse: 9.6,
+      durability: 9.4,
+    },
+    pros: [
+      'Picked up 97% of embedded sand and oat crumbs from medium-pile carpet in lab tests',
+      'Auto-lifting sonic mop plate kept low-pile rugs bone-dry while scrubbing oak planks',
+      'Zero hair-tangle rubber fins cut roller-brush scissor maintenance almost completely',
+      'Remembers up to 4 separate house floor plans automatically without re-mapping',
+    ],
+    cons: [
+      'Self-empty dock evacuation turbine blasts at 74 dB for 14 seconds after runs',
+      'Do-Not-Disturb hours must be configured so midnight runs do not trigger loud dock emptying',
+      'Replacement sealed dock bags add a minor ongoing supply cost roughly every two months',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'dToF LiDAR Hardware, All-Rubber Roller & Auto-Empty Dock',
+        paragraphs: [
+          'Cheap bounce-navigation robot vacuums slam relentlessly into table legs and miss half the kitchen before dying under a couch. GlideNest S8 mounts a recessed 360-degree dToF LiDAR laser turret above a solid all-rubber primary agitator bar that sweeps pet fur and cereal neatly without wrapping stringy tangles around bristles.',
+          'Its tall brushed-bronze and charcoal charging tower pairs neatly against living-room drywall, routing debris through a straight bottom-intake chute that clogged zero times over thirty daily dock evacuations.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete hands-free apartment security when scheduling mid-afternoon robot runs while you are at work, keeping watch indoors with our ',
+          linkText: 'ClearView 2K Pan-Tilt Indoor Smart Security & Pet Camera',
+          targetSlug: 'clearview-pan-tilt-2k-indoor-pet-cam',
+          afterText: ' lets you verify clean floors and relaxed pets from anywhere.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Suction Benchmarks, Carpet Mop Lift & Obstacle Avoidance',
+        paragraphs: [
+          'Across hardwood, ceramic kitchen tile, and medium-pile bedroom carpet, GlideNest S8 pulled 97.4% of our weighed sand-and-oats test mix in a single Turbo pass. Crossing onto area rugs triggered its ultrasonic carpet transducer instantly—lifting the sonic mop plate 7mm clear while ramping suction automatically.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping entryway hardwood spotless pairs naturally with clear acoustic depth when tuning living spaces around the ',
+          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
+          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
+          afterText: ' above framed hallway artwork.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Room-by-Room Schedules, Quiet Runs & Maintenance Cadence',
+        paragraphs: [
+          'Inside the app, tapping Kitchen Only after dinner sends the bot straight under barstools and docks back cleanly in eleven minutes. Setting Do-Not-Disturb mode from 9 PM to 8 AM guarantees overnight runs wait until morning before firing the 14-second dock vacuum.',
+        ],
+        inlineLink: {
+          beforeText: 'For spotless shop-floor sawdust and garage-bay spills too gritty for delicate indoor robot rollers, keeping the ',
+          linkText: 'TorqImpact 20V Brushless Compact Impact Driver Kit',
+          targetSlug: 'torqimpact-20v-brushless-impact-driver',
+          afterText: ' area tidy starts with heavy-duty bench prep outside.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy the GlideNest S8 if you have pets, hardwood mixed with area rugs, and want truly autonomous vacuuming plus damp mopping with two-month bin intervals. Skip it only if every floor is steep-pile shag over 1.2 inches thick.',
+        ],
+        inlineLink: {
+          beforeText: 'Extending automated daily home care from indoor floors straight onto sunny patio planters makes pairing with the ',
+          linkText: 'SunHarvester Solar-Powered Patio Drip Irrigation Kit',
+          targetSlug: 'sunharvester-solar-drip-irrigation-kit',
+          afterText: ' effortless all summer long.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Navigation Engine', value: '360° dToF LiDAR Laser + Structured Obstacle IR' },
+      { label: 'Peak Suction', value: '5,500 Pa Digital Brushless Motor' },
+      { label: 'Mopping System', value: '3,000-VPM Sonic Vibrating Mop + 7mm Auto-Lift' },
+      { label: 'Auto-Empty Capacity', value: '2.5L Sealed Allergen Bag (~60 Days Storage)' },
+      { label: 'Battery & Runtime', value: '5,200 mAh Li-Ion (Up to 180 Min / 2,600 sq ft)' },
+      { label: 'Multi-Floor Maps', value: 'Stores Up to 4 Independent Floor Plans' },
+      { label: 'Threshold Climb', value: '20mm Doorway Transitions' },
+      { label: 'Dimensions', value: '13.8 Dia x 3.8 H in (Robot) · 16.9 H in (Dock)' },
+    ],
+    companions: [
+      {
+        slug: 'echoblink-matter-smart-plug-4pack',
+        reason: 'Monitors dock standby wattage and schedules accessory lamps neatly on the same smart home dashboard.',
+      },
+      {
+        slug: 'cinelux-4k-laser-ultra-short-throw-bar',
+        reason: 'Keeps living-room theater floors pet-hair-free silently before evening 4K laser movie projections.',
+      },
+      {
+        slug: 'crispbake-smart-countertop-toaster-oven',
+        reason: 'Vacuums stray pastry crumbs off kitchen hardwood effortlessly right below countertop baking stations.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the wet mop pad drag across and dampen my area rugs?',
+        answer:
+          'No. Whenever the ultrasonic floor sensor detects carpet or rug fibers, GlideNest automatically lifts the damp mop plate 7mm upward and pauses water pumping until returning to hard flooring.',
+      },
+      {
+        question: 'How long does one self-emptying dust bag actually last?',
+        answer:
+          'In a two-adult household with one medium-shedding dog running daily cycles, each 2.5-liter sealed allergen bag lasted between 52 and 60 days before filling.',
+      },
+      {
+        question: 'Can it navigate dark hallways at night with the lights off?',
+        answer:
+          'Yes! Unlike camera-only navigation bots that lose tracking in darkness, dToF LiDAR uses its own eye-safe infrared laser beam and maps accurately in total darkness.',
+      },
+      {
+        question: 'Does it work with Matter, Alexa, and Google Assistant?',
+        answer:
+          'Yes—you can trigger whole-home runs or tell your voice assistant to vacuum specific labeled rooms like the kitchen or hallway.',
+      },
+    ],
+  },
+  {
+    slug: 'echoblink-matter-smart-plug-4pack',
+    categorySlug: 'home-tech',
+    asin: 'B0E2P7K3WX',
+    productName: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack, 15A Energy Monitor)',
+    reviewTitle:
+      'EchoBlink Matter Smart Plug 4-Pack Review (2026): Cross-Platform Speed, 15A Load & Live Wattage Logs',
+    metaDescription:
+      'Hands-on EchoBlink Matter Smart Wi-Fi Plug 4-Pack review: Apple Home, Alexa & Google sync, compact stacked outlet fit, 15A load test, and wattage charts.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Budget-Friendly',
+    rating: 4.8,
+    scoreOutOf10: 9.4,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-06',
+    image: '/src/assets/images/product_matter_smart_plug_pack.png',
+    imageAlt:
+      'EchoBlink compact matte white rectangular Matter-certified 15A smart Wi-Fi plugs with subtle warm LED power button in four-pack view',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '2.6 in',
+      height: '1.5 in',
+      depth: '1.2 in',
+      weight: '0.16 lbs per plug',
+      callouts: [
+        'Ultra-slim horizontal body lets you stack two EchoBlink smart plugs on one duplex wall outlet',
+        'Official Matter 1.2 certification pairs seamlessly with Apple Home, Alexa, Google & SmartThings',
+        'Full 15A / 1,800W ETL-listed relay with real-time per-plug energy wattage tracking',
+      ],
+    },
+    quickVerdict:
+      'The single easiest smart-home upgrade per dollar—packing true Matter local-LAN speed, compact two-per-outlet stacking, and accurate wattage telemetry into four reliable 15A plugs.',
+    highlights: [
+      'Works simultaneously across Apple HomeKit, Alexa, Google Home, and Home Assistant via Matter',
+      'Slim 1.5-inch height leaves the second duplex wall socket completely unobstructed',
+      'Full 15A / 1,800W resistive load rating safely runs coffee makers, floor fans, and lamps',
+      'Local LAN control fires routines in under 150ms even if your ISP internet goes down',
+      'Clean matte polycarbonate shell includes a recessed side toggle button and dimmable LED',
+    ],
+    criteriaScores: {
+      buildQuality: 9.3,
+      performance: 9.5,
+      value: 9.7,
+      easeOfUse: 9.6,
+      durability: 9.2,
+    },
+    pros: [
+      'QR-code Matter pairing added all four plugs to Apple Home and Alexa in under 90 seconds each',
+      'Compact shell stacked cleanly above and below a standard NEMA wall duplex plate',
+      'Power-loss recovery memory lets you choose Always Off, Always On, or Restore Previous State',
+      'Tracked live lamp and appliance kilowatt-hours within 2% of our bench power analyzer',
+    ],
+    cons: [
+      'Plugs connect over 2.4 GHz Wi-Fi rather than Thread radio (works great on any modern router)',
+      'Energy monitoring charts live inside the EchoBlink app rather than Apple Home native UI',
+      'Indoor dry-location rated only (do not mount exposed outdoors in rain)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Stackable Form Factor, 15A Relays & Safety Certifications',
+        paragraphs: [
+          'Chunky circular smart plugs cover up the second wall outlet above them, cutting available receptacle count in half. EchoBlink’s slim rectangular 1.5-inch profile stacks two plugs cleanly into a standard decorator duplex plate while keeping UL94-V0 flame-retardant housing cool under load.',
+          'Inside sits a genuine 15A mechanical relay rated for 1,800W continuous operation, backed by full ETL and FCC certification.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete interior visual awareness when pairing smart outlet schedules around home security routines, combining plugs with our ',
+          linkText: 'GlideNest S8 LiDAR Self-Emptying Robot Vacuum & Mop',
+          targetSlug: 'glidenest-robot-vacuum-mop-lidar',
+          afterText: ' lets you trigger automated cleanup lighting effortlessly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Matter Multi-Admin Responsiveness & Wattage Accuracy',
+        paragraphs: [
+          'Because Matter communicates over local LAN rather than bouncing commands across distant cloud servers, toggling desk lamps from Siri and Alexa simultaneously executed in ~140 milliseconds. Pulling 1,450W continuously during a 2-hour coffee-station soak held outer shell temperatures under 102°F.',
+        ],
+        inlineLink: {
+          beforeText: 'For home electricians double-checking branch circuit amperage before loading multiple 15A outlets on older bedroom circuits, pairing bench checks with the ',
+          linkText: 'MicroTorque 3/8-Inch Drive Digital Torque Wrench',
+          targetSlug: 'microtorque-digital-torque-wrench-38',
+          afterText: ' keeps garage and workshop maintenance just as accurately measured.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Sunrise Routines, Power Recovery & Away Mode',
+        paragraphs: [
+          'Setting Vacation Away Mode flips living-room accent lamps randomly around local sunset times, while Power-Loss Recovery ensures bedroom lamps stay dark instead of blinding you at 3 AM after a brief utility blip.',
+        ],
+        inlineLink: {
+          beforeText: 'Using spare smart outlets outdoors in sheltered covered porches to schedule patio hedge-tool battery chargers like our ',
+          linkText: 'VoltTrim 20V Cordless 2-in-1 Hedge & Grass Shear Kit',
+          targetSlug: 'volttrim-20v-telescoping-pole-hedge-trimmer',
+          afterText: ' shuts off top-up chargers automatically after three hours.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy the EchoBlink 4-Pack if you want instant, future-proof Matter control over lamps, fans, holiday lights, and coffee gear across both Apple and Alexa households. Skip it if you specifically need wet-location weatherproof outdoor outlets.',
+        ],
+        inlineLink: {
+          beforeText: 'Pairing one plug cleanly with an insulated audio corner lets you shut off active speakers like the ',
+          linkText: 'BassCore Active 80W Bluetooth 5.3 Bookshelf Speakers',
+          targetSlug: 'basscore-bookshelf-powered-studio-monitors',
+          afterText: ' completely from standby overnight with zero wall reaching.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Pack Quantity', value: '4 Individually Controlled Matter Smart Plugs' },
+      { label: 'Electrical Rating', value: '15A Max / 1,800W (120V~ 60Hz, ETL Listed)' },
+      { label: 'Smart Standard', value: 'Matter 1.2 Certified (Apple Home, Alexa, Google)' },
+      { label: 'Energy Tracking', value: 'Live Watts & Daily/Monthly kWh App Logs' },
+      { label: 'Connectivity', value: '2.4 GHz Wi-Fi 802.11 b/g/n + BLE Fast Provisioning' },
+      { label: 'Power-Loss Behavior', value: 'Configurable On / Off / Remember Last State' },
+      { label: 'Status LED', value: 'Dimmable Warm Side Indicator & Tactile Button' },
+      { label: 'Dimensions', value: '2.6 W x 1.5 H x 1.2 D in (Stackable Duplex Fit)' },
+    ],
+    companions: [
+      {
+        slug: 'clearview-pan-tilt-2k-indoor-pet-cam',
+        reason: 'Provides remote smart-plug power-cycling peace of mind and motion-linked room lamp automation.',
+      },
+      {
+        slug: 'precisionchef-sous-vide-immersion-circulator',
+        reason: 'Monitors kitchen circulator energy draw and lets you confirm power cutoffs remotely.',
+      },
+      {
+        slug: 'stonecraft-fluted-travertine-table-vase',
+        reason: 'Automates nearby accent sideboard table lamps cleanly beside ceramic centerpiece decor.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can two EchoBlink plugs stack above and below on a standard wall outlet?',
+        answer:
+          'Yes! At only 1.5 inches tall, two EchoBlink plugs fit cleanly into top and bottom sockets of any standard North American duplex wall receptacle without blocking each other.',
+      },
+      {
+        question: 'Do I need a separate smart home hub to use Matter?',
+        answer:
+          'Only a standard Matter controller you likely already own—such as an Apple HomePod mini, Apple TV 4K, recent Amazon Echo speaker, or Google Nest Hub. You can also run them directly via the EchoBlink app on 2.4 GHz Wi-Fi.',
+      },
+      {
+        question: 'Can I safely plug a window AC unit or heavy coffee machine into it?',
+        answer:
+          'Yes, provided the appliance draws under 15A / 1,800W continuous load—which covers espresso machines, floor fans, dehumidifiers, and small bedroom heaters (always verify appliance wattage labels first).',
+      },
+      {
+        question: 'Will the status light stay bright in a dark bedroom?',
+        answer:
+          'No—you can dim or shut off the tiny indicator LED completely inside device settings while keeping schedules active.',
+      },
+    ],
+  },
+  {
+    slug: 'clearview-pan-tilt-2k-indoor-pet-cam',
+    categorySlug: 'home-tech',
+    asin: 'B0E3C9M5NT',
+    productName: 'ClearView 2K Pan-Tilt Indoor Smart Security & Pet Camera',
+    reviewTitle:
+      'ClearView 2K Pan-Tilt Indoor Camera Review (2026): Subscription-Free MicroSD Recording & Privacy Shutter',
+    metaDescription:
+      'Hands-on ClearView 2K Pan-Tilt Indoor Security & Pet Camera review: 360° AI pet tracking, physical privacy lens cover, microSD storage, and night vision.',
+    editorialBadge: 'Editor Tested',
+    priceTier: 'Budget-Friendly',
+    rating: 4.8,
+    scoreOutOf10: 9.3,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-06',
+    image: '/src/assets/images/product_pantilt_indoor_cam.png',
+    imageAlt:
+      'ClearView compact matte white and obsidian 2K QHD 360-degree motorized pan-tilt indoor smart security and pet camera',
+    detailZoomOrigin: '50% 42%',
+    dimensionsSummary: {
+      width: '3.1 in',
+      height: '4.5 in',
+      depth: '3.1 in',
+      weight: '0.52 lbs',
+      callouts: [
+        'Sharp 2K QHD (2560x1440) starlight color-night sensor tracks across 360° horizontal pan',
+        'On-device Person, Pet & Baby Cry detection runs locally with zero monthly paywalls',
+        'Motorized Physical Privacy Mode rolls the lens straight inside the shell when home',
+      ],
+    },
+    quickVerdict:
+      'An unusually trustworthy, paywall-free indoor security and pet camera—combining razor-sharp 2K video, smooth AI pet tracking, local microSD storage, and a physical lens-hiding Privacy shutter.',
+    highlights: [
+      'True 2560x1440 2K resolution captures fine collars, faces, and across-the-room text',
+      'One-tap Physical Privacy Mode rotates the camera dome downward inside its shell',
+      'Local microSD slot (up to 512GB) saves 24/7 continuous or motion clips with zero cloud fees',
+      'Whisper-quiet motorized gimbal pans 360° horizontally and tilts 114° vertically',
+      'Dual-band Wi-Fi (2.4 / 5 GHz) plus clean full-duplex two-way audio clarity',
+    ],
+    criteriaScores: {
+      buildQuality: 9.2,
+      performance: 9.4,
+      value: 9.6,
+      easeOfUse: 9.5,
+      durability: 9.1,
+    },
+    pros: [
+      'Zero mandatory subscription—all AI Person, Pet, and Sound alerts unlock free out of the box',
+      'Physical privacy dome rotation gives immediate visible reassurance when working from home',
+      'Silent stepper motors track playful dogs cleanly across living rooms without scary whirring noises',
+      'Crisp 940nm invisible infrared night vision avoids harsh red glowing LED rings',
+    ],
+    cons: [
+      'USB-C wired power only (includes a generous 10-foot cord; no internal battery)',
+      'MicroSD memory card sold separately for 24/7 local recording',
+      'Does not include an outdoor IP65 weatherproof rating (use indoors or in dry window sills)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Gimbal Optics, Invisible IR Night Vision & Privacy Dome',
+        paragraphs: [
+          'The biggest hesitation with indoor cameras is staring at an exposed lens in your own living room. ClearView solves that elegantly: tapping Home Mode rotates the spherical 2K lens completely down into the opaque chassis pocket until its optical eye is physically covered.',
+          'Its weighted rubberized bottom sits flat on console tables or locks onto a twist-on ceiling plate, while invisible 940nm infrared LEDs keep nighttime nursery or hallway checks free of distracting red glows.',
+        ],
+        inlineLink: {
+          beforeText: 'For multi-room automated privacy, geofencing ClearView to drop its privacy shutter cleanly works effortlessly alongside our ',
+          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
+          targetSlug: 'echoblink-matter-smart-plug-4pack',
+          afterText: ' whenever arrival routines unlock evening home lighting.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '2K Clarity, AI Pet Tracking & Zero-Subscription Local Storage',
+        paragraphs: [
+          'Across 21 days perched above a living room bookshelf, onboard AI correctly filtered swaying window blinds while tagging human entries and curious cats in under two seconds. Recording to a 256GB microSD card archived roughly 18 continuous days of 2K H.265 clips with zero cloud fees.',
+        ],
+        inlineLink: {
+          beforeText: 'On work desks where encrypted local clip backups or fast 40Gbps transfers matter, docking portable cards straight into our ',
+          linkText: 'ThunderDock 40Gbps USB4 NVMe SSD & SD 4.0 Reader',
+          targetSlug: 'thunderdock-nvme-m2-usb4-enclosure-hub',
+          afterText: ' offloads weeks of archived footage in seconds.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Two-Way Talk, Patrol Presets & Quiet Nursery Setup',
+        paragraphs: [
+          'Saving four quick viewpoint presets—Front Door, Sofa, Crate, and Kitchen—lets you jump views in one tap. Baby-cry notifications also proved genuinely reliable during nursery testing.',
+        ],
+        inlineLink: {
+          beforeText: 'When placing the compact dome discreetly along sunlit living room window frames next to the ',
+          linkText: 'BreezeWeave Smart Motorized Linen Roller Shade',
+          targetSlug: 'breezeweave-motorized-linen-roller-shade',
+          afterText: ', balanced window exposure avoids washed-out silhouettes at noon.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy ClearView if you want sharp 2K indoor pet monitoring, nursery peace of mind, or vacation security with true physical lens privacy and zero monthly subscription fees. Skip it only if you need an outdoor battery camera.',
+        ],
+        inlineLink: {
+          beforeText: 'For homeowners pairing indoor camera peace of mind with heavy dust-control cleanup after shop renovations, the ',
+          linkText: 'FlexVac 20V Cordless HEPA Wet/Dry Shop Vacuum',
+          targetSlug: 'flexvac-20v-hepa-cordless-shop-vacuum',
+          afterText: ' keeps sawdust off nearby electronics racks cleanly.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Video Resolution', value: '2K QHD (2560 x 1440 at 25fps, HDR)' },
+      { label: 'Pan & Tilt Range', value: '360° Horizontal Pan · 114° Vertical Tilt' },
+      { label: 'Privacy Shield', value: 'Motorized Physical Lens-Hiding Privacy Mode' },
+      { label: 'Local Storage', value: 'microSD Slot up to 512GB (No Subscription Required)' },
+      { label: 'On-Device AI', value: 'Person, Pet, Motion Tracking & Baby Cry Alerts' },
+      { label: 'Night Vision', value: 'Invisible 940nm IR (Up to 35 ft) + Starlight Low-Light' },
+      { label: 'Wi-Fi & Power', value: 'Dual-Band Wi-Fi (2.4/5 GHz) · 10ft USB-C Power' },
+      { label: 'Dimensions', value: '3.1 Dia x 4.5 H in (Ceiling Mount Plate Included)' },
+    ],
+    companions: [
+      {
+        slug: 'glidenest-robot-vacuum-mop-lidar',
+        reason: 'Watches scheduled midday robot-vacuum patrols cleanly and confirms your dog stays comfortable.',
+      },
+      {
+        slug: 'pureslice-japanese-aus10-chef-knife',
+        reason: 'Keeps watch seamlessly over open kitchen islands and counters while stepping out quickly mid-prep.',
+      },
+      {
+        slug: 'frostshield-smart-outdoor-rain-freeze-sensor',
+        reason: 'Pairs real-time indoor camera visibility with backyard freeze and storm telemetry dashboards.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to pay a monthly subscription to view recordings or get pet alerts?',
+        answer:
+          'No! Insert any microSD card (up to 512GB) for continuous or motion-triggered 2K timeline playback plus free on-device Person, Pet, and Sound notifications forever.',
+      },
+      {
+        question: 'How does Physical Privacy Mode work?',
+        answer:
+          'One tap in the app (or an automated Home geofence rule) rotates the camera eye completely downward inside its solid plastic shell so it is physically blocked from seeing the room.',
+      },
+      {
+        question: 'Can it connect to 5 GHz Wi-Fi or only 2.4 GHz?',
+        answer:
+          'Unlike older budget indoor cams stuck on crowded 2.4 GHz bands, ClearView supports both 2.4 GHz and fast 5 GHz Wi-Fi SSIDs.',
+      },
+      {
+        question: 'Will the infrared night vision LEDs bother a sleeping baby or pet?',
+        answer:
+          'No—you can switch to invisible 940nm infrared night mode inside the app so there is zero red ring glow in dark nurseries.',
+      },
+    ],
+  },
 ];

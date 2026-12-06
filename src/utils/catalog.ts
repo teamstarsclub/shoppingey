@@ -27,8 +27,106 @@ const PRICE_TIER_RANK: Record<PriceTier, number> = {
   Premium: 3,
 };
 
-export function getAmazonAffiliateUrl(asin: string): string {
-  return `https://amazon.com/dp/${asin.trim()}?tag=${SITE_CONFIG.affiliateTag}`;
+const AMAZON_SEARCH_QUERIES: Record<string, string> = {
+  // 1. Home & Tech
+  B081C4JN51: '2K Smart Wi-Fi Video Doorbell',
+  B07G95FFN3: '6-Outlet Smart Wi-Fi Surge Power Strip',
+  B09TL9DT6P: 'AXE5400 Tri-Band Wi-Fi 6E Mesh System',
+  B09XXS48P8: 'Smart Wi-Fi Learning Thermostat',
+  B07HXFKMYR: 'Fingerprint Wi-Fi Smart Deadbolt Lock',
+  B09M7KP4TX: 'H13 True HEPA Smart Wi-Fi Air Purifier',
+  B0D4M8K2QP: 'Matter Thread Smart Dimmer Switch 4-Pack',
+  B0D9F4P7MX: 'Smart Wi-Fi Water Leak Detector Kit',
+  B0E1N4V8QR: 'LiDAR Self-Emptying Robot Vacuum and Mop',
+  B0E2P7K3WX: 'Matter Smart Wi-Fi Plug Energy Monitoring 4-Pack',
+  B0E3C9M5NT: '2K Pan-Tilt Indoor Smart Security Pet Camera',
+
+  // 2. Home Electronics
+  B09SL7KP4M: '3.1.2 Dolby Atmos Soundbar Wireless Subwoofer',
+  B0C3M8VN2X: '1080p Auto-Focus Portable LED Smart Projector',
+  B0B7X4KR9P: '100W 6-Port GaN USB-C Desktop Charging Station',
+  B0D1Q6WN8H: '4K HDR Dolby Vision Streaming Media Player',
+  B09T5JKL2Z: 'Hybrid ANC Over-Ear Bluetooth Headphones',
+  B0C8V2MR4Y: '11-in-1 Dual 4K USB-C Docking Station',
+  B0D7N3R9VK: '16 Inch 2.5K IPS Portable USB-C Monitor',
+  B0D6K3N8VR: 'Qi2 3-in-1 Foldable Magnetic Wireless Charging Stand',
+  B0E4L6R2YP: '4K UHD Laser Home Theater Projector',
+  B0E5B8W4KV: 'Powered Active Bluetooth Optical Bookshelf Speakers',
+  B0E6T1D7MZ: '40Gbps USB4 NVMe SSD Enclosure Hub',
+
+  // 3. Home & Kitchen
+  B089TQWJKK: '8-Quart Dual-Basket Air Fryer',
+  B07T1CH2HH: 'Variable Temperature Gooseneck Electric Kettle',
+  B0B1JPPG2L: 'Compact Espresso Machine with Milk Frother',
+  B0855B5Z6F: '1400W Countertop Blender',
+  B07H8WTFHW: 'Bluetooth Smart Wireless Meat Thermometer',
+  B08V4K9RM2: 'Stainless Steel Vacuum Food Sealer Machine',
+  B0D2P6L8WX: 'Conical Burr Electric Coffee Grinder',
+  B0C9L5T2WQ: '6-Quart Enameled Cast Iron Dutch Oven',
+  B0E7K3N9PL: 'Convection Air Fry Countertop Toaster Oven',
+  B0E8S5J2VR: '1100W Waterproof Sous Vide Immersion Circulator',
+  B0E9M2F6HT: '8-Inch Hammered AUS-10 Japanese Chef Knife',
+
+  // 4. Home Decor
+  B0844YGLR8: 'Cordless Rechargeable Brass LED Table Lamp',
+  B0BRDV9LZL: 'Solid Walnut Floating Wall Shelves Set of 3',
+  B0CKZDD9V9: 'Brushed Brass Arched Full-Length Mirror',
+  B0BQ3RFH9Y: 'Low-Pile Washable Geometric Area Rug',
+  B0CZ5DBL4Y: 'Matte Ceramic Ultrasonic Essential Oil Diffuser',
+  B0B8K4VN2M: 'Brushed Brass Linen Arc Floor Lamp',
+  B0D5Q9M4YT: 'Belgian Linen Waffle Blanket Throw',
+  B0D3H7W5JP: '12-Inch Solid Oak Silent Wall Clock',
+  B0F1A8Q4LM: 'Cordless Brass LED Picture Light',
+  B0F2V5X9CW: 'Matte Ceramic Fluted Vase Set 3-Piece',
+  B0F3R7H1KP: 'Smart Motorized Rechargeable Linen Roller Shade',
+
+  // 5. Tools
+  B00ET5VMTU: '20V Brushless Cordless Drill Driver Kit',
+  B076C3TB8P: '165ft Digital Laser Distance Measure',
+  B0BGWRWRX2: 'Precision Electric Screwdriver Kit',
+  B071J55SQB: '5-in-1 Digital Wall Stud and Wire Finder',
+  B08JPTWJW4: '2000-Lumen Folding Magnetic LED Work Light',
+  B09P4XRM7L: '360 Green-Beam Cross-Line Laser Level',
+  B0D8R4H6ZN: 'True-RMS 600A AC DC Digital Clamp Multimeter',
+  B0C7M2R9KL: '20V Brushless 5-Inch Cordless Orbital Sander',
+  B0F4D9B3NX: '20V Brushless Cordless Impact Driver Kit',
+  B0F5W2G8JQ: '3/8-Inch Drive Digital Torque Wrench',
+  B0F6V4C6RY: '20V Cordless Wet Dry HEPA Shop Vacuum',
+
+  // 6. Gardening Gadgets
+  B0758VJFS8: 'Smart Wi-Fi Dual-Zone Hose Watering Timer',
+  B0H1BLGRX1: '4-in-1 Digital Soil pH Moisture Meter',
+  B08T1JZB4B: '21V Brushless Cordless Electric Pruning Shears',
+  B0GVJFHJ5M: 'Die-Cast Aluminum Solar Pathway Lights',
+  B0CTRV8ZBZ: '12-Pod Smart LED Hydroponic Herb Garden',
+  B09W6KLM3P: '100ft Retractable Garden Hose Reel Wall Mount',
+  B0D9W2K7BM: 'Dual-Chamber Tumbling Composter',
+  B0D1Y8C4NZ: '2-Gallon Battery Powered Garden Sprayer',
+  B0F7G6P1TW: 'Solar Powered Patio Drip Irrigation Kit',
+  B0F8H8N5KS: '20V Cordless 2-in-1 Hedge Grass Shear',
+  B0F9F1L9VM: 'Wireless Outdoor Weather Station Rain Gauge',
+};
+
+export function resolveAmazonSearchQuery(asin: string, productName?: string): string {
+  const cleanAsin = asin.trim();
+  const mapped = AMAZON_SEARCH_QUERIES[cleanAsin];
+  if (mapped) return mapped;
+
+  const fallbackName = productName ?? REVIEWS.find((r) => r.asin === cleanAsin)?.productName;
+  if (fallbackName) {
+    const words = fallbackName.replace(/[()&,+]/g, ' ').trim().split(/\s+/);
+    return (words.length > 2 ? words.slice(1) : words).join(' ');
+  }
+  return cleanAsin;
+}
+
+export function getAmazonAffiliateUrl(asin: string, productName?: string): string {
+  const query = resolveAmazonSearchQuery(asin, productName);
+  const params = new URLSearchParams({
+    k: query,
+    tag: SITE_CONFIG.affiliateTag,
+  });
+  return `https://www.amazon.com/s?${params.toString()}`;
 }
 
 export function getCategoryBySlug(

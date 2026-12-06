@@ -1,8 +1,10 @@
 import React from 'react';
+import { getAmazonAffiliateUrl } from '../utils/catalog';
 import { resolveAssetUrl } from '../utils/router';
 
 export interface AmazonAffiliateButtonProps {
   asin: string;
+  productName?: string;
   showHelperText?: boolean;
   compact?: boolean;
   align?: 'left' | 'center';
@@ -13,18 +15,21 @@ const REMOTE_BUTTON_IMAGE = 'https://g.top4top.io/p_390434fjf1.png';
 
 /**
  * Reusable Amazon Associates Affiliate CTA Button.
- * Renders the exact required HTML anchor & image markup sitewide where ONLY the ASIN changes.
+ * Links cleanly to live Amazon search results for the reviewed product type with
+ * the site's official affiliate tag so shoppers never hit discontinued/404 ASIN pages.
  * If the external host (g.top4top.io) fails to load (e.g., expired SSL certificate),
  * seamlessly falls back to the identical local copy of the same 780x241 button PNG.
  */
 export const AmazonAffiliateButton: React.FC<AmazonAffiliateButtonProps> = ({
   asin,
+  productName,
   showHelperText = true,
   compact = false,
   align = 'left',
   className = '',
 }) => {
   const cleanAsin = asin.trim();
+  const affiliateHref = getAmazonAffiliateUrl(cleanAsin, productName);
   const alignmentClass = align === 'center' ? 'items-center text-center' : 'items-start text-left';
 
   return (
@@ -36,7 +41,7 @@ export const AmazonAffiliateButton: React.FC<AmazonAffiliateButtonProps> = ({
       )}
       <div className={compact ? 'w-[144px] shrink-0' : 'inline-block max-w-[240px] w-full'}>
         <a
-          href={`https://amazon.com/dp/${cleanAsin}?tag=liveblog36507-20`}
+          href={affiliateHref}
           className="amazon-affiliate-button"
           rel="sponsored nofollow noopener noreferrer"
           target="_blank"
