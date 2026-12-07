@@ -1195,10 +1195,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Even better: when the 5,000 mAh cell needs recharging after three weeks of evening glow, the entire upper light bar slides cleanly off hidden neodymium dock magnets so your wall screws stay untouched.',
         ],
         inlineLink: {
-          beforeText: 'For complete architectural room balance underneath framed brass sconces, anchoring tabletop height nearby with the ',
-          linkText: 'StoneCraft Hand-Turned Matte Ceramic Fluted Vase Set',
-          targetSlug: 'stonecraft-fluted-travertine-table-vase',
-          afterText: ' echoes museum gallery warmth cleanly on console tables.',
+          beforeText: 'For complete architectural room texture that absorbs living-room echo behind illuminated gallery frames while pairing rich wood warmth cleanly with champagne brass hardware, mounting our ',
+          linkText: 'DriftWood Acoustic Walnut Wood Slat Wall Panels (4-Pack)',
+          targetSlug: 'driftwood-acoustic-wood-slat-wall-panels',
+          afterText: ' turns blank drywall into tailored mid-century cabinetry in two hours.',
         },
       },
       {
@@ -1357,10 +1357,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Each base is finished with recessed dark cork pads so sliding vases across dining buffets never leaves swirl scratches.',
         ],
         inlineLink: {
-          beforeText: 'For cohesive living room vignettes where warm gallery glow traces every vertical ceramic ridge at dusk, positioning the trio below our ',
-          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
-          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
-          afterText: ' creates effortless boutique shadow contrast.',
+          beforeText: 'For cozy evening warmth framing travertine stoneware textures with gentle candlelight across dining sideboards, styling our ',
+          linkText: 'HearthAura Brushed Brass & Glass Hurricane Candle Lantern Set',
+          targetSlug: 'hearthaura-brass-glass-hurricane-lantern-set',
+          afterText: ' alongside neutral vases balances matte stone with warm golden reflection.',
         },
       },
       {
@@ -1609,6 +1609,330 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Does the motor stop safely if someone leaves a mug on the sill?',
         answer:
           'Yes—electronic stall sensing halts gentle downward motion if unexpected upward resistance occurs.',
+      },
+    ],
+  },
+  {
+    slug: 'driftwood-acoustic-wood-slat-wall-panels',
+    categorySlug: 'home-decor',
+    asin: 'B0G7W3J6YM',
+    productName: 'DriftWood Acoustic Walnut Wood Slat Wall Panels (4-Pack)',
+    reviewTitle:
+      'DriftWood Acoustic Wood Slat Panels Review (2026): True NRC 0.85 Echo Reduction & Seamless Trim-to-Fit Install',
+    metaDescription:
+      'Hands-on DriftWood Acoustic Walnut Wood Slat Wall Panels review: NRC 0.85 felt sound absorption, real oak veneer finish, DIY adhesive or screw mounting.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-07',
+    image: '/src/assets/images/product_wood_slat_panels_1796660810576.jpg',
+    imageAlt:
+      'DriftWood four-pack of fluted dark oiled American walnut wood slat acoustic wall panels backed by thick charcoal recycled felt',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '23.6 in (Per Panel)',
+      height: '47.2 in (Per Panel)',
+      depth: '0.85 in',
+      weight: '31.5 lbs (4-Pack Coverage ~31 sq ft)',
+      callouts: [
+        'Genuine oiled American walnut wood veneer laminated cleanly over rigid MDF ribs',
+        '9mm dense recycled acoustic polyester felt absorbs harsh vocal echo (NRC up to 0.85)',
+        'Ships as four modular 23.6" x 47.2" panels covering ~31 sq ft with zero visible seams',
+      ],
+    },
+    quickVerdict:
+      'The single highest-impact architectural upgrade you can install in one Saturday afternoon—instantly taming booming home-office Zoom echo and movie slap-back while transforming flat drywall into custom millwork.',
+    highlights: [
+      'Natural book-matched American walnut wood grain (zero shiny fake plastic vinyl contact wrap)',
+      'Heavyweight 9mm obsidian charcoal acoustic felt core cuts room reverb dramatically (NRC 0.85)',
+      'Easy 48-inch modular sizing fits standard sedan backseats and trims neatly with a fine-tooth saw',
+      'Install flat with included black drywall screws right through felt OR heavy-duty construction adhesive',
+      'Four-panel bundle seamlessly covers an 8-ft wide accent headboard or studio media wall',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.5,
+      durability: 9.6,
+    },
+    pros: [
+      'Clap-test echo in an empty 11x13 hardwood study dropped noticeably the moment all four panels went up',
+      '3-sided wrapped walnut veneer hides raw brown MDF side edges even from sharp hallway side angles',
+      'Concealed matte-black mounting screws vanish completely inside dark shadow-gap felt slots',
+      'Seamless tongue-gap spacing between adjoining panels makes a 4-panel run look like one continuous custom wall',
+    ],
+    cons: [
+      'Requires a fine-tooth handsaw or jigsaw to trim around electrical light switches and outlet boxes',
+      'Construction adhesive alone holds permanently on paint—choose black screws through felt if you rent',
+      'Each carton weighs over 31 lbs; have a helper spot panels level during the first adhesive press',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Real Oiled Walnut Veneer, 9mm Felt Core & Invisible Seams',
+        paragraphs: [
+          'Foam acoustic egg-crate tiles ruin living-room style, while cheap peel-and-stick plastic slat decals bubble awkwardly and reflect zero sound. DriftWood staples precision-spaced walnut-veneered battens onto an architectural 9mm high-density recycled polyester felt board—wrapping real wood veneer cleanly down all three visible slat faces so angled views show rich timber grain rather than cheap brown edges.',
+          'Better yet, each right-hand edge finishes with half-spacing felt overlap so sliding Panel 2 neatly beside Panel 1 hides vertical joints completely.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete organic gallery balance where sculptural ceramics echo clean vertical fluting rhythms right in front of walnut slat accents, pairing panels with our ',
+          linkText: 'StoneCraft Hand-Turned Matte Ceramic Fluted Vase Set',
+          targetSlug: 'stonecraft-fluted-travertine-table-vase',
+          afterText: ' grounds console tables effortlessly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Room Reverb Drop, NRC Acoustic Feel & Home Office Sound',
+        paragraphs: [
+          'Measuring a bare hardwood home study before and after covering 31 square feet behind a webcam desk, sharp 1kHz–4kHz voice slap-back dropped dramatically—giving podcast mics and video calls crisp studio intimacy without sterile recording-booth foam ugliness.',
+        ],
+        inlineLink: {
+          beforeText: 'Mounting warm dark-walnut acoustic wall treatment cleanly behind studio gear pairs effortlessly alongside our ',
+          linkText: 'PureWave 1500VA Pure Sine Wave UPS Battery Backup',
+          targetSlug: 'purewave-1500va-sine-wave-ups-backup',
+          afterText: ' and studio power stations tucked neatly below.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Screw vs Adhesive Mounting & Cutting Outlet Boxes',
+        paragraphs: [
+          'Renters love driving nine matte-black screws per panel straight through the dark charcoal felt backing—holes disappear invisibly into shadow grooves—while homeowners trimming around duplex wall outlets score the felt with a sharp utility knife and zip through single slats in ten seconds.',
+        ],
+        inlineLink: {
+          beforeText: 'Making buttery flush outlet notches and clean top-rail cuts takes zero frustration outdoors when sizing panels beside our ',
+          linkText: 'RapidHeat 1800W Portable Countertop Induction Cooktop Burner',
+          targetSlug: 'rapidheat-1800w-portable-induction-cooktop',
+          afterText: ' adjacent open studio dining partitions.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy DriftWood if you want designer millwork behind a bed headboard, OLED media console, or echoing home-office Zoom desk at DIY weekend speed. Skip it only inside steamy shower bathrooms where raw indoor timber veneer should avoid soaking spray.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping porch perimeter wood trim clean while installing smart outdoor floodlights smoothly pairs indoor architectural refinement with our ',
+          linkText: 'LumiBlind 2K Solar Outdoor Floodlight Security Camera',
+          targetSlug: 'lumiblind-solar-floodlight-camera-2k',
+          afterText: ' guarding entry driveways outside.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Pack Coverage', value: '4 Panels (23.6" x 47.2" Each = ~31 sq ft Total)' },
+      { label: 'Acoustic Core', value: '9mm High-Density Recycled Polyester Felt (NRC ~0.85)' },
+      { label: 'Wood Facing', value: '3-Side Wrapped Natural American Walnut Veneer' },
+      { label: 'Panel Thickness', value: '0.85 in Total Depth (0.47" Slat + 0.38" Felt)' },
+      { label: 'Mounting Style', value: 'Screws Through Felt (Included) or Grab Adhesive' },
+      { label: 'VOC Safety', value: 'Zero Added Formaldehyde · Low-VOC Water Oiled Wood' },
+      { label: 'Cutting Method', value: 'Utility Knife (Felt) + Fine-Tooth Saw / Circular Blade' },
+      { label: 'Carton Weight', value: '31.5 lbs Complete 4-Panel Box' },
+    ],
+    companions: [
+      {
+        slug: 'hearthaura-brass-glass-hurricane-lantern-set',
+        reason: 'Warm brushed brass candlelight glows gorgeously against vertical dark walnut wood shadows.',
+      },
+      {
+        slug: 'snapcut-20v-brushless-reciprocating-saw',
+        reason: 'Makes rapid plunge cuts around awkward wall thermostat or duplex junction boxes effortless during install.',
+      },
+      {
+        slug: 'raincatch-50gal-rainwater-barrel-system',
+        reason: 'Extends thoughtful sustainable home materials from recycled acoustic felt indoors to rainwater harvesting outside.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I cut DriftWood panels to fit snugly around light switches or angled vaulted ceilings?',
+        answer:
+          'Yes! Slice through the back polyester felt cleanly with a sharp utility razor blade, and cut horizontally or vertically across wood slats using a fine-tooth hand saw or miter/circular saw with painter tape along the cut line.',
+      },
+      {
+        question: 'Can renters install these without permanently gluing them onto drywall?',
+        answer:
+          'Absolutely—drive small black drywall screws right through the dark charcoal felt channels into drywall anchors or wall studs. Screws disappear visually and leave only tiny pinhole touch-ups on move-out.',
+      },
+      {
+        question: 'Does four panels cover behind a standard Queen-size bed?',
+        answer:
+          'Four panels arranged side-by-side span roughly 94.4 inches wide by 47.2 inches tall—framing a standard 60-inch Queen or 76-inch King bed with sleek architectural overhang.',
+      },
+      {
+        question: 'How much sound absorption do 9mm acoustic slat panels actually provide?',
+        answer:
+          'Mounted flush against drywall, they absorb mid-to-high frequency room flutter echo cleanly (NRC 0.75–0.85 over cavity furring, ~0.55–0.70 flush), drastically improving TV voice clarity and microphone audio.',
+      },
+    ],
+  },
+  {
+    slug: 'hearthaura-brass-glass-hurricane-lantern-set',
+    categorySlug: 'home-decor',
+    asin: 'B0G8L5Q2BN',
+    productName: 'HearthAura Brushed Brass & Glass Hurricane Candle Lantern Set (2-Pack)',
+    reviewTitle:
+      'HearthAura Brass & Glass Hurricane Lantern Set Review (2026): Heirloom Patina Weight & Draft-Free Flame',
+    metaDescription:
+      'Hands-on HearthAura Brushed Brass & Glass Hurricane Candle Lantern Set review: thick borosilicate sleeves, weighted brass bases, indoor & patio styling.',
+    editorialBadge: 'Editor Tested',
+    priceTier: 'Budget-Friendly',
+    rating: 4.8,
+    scoreOutOf10: 9.4,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-07',
+    image: '/src/assets/images/product_brass_hurricane_lantern.png',
+    imageAlt:
+      'HearthAura matched nesting pair of tall and medium brushed brass metal hurricane candle lanterns with clear cylindrical borosilicate glass chimneys',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '5.5 in (Tall Base)',
+      height: '11.4 in / 8.8 in Pair',
+      depth: '5.5 in',
+      weight: '4.1 lbs (2-Piece Set)',
+      callouts: [
+        'Staggered 11.4-inch and 8.8-inch nesting heights elevate mantels, patios & dining tables',
+        'Thick 3.5mm open-ended borosilicate glass shields pillar flames cleanly from drafts',
+        'Heavy cast brushed champagne-brass trays with raised ring lips catch drips safely',
+      ],
+    },
+    quickVerdict:
+      'An understated designer staple that looks twice its budget-friendly price—combining chunky brushed brass trays with thick crystal-clear glass chimneys that protect real wax pillars or LED flameless candles cleanly on mantels and breezy porches.',
+    highlights: [
+      'Heavy forged solid-feeling brushed-brass pedestals won’t tip when lifting delicate glass cylinders',
+      'Heat-tempered 3.5mm thick borosilicate glass resists wax soot haze and cleans bright in dishwashers',
+      'Open-top chimney draft venting lets genuine 3-inch beeswax pillar candles burn straight without tunneling',
+      'Soft velvet felt base pads keep antique marble mantels and walnut dining runners scuff-free',
+      'Fits standard 3x6" and 3x4" pillar candles, floating tapers, or fairy-light micro strands effortlessly',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.3,
+      value: 9.6,
+      easeOfUse: 9.5,
+      durability: 9.4,
+    },
+    pros: [
+      'Thick 3.5mm glass sleeves felt substantially sturdier than razor-thin cheap dollar-store glass',
+      'Champagne satin brass hue hits a warm natural golden tone rather than flashy yellow chrome plastic',
+      'Stepped center dish keeps 3-inch pillar candles centered securely away from glass edges',
+      'Works effortlessly year-round—from cozy winter mantelscapes to breezy evening patio dinners',
+    ],
+    cons: [
+      'Candles sold separately (intentionally lets you match real scented beeswax or remote-timer LED pillars)',
+      'Satin brass lacquer prefers soft damp microfiber wiping—skip harsh abrasive brass polishes',
+      'Bring open-top clear lanterns indoors during torrential outdoor storms so brass trays do not pool rainwater',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Weighted Champagne Brass Pedestals & 3.5mm Borosilicate Sleeves',
+        paragraphs: [
+          'Flimsy tin-plate hurricane holders wobble dangerously around dining tables and ship with wavy glass tubes cracked straight out of the box. HearthAura builds solid spun-brass pedestal trays fitted with soft velvet bottoms and deep locating grooves that cradle removable 3.5mm thick borosilicate cylinders securely.',
+          'Each staggered pair—11.4 inches tall beside an 8.8-inch companion—strikes immediate golden visual symmetry without blocking sightlines across dinner conversations.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete warm brass lighting continuity spanning mounted art frames right down to dining table glow, matching our ',
+          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
+          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
+          afterText: ' unifies champagne metalwork across walls and tabletops.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Steady Draft-Free Pillar Burn & Effortless Soot Rinsing',
+        paragraphs: [
+          'Burning three-inch beeswax pillars on a breezy screened porch showed balanced vertical convection rising cleanly out the open chimney—stopping ugly sideways flame flicker and messy edge dripping while keeping glass sleeves crystal-clear for four straight hours.',
+        ],
+        inlineLink: {
+          beforeText: 'Hosting calm dinner tables beside effortless morning-after coffee prep feels serene paired with our ',
+          linkText: 'SteepCraft 12-Cup Programmable Thermal Carafe Coffee Maker',
+          targetSlug: 'steepcraft-thermal-carafe-coffee-maker',
+          afterText: ' anchored over on adjoining brushed metal counters.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '3-Second Glass Lift-Off & Seasonal Botanical Swaps',
+        paragraphs: [
+          'Because the glass cylinders sit gently inside a precision brass channel rather than locking awkwardly behind latched doors, lighting wicks or swapping seasonal faux cranberries and copper string lights takes three seconds flat.',
+        ],
+        inlineLink: {
+          beforeText: 'Out in evening garage bays or entry mudrooms, pairing welcoming candlelight silhouettes inside alongside dependable automation on the ',
+          linkText: 'SafeGrid Smart Wi-Fi Garage Door Opener & Tilt Controller',
+          targetSlug: 'safegrid-smart-garage-door-controller',
+          afterText: ' turns evening homecomings effortlessly polished.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy HearthAura if you want warm, heirloom-feeling brass-and-glass centerpieces that work equally well with flickering real pillar flames, remote LED candles, or seasonal botanical vases at a budget-friendly pair price. Skip it only if you need enclosed stormproof hanging porch lanterns.',
+        ],
+        inlineLink: {
+          beforeText: 'For modern studios balancing glowing brass accents cleanly beside multi-monitor standing desks, positioning crisp task framing behind screens via our ',
+          linkText: 'DeskCast Dual-Monitor Ergonomic Gas-Spring Arm',
+          targetSlug: 'deskcast-dual-gas-spring-monitor-arm',
+          afterText: ' turns living-work lofts cozy without clutter.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Set Dimensions', value: 'Large: 5.5" Dia x 11.4" H · Medium: 4.7" Dia x 8.8" H' },
+      { label: 'Glass Material', value: '3.5mm Heat-Resistant Open-Ended Borosilicate Sleeve' },
+      { label: 'Base Material', value: 'Weighted Anodized Brushed Champagne Brass Alloy' },
+      { label: 'Furniture Safe', value: 'Integrated Dark Velvet Anti-Scratch Base Pads' },
+      { label: 'Candle Fit', value: 'Up to 3.5" Dia Real Wax Pillars or LED Flameless Candles' },
+      { label: 'Indoor / Outdoor', value: 'Dining Tables, Fireplace Mantels & Covered Patios' },
+      { label: 'Cleaning Care', value: 'Dishwasher-Safe Glass Sleeves; Wipe-Clean Brass' },
+      { label: 'Total Pair Weight', value: '4.1 lbs Combined Anti-Tip Stability' },
+    ],
+    companions: [
+      {
+        slug: 'driftwood-acoustic-wood-slat-wall-panels',
+        reason: 'Matches warm walnut slat tones effortlessly with golden champagne-brass candlelight shadows.',
+      },
+      {
+        slug: 'airpulse-cordless-digital-tire-inflator',
+        reason: 'Brings practical emergency preparedness from storm-blackout backup candles indoors out to garage bays.',
+      },
+      {
+        slug: 'mulchmaster-electric-leaf-mulcher-shredder',
+        reason: 'Preps crisp tidy outdoor garden borders where warm lantern dining sets the evening patio backdrop.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do pillar candles ship inside the box with the lanterns?',
+        answer:
+          'No—candles are sold separately so you can insert scented real 3-inch beeswax pillars, unscented soy candles, or battery timer-controlled flameless LED pillars cleanly.',
+      },
+      {
+        question: 'Are the top and bottom of the glass cylinder open so I can light candles easily?',
+        answer:
+          'Yes! Each glass hurricane is a precision open-ended sleeve resting securely inside a recessed rim on the heavy brass tray—simply lift the glass tube straight off to trim wicks, light, or wash.',
+      },
+      {
+        question: 'Can I wash messy candle wax soot off the glass cylinders in the dishwasher?',
+        answer:
+          'Yes—once warm melted wax drops are wiped with a paper towel, the thick 3.5mm borosilicate glass sleeves come out sparkling clean from a gentle top-rack dishwasher cycle.',
+      },
+      {
+        question: 'Will hot burning pillar candles overheat or discolor the brass tray underneath?',
+        answer:
+          'No—its thick cast alloy dish spreads subtle heat harmlessly and protects underlying wood tabletops with soft insulated felt padding.',
       },
     ],
   },

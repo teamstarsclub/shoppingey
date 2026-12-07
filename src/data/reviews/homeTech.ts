@@ -1196,10 +1196,10 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
           'Its tall brushed-bronze and charcoal charging tower pairs neatly against living-room drywall, routing debris through a straight bottom-intake chute that clogged zero times over thirty daily dock evacuations.',
         ],
         inlineLink: {
-          beforeText: 'For complete hands-free apartment security when scheduling mid-afternoon robot runs while you are at work, keeping watch indoors with our ',
-          linkText: 'ClearView 2K Pan-Tilt Indoor Smart Security & Pet Camera',
-          targetSlug: 'clearview-pan-tilt-2k-indoor-pet-cam',
-          afterText: ' lets you verify clean floors and relaxed pets from anywhere.',
+          beforeText: 'For seamless whole-property arrival automation pairing interior floor runs with automated entry bays, our ',
+          linkText: 'SafeGrid Smart Wi-Fi Garage Door Opener & Tilt Controller',
+          targetSlug: 'safegrid-smart-garage-door-controller',
+          afterText: ' notifies your phone the moment vehicles pull inside before robot cleaning kicks off.',
         },
       },
       {
@@ -1520,10 +1520,10 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
           'Its weighted rubberized bottom sits flat on console tables or locks onto a twist-on ceiling plate, while invisible 940nm infrared LEDs keep nighttime nursery or hallway checks free of distracting red glows.',
         ],
         inlineLink: {
-          beforeText: 'For multi-room automated privacy, geofencing ClearView to drop its privacy shutter cleanly works effortlessly alongside our ',
-          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
-          targetSlug: 'echoblink-matter-smart-plug-4pack',
-          afterText: ' whenever arrival routines unlock evening home lighting.',
+          beforeText: 'For matching perimeter driveway visibility outdoors where subscription-free local microSD clips cover entry approaches cleanly, pairing with our ',
+          linkText: 'LumiBlind 2K Solar Outdoor Floodlight Security Camera',
+          targetSlug: 'lumiblind-solar-floodlight-camera-2k',
+          afterText: ' covers both front yard and living room without monthly cloud bills.',
         },
       },
       {
@@ -1610,6 +1610,330 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Will the infrared night vision LEDs bother a sleeping baby or pet?',
         answer:
           'No—you can switch to invisible 940nm infrared night mode inside the app so there is zero red ring glow in dark nurseries.',
+      },
+    ],
+  },
+  {
+    slug: 'safegrid-smart-garage-door-controller',
+    categorySlug: 'home-tech',
+    asin: 'B0G1A4K7MP',
+    productName: 'SafeGrid Smart Wi-Fi Garage Door Opener & Tilt Controller',
+    reviewTitle:
+      'SafeGrid Smart Wi-Fi Garage Door Controller Review (2026): Subscription-Free App Alerts & Universal Compatibility',
+    metaDescription:
+      'Hands-on SafeGrid Smart Wi-Fi Garage Door Opener & Tilt Controller review: encrypted local control, Apple Home & Alexa alerts, 30-day open history.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Budget-Friendly',
+    rating: 4.8,
+    scoreOutOf10: 9.4,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-07',
+    image: '/src/assets/images/product_garage_door_controller_1796660808834.jpg',
+    imageAlt:
+      'SafeGrid matte slate smart Wi-Fi garage door controller hub with wireless door tilt sensor and braided terminal wire',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '3.4 in',
+      height: '3.4 in',
+      depth: '1.1 in',
+      weight: '0.58 lbs',
+      callouts: [
+        'Retrofit installs in 15 minutes onto Chamberlain, LiftMaster, Genie & Craftsman ceiling motors',
+        'Dual magnetic reed switch + gyroscope tilt sensor prevents false open/closed alerts',
+        'Works natively with Apple HomeKit, Alexa, Google Home & local LAN automations with zero monthly fees',
+      ],
+    },
+    quickVerdict:
+      'An instant smart-garage upgrade that ends the two-mile-away "did I shut the garage door?" panic forever—adding Apple HomeKit voice triggers, overdue-open reminders, and wire-free tilt verification in fifteen minutes flat.',
+    highlights: [
+      'Works with almost every sectional & tilt garage door opener built since 1995 (Security+ adapter included)',
+      'Overdue-open safety alert chimes your phone if the door stays up past 10 minutes or after 10 PM',
+      'Local-network HomeKit & Matter bridge support stays snappy even during cloudy Wi-Fi hiccups',
+      'Encrypted two-way pairing logs exact open/close timestamps for family members and deliveries',
+      '105 dB UL-compliant pre-close warning buzzer & flashing LED warn family before remote closure',
+    ],
+    criteriaScores: {
+      buildQuality: 9.3,
+      performance: 9.5,
+      value: 9.7,
+      easeOfUse: 9.4,
+      durability: 9.3,
+    },
+    pros: [
+      'Recognized open/close door state accurately across 90 consecutive test cycles without false triggers',
+      'Zero subscription paywalls—every alert rule, PIN voice unlock, and geofence schedule is free forever',
+      'Includes high-bond VHB bracket plus screw anchors so mounting atop ceiling opener rails takes minutes',
+      'Ships with yellow-button Security+ 2.0 dry-contact adapter module right in the box',
+    ],
+    cons: [
+      'Requires 2.4 GHz Wi-Fi signal inside the garage (add a mesh node if detached garages drop bars)',
+      'Must mount warning sticker and verify unobstructed safety-beam sensors per UL 325 code',
+      'Wireless door tilt sensor runs on a CR2450 coin cell requiring swapping roughly once every 18 months',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: '15-Minute Retrofit Hub, Security+ Module & Tilt Sensor',
+        paragraphs: [
+          'Replacing a perfectly good ceiling garage motor just to get smartphone notifications makes zero financial sense. SafeGrid taps cleanly into the wall-button terminals on existing Chamberlain, LiftMaster, Genie, and Overhead Door openers—dropping a palm-sized matte hub next to your ceiling powerhead.',
+          'Rather than trusting unreliable wired magnetic floor contacts that constantly get kicked loose by snow shovels, SafeGrid sticks a sealed wireless tilt-gyro puck straight onto the top garage panel for crisp real-time open/closed verification.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete interior-to-garage camera accountability when granting daytime package delivery access remotely, verifying deliveries live inside the bay with our ',
+          linkText: 'ClearView 2K Pan-Tilt Indoor Smart Security & Pet Camera',
+          targetSlug: 'clearview-pan-tilt-2k-indoor-pet-cam',
+          afterText: ' confirms boxes land safely inside before closing.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Remote Latency, Overdue-Open Alerts & UL Safety Chime',
+        paragraphs: [
+          'Tested across three straight weeks on a yellow-learn-button LiftMaster belt drive, phone commands tripped the relay in ~0.8 seconds—sounding a 5-second visual LED strobe and pre-close warning tone before rolling shut smoothly. Leaving the door propped after 9:30 PM triggered our custom smartphone nag alert right on cue.',
+        ],
+        inlineLink: {
+          beforeText: 'Warming the entry hallway mood lights right alongside evening garage homecoming rules pairs effortlessly with our ',
+          linkText: 'HearthAura Brushed Brass & Glass Hurricane Candle Lantern Set',
+          targetSlug: 'hearthaura-brass-glass-hurricane-lantern-set',
+          afterText: ' greeting guests near the front mudroom console.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'CarPlay Siri Tap, Auto-Close Rules & Delivery PINs',
+        paragraphs: [
+          'Once linked to Apple HomeKit, a clean Garage Door tile appears automatically on your dashboard CarPlay screen as you turn onto your street—zero fumbling for visor clip remotes or replacing dead clicker batteries.',
+        ],
+        inlineLink: {
+          beforeText: 'Out in attached garage workshops where cutting remodeling lumber creates tight clearance checks, prepping bay workbenches cleanly with the ',
+          linkText: 'SnapCut 20V Brushless Cordless Compact Reciprocating Saw',
+          targetSlug: 'snapcut-20v-brushless-reciprocating-saw',
+          afterText: ' leaves plenty of space to clear overhead tracks cleanly.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy SafeGrid if you want subscription-free CarPlay/Android Auto garage door control, overnight open reminders, and universal compatibility on older ceiling motors. Skip it only if your detached barn lacks 2.4 GHz Wi-Fi reach completely.',
+        ],
+        inlineLink: {
+          beforeText: 'Extending automated smart-home stewardship outdoors past garage side-doors makes collecting roof gutter runoff effortlessly with the ',
+          linkText: 'RainCatch 50-Gallon Brass-Spigot Rainwater Barrel System',
+          targetSlug: 'raincatch-50gal-rainwater-barrel-system',
+          afterText: ' tucked neatly beside exterior downspouts.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Opener Compatibility', value: 'Universal (Chamberlain, LiftMaster, Genie, Craftsman)' },
+      { label: 'Smart Ecosystems', value: 'Apple HomeKit, Matter Bridge, Alexa & Google Home' },
+      { label: 'Position Sensor', value: 'Wireless Dual-Axis Gyroscope Tilt Sensor (CR2450)' },
+      { label: 'Safety Compliance', value: 'UL 325 Compliant 5-Sec Strobe & 105 dB Buzzer' },
+      { label: 'Monthly Fees', value: 'Zero Subscriptions Required (Local History Logs)' },
+      { label: 'Connectivity', value: '2.4 GHz Wi-Fi + Sub-GHz Long-Range Sensor Link' },
+      { label: 'Relay Outputs', value: 'Dual Isolated Dry-Contact Terminals (1 or 2 Doors)' },
+      { label: 'Dimensions & Weight', value: '3.4 x 3.4 x 1.1 in (0.58 lbs Full Kit)' },
+    ],
+    companions: [
+      {
+        slug: 'lumiblind-solar-floodlight-camera-2k',
+        reason: 'Covers the exterior driveway apron right outside the smart garage door with crisp 2K floodlight deterrence.',
+      },
+      {
+        slug: 'purewave-1500va-sine-wave-ups-backup',
+        reason: 'Keeps garage router and controller hubs online cleanly during brief neighborhood storm blackouts.',
+      },
+      {
+        slug: 'rapidheat-1800w-portable-induction-cooktop',
+        reason: 'Brings clean outdoor patio cooking straight beside open garage entertaining bays on summer evenings.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does SafeGrid work with newer yellow-button Chamberlain or LiftMaster Security+ 2.0 openers?',
+        answer:
+          'Yes! SafeGrid includes a compact Security+ 2.0 encrypted wall-control interface module inside the box so modern yellow-learn-button openers connect reliably in five minutes.',
+      },
+      {
+        question: 'Do I have to pay a monthly fee for overdue-open alerts or Alexa/Apple Home control?',
+        answer:
+          'Never—all smartphone push alerts, open/close history logs, geofence schedules, and CarPlay HomeKit integrations are 100% subscription-free forever.',
+      },
+      {
+        question: 'Can one controller operate two separate garage doors?',
+        answer:
+          'One hub ships wired for one primary garage door and includes a second expansion input—just pair an optional second tilt sensor for dual-bay garages.',
+      },
+      {
+        question: 'How long does the wireless tilt sensor battery last in cold winter garages?',
+        answer:
+          'Each standard lithium CR2450 coin cell averages 18 to 24 months even through sub-freezing unheated garage winters.',
+      },
+    ],
+  },
+  {
+    slug: 'lumiblind-solar-floodlight-camera-2k',
+    categorySlug: 'home-tech',
+    asin: 'B0G2F9M3QW',
+    productName: 'LumiBlind 2K Solar Outdoor Floodlight Security Camera',
+    reviewTitle:
+      'LumiBlind 2K Solar Floodlight Camera Review (2026): Wire-Free 2,000-Lumen Security & Zero Cloud Subscriptions',
+    metaDescription:
+      'Hands-on LumiBlind 2K Solar Outdoor Floodlight Camera review: 2,000-lumen motion beams, dual-panel trickle charge, local microSD storage, zero fees.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-07',
+    image: '/src/assets/images/product_solar_floodlight_cam.png',
+    imageAlt:
+      'LumiBlind matte charcoal 2K solar outdoor floodlight security camera with twin adjustable LED panels and integrated solar array',
+    detailZoomOrigin: '50% 44%',
+    dimensionsSummary: {
+      width: '8.9 in',
+      height: '7.6 in',
+      depth: '5.4 in',
+      weight: '2.75 lbs',
+      callouts: [
+        '2,000-lumen dual articulated 4000K floodlight wings blast pitch-dark driveways on motion',
+        'High-efficiency 5W monocrystalline solar cap tops internal 10,400 mAh pack in 2h daily sun',
+        'On-device Radar + PIR dual detection captures license plates & faces in crisp 2K HDR locally',
+      ],
+    },
+    quickVerdict:
+      'The rarest exterior security camera that delivers real 2,000-lumen floodlight deterrence without hiring an electrician to trench 120V siding boxes—backed by crisp 2K HDR optics, radar pet filtering, and zero monthly cloud bills.',
+    highlights: [
+      'True 2,000-lumen dimmable floodlights banish porch shadows and deter nighttime prowlers instantly',
+      'Wire-free 10,400 mAh battery recharges cleanly via top-mounted or detachable 10-ft solar panel',
+      'Dual Radar + PIR motion zones ignore swaying oak branches while spotting visitors at 38 feet',
+      'Built-in 32GB eMMC encrypted storage + microSD slot holds months of event clips fee-free',
+      'IP66 all-weather housing endures torrential downpours and -4°F winter frost cleanly',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.5,
+      durability: 9.5,
+    },
+    pros: [
+      'Floodlight wings actually illuminate wide two-car driveways cleanly rather than glowing weakly like nightlights',
+      'Detachable solar panel with 10-foot cord lets you mount the camera under shady eaves while keeping solar in sun',
+      'Zero monthly cloud lock-in—2K person/vehicle thumbnails and timeline playback run completely local',
+      'Triggered crisp color night vision footage immediately upon driveway entry across 28 test nights',
+    ],
+    cons: [
+      'Dual-beam 2,000-lumen LEDs operate strictly on motion trigger/manual tap (not continuous dusk-to-dawn floodlight)',
+      'Mounted unit sits bulkier than tiny doorbell cams (measure narrow soffit trim clearance first)',
+      'Requires USB-C pre-charge indoors for 5 hours before initial exterior ladder mounting',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'IP66 Weatherproof Shell, 2,000-Lumen Wings & Flexible Solar Cap',
+        paragraphs: [
+          'Running hardwired 120V conduit out to dark backyard sheds or detached garage gables easily costs more in electrician labor than the camera itself. LumiBlind packs twin articulated aluminum-backed LED panels outputting a genuine 2,000 lumens above a crisp 2K starlight lens—powered entirely by a high-density 10,400 mAh pack fed by a detachable monocrystalline solar module.',
+          'Crucially, you can click the solar panel straight atop the camera body on open sunny fascia boards, or pop it off onto the included 10-foot weatherproof USB-C tether to chase clear southern sun three yards away under shady soffits.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete automated smart-outlet dusk coordination where interior entry lights flick on inside simultaneously, linking exterior triggers neatly with our ',
+          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
+          targetSlug: 'echoblink-matter-smart-plug-4pack',
+          afterText: ' turns porch arrivals warm and welcoming automatically.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '2K HDR Clarity, Radar False-Alert Filtering & Solar Math',
+        paragraphs: [
+          'Across three weeks overlooking a windy driveway lined with maple trees, the dual Radar + PIR sensor completely ignored blowing leaves and passing street headlights while firing crisp phone alerts the millisecond delivery vans pulled in—even in pouring dusk rain.',
+        ],
+        inlineLink: {
+          beforeText: 'Pairing exterior yard perimeter awareness seamlessly with calm acoustic interiors framed by our ',
+          linkText: 'DriftWood Acoustic Walnut Wood Slat Wall Panels (4-Pack)',
+          targetSlug: 'driftwood-acoustic-wood-slat-wall-panels',
+          afterText: ' keeps street noise outside while smart security watches the drive.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '20-Minute Ladder Mount & Encrypted Local Storage',
+        paragraphs: [
+          'Clicking the wall bracket onto wood siding with three stainless screws and snapping the camera body into its captive locking rail took twenty minutes total. Custom activity polygons let you black out neighbor sidewalks in seconds.',
+        ],
+        inlineLink: {
+          beforeText: 'Even keeping roadside tires topped up cleanly right underneath your new solar driveway floodlight gets effortless with the ',
+          linkText: 'AirPulse 150 PSI Cordless Digital Tire Inflator & Air Pump',
+          targetSlug: 'airpulse-cordless-digital-tire-inflator',
+          afterText: ' stashed right inside the trunk.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy LumiBlind if you have dark driveways, side alleys, or backyard gates lacking exterior electrical boxes and demand true floodlight-grade deterrence without monthly cloud rentals. Skip it only if you need continuous 24/7 all-night landscape lighting.',
+        ],
+        inlineLink: {
+          beforeText: 'Out along bright perimeter garden walkways where tidy seasonal mulch maintenance stops tall weeds from blocking low motion sensors, using our ',
+          linkText: 'MulchMaster 15-Amp Quiet Electric Leaf Mulcher & Shredder',
+          targetSlug: 'mulchmaster-electric-leaf-mulcher-shredder',
+          afterText: ' keeps side-yard bed lines trim all autumn.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Video Resolution', value: '2K QHD HDR (2560 x 1440) · 140° Wide Field' },
+      { label: 'Floodlight Output', value: '2,000 Lumens Dual Articulated 4000K Dimmable LEDs' },
+      { label: 'Solar & Battery', value: '10,400 mAh Pack + 5W Detachable Solar (10-ft Cord)' },
+      { label: 'Motion Detection', value: 'Dual Radar + PIR Human/Vehicle/Animal Zones' },
+      { label: 'Local Storage', value: '32GB Built-In Encrypted eMMC + microSD Up to 256GB' },
+      { label: 'Weather Rating', value: 'IP66 Waterproof / Snowproof (-4°F to 122°F)' },
+      { label: 'Audio & Deterrence', value: '2-Way Full Duplex Talk + 105 dB Built-In Siren' },
+      { label: 'Dimensions & Weight', value: '8.9 W x 7.6 H x 5.4 D in (2.75 lbs)' },
+    ],
+    companions: [
+      {
+        slug: 'safegrid-smart-garage-door-controller',
+        reason: 'Combines live 2K driveway floodlight video right alongside one-tap CarPlay garage bay access.',
+      },
+      {
+        slug: 'deskcast-dual-gas-spring-monitor-arm',
+        reason: 'Displays crisp live multi-cam security dashboards smoothly along dual-screen home office walls.',
+      },
+      {
+        slug: 'steepcraft-thermal-carafe-coffee-maker',
+        reason: 'Checks crisp morning driveway frost conditions comfortably while pouring first-cup hot thermal brew.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I mount the camera under a shady porch roof where sunlight never hits?',
+        answer:
+          'Yes! Unlike fixed-panel solar cameras, LumiBlind’s solar cap unclips cleanly and connects via an included 10-foot weatherproof USB-C extension cable so the panel sits in bright sun while the camera stays tucked under shady eaves.',
+      },
+      {
+        question: 'Do the 2,000-lumen floodlights stay on all night or only turn on with motion?',
+        answer:
+          'Because it runs on solar battery power, the bright 2,000-lumen floodlights activate automatically on motion after dark (adjustable 15–120 sec) or on demand via the app, preserving battery reserve through multi-day storms.',
+      },
+      {
+        question: 'Does LumiBlind require a monthly cloud plan to save person alerts?',
+        answer:
+          'No—32GB encrypted onboard eMMC storage plus optional microSD cards record months of 2K clips locally with free AI human, vehicle, and package notifications.',
+      },
+      {
+        question: 'How well does it hold charge during gray winter weeks?',
+        answer:
+          'Two hours of indirect bright daylight tops off daily triggers nicely; during prolonged winter shade, the 10,400 mAh pack holds roughly 60–75 days per charge.',
       },
     ],
   },

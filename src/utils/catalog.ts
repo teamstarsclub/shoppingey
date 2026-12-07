@@ -40,6 +40,8 @@ const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0E1N4V8QR: 'LiDAR Self-Emptying Robot Vacuum and Mop',
   B0E2P7K3WX: 'Matter Smart Wi-Fi Plug Energy Monitoring 4-Pack',
   B0E3C9M5NT: '2K Pan-Tilt Indoor Smart Security Pet Camera',
+  B0G1A4K7MP: 'Smart Wi-Fi Garage Door Opener Controller',
+  B0G2F9M3QW: 'Solar Outdoor 2K Floodlight Security Camera',
 
   // 2. Home Electronics
   B09SL7KP4M: '3.1.2 Dolby Atmos Soundbar Wireless Subwoofer',
@@ -53,6 +55,8 @@ const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0E4L6R2YP: '4K UHD Laser Home Theater Projector',
   B0E5B8W4KV: 'Powered Active Bluetooth Optical Bookshelf Speakers',
   B0E6T1D7MZ: '40Gbps USB4 NVMe SSD Enclosure Hub',
+  B0G3P2L8VR: '1500VA Pure Sine Wave UPS Battery Backup',
+  B0G4M6N9KT: 'Dual Monitor Gas Spring Desk Mount Arm',
 
   // 3. Home & Kitchen
   B089TQWJKK: '8-Quart Dual-Basket Air Fryer',
@@ -66,6 +70,8 @@ const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0E7K3N9PL: 'Convection Air Fry Countertop Toaster Oven',
   B0E8S5J2VR: '1100W Waterproof Sous Vide Immersion Circulator',
   B0E9M2F6HT: '8-Inch Hammered AUS-10 Japanese Chef Knife',
+  B0G5C8R4NP: '12-Cup Programmable Thermal Carafe Coffee Maker',
+  B0G6H1W5XT: '1800W Portable Countertop Induction Cooktop Burner',
 
   // 4. Home Decor
   B0844YGLR8: 'Cordless Rechargeable Brass LED Table Lamp',
@@ -79,6 +85,8 @@ const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0F1A8Q4LM: 'Cordless Brass LED Picture Light',
   B0F2V5X9CW: 'Matte Ceramic Fluted Vase Set 3-Piece',
   B0F3R7H1KP: 'Smart Motorized Rechargeable Linen Roller Shade',
+  B0G7W3J6YM: 'Acoustic Wood Slat Wall Panels 4-Pack',
+  B0G8L5Q2BN: 'Modern Brass Glass Hurricane Candle Lantern Set',
 
   // 5. Tools
   B00ET5VMTU: '20V Brushless Cordless Drill Driver Kit',
@@ -92,6 +100,8 @@ const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0F4D9B3NX: '20V Brushless Cordless Impact Driver Kit',
   B0F5W2G8JQ: '3/8-Inch Drive Digital Torque Wrench',
   B0F6V4C6RY: '20V Cordless Wet Dry HEPA Shop Vacuum',
+  B0G9S7K8PL: '20V Brushless Cordless Compact Reciprocating Saw',
+  B0G0T4V9CR: 'Cordless Portable Digital Tire Inflator 150 PSI',
 
   // 6. Gardening Gadgets
   B0758VJFS8: 'Smart Wi-Fi Dual-Zone Hose Watering Timer',
@@ -105,6 +115,8 @@ const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0F7G6P1TW: 'Solar Powered Patio Drip Irrigation Kit',
   B0F8H8N5KS: '20V Cordless 2-in-1 Hedge Grass Shear',
   B0F9F1L9VM: 'Wireless Outdoor Weather Station Rain Gauge',
+  B0G1Y3D5HN: 'Electric Leaf Mulcher and Yard Shredder',
+  B0G2R8N4KP: '50-Gallon Collapsible Rain Barrel with Brass Spigot',
 };
 
 export function resolveAmazonSearchQuery(asin: string, productName?: string): string {

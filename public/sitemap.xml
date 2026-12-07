@@ -3,11 +3,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
   <url>
     <loc>https://www.shoppingey.com/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/gardening-gadgets</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_smart_hose_timer_1795196018612.jpg</image:loc>
       <image:title>Top tested Gardening Gadgets Amazon picks on Shoppingey.com</image:title>
@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-decor</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_cordless_brass_lamp_1795195740235.jpg</image:loc>
       <image:title>Top tested Home Decor Amazon picks on Shoppingey.com</image:title>
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-electronics</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_dolby_atmos_soundbar_1795675239867.jpg</image:loc>
       <image:title>Top tested Home Electronics Amazon picks on Shoppingey.com</image:title>
@@ -31,7 +31,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-kitchen</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_dual_basket_air_fryer_1795195713278.jpg</image:loc>
       <image:title>Top tested Home &amp; Kitchen Amazon picks on Shoppingey.com</image:title>
@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-tech</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_smart_video_doorbell_1795195714291.jpg</image:loc>
       <image:title>Top tested Home &amp; Tech Amazon picks on Shoppingey.com</image:title>
@@ -47,10 +47,106 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/tools</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_brushless_cordless_drill_1795195759490.jpg</image:loc>
       <image:title>Top tested Tools Amazon picks on Shoppingey.com</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/airpulse-cordless-digital-tire-inflator</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_digital_tire_inflator.png</image:loc>
+      <image:title>AirPulse rugged compact matte slate and safety-amber 150 PSI cordless rechargeable digital tire inflator air compressor with braided chuck hose</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/deskcast-dual-gas-spring-monitor-arm</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_dual_monitor_arm.png</image:loc>
+      <image:title>DeskCast matte black aerospace aluminum dual-monitor articulating gas-spring desk mount arm with sleek VESA plates and C-clamp base</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/driftwood-acoustic-wood-slat-wall-panels</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_wood_slat_panels_1796660810576.jpg</image:loc>
+      <image:title>DriftWood four-pack of fluted dark oiled American walnut wood slat acoustic wall panels backed by thick charcoal recycled felt</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/hearthaura-brass-glass-hurricane-lantern-set</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_brass_hurricane_lantern.png</image:loc>
+      <image:title>HearthAura matched nesting pair of tall and medium brushed brass metal hurricane candle lanterns with clear cylindrical borosilicate glass chimneys</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/lumiblind-solar-floodlight-camera-2k</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_solar_floodlight_cam.png</image:loc>
+      <image:title>LumiBlind matte charcoal 2K solar outdoor floodlight security camera with twin adjustable LED panels and integrated solar array</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/mulchmaster-electric-leaf-mulcher-shredder</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_electric_leaf_mulcher_1796660809682.jpg</image:loc>
+      <image:title>MulchMaster sturdy matte charcoal and forest-green 15-Amp tripod electric leaf mulcher shredder with wide flared hopper</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/purewave-1500va-sine-wave-ups-backup</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_sine_wave_ups_1796660807999.jpg</image:loc>
+      <image:title>PureWave matte charcoal mini-tower 1500VA pure sine wave UPS battery backup featuring backlit tilting LCD diagnostic telemetry display</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/raincatch-50gal-rainwater-barrel-system</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_rainwater_barrel_system.png</image:loc>
+      <image:title>RainCatch forest-green 50-gallon heavy-duty cylindrical collapsible rainwater harvesting barrel featuring zip mesh top screen, top overflow spout, and solid brass spigot</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/rapidheat-1800w-portable-induction-cooktop</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_portable_induction_cooktop.png</image:loc>
+      <image:title>RapidHeat slim brushed-aluminum and black ceramic-glass 1800W portable countertop induction cooktop burner with crisp amber digital readout</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/safegrid-smart-garage-door-controller</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_garage_door_controller_1796660808834.jpg</image:loc>
+      <image:title>SafeGrid matte slate smart Wi-Fi garage door controller hub with wireless door tilt sensor and braided terminal wire</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/snapcut-20v-brushless-reciprocating-saw</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_cordless_reciprocating_saw_1796660809496.jpg</image:loc>
+      <image:title>SnapCut compact ergonomic matte graphite and amber 20V brushless one-handed cordless reciprocating saw with steel pivoting shoe and 4.0Ah pack</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/steepcraft-thermal-carafe-coffee-maker</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_thermal_coffee_maker_1796660809866.jpg</image:loc>
+      <image:title>SteepCraft brushed stainless steel 12-cup programmable drip coffee maker featuring double-walled vacuum thermal carafe and OLED clock timer</image:title>
     </image:image>
   </url>
   <url>

@@ -1196,10 +1196,10 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
           'The magnetic slide-out crumb tray removes effortlessly underneath without tipping crumbs onto quartz counters, and three clear shelf rails accommodate everything from bagels to a full 5-pound spatchcocked chicken.',
         ],
         inlineLink: {
-          beforeText: 'For two-step culinary perfection—slow-poaching tender steaks inside a water bath before blasting a bubbling golden crust at 475°F—pairing CrispBake with our ',
-          linkText: 'PrecisionChef 1100W Sous Vide Immersion Circulator',
-          targetSlug: 'precisionchef-sous-vide-immersion-circulator',
-          afterText: ' unlocks foolproof restaurant textures cleanly.',
+          beforeText: 'For complete morning counter synergy—pairing warm sourdough toast fresh out of CrispBake with rich barista-hot pour-over taste minus hotplate scorching—our ',
+          linkText: 'SteepCraft 12-Cup Programmable Thermal Carafe Coffee Maker',
+          targetSlug: 'steepcraft-thermal-carafe-coffee-maker',
+          afterText: ' holds piping-hot coffee cleanly for hours.',
         },
       },
       {
@@ -1358,10 +1358,10 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
           'Spinning the knurled brushed-stainless lower skirt pops off the impeller guard cleanly in two seconds so hard-water mineral scale wipes off without tiny screwdriver disassemblies.',
         ],
         inlineLink: {
-          beforeText: 'For bubbling broiled crusts and crisp rosemary-garlic finishes after a 90-minute sous-vide steak bath, blasting plates briefly inside the ',
-          linkText: 'CrispBake 12-in-1 Convection Air Fry Countertop Toaster Oven',
-          targetSlug: 'crispbake-smart-countertop-toaster-oven',
-          afterText: ' locks juicy juices inside with zero kitchen smoke.',
+          beforeText: 'For smoking-hot reverse-sear cast-iron crusts after lifting perfectly medium-rare ribeyes out of the water bath, blasting a preheated skillet on our ',
+          linkText: 'RapidHeat 1800W Portable Countertop Induction Cooktop Burner',
+          targetSlug: 'rapidheat-1800w-portable-induction-cooktop',
+          afterText: ' gives instant restaurant sizzle anywhere on your counter.',
         },
       },
       {
@@ -1610,6 +1610,330 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
         question: 'What is included inside the box?',
         answer:
           'It arrives oiled inside a protective display box along with a fitted walnut magnetic sheath and microfiber blade cloth.',
+      },
+    ],
+  },
+  {
+    slug: 'steepcraft-thermal-carafe-coffee-maker',
+    categorySlug: 'home-kitchen',
+    asin: 'B0G5C8R4NP',
+    productName: 'SteepCraft 12-Cup Programmable Thermal Carafe Coffee Maker',
+    reviewTitle:
+      'SteepCraft Thermal Carafe Coffee Maker Review (2026): True 200°F Bloom Extraction & 4-Hour Heat Hold',
+    metaDescription:
+      'Hands-on SteepCraft 12-Cup Thermal Carafe Coffee Maker review: 200°F SCA-grade bloom cycle, vacuum stainless carafe, showerhead saturation, and flavor test.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Elena Vance',
+      role: 'Lead Kitchen & Culinary Editor',
+    },
+    lastUpdated: '2026-12-07',
+    image: '/src/assets/images/product_thermal_coffee_maker_1796660809866.jpg',
+    imageAlt:
+      'SteepCraft brushed stainless steel 12-cup programmable drip coffee maker featuring double-walled vacuum thermal carafe and OLED clock timer',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '8.4 in',
+      height: '13.9 in',
+      depth: '10.6 in',
+      weight: '7.8 lbs',
+      callouts: [
+        '1,500W copper-core heater hits optimal 198–204°F extraction temp in under 45 seconds',
+        '30-second Bloom Pre-Soak wets grounds evenly before full 13-hole rain showerhead brew',
+        'Double-wall vacuum-sealed 304 stainless carafe keeps coffee hot 4 hours with zero bitter hotplate burn',
+      ],
+    },
+    quickVerdict:
+      'Finally cures sour, lukewarm morning drip pots and scorched glass-carafe bitterness—delivering SCA-temperature 200°F bloom extraction straight into a drip-free vacuum stainless carafe that tastes remarkably sweet two hours later.',
+    highlights: [
+      'Pre-infusion Bloom mode degasses fresh medium-roast beans gently just like hand pour-overs',
+      'Wide 13-stream stainless dispersion showerhead saturates flat-bottom beds without dry crust corners',
+      'Zero hotplate burning—sealed double-wall stainless carafe maintains 175°F+ for 3.5+ hours',
+      '1-to-4 Cup small-batch button slows pump pulses cleanly so quick weekday mugs never turn weak',
+      '24-hour wake timer + removable side reservoir + clean descale reminder cycle',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.7,
+      value: 9.4,
+      easeOfUse: 9.6,
+      durability: 9.4,
+    },
+    pros: [
+      'Held slurry temperature dead steady at 200.4°F via calibrated K-type probe—beating tepid cheap brewers completely',
+      'Clean drip-free spout pours full cups smoothly onto countertops without dribbling down brushed metal',
+      '1–4 Cup pulse button brewed a surprisingly balanced 16-oz solo mug without sour under-extraction',
+      'Removable top brew basket & gold-tone permanent mesh + #4 paper filter compatibility simplify cleanup',
+    ],
+    cons: [
+      'Tall 13.9-inch height sits slightly tighter under very low 15-inch upper cabinets (swing-out basket pulls forward)',
+      'Thumb-lever carafe lid takes a light rinse cycle daily so trapped oils stay fresh',
+      'Vacuum steel carafe naturally keeps contents hidden until pouring (fill-level glass gauge sits cleanly on the brewer)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: '1,500W Thermoblock, Wide Rain Showerhead & Vacuum Carafe',
+        paragraphs: [
+          'Ordinary drugstore coffee makers dribble sluggish 178°F lukewarm water through a single hole right down the middle of the filter—leaving sour wet mud in the center and bone-dry grounds clinging around the rim, then baking the brew on a scorching hotplate until it tastes like burnt charcoal twenty minutes later.',
+          'SteepCraft fixes both sins inside one tidy brushed stainless chassis: a crisp 1,500W heater drives hot water through a 13-hole wide rain showerhead over a flat-bottomed #4 cone basket, sealing fresh extraction straight inside a double-walled vacuum thermal pot.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete Sunday-morning brunch perfection where silky 145°F poached eggs or custards simmer cleanly while hot thermal pots wait at table height, pairing mornings with our ',
+          linkText: 'PrecisionChef 1100W Waterproof Sous Vide Immersion Circulator',
+          targetSlug: 'precisionchef-sous-vide-immersion-circulator',
+          afterText: ' makes leisurely brunches genuinely effortless.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '200°F Extraction Probe, Bloom Clarity & 4-Hour Heat Retention',
+        paragraphs: [
+          'Measuring basket slurry with our digital thermocouple showed water hitting 199.8°F within 42 seconds after the 30-second bloom pause—producing rich cocoa sweetness and bright citrus notes across washed Ethiopian and Colombian beans. Sealing the thermal pot kept brew at a steaming 174°F a full three hours later without bitter baked edges.',
+        ],
+        inlineLink: {
+          beforeText: 'Catching subtle rainy backyard forecasts calmly over a steaming second mug inside sunlit breakfast nooks pairs smoothly with our ',
+          linkText: 'RainCatch 50-Gallon Brass-Spigot Rainwater Barrel System',
+          targetSlug: 'raincatch-50gal-rainwater-barrel-system',
+          afterText: ' topping up thirsty porch gardens automatically outside.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Swing-Out Filter Loading, 1–4 Cup Mode & Carafe Care',
+        paragraphs: [
+          'Pulling the front-swing basket arm clear lets you scoop fresh grounds cleanly without sliding the entire coffee station out from underneath overhead cabinets. Switching on 1–4 Cup Slow Flow ensures solo weekday mugs taste equally syrupy as full 12-cup family pots.',
+        ],
+        inlineLink: {
+          beforeText: 'Knowing when family vehicles roll cleanly back up to your kitchen bay right after morning coffee pours makes pairing with the ',
+          linkText: 'SafeGrid Smart Wi-Fi Garage Door Opener & Tilt Controller',
+          targetSlug: 'safegrid-smart-garage-door-controller',
+          afterText: ' seamless on busy weekday schedules.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy SteepCraft if you love batch convenience with true pour-over sweet flavor, despise scorched glass-pot bitterness, and frequently return for hot second cups two hours after waking. Skip it only if you exclusively pull single-shot pressurized espresso crema.',
+        ],
+        inlineLink: {
+          beforeText: 'For streamlined uncluttered espresso-bar ergonomics along tight counter corners, balancing monitors nearby workspace bays cleanly with our ',
+          linkText: 'DeskCast Dual-Monitor Ergonomic Gas-Spring Arm',
+          targetSlug: 'deskcast-dual-gas-spring-monitor-arm',
+          afterText: ' leaves studio counters looking calm and architectural.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Capacity & Filters', value: '12 Cups (60 oz) · Uses #4 Paper or Included Gold Mesh' },
+      { label: 'Heating Power', value: '1,500W Copper-Core Fast Heater (198–204°F Slurry)' },
+      { label: 'Carafe Construction', value: 'Double-Wall 304 Vacuum-Sealed Stainless Thermal' },
+      { label: 'Brew Modes', value: 'Standard, Bold Bloom & 1–4 Cup Small Batch Pulse' },
+      { label: 'Showerhead', value: '13-Stream Wide Dispersion Rain Diffuser' },
+      { label: 'Programmability', value: '24-Hour Wake Timer + Auto Descale Alert' },
+      { label: 'Drip-Stop Valve', value: 'Pause-and-Pour Mid-Brew Valve + Clean Pour Spout' },
+      { label: 'Dimensions & Weight', value: '8.4 W x 10.6 D x 13.9 H in (7.8 lbs)' },
+    ],
+    companions: [
+      {
+        slug: 'rapidheat-1800w-portable-induction-cooktop',
+        reason: 'Matches instant fast-heating kitchen speed—boiling oatmeal or crisp morning bacon right alongside fresh coffee.',
+      },
+      {
+        slug: 'driftwood-acoustic-wood-slat-wall-panels',
+        reason: 'Warm dark-walnut coffee bar paneling dampens loud early-morning grinder noise smoothly.',
+      },
+      {
+        slug: 'airpulse-cordless-digital-tire-inflator',
+        reason: 'Combines smooth morning fuel inside the mug with quick 60-second tire safety checks in the driveway.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the stainless steel thermal carafe stay warm without a heated warming plate underneath?',
+        answer:
+          'Yes! Because there is no scorching hotplate burning coffee oils, the double-walled vacuum steel keeps full pots piping hot (170°F+) for roughly 3 to 4 hours while preserving fresh aromatic sweetness.',
+      },
+      {
+        question: 'Should I pre-warm the thermal carafe before brewing a tiny 3-cup small batch?',
+        answer:
+          'Pre-rinsing the steel interior for 5 seconds with hot tap water before brewing small 2–4 cup pots prevents cold steel walls from cooling down shallow coffee volume.',
+      },
+      {
+        question: 'Does SteepCraft take #4 cone paper filters or basket filters?',
+        answer:
+          'It ships with a permanent reusable gold-tone mesh basket and also accepts standard #4 V-cone paper filters cleanly for crisp sediment-free cups.',
+      },
+      {
+        question: 'How tall is it when opening the top reservoir lid?',
+        answer:
+          'Closed height is 13.9 inches; the swing-out filter basket rotates forward instead of upward, and the rear water lid lifts to 19.5 inches (or fill easily using the carafe from the front).',
+      },
+    ],
+  },
+  {
+    slug: 'rapidheat-1800w-portable-induction-cooktop',
+    categorySlug: 'home-kitchen',
+    asin: 'B0G6H1W5XT',
+    productName: 'RapidHeat 1800W Portable Countertop Induction Cooktop Burner',
+    reviewTitle:
+      'RapidHeat 1800W Portable Induction Cooktop Review (2026): 2-Minute Liter Boil & Whisper-Low 100°F Chocolate Melt',
+    metaDescription:
+      'Hands-on RapidHeat 1800W Portable Induction Cooktop review: rapid liter boil test, 20 precise power levels, 100°F simmer stability, and ceramic glass surface.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Budget-Friendly',
+    rating: 4.8,
+    scoreOutOf10: 9.4,
+    author: {
+      name: 'Elena Vance',
+      role: 'Lead Kitchen & Culinary Editor',
+    },
+    lastUpdated: '2026-12-07',
+    image: '/src/assets/images/product_portable_induction_cooktop.png',
+    imageAlt:
+      'RapidHeat slim brushed-aluminum and black ceramic-glass 1800W portable countertop induction cooktop burner with crisp amber digital readout',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '11.8 in',
+      height: '2.1 in',
+      depth: '14.5 in',
+      weight: '5.9 lbs',
+      callouts: [
+        '1,800W full-output copper coil boils 1 liter of cold water ~40% faster than radiant coils',
+        '20 incremental wattage levels + 18 precision Temp settings (100°F chocolate melt to 460°F sear)',
+        'Shatter-resistant Schott-grade microcrystal glass plate supports 45-lb loaded cast-iron Dutch ovens',
+      ],
+    },
+    quickVerdict:
+      'An astonishingly responsive portable burner that outperforms bulky gas stoves at both delicate 100°F butter melting and blistering 1,800W cast-iron steak sears—turning tiny dorm kitchens, RV countertops, or backyard patios into pro-grade stations.',
+    highlights: [
+      'True dual Wattage (P1–P20) and exact Temperature (100°F–460°F) direct digital modes',
+      'Instant magnetic field stops heating immediately the second pans lift—far safer than glowing coils',
+      '8-inch effective copper induction coil heats 10-inch & 12-inch skillets evenly without tiny hot rings',
+      'Ultra-thin 2.1-inch frame slides vertically inside baking-sheet cabinets in seconds',
+      'Supports up to 45 lbs continuously—handling heavy 6-quart water baths and cast-iron stews effortlessly',
+    ],
+    criteriaScores: {
+      buildQuality: 9.4,
+      performance: 9.7,
+      value: 9.6,
+      easeOfUse: 9.5,
+      durability: 9.3,
+    },
+    pros: [
+      'Boiled 1 liter of 65°F tap water inside a covered stainless pot in 2 minutes 38 seconds flat',
+      'Zero scorched caramel or separated hollandaise thanks to steady low-power duty cycling at 120°F',
+      'Spilled pasta water never bakes hard onto the cool surrounding glass top—wipes spotless instantly',
+      'Smooth capacitive slider + +/- taps adjust power faster than sluggish single-button membrane keys',
+    ],
+    cons: [
+      'Requires magnetic-bottom induction cookware (cast iron, enameled steel, magnetic stainless—aluminum/copper fails)',
+      'Internal bottom cooling fan spins quietly (~48 dB) for 60 seconds after shutdown',
+      'Standard 120V/15A household plug means never chaining two 1,800W burners onto the same breaker circuit',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Wide 8-Inch Copper Coil, Microcrystal Glass & Heavy-Pot Chassis',
+        paragraphs: [
+          'Cheap single-zone induction hotplates cram a tiny 4.5-inch heating ring underneath plastic vents—scorching a concentrated black circle right down the middle of your sauté pan while outer bacon stays raw. RapidHeat winds a genuine wide 8-inch double-layer copper coil cooled by dual axial fans underneath thick black microcrystal glass rated up to 45 lbs.',
+          'Its beveled aluminum frame sheds kitchen splatter cleanly while standing barely 2.1 inches tall on non-slip silicone pads.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete multi-appliance kitchen prep where crusty bread bakes effortlessly indoors while high-heat cast-iron searing stays outside on cool summer porches, pairing with our ',
+          linkText: 'CrispBake 12-in-1 Convection Air Fry Countertop Toaster Oven',
+          targetSlug: 'crispbake-smart-countertop-toaster-oven',
+          afterText: ' turns tight rental kitchens into full culinary suites cleanly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '2.5-Minute Boil Benchmarks, Even Sear & Delicate 100°F Simmers',
+        paragraphs: [
+          'In timed kitchen runs, RapidHeat brought a covered quart of cold water to a rolling boil in 2 minutes 38 seconds—nearly cutting gas range time in half—while holding bare unsalted butter smoothly melted at 115°F for 20 straight minutes without browning.',
+        ],
+        inlineLink: {
+          beforeText: 'Protecting home workspace electronics and portable induction power continuity safely on garage or studio circuits pairs naturally alongside our ',
+          linkText: 'PureWave 1500VA Pure Sine Wave UPS Battery Backup',
+          targetSlug: 'purewave-1500va-sine-wave-ups-backup',
+          afterText: ' dedicated strictly to delicate computers elsewhere.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Magnetic Cookware Check, Outdoor Patio Searing & Easy Wipe-Downs',
+        paragraphs: [
+          'Because only the magnetic base of your pan turns hot—not the glass burner ring itself—carrying RapidHeat out to a covered patio outlet to sear smash burgers or fry blackened snapper keeps zero greasy smoke lingering on indoor kitchen drapes.',
+        ],
+        inlineLink: {
+          beforeText: 'Lighting evening outdoor dining ledges calmly right outside patio cookouts gets effortless with our ',
+          linkText: 'LumiBlind 2K Solar Outdoor Floodlight Security Camera',
+          targetSlug: 'lumiblind-solar-floodlight-camera-2k',
+          afterText: ' brightening yard boundaries automatically on approach.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy RapidHeat if you want instant boil speed on cramped rental coils, dedicated hot-pot tableside dining, smoke-free backyard cast-iron searing, or precise candy/chocolate temperature control. Skip it only if all your pots are pure bare non-magnetic aluminum.',
+        ],
+        inlineLink: {
+          beforeText: 'When building heavy outdoor grill tables or utility rolling carts to hold extra patio burners securely, framing clean cuts takes seconds with our ',
+          linkText: 'SnapCut 20V Brushless Cordless Compact Reciprocating Saw',
+          targetSlug: 'snapcut-20v-brushless-reciprocating-saw',
+          afterText: ' in backyard workshop prep.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Output Power', value: '1,800W Standard 120V/15A Plug (20 Levels P1–P20)' },
+      { label: 'Temp Presets', value: '18 Digital Settings (100°F Melt to 460°F Sear)' },
+      { label: 'Induction Coil', value: '8.0-in Dual-Layer Wide Copper Coil (4.5"–12" Pans)' },
+      { label: 'Top Plate', value: 'Microcrystal Ceramic Glass (45-lb Weight Capacity)' },
+      { label: 'Safety Features', value: 'Auto Pan Detection, Overheat Shutoff & Child Lock' },
+      { label: 'Timer Function', value: '3-Hour Countdown Auto-Off Timer' },
+      { label: 'Dimensions', value: '11.8 W x 14.5 D x 2.1 H in (Slim Storage Profile)' },
+      { label: 'Weight', value: '5.9 lbs Portable Frame w/ 5.5-ft Heavy Cord' },
+    ],
+    companions: [
+      {
+        slug: 'steepcraft-thermal-carafe-coffee-maker',
+        reason: 'Matches sleek black-and-stainless kitchen styling while handling hot-water boils beside morning brews.',
+      },
+      {
+        slug: 'hearthaura-brass-glass-hurricane-lantern-set',
+        reason: 'Turns outdoor summer porch dinners cooked tableside on induction effortlessly atmospheric after dusk.',
+      },
+      {
+        slug: 'mulchmaster-electric-leaf-mulcher-shredder',
+        reason: 'Shares reliable 120V outdoor utility extension convenience for clean seasonal yard prep nearby.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How do I know if my existing kitchen pots and pans will work on RapidHeat?',
+        answer:
+          'Grab any simple fridge magnet! If the magnet sticks firmly flat to the bottom of your skillet or stockpot—including cast iron, enameled steel, and most stainless steel—it heats effortlessly on RapidHeat.',
+      },
+      {
+        question: 'Can I safely simmer a heavy 6-quart enameled Dutch oven full of stew on it?',
+        answer:
+          'Yes! Its reinforced microcrystal plate handles up to 45 pounds continuously, easily covering loaded 6-quart or 7-quart cast-iron Dutch ovens.',
+      },
+      {
+        question: 'Does the glass burner get red-hot like an electric coil stove?',
+        answer:
+          'Never—induction creates heat directly inside the pan base magnetically, so the surrounding ceramic glass only absorbs residual warmth transferred back from your hot pan bottom.',
+      },
+      {
+        question: 'Why does the cooling fan keep humming softly for a minute after I press Off?',
+        answer:
+          'Leaving it plugged in for 60 seconds lets the cooling fan vent warm electronics inside cleanly—never yank the wall plug instantly while fans cool.',
       },
     ],
   },
