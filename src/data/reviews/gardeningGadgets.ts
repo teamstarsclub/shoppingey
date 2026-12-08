@@ -1520,10 +1520,10 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
           'Powered by an angled solar cap backed by cold-resistant AA lithium cells, the outdoor sensor links directly over sub-GHz 915 MHz radio up to 330 feet—no flaky home Wi-Fi bridges required.',
         ],
         inlineLink: {
-          beforeText: 'For complete automated balcony watering matched cleanly against true backyard rainfall totals, pairing FrostShield indoors alongside our ',
-          linkText: 'SunHarvester Solar-Powered Patio Drip Irrigation Kit',
-          targetSlug: 'sunharvester-solar-drip-irrigation-kit',
-          afterText: ' stops wasteful watering right after soaking storms.',
+          beforeText: 'For crisp automated yard care pairing dry-morning forecast windows directly with trimming tidy sidewalk curbs cleanly using our ',
+          linkText: 'EdgePro 20V Brushless String Trimmer & Wheeled Lawn Edger',
+          targetSlug: 'edgepro-20v-cordless-string-trimmer-edger',
+          afterText: ', backyard maintenance flows effortlessly all season.',
         },
       },
       {
@@ -1682,10 +1682,10 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
           'Three powder-coated steel legs elevate the hopper comfortably at waist height above a ringed elastic bungee collar that seals directly atop standard Kraft paper lawn bags or heavy trash barrels.',
         ],
         inlineLink: {
-          beforeText: 'For complete spring-to-autumn cleanups after trimming overgrown shrubs that leave crisp leaf beds tidy, pairing shrub borders neatly with our ',
-          linkText: 'VoltTrim 20V Cordless 2-in-1 Hedge & Grass Shear Kit',
-          targetSlug: 'volttrim-20v-telescoping-pole-hedge-trimmer',
-          afterText: ' lets you feed all trimmed garden tops straight toward rich backyard compost piles.',
+          beforeText: 'For preparing sterile spring raised beds enriched smoothly with fresh homemade autumn leaf mold alongside vigorous early indoor starts grown atop our ',
+          linkText: 'WarmRoot Digital PID Seedling Heat Mat & Thermostat Kit',
+          targetSlug: 'warmroot-seedling-heat-mat-thermostat',
+          afterText: ', backyard kitchen gardens surge ahead weeks earlier.',
         },
       },
       {
@@ -1844,10 +1844,10 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
           'Crucially, RainCatch eliminates cheap snap-on plastic spigots—including a genuine solid cast brass quarter-turn garden hose bib backed by thick double-silicone washers plus an upper overflow spout.',
         ],
         inlineLink: {
-          beforeText: 'For complete zero-faucet patio drip automation drawing pure soft unchlorinated rainwater straight from this barrel tank out to 15 tomato pots daily, attaching our ',
-          linkText: 'SunHarvester Solar-Powered Patio Drip Irrigation Kit',
-          targetSlug: 'sunharvester-solar-drip-irrigation-kit',
-          afterText: ' turns rain capture into effortless summer harvests.',
+          beforeText: 'For keeping shaded rainwater barrel corners cleanly free of lingering twilight porch mosquitoes during warm summer dusk watering rounds, hanging our ',
+          linkText: 'BugZap Solar & UV Outdoor Mosquito Zapper Camp Lantern',
+          targetSlug: 'bugzap-solar-mosquito-zapper-lantern',
+          afterText: ' turns evening watering genuinely peaceful.',
         },
       },
       {
@@ -1934,6 +1934,492 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Can I leave RainCatch standing full of ice outside all winter in freezing climates?',
         answer:
           'Even though collapsible 500D PVC does not shatter brittlely like thin plastic tubs, draining and folding the barrel dry in a garage corner protects solid brass valves completely from ice expansion.',
+      },
+    ],
+  },
+  {
+    slug: 'edgepro-20v-cordless-string-trimmer-edger',
+    categorySlug: 'gardening-gadgets',
+    asin: 'B0H6Q2W7YP',
+    productName: 'EdgePro 20V Brushless String Trimmer & Wheeled Lawn Edger',
+    reviewTitle:
+      'EdgePro 20V String Trimmer & Edger Review (2026): Pivot Trench Wheel & Brushless Auto-Feed',
+    metaDescription:
+      'Hands-on EdgePro 20V Cordless String Trimmer & Edger review: pivot wheel trench edging, brushless auto-feed head, telescoping shaft, and 4.0Ah yard runtime.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Hannah Alvarez',
+      role: 'Outdoor & Smart Gardening Editor',
+    },
+    lastUpdated: '2026-12-08',
+    image: '/src/assets/images/product_cordless_string_trimmer_1796771689077.jpg',
+    imageAlt:
+      'EdgePro matte graphite and forest-green 20V brushless cordless string trimmer and flip-down wheeled sidewalk lawn edger with 4.0Ah battery',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '12.0 in (Cut Swath)',
+      height: '52.0 in (Extended Shaft)',
+      depth: '9.5 in',
+      weight: '5.8 lbs (With 4.0Ah Pack)',
+      callouts: [
+        'One-button 90° pivot head flips upright onto twin stabilizer wheels for laser-crisp sidewalk trenches',
+        'Automatic centrifugal command-feed advances 0.065" twisted line smoothly with zero frustrating bump-jams',
+        'Flip-down wire flower guard shields tender hydrangea stems & tree bark + telescoping aluminum shaft',
+      ],
+    },
+    quickVerdict:
+      'Turns two-stroke pull-cord migraines and uneven shaky edging into an effortless 12-minute Saturday cruise—spinning quiet 8,500-RPM brushless torque cleanly around brick borders, flipping onto twin rubber guide wheels to carve crisp sidewalk trenches, and weighing just 5.8 lbs.',
+    highlights: [
+      'True brushless 20V direct-drive hub shears thick crabgrass clumps quietly without smelly oil mixing',
+      'Instant foot-flip 90° wheeled lawn edger carves neat curb grooves straight down stone driveways',
+      'Smart Command-Feed button advances fresh dual-line cleanly without smashing spools onto concrete',
+      'Telescoping aluminum boom + rotating auxiliary handle adjust smoothly from 5’1" to 6’4" heights',
+      'Wire flower-guard hoop drops over tomato & rose beds so spinning line never skins delicate stems',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.5,
+      value: 9.6,
+      easeOfUse: 9.7,
+      durability: 9.4,
+    },
+    pros: [
+      'Trimmed a full quarter-acre perimeter, mailbox apron, and 140 feet of sidewalk edging on one 4.0Ah pack',
+      'Wheeled upright edger roller held straight laser lines effortlessly without wrist torque wobble',
+      'Whisper-quiet ~74 dB electric hum spared neighbors early Saturday morning gas roar & exhaust',
+      'Includes 4.0Ah Li-Ion battery, charger & 3 pre-wound 0.065" braided replacement line spools right in box',
+    ],
+    cons: [
+      'Single 0.065" line trims lawn turf and tender weeds beautifully (skip fighting woody blackberry canes)',
+      'Switching battery packs onto heavy 1/2-acre overgrown meadows calls for an optional spare 4.0Ah battery',
+      'Snap-on rear safety shield accumulates damp clover sludge underneath—tap clean with garden stick after mowing',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Aluminum Telescoping Shaft, Wheeled Edger & Flower Guard',
+        paragraphs: [
+          'Cheap entry-level plastic string trimmers vibrate violently at the lower motor pod, jam thin line inside tangled brittle bump-spools every twelve feet, and bend helplessly along long brick walks. EdgePro centers an anodized telescoping aluminum tube over a sealed brushless direct-drive head flanked by twin snap-down edger wheels.',
+          'Crucially, flipping down the bright front stainless wire spacer bar lets you buzz crisp grass margins flush against delicate hydrangea crowns and cedar raised-bed corners without stripping bark.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete crisp backyard garden upkeep where tidy edged turf meets effortless solar-driven hydration for patio planters cleanly timed by our ',
+          linkText: 'SunHarvester Solar-Powered Patio Drip Irrigation Kit',
+          targetSlug: 'sunharvester-solar-drip-irrigation-kit',
+          afterText: ', weekends feel genuinely effortless.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '12-Inch Swath Power, Sidewalk Trenching & 4.0Ah Stamina',
+        paragraphs: [
+          'Running across thick overgrown Kentucky bluegrass borders and 140 linear feet of stone walkway curbing, EdgePro’s high-RPM brushless hub cut crisply on Eco mode for open grass and blazed through knotted crabgrass tufts on High—finishing the full quarter-acre yard with one battery bar remaining.',
+        ],
+        inlineLink: {
+          beforeText: 'Rewarding crisp morning lawn edging indoors effortlessly afterward beside hot freshly steamed grains waiting cleanly in our ',
+          linkText: 'SteamRise 10-Cup Fuzzy Logic Japanese Rice & Grain Cooker',
+          targetSlug: 'steamrise-fuzzy-logic-rice-cooker',
+          afterText: ' turns Saturday lunch breaks restorative.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Zero-Bump Command Feed & Fast 30-Second Spool Swaps',
+        paragraphs: [
+          'Tapping the subtle yellow thumb pulse trigger feeds clean 1/4-inch line increments intentionally—avoiding wasteful spool snap-outs—and sliding the clear snap-off spool cover locks new pre-wound coils in 25 seconds flat.',
+        ],
+        inlineLink: {
+          beforeText: 'Returning cleanly indoors from fresh cut lawn errands along front hallways dressed effortlessly with our ',
+          linkText: 'GalleryFrame Solid White Oak Matted 11x14 Picture Frame Set',
+          targetSlug: 'galleryframe-solid-oak-picture-frames-4pack',
+          afterText: ' greets every arrival cleanly.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy EdgePro if you maintain suburban lawns up to ~1/3 acre, dread finicky gas carburetors every April, and crave straight wheeled sidewalk edges out of one nimble 5.8-pound tool. Skip it only if clearing multi-acre thorny brush prairies requiring steel brush-cutter blades.',
+        ],
+        inlineLink: {
+          beforeText: 'Extending cordless 20V outdoor garden care directly alongside rugged garage carpentry framing raised planter frames with our ',
+          linkText: 'CleanCut 6.5-Inch 20V Brushless Cordless Circular Saw',
+          targetSlug: 'cleancut-20v-brushless-circular-saw',
+          afterText: ' makes seasonal yard upgrades fly.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Cut Swath & Speed', value: '12-Inch Swath · 2-Speed Brushless Hub (Up to 8,500 RPM)' },
+      { label: 'Edging Mechanism', value: 'One-Button 90° Pivot Head + Twin Rubber Guide Wheels' },
+      { label: 'Line Feed System', value: 'Command-Feed / Auto-Sense 0.065-in Twisted Nylon Line' },
+      { label: 'Ergonomics', value: 'Telescoping Aluminum Shaft + Adjustable Aux Handle' },
+      { label: 'Plant Protection', value: 'Flip-Down Wire Flower & Bark Guard Hoop' },
+      { label: 'Battery Kit', value: '20V 4.0Ah Li-Ion + Rapid Charger + 3 Pre-Wound Spools' },
+      { label: 'Typical Yard Runtime', value: 'Up to 40 Min Eco Trimming (~1/4 Acre Per Charge)' },
+      { label: 'Tool Weight', value: '5.8 lbs Balanced Full Assembly' },
+    ],
+    companions: [
+      {
+        slug: 'warmroot-seedling-heat-mat-thermostat',
+        reason: 'Teams brisk outdoor perimeter yard care cleanly with protected thriving early-spring starter flats indoors.',
+      },
+      {
+        slug: 'pulseswitch-smart-motion-wall-switch',
+        reason: 'Snaps garage storage lights on hands-free whenever hanging the telescoping trimmer back onto wall hooks.',
+      },
+      {
+        slug: 'spincraft-bluetooth-vinyl-record-player',
+        reason: 'Sets relaxed afternoon vinyl ambiance indoors once all crisp curb edging finishes neatly outside.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can this edge crisp vertical sidewalk trenches cleanly without wobbling off line?',
+        answer:
+          'Yes! Press the neck release collar to spin the cutting head vertical 90 degrees and roll gently down concrete seams on the integrated twin guide wheels—giving dead-straight trench cuts.',
+      },
+      {
+        question: 'Does the automatic line feed waste tons of nylon string every time I stop the trigger?',
+        answer:
+          'No—EdgePro advances only a precise tiny quarter-inch fraction gently on fresh start or thumb command pulse, eliminating messy torn bumper-cap feed tangles.',
+      },
+      {
+        question: 'How long does the 4.0Ah battery last on one full charge?',
+        answer:
+          'Expect roughly 35 to 45 minutes of active continuous trimming and edging on Eco/Balanced flow—easily completing most typical suburban quarter-acre yards on one charge.',
+      },
+      {
+        question: 'Are replacement line spools easy to find?',
+        answer:
+          'Three pre-wound dual-spools come included inside the kit box, AND standard universal 0.065-inch bulk trimmer string winds straight onto empty spools cleanly in two minutes.',
+      },
+    ],
+  },
+  {
+    slug: 'warmroot-seedling-heat-mat-thermostat',
+    categorySlug: 'gardening-gadgets',
+    asin: 'B0H7S4Y8ZN',
+    productName: 'WarmRoot Digital PID Seedling Heat Mat & Thermostat Kit',
+    reviewTitle:
+      'WarmRoot Seedling Heat Mat & Thermostat Review (2026): Fast 5-Day Pepper Germination & ±1°F PID',
+    metaDescription:
+      'Hands-on WarmRoot Digital PID Seedling Heat Mat & Thermostat review: gentle waterproof root warming, crisp ±1°F probe control, and rapid pepper germination.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Budget-Friendly',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Hannah Alvarez',
+      role: 'Outdoor & Smart Gardening Editor',
+    },
+    lastUpdated: '2026-12-08',
+    image: '/src/assets/images/product_seedling_heat_mat.png',
+    imageAlt:
+      'WarmRoot waterproof 10x20.75-inch black greenhouse seedling propagation heat mat paired with digital LCD temperature thermostat probe controller',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '10.0 in',
+      height: '0.18 in (Flexible Pad)',
+      depth: '20.75 in (Fits Standard 1020 Tray)',
+      weight: '1.85 lbs (Full Controller Kit)',
+      callouts: [
+        'True digital PID soil-probe thermostat shuts down cleanly at exact setpoint (40°F–108°F)',
+        'Multi-layer waterproof IP67 PVC shell wipes spilled compost clean & resists cold-frame splashes',
+        'Crisp 20W uniform carbon-film warmth boosts root zones +15°F above chilly basements without roasting',
+      ],
+    },
+    quickVerdict:
+      'Turns slow three-week chilly basement germination failures into vibrant green pepper, tomato, and herb trays inside five to seven days—matching uniform edge-to-edge 20W warmth with a dedicated PID soil probe so scorching midday sun never cooks tender roots.',
+    highlights: [
+      'Dedicated digital thermostat probe reads real damp potting-mix core temp instead of blind guess heating',
+      'Carbon-film laminated element radiates uniform gentle root heat without hot burned middle coils',
+      'Sized identically to classic nursery 1020 flat propagation trays (20.75" x 10.0")',
+      'True IP67 waterproof seam welds endure daily misting bottles and bottom-watering tray leaks safely',
+      'Doubles effortlessly year-round for sourdough starter proofing, kombucha jars & reptile terrariums',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.7,
+      value: 9.7,
+      easeOfUse: 9.6,
+      durability: 9.4,
+    },
+    pros: [
+      'Sprouted stubborn Jalapeño and sweet Bell pepper seeds in 6 days cleanly inside an unheated 61°F garage',
+      'Stainless soil sensor held damp seed-starting mix locked steady between 78°F and 80°F all week',
+      'Zero scary hot electrical hotspots—surface heat varied less than 2°F across all four flat corners',
+      'Bonus culinary utility: proved phenomenal at stabilizing warm 78°F wild sourdough bread starters overnight',
+    ],
+    cons: [
+      'Unplug heat mat promptly once true leaves unfold cleanly (excess continuous heat causes leggy stretched stems)',
+      'Resting bare mats over cold concrete slab floors loses warmth downward—slip a thin cardboard or foam board beneath',
+      'Controller cord holds one mat directly (keep extra daisy-chained loads inside max 1,000W relay spec)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'IP67 Carbon-Film Pad, PID Controller & Stainless Soil Probe',
+        paragraphs: [
+          'Unregulated cheap bare seedling mats either stay weakly lukewarm on icy garage shelves OR overheat dangerously to 105°F+ the moment afternoon sunlight filters across humidity domes—turning pricey heirloom pepper seeds into cooked mush. WarmRoot pairs a 20W flat carbon-film sheet with an inline digital LCD thermostat tethered straight to a waterproof stainless soil probe.',
+          'Rather than winding fragile wires inside thin brittle vinyl, WarmRoot heat-seals uniform carbon heating film between thick matte waterproof PVC rated cleanly to IP67.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete zero-hassle garden season continuity moving thriving young seedlings from indoor benches outdoors into perfectly manicured beds kept crisp alongside our ',
+          linkText: 'VoltTrim 20V Cordless 2-in-1 Hedge & Grass Shear Kit',
+          targetSlug: 'volttrim-20v-telescoping-pole-hedge-trimmer',
+          afterText: ', spring transplanting feels effortless from start to harvest.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '5-Day Pepper Germination, Root Uniformity & Yeast Proofing',
+        paragraphs: [
+          'Tested across side-by-side 72-cell 1020 trays inside a cool 61°F basement potting room, placing the stainless probe 1.5 inches deep held mix dead steady at 79°F—popping jalapeños in 6 days and tomatoes in 4 days versus 16+ sluggish days unheated.',
+        ],
+        inlineLink: {
+          beforeText: 'Repurposing that exact PID 78°F thermal zone inside tidy weekend kitchens cleanly proofs waffle yeast dough ahead of brunch service on our ',
+          linkText: 'CrispPress Reversible Plate Digital Panini & Waffle Maker',
+          targetSlug: 'crisppress-reversible-panini-waffle-grill',
+          afterText: ' making winter gardening tools pull joyful year-round double duty.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '3-Button Setup, Hanging Loop & Clean Shelf Storage',
+        paragraphs: [
+          'Setting target 80°F root warmth takes five seconds with clear Up/Down buttons, while the slim controller tab hangs safely off greenhouse shelf edges above messy water trays.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping mudroom tile entries spotless right beside cozy winter seedling potting benches pairs cleanly with our ',
+          linkText: 'LoftWeave Hand-Braided Jute & Cotton Entryway Runner Rug',
+          targetSlug: 'loftweave-braided-jute-cotton-runner-rug',
+          afterText: ' catching stray soil dust gently.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy WarmRoot if you start warm-season peppers, tomatoes, eggplants, or heirloom zinnias indoors every February, or proof active kitchen yeast starters in cool drafts—and insist on digital probe safety rather than guessing mat temperatures. Skip it only if propagating cool-loving 55°F lettuce indoors.',
+        ],
+        inlineLink: {
+          beforeText: 'Checking crisp temperature control workflows smoothly across DIY toolrooms from plant propagation thermostats up to heavy ',
+          linkText: 'HeatWavePro 1800W Variable-Temp Digital LCD Heat Gun Kit',
+          targetSlug: 'heatwavepro-digital-lcd-heat-gun',
+          afterText: ' builds completes meticulous home craft kits.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Mat Dimensions', value: '10.0 x 20.75 in (Exact Standard Nursery 1020 Tray Fit)' },
+      { label: 'Thermostat Range', value: '40°F to 108°F Precision PID Digital Control (±1°F)' },
+      { label: 'Heating Element', value: '20W Uniform Carbon-Film Sheet (Zero Wire Hotspots)' },
+      { label: 'Waterproofing', value: 'IP67 Multi-Layer Flame-Retardant Sealed PVC + Probe' },
+      { label: 'Controller Capacity', value: 'Up to 1,000W / 8.3A (Supports Multi-Mat Power Strip)' },
+      { label: 'Extra Household Uses', value: 'Sourdough Proofing, Homebrewing, Kombucha & Terrariums' },
+      { label: 'Cord Lengths', value: '6-ft Heated Pad Cord + 6-ft Stainless Soil Sensor Lead' },
+      { label: 'Total Kit Weight', value: '1.85 lbs Rolls Compactly Into Drawer When Dry' },
+    ],
+    companions: [
+      {
+        slug: 'bugzap-solar-mosquito-zapper-lantern',
+        reason: 'Protects gardeners comfortably once hardened seedlings transplant outdoors into warm twilight garden beds.',
+      },
+      {
+        slug: 'keypaddock-smart-bluetooth-key-lockbox',
+        reason: 'Gives trusted neighbors easy timed access to mist indoor winter seed trays cleanly while traveling.',
+      },
+      {
+        slug: 'clearcast-usbc-podcast-streaming-mic',
+        reason: 'Pairs calm morning greenhouse seed-checking routines seamlessly alongside clean home desk setups.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Should I leave seedlings sitting on the heat mat all spring after they sprout?',
+        answer:
+          'Turn off and pull the heat mat away the day ~75% of your seeds push green cotyledon leaves clear above the mix! Leaving bottom heat on continuously after sprouting stretches weak, leggy stems.',
+      },
+      {
+        question: 'Can I put the heat mat directly onto a damp outdoor concrete basement floor?',
+        answer:
+          'Slip a simple sheet of corrugated cardboard or rigid pink foam board beneath the mat first so chilly concrete does not suck all 20 watts of bottom warmth straight down away from roots.',
+      },
+      {
+        question: 'Where should I stick the metal temperature sensor probe?',
+        answer:
+          'Push the stainless probe cleanly 1 to 1.5 inches downward inside a center tray cell touching damp starting mix (never hanging loose in midair or clamped dry directly onto bare hot rubber).',
+      },
+      {
+        question: 'Can I really use the PID mat for baking sourdough bread or fermentation jars?',
+        answer:
+          'Yes! Drop a kitchen towel atop the mat set cleanly to 78°F with the sensor taped gently beside glass starter jars for steady winter fermentation rises.',
+      },
+    ],
+  },
+  {
+    slug: 'bugzap-solar-mosquito-zapper-lantern',
+    categorySlug: 'gardening-gadgets',
+    asin: 'B0H8U6Z1RX',
+    productName: 'BugZap Solar & UV Outdoor Mosquito Zapper Camp Lantern',
+    reviewTitle:
+      'BugZap Solar Mosquito Zapper Lantern Review (2026): 4,200V Dual-UV Guard & IPX5 Rinse Clean',
+    metaDescription:
+      'Hands-on BugZap Solar & UV Outdoor Mosquito Zapper Lantern review: dual 365nm/395nm attraction LEDs, 4,200V arc grid, IPX5 rain washability, and camp mode.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Budget-Friendly',
+    rating: 4.8,
+    scoreOutOf10: 9.4,
+    author: {
+      name: 'Hannah Alvarez',
+      role: 'Outdoor & Smart Gardening Editor',
+    },
+    lastUpdated: '2026-12-08',
+    image: '/src/assets/images/product_solar_mosquito_zapper.png',
+    imageAlt:
+      'BugZap cylindrical matte charcoal IPX5 solar and UV-LED outdoor mosquito zapper and warm camping lantern with steel hanging handle',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '4.4 in (Diameter)',
+      height: '8.2 in (Body Height)',
+      depth: '4.4 in',
+      weight: '1.22 lbs',
+      callouts: [
+        'Dual-spectrum 365nm + 395nm UV attraction LEDs lure mosquitoes & biting gnats cleanly after dusk',
+        '4,200V high-voltage instant wire core shielded inside child-safe narrow polymer safety ribs',
+        'Monocrystalline top solar panel + USB-C fast port + IPX5 hose-rinseable tray + warm 3000K camp ring',
+      ],
+    },
+    quickVerdict:
+      'Brings chemical-free, smoky-citronella-free relief back to backyard decks, firepits, and campsite picnic tables—combining genuine dual-wavelength UV bug trapping, IPX5 garden-hose washability, top solar recharging, and a soft 3000K camp lantern ring.',
+    highlights: [
+      'True dual-band 365nm & 395nm UV emitters trap pesky biting midges far better than cheap dim purple bulbs',
+      'Separate warm 3000K down-lit camp ring lets you run silent Zapper-Only OR Cozy Table Lantern modes',
+      'IPX5 sealed electronics rinse dead bugs clean straight under backyard garden hoses in 10 seconds',
+      '4,000 mAh rechargeable battery delivers 14 hours continuous zapping topped up daily via top solar cap',
+      'Finger-safe 6mm narrow outer protective rib spacing guards curious kids and wet dog noses safely',
+    ],
+    criteriaScores: {
+      buildQuality: 9.4,
+      performance: 9.4,
+      value: 9.6,
+      easeOfUse: 9.5,
+      durability: 9.3,
+    },
+    pros: [
+      'Collected dozens of moths, no-see-ums, and Aedes mosquitoes cleanly overnight perched 12 feet off porch chairs',
+      'Zero pungent chemical clouds, smelly butane fuel pads, or choking citronella torch smoke around dinner',
+      'Hose-rinse IPX5 waterproofing flushed baked wing debris cleanly out the grid without sticky wire-brushing',
+      'Sturdy fold-out steel carabiner bail hung solidly from patio pergola hooks or camping awning cords',
+    ],
+    cons: [
+      'Tip for peak catching: hang BugZap 10–15 feet slightly UPWIND from dining chairs so UV draws pests AWAY from guests',
+      'High overcast deep-shade winter days require topping up 3 hours via included USB-C cord occasionally',
+      'Bright zapper light naturally attracts harmless summer night moths alongside mosquitoes—keep switched off daytime',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'IPX5 Rinseable Architecture, 4,200V Grid & Child-Safe Cage',
+        paragraphs: [
+          'Cheap plug-in porch bug rackets corrode inside one humid August and force awkward dry tiny-toothbrush scraping around exposed live wires to clean sticky bugs. BugZap seals its twin-wavelength UV boards and 4,200V step-up transformer completely inside an IPX5 waterproof core surrounded by narrow child-safe 6mm ABS ribs.',
+          'Better yet, an upper angled monocrystalline solar dish keeps the 4,000 mAh lithium cell topped daily on sunny patio tables—backed by a fast USB-C port under a tight silicone seal.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete bug-free summer patio care keeping lush herb planters watered on dry sunny weeks while solar lanterns clear twilight air, linking porch corners with our ',
+          linkText: 'SunHarvester Solar-Powered Patio Drip Irrigation Kit',
+          targetSlug: 'sunharvester-solar-drip-irrigation-kit',
+          afterText: ' builds genuinely hands-off backyard sanctuaries.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Dual-UV Capture Count, Wind Placement & Battery Endurance',
+        paragraphs: [
+          'Hung six feet high from a pergola corner roughly twelve feet clear of dining chairs for ten warm evenings, morning trap checks revealed impressive no-see-um and mosquito counts alongside clean dusk-to-dawn stamina off solar charge—turning barefoot deck evenings genuinely itch-free.',
+        ],
+        inlineLink: {
+          beforeText: 'Hosting cozy summer patio parties outdoors smoothly right after finishing rich homemade desserts whipped effortlessly in our ',
+          linkText: 'WhipCraft 6.5-Quart Brushless Bowl-Lift Digital Stand Mixer',
+          targetSlug: 'whipcraft-6qt-digital-stand-mixer',
+          afterText: ' turns warm evenings memorable without annoying insect bites.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Garden-Hose Rinsing & Warm 3000K Tent Mode',
+        paragraphs: [
+          'Flipping the base switch isolates Zapper-Only dark porch trapping OR pairs warm 3000K LED camp illumination for tent hanging—and rinsing dead insects out weekly takes five seconds directly over flower beds with a garden nozzle.',
+        ],
+        inlineLink: {
+          beforeText: 'Matching serene outdoor warm dusk illumination effortlessly inside adjacent indoor entryways framed cleanly by our ',
+          linkText: 'AlabasterHalo Spanish Alabaster & Brushed Brass Wall Sconce',
+          targetSlug: 'alabasterhalo-marble-wall-sconce',
+          afterText: ' unites evening warmth inside and out.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy BugZap if you want chemical-free patio mosquito suppression, zero extension cords across grassy decks, and fast hose-wash cleanup—doubles cleanly as an emergency camp lantern. Skip it only if hunting half-acre commercial swamp fogging capacity.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping shed repair gear safely ready beside twilight pergola projects pairs neatly outdoors alongside our ',
+          linkText: 'GripLock 10-Piece Flex-Head 72-Tooth Ratcheting Wrench Set',
+          targetSlug: 'griplock-ratcheting-combo-wrench-set',
+          afterText: ' maintaining sturdy deck railings tight.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Attraction UV Bands', value: 'Dual 365nm + 395nm Targeted UV-A Mosquito LEDs' },
+      { label: 'Grid Voltage', value: '4,200V Instant Zap Grid Behind 6mm Safe Outer Ribs' },
+      { label: 'Camp Lantern Ring', value: '3-Level Warm 3000K LED Light (High, Medium, SOS)' },
+      { label: 'Charging & Battery', value: '4,000 mAh Li-Ion · Top Monocrystalline Solar + USB-C' },
+      { label: 'Weather & Wash Rating', value: 'IPX5 Waterproof (Safe to Leave Out & Hose Clean)' },
+      { label: 'Run Time', value: 'Up to 14 Hours Continuous UV Zap Per Charge' },
+      { label: 'Effective Radius', value: 'Recommended 400–600 sq ft Active Patio Coverage' },
+      { label: 'Size & Weight', value: '4.4 Dia x 8.2 H in · 1.22 lbs w/ Fold-Out Hook Bail' },
+    ],
+    companions: [
+      {
+        slug: 'edgepro-20v-cordless-string-trimmer-edger',
+        reason: 'Clears tall damp perimeter patio weeds where daytime mosquitoes love resting before zapping stragglers at dusk.',
+      },
+      {
+        slug: 'glowstrip-matter-rgbic-led-light-strip',
+        reason: 'Lights calm indoor dining areas right behind screened patio doors while solar bug lanterns lure insects clear.',
+      },
+      {
+        slug: 'pixelframe-wifi-digital-photo-frame-10',
+        reason: 'Brings bright tent & lake-trip memories home onto hallway tables cleanly after outdoor camp weekends.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Where is the smartest spot to hang BugZap on my deck so bugs leave dinner guests alone?',
+        answer:
+          'Never hang a UV bug zapper directly above your dining table—that pulls insects right past diners! Hang it 10 to 15 feet clear along the perimeter rail or porch corner about 5 feet high so UV lures pests cleanly away from chairs.',
+      },
+      {
+        question: 'Is it safe to spray dead mosquitoes out of the grid directly with my garden hose?',
+        answer:
+          'Yes! Switch the power button completely OFF first, close the rubber USB-C plug cap firmly flush, and flush debris straight out the open lower ring under gentle tap or hose flow.',
+      },
+      {
+        question: 'Will the top solar panel charge it completely by itself without USB cables?',
+        answer:
+          'Sitting out under open 5–6 hour direct sunny patio skies tops off regular nightly zap sessions continuously—use the hidden USB-C port for faster 3-hour pre-camping charges.',
+      },
+      {
+        question: 'Are kids or pets able to stick fingers inside the zapper wires?',
+        answer:
+          'No—an outer protective cage spacing gaps tightly at 6mm keeps tiny toddler fingers and curious dog noses safely blocked clear from touching the inner 4,200V wire loop.',
       },
     ],
   },

@@ -36,23 +36,23 @@ import {
   resolveInitialTheme,
 } from './theme';
 
-test('catalog has exactly 6 required categories and 13 reviews per category (78 total)', () => {
+test('catalog has exactly 6 required categories and 16 reviews per category (96 total)', () => {
   assert.equal(CATEGORIES.length, 6);
   assert.deepEqual(
     CATEGORIES.map((c) => c.slug),
     ['home-tech', 'home-electronics', 'home-kitchen', 'home-decor', 'tools', 'gardening-gadgets']
   );
   assert.equal(getCategoryBySlug('homeElectronics')?.slug, 'home-electronics');
-  assert.equal(REVIEWS.length, 78);
-  assert.equal(new Set(REVIEWS.map((r) => r.slug)).size, 78, 'All 78 review slugs must be unique');
-  assert.equal(new Set(REVIEWS.map((r) => r.asin)).size, 78, 'All 78 Amazon ASINs must be unique');
-  assert.equal(new Set(REVIEWS.map((r) => r.image)).size, 78, 'All 78 product images must be unique');
+  assert.equal(REVIEWS.length, 96);
+  assert.equal(new Set(REVIEWS.map((r) => r.slug)).size, 96, 'All 96 review slugs must be unique');
+  assert.equal(new Set(REVIEWS.map((r) => r.asin)).size, 96, 'All 96 Amazon ASINs must be unique');
+  assert.equal(new Set(REVIEWS.map((r) => r.image)).size, 96, 'All 96 product images must be unique');
 
   for (const cat of CATEGORIES) {
     assert.equal(
       getCategoryReviewCount(cat.slug, REVIEWS),
-      13,
-      `Expected exactly 13 reviews in ${cat.slug}`
+      16,
+      `Expected exactly 16 reviews in ${cat.slug}`
     );
   }
 });
@@ -320,7 +320,7 @@ test('JSON-LD schema builders emit valid Home CollectionPage, Product, Review, P
   assert.equal(categorySchema['@type'], 'CollectionPage');
   assert.equal(categorySchema.primaryImageOfPage['@type'], 'ImageObject');
   assert.equal(categorySchema.mainEntity['@type'], 'ItemList');
-  assert.equal(categorySchema.mainEntity.numberOfItems, 13);
+  assert.equal(categorySchema.mainEntity.numberOfItems, 16);
 
   const breadcrumbs = buildBreadcrumbJsonLd([
     { name: 'Home', path: '/' },
@@ -379,18 +379,18 @@ test('GitHub Pages subpath routing and asset resolution work across / and /repo/
   );
 });
 
-test('Technical SEO: sitemap includes ONLY the 87 indexable URLs and excludes noindex legal/utility pages', async () => {
+test('Technical SEO: sitemap includes ONLY the 105 indexable URLs and excludes noindex legal/utility pages', async () => {
   const { buildAllSeoRoutes, buildSitemapRoutes, generateSitemapXml } = await import(
     '../../scripts/generate-seo'
   );
   const allRoutes = buildAllSeoRoutes();
-  assert.equal(allRoutes.length, 91, 'Expected 91 total pre-rendered routes');
+  assert.equal(allRoutes.length, 109, 'Expected 109 total pre-rendered routes');
 
   const indexableRoutes = buildSitemapRoutes();
   assert.equal(
     indexableRoutes.length,
-    87,
-    'Expected 87 indexable sitemap routes (1 home + 2 E-E-A-T editorial + 6 categories + 78 reviews)'
+    105,
+    'Expected 105 indexable sitemap routes (1 home + 2 E-E-A-T editorial + 6 categories + 96 reviews)'
   );
 
   const nonIndexablePaths = ['/affiliate-disclosure', '/privacy-policy', '/terms', '/contact'];
@@ -403,8 +403,8 @@ test('Technical SEO: sitemap includes ONLY the 87 indexable URLs and excludes no
 
   const xml = generateSitemapXml();
   const locs = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
-  assert.equal(locs.length, 87);
-  assert.equal(new Set(locs).size, 87, 'Sitemap must have zero duplicate URLs');
+  assert.equal(locs.length, 105);
+  assert.equal(new Set(locs).size, 105, 'Sitemap must have zero duplicate URLs');
 
   for (const hiddenPath of nonIndexablePaths) {
     assert.equal(
@@ -433,7 +433,7 @@ test('Technical SEO: sitemap includes ONLY the 87 indexable URLs and excludes no
   assert.equal(xml.includes('<changefreq>'), false, 'Google ignores <changefreq>; keep sitemap lean');
   assert.equal(xml.includes('<priority>'), false, 'Google ignores <priority>; keep sitemap lean');
   const lastmods = [...xml.matchAll(/<lastmod>(.*?)<\/lastmod>/g)].map((m) => m[1]);
-  assert.equal(lastmods.length, 87, 'Every <url> must include an accurate ISO <lastmod>');
+  assert.equal(lastmods.length, 105, 'Every <url> must include an accurate ISO <lastmod>');
   for (const d of lastmods) {
     assert.match(d, /^\d{4}-\d{2}-\d{2}$/, `Invalid ISO lastmod format: ${d}`);
   }
@@ -453,7 +453,7 @@ test('Technical SEO: sitemap includes ONLY the 87 indexable URLs and excludes no
     'Department hubs must follow homepage before individual articles'
   );
   const imageLocs = [...xml.matchAll(/<image:loc>(.*?)<\/image:loc>/g)].map((m) => m[1]);
-  assert.equal(imageLocs.length, 84, 'Expected Image Sitemap tags for all 6 categories + 78 reviews');
+  assert.equal(imageLocs.length, 102, 'Expected Image Sitemap tags for all 6 categories + 96 reviews');
   assert.ok(
     fs.existsSync(path.resolve(process.cwd(), 'public/sitemap.xsl')),
     'public/sitemap.xsl must exist for browser stylesheet rendering'
@@ -589,7 +589,7 @@ test('Googlebot & AI readiness: robots.txt, llms.txt, llms-full.txt, ai-catalog.
   const parsedAi = JSON.parse(aiJson);
 
   assert.equal(parsedAi.categories.length, 6);
-  assert.equal(parsedAi.reviews.length, 78);
+  assert.equal(parsedAi.reviews.length, 96);
   for (const rev of parsedAi.reviews) {
     assert.ok(
       Array.isArray(rev.relatedSameCategory) && rev.relatedSameCategory.length >= 3,
@@ -706,7 +706,7 @@ test('automatic same-category cross-linking guarantees >= 3 high-relevance clust
   );
 });
 
-test('Social head configuration: all 78 review pages emit comprehensive dynamic Open Graph & Twitter Card tags', async () => {
+test('Social head configuration: all 96 review pages emit comprehensive dynamic Open Graph & Twitter Card tags', async () => {
   const fs = await import('node:fs');
   const path = await import('node:path');
   const { buildAllSeoRoutes, renderRouteHtml } = await import('../../scripts/generate-seo');
@@ -735,7 +735,7 @@ test('Social head configuration: all 78 review pages emit comprehensive dynamic 
 
   const allRoutes = buildAllSeoRoutes();
   const reviewRoutes = allRoutes.filter((r) => r.path.startsWith('/review/'));
-  assert.equal(reviewRoutes.length, 78);
+  assert.equal(reviewRoutes.length, 96);
 
   for (const review of REVIEWS) {
     const category = getCategoryBySlug(review.categorySlug);

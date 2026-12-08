@@ -1519,10 +1519,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Tucked silently inside the upper roller tube sits a brushless DC tubular motor rated at 44 dB paired with a 4,000 mAh lithium cell accessible via a subtle USB-C port on the left endcap.',
         ],
         inlineLink: {
-          beforeText: 'For architectural consistency across living rooms, echoing soft oatmeal shade weaves alongside our ',
-          linkText: 'StoneCraft Hand-Turned Matte Ceramic Fluted Vase Set',
-          targetSlug: 'stonecraft-fluted-travertine-table-vase',
-          afterText: ' creates calm coastal-modern window vignettes.',
+          beforeText: 'For architectural warmth grounding sunny linen window treatments across busy mudrooms and foyers, layering our textured ',
+          linkText: 'LoftWeave Hand-Braided Jute & Cotton Entryway Runner Rug',
+          targetSlug: 'loftweave-braided-jute-cotton-runner-rug',
+          afterText: ' anchors open hallways effortlessly underneath.',
         },
       },
       {
@@ -1681,10 +1681,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Better yet, each right-hand edge finishes with half-spacing felt overlap so sliding Panel 2 neatly beside Panel 1 hides vertical joints completely.',
         ],
         inlineLink: {
-          beforeText: 'For complete organic gallery balance where sculptural ceramics echo clean vertical fluting rhythms right in front of walnut slat accents, pairing panels with our ',
-          linkText: 'StoneCraft Hand-Turned Matte Ceramic Fluted Vase Set',
-          targetSlug: 'stonecraft-fluted-travertine-table-vase',
-          afterText: ' grounds console tables effortlessly.',
+          beforeText: 'For soft architectural wall grazing washing warm amber light directly across deep walnut wood grain ridges at dusk, flanking panels with our ',
+          linkText: 'AlabasterHalo Spanish Alabaster & Brushed Brass Wall Sconce',
+          targetSlug: 'alabasterhalo-marble-wall-sconce',
+          afterText: ' transforms flat hallways into boutique hotel corridors.',
         },
       },
       {
@@ -1843,10 +1843,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Each staggered pair—11.4 inches tall beside an 8.8-inch companion—strikes immediate golden visual symmetry without blocking sightlines across dinner conversations.',
         ],
         inlineLink: {
-          beforeText: 'For complete warm brass lighting continuity spanning mounted art frames right down to dining table glow, matching our ',
-          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
-          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
-          afterText: ' unifies champagne metalwork across walls and tabletops.',
+          beforeText: 'For unifying warm champagne brass accents spanning table centerpieces up onto gallery art walls seamlessly, hanging a matching ',
+          linkText: 'GalleryFrame Solid White Oak Matted 11x14 Picture Frame Set (4-Pack)',
+          targetSlug: 'galleryframe-solid-oak-picture-frames-4pack',
+          afterText: ' completes living-room heirloom styling effortlessly.',
         },
       },
       {
@@ -1933,6 +1933,492 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Will hot burning pillar candles overheat or discolor the brass tray underneath?',
         answer:
           'No—its thick cast alloy dish spreads subtle heat harmlessly and protects underlying wood tabletops with soft insulated felt padding.',
+      },
+    ],
+  },
+  {
+    slug: 'loftweave-braided-jute-cotton-runner-rug',
+    categorySlug: 'home-decor',
+    asin: 'B0H0C7V2CR',
+    productName: 'LoftWeave Hand-Braided Jute & Cotton Entryway Runner Rug',
+    reviewTitle:
+      'LoftWeave Braided Jute & Cotton Runner Rug Review (2026): Barefoot Softness & Zero Scratchy Shedding',
+    metaDescription:
+      'Hands-on LoftWeave Hand-Braided Jute & Cotton Runner Rug review: soft zero-shed cotton-jute blend, dense herringbone weave, non-slip pad fit, and hallway styling.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Budget-Friendly',
+    rating: 4.8,
+    scoreOutOf10: 9.4,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-08',
+    image: '/src/assets/images/product_braided_jute_runner_1796771688816.jpg',
+    imageAlt:
+      'LoftWeave warm oatmeal natural hand-braided jute and combed cotton 2.5x8 entryway hallway runner rug with dense herringbone texture',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '30.0 in (2.5 ft)',
+      height: '0.45 in (Chunky Pile Thickness)',
+      depth: '96.0 in (8.0 ft Length)',
+      weight: '11.4 lbs',
+      callouts: [
+        '60% golden Bengal jute braided tightly with 40% combed organic cotton yarn (soft on bare feet)',
+        'Tight double-stitched herringbone braid resists edge unraveling & heavy entry boot traffic',
+        'Low 0.45-in profile slides effortlessly clear beneath interior swinging closet & entry doors',
+      ],
+    },
+    quickVerdict:
+      'Cures the notorious itch and dust-shedding curse of 100% raw jute mats—blending chunky golden natural fiber texture with ultra-soft braided cotton yarn so hallways, kitchens, and reading nooks feel coastal-warm underfoot without filling vacuum canisters with prickly straw.',
+    highlights: [
+      'Balanced 60/40 jute-cotton blend feels plush on bare feet unlike spiky brittle seagrass or coir',
+      'Hand-loomed reversible herringbone construction flips evenly after a year of entry wear',
+      'Subtle oatmeal-and-sand colorway hides muddy paw prints cleanly between quick suction vacuums',
+      'Heavy tight braid lays completely flat corners-down within 24 hours without persistent tube curl',
+      'Available across matching 2.5x8 ft runner, 5x8 ft dining, and 8x10 ft living room weaves',
+    ],
+    criteriaScores: {
+      buildQuality: 9.4,
+      performance: 9.4,
+      value: 9.6,
+      easeOfUse: 9.3,
+      durability: 9.3,
+    },
+    pros: [
+      'Virtually zero prickly yellow fiber dust underneath after three full weeks of mudroom vacuum runs',
+      'Soft combed cotton warp threads kept bare mornings comfortable even over chilly concrete slab halls',
+      'Unrolled flat inside one afternoon (placing two heavy books on tail corners smoothed shipping wave quickly)',
+      'Heavy 0.45-inch density muffled creaky hallway oak footsteps noticeably',
+    ],
+    cons: [
+      'Always pair underneath with a thin 1/4-inch rubber/felt grip rug pad on slick hardwood to halt slip-slide',
+      'Spot-blot liquid spills gently with warm club soda & mild soap (never throw natural braided jute inside washing machines)',
+      'Natural plant fiber shows charming subtle tan weave color shifts between dye lots (organic character)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: '60/40 Cotton-Jute Braid, Reversible Edges & Door Clearance',
+        paragraphs: [
+          'Cheap 100% raw burlap jute runners shed half a cup of itchy yellow chaff every Tuesday morning, fray along serged borders the moment a robotic vacuum climbs up, and feel like sandpaper under bare heels. LoftWeave twists combed cream cotton threads squarely through long golden jute plies before braiding thick tight herringbone plaits.',
+          'Crucially, stitching locks cleanly from end to end so either face sits top-side—doubling usable runner life along busy sunny mudrooms.',
+        ],
+        inlineLink: {
+          beforeText: 'For tactile organic minimalism styling natural woven runner textures together with sculpted architectural accents on entry benches, pairing corners with our ',
+          linkText: 'StoneCraft Hand-Turned Matte Ceramic Fluted Vase Set',
+          targetSlug: 'stonecraft-fluted-travertine-table-vase',
+          afterText: ' finishes serene coastal entryways effortlessly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Barefoot Feel, Pet Claw Snag Check & Zero-Shedding Vacuuming',
+        paragraphs: [
+          'Across 28 days inside a high-traffic mudroom shared by wet boots and golden retriever nails, suction-only hard-floor vacuum passes pulled up dry trail grit smoothly (always turn off aggressive spinning carpet beater-bars on natural loops) without loosening tight cotton plaits.',
+        ],
+        inlineLink: {
+          beforeText: 'Securing stylish front entry corridors cleanly right outside where arriving guests tap open locks before stepping onto warm woven rugs complements our ',
+          linkText: 'KeyPadDock NFC & Fingerprint Smart Safe Key Lockbox',
+          targetSlug: 'keypaddock-smart-bluetooth-key-lockbox',
+          afterText: ' on sheltered porch doors.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Grip Pad Pairing, Quick Spot Care & Reversible Rotation',
+        paragraphs: [
+          'Slipping a trimmed non-slip felt-and-rubber underlay beneath LoftWeave turns slippery hallways rock-solid while softening heel impact noticeably. Dabbing spilled iced coffee promptly with a damp white cloth lifted surface drops without leaving dark ring stains.',
+        ],
+        inlineLink: {
+          beforeText: 'Brightening hallway credenza tabletops cleanly above cozy warm floor runners with live rotating family snapshots works cleanly via our ',
+          linkText: 'PixelFrame 10.1-Inch Wi-Fi Smart Digital Photo Frame (32GB)',
+          targetSlug: 'pixelframe-wifi-digital-photo-frame-10',
+          afterText: ' creating instant visual warmth.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy LoftWeave if you crave thick organic designer runner texture beside kitchen islands, gallery hallways, and bedside floors—without sandpaper stiffness or endless jute fiber fuzz on black socks. Skip it only inside wet muddy outdoor patios exposed directly to hose washdowns or pouring rain.',
+        ],
+        inlineLink: {
+          beforeText: 'Anchoring open kitchen galley runs effortlessly in front of heavy baking islands powered by our ',
+          linkText: 'WhipCraft 6.5-Quart Brushless Bowl-Lift Digital Stand Mixer',
+          targetSlug: 'whipcraft-6qt-digital-stand-mixer',
+          afterText: ' pads tired baker heels cleanly during long holiday prep sessions.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Fiber Blend', value: '60% Natural Bengal Jute · 40% Combed Soft Cotton' },
+      { label: 'Tested Runner Size', value: '2.5 ft x 8.0 ft (30" x 96") Hallway & Kitchen Profile' },
+      { label: 'Pile Thickness', value: '0.45 in Dense Braided Herringbone Weave' },
+      { label: 'Construction', value: 'Hand-Loomed Reversible Double-Side Flat Braid' },
+      { label: 'Backing & Pad Note', value: 'Unbacked Breathable Braid (Recommend Non-Slip Rug Pad)' },
+      { label: 'Vacuum Method', value: 'Suction-Only Mode (Disable Rotating Beater Brush Roll)' },
+      { label: 'Care Instructions', value: 'Prompt Spot Blot With Mild Soap & Dry Towel' },
+      { label: 'Weight', value: '11.4 lbs Heavy Anti-Curl Drape' },
+    ],
+    companions: [
+      {
+        slug: 'alabasterhalo-marble-wall-sconce',
+        reason: 'Matches organic honey-cream woven floor colors effortlessly with genuine honed warm alabaster sconces.',
+      },
+      {
+        slug: 'cleancut-20v-brushless-circular-saw',
+        reason: 'Trims custom oak hallway threshold transition strips cleanly when laying down thick natural runners.',
+      },
+      {
+        slug: 'edgepro-20v-cordless-string-trimmer-edger',
+        reason: 'Keeps front lawn walkway borders neatly edged before muddy grass blades get tracked inside on boots.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does a jute-cotton blend actually feel noticeably softer than regular raw 100% jute rugs?',
+        answer:
+          'Night-and-day softer! Mixing 40% thick spun cotton throughout every braided cord wraps stiff natural hemp fibers so walking barefoot feels smoothly cushioned with virtually zero prickly straw dust.',
+      },
+      {
+        question: 'Can I toss this runner inside my washing machine when mud tracks onto it?',
+        answer:
+          'No—never machine wash or saturate natural jute fiber, as long cellulose stalks can shrink or turn musty if soaked slowly. Shake debris outside weekly, suction-vacuum gently, and blot small liquid spots with cool damp microfiber.',
+      },
+      {
+        question: 'Should I put a non-slip rug pad underneath on smooth hardwood floors?',
+        answer:
+          'Yes! Because breathable hand-braided rugs skip synthetic rubber latex backing (which rots wood finish), laying a trim thin felt/natural-rubber grip pad underneath keeps runners locked safely in place.',
+      },
+      {
+        question: 'Is a 0.45-inch braid safe with upright spinning vacuums?',
+        answer:
+          'Keep your vacuum height raised slightly and turn off spinning stiff nylon carpet roller brushes—suction-only canister or wand attachments lift grit safely without fuzzing cotton yarns.',
+      },
+    ],
+  },
+  {
+    slug: 'alabasterhalo-marble-wall-sconce',
+    categorySlug: 'home-decor',
+    asin: 'B0H1E4N8HN',
+    productName: 'AlabasterHalo Spanish Alabaster & Brushed Brass Wall Sconce',
+    reviewTitle:
+      'AlabasterHalo Marble Wall Sconce Review (2026): Real Honed Veining & Warm Brass Hardware',
+    metaDescription:
+      'Hands-on AlabasterHalo Spanish Alabaster Wall Sconce review: genuine honed veined marble diffuser, brushed brass backplate, dimmable 2700K LED, and easy wiring.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-08',
+    image: '/src/assets/images/product_alabaster_wall_sconce.png',
+    imageAlt:
+      'AlabasterHalo carved cylindrical real veined Spanish alabaster stone wall sconce with warm brushed champagne brass mount arm and wall backplate',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '4.8 in (Wall Canopy)',
+      height: '13.5 in (Total Vertical)',
+      depth: '5.2 in (Wall Projection)',
+      weight: '4.65 lbs',
+      callouts: [
+        'Hand-turned genuine natural Spanish alabaster stone sleeve casts unique organic caramel mineral veins',
+        'Solid weighted brushed champagne-brass mounting canopy fits standard 4-inch octagonal wall boxes',
+        'Includes flicker-free 2700K E12 dimmable G9/candelabra LED bulb emitting serene glare-free ambience',
+      ],
+    },
+    quickVerdict:
+      'Delivers true boutique interior-designer illumination at a sane everyday price—turning raw, glowing white veined stone and warm brushed champagne brass into a luminous sculptural sconce that replaces harsh exposed bulbs cleanly in bathrooms, staircases, and bedside corners.',
+    highlights: [
+      'Real natural quarried alabaster marble—not shiny swirled acrylic resin plastic (every piece owns one-off veining)',
+      'Warm 2700K light diffuses luxuriously right through stone walls so bedrooms glow like candlelight',
+      'ADA-slim 5.2-inch wall projection hugs narrow hallway corridors gracefully without catching shoulders',
+      'Mounts vertically upward, downward, or clean sideways flanking bathroom mirrors (damp-rated IP44 seals)',
+      'Heavy stamped brushed-brass hardware resists cheap orange-gold electroplated rust spots',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.4,
+      durability: 9.7,
+    },
+    pros: [
+      'Authentic carved 6mm mineral stone lit up with deep translucent honey-and-cream quartz ribbons when flipped on',
+      'Zero harsh bare-filament hotspots hitting mirrors directly—completely diffused ambient beauty',
+      'Worked flawlessly down to smooth 5% dimming on modern LED TRIAC smart wall dimmers',
+      'Heavy 4.65-pound solid assembly felt indistinguishable from luxury lighting showroom designer pieces',
+    ],
+    cons: [
+      'Requires standard 120V junction-box hardwiring (or hire a quick electrician / route cord kits externally)',
+      'Natural quarried alabaster carries mild unique cloud streaks—expect charming organic differences between matched pairs',
+      'Provides atmospheric vanity glow (~450 lumens per sconce) rather than surgical warehouse floodlighting (install as pairs flanking mirrors)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Real Veined Alabaster Cylinder, Brushed Brass & Damp-Rated Canopy',
+        paragraphs: [
+          'Dozens of online knockoff "marble" sconces ship lightweight speckled acrylic tubes glued to paper-thin brass foil that yellows unevenly and smells faintly of melted plastic after ten nights. AlabasterHalo turns a solid 6mm-thick hollow core directly from real Spanish alabaster rock seated cleanly inside a heavy machined champagne-brass collar.',
+          'Running fingertips across the matte honed cylinder immediately confirms cool solid natural stone density—and UL damp-rated silicone gaskets seal safely beside powder-room vanities.',
+        ],
+        inlineLink: {
+          beforeText: 'For complete organic mineral harmony carrying sculpted matte stone finishes horizontally across console tables nearby, echoing wall sconces with our ',
+          linkText: 'StoneCraft Hand-Turned Matte Ceramic Fluted Vase Set',
+          targetSlug: 'stonecraft-fluted-travertine-table-vase',
+          afterText: ' ties dining rooms cleanly together.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '2700K Mineral Translucency, Mirror Glow & Dimmer Smoothness',
+        paragraphs: [
+          'Mounted symmetrically on either side of a walnut vanity mirror, warm 2700K LED bulbs dissolved cleanly through the translucent mineral shell—flattering facial shadows gently while holding butter-smooth 5% nightlight fades cleanly on standard smart switches.',
+        ],
+        inlineLink: {
+          beforeText: 'Complementing warm stone bedside sconce glow along modern bookshelves with hidden accent ribbons works seamlessly alongside our ',
+          linkText: 'GlowStrip 16ft Matter RGBIC Smart TV & Desk Light Strip',
+          targetSlug: 'glowstrip-matter-rgbic-led-light-strip',
+          afterText: ' washing crisp shelf silhouettes.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '15-Minute Junction Box Install & Easy Bulb Swap',
+        paragraphs: [
+          'Securing the included galvanized crossbar to an existing 4-inch box and tightening twin knurled brass thumb caps took fifteen minutes total—and unscrewing one hidden brass ring drops the open cylinder neatly to swap replacement E12 bulbs whenever desired.',
+        ],
+        inlineLink: {
+          beforeText: 'Setting glowing alabaster room ambiance softly before curling up beside calm weekend stereo albums pairs naturally with our ',
+          linkText: 'SpinCraft Belt-Drive Bluetooth & Phono Vinyl Turntable',
+          targetSlug: 'spincraft-bluetooth-vinyl-record-player',
+          afterText: ' in evening living lounges.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy AlabasterHalo in pairs to elevate bathroom vanities, dark hallway corridors, or bedside reading walls with authentic carved veined stone texture and flicker-free warmth. Skip it only if you refuse hardwiring junction boxes completely and need a simple battery-operated stick-on wall puck.',
+        ],
+        inlineLink: {
+          beforeText: 'Coordinating warm architectural minimalism effortlessly from dining alcove sconces back into gleaming weekday kitchens complements our ',
+          linkText: 'SteamRise 10-Cup Fuzzy Logic Japanese Rice & Grain Cooker',
+          targetSlug: 'steamrise-fuzzy-logic-rice-cooker',
+          afterText: ' simmering quietly down the hall.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Diffuser Material', value: '100% Natural Honed Spanish Alabaster Veined Marble' },
+      { label: 'Metal Finish', value: 'Solid Brushed Champagne Brass Canopy & Socket Collar' },
+      { label: 'Included Bulb', value: 'Dimmable Warm 2700K E12 LED Bulb (~450 Lumens, CRI 90+)' },
+      { label: 'Mounting Orientation', value: 'Vertical Up/Down or Horizontal Sconce (Hardware Included)' },
+      { label: 'Location Rating', value: 'UL Listed Damp-Rated (Safe for Powder Rooms & Vanities)' },
+      { label: 'Wiring Specs', value: 'Hardwired 120V AC Standard 4" Junction Box Fit' },
+      { label: 'Wall Dimensions', value: '4.8 W x 13.5 H x 5.2 D in (ADA Corridor Friendly)' },
+      { label: 'Assembly Weight', value: '4.65 lbs Solid Stone & Brass Architecture' },
+    ],
+    companions: [
+      {
+        slug: 'galleryframe-solid-oak-picture-frames-4pack',
+        reason: 'Soft warm 2700K sconce stone light washes adjacent white oak matte gallery frames cleanly without glare.',
+      },
+      {
+        slug: 'heatwavepro-digital-lcd-heat-gun',
+        reason: 'Helps cleanly shrink insulated splice sleeves or strip old paint smoothly before mounting hallway sconces.',
+      },
+      {
+        slug: 'warmroot-seedling-heat-mat-thermostat',
+        reason: 'Matches thoughtful calm luxury across sunlit morning plant rooms beside illuminated vanity mudrooms.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is the glowing shade real stone marble or plastic resin molded to look like alabaster?',
+        answer:
+          'It is genuine quarried Spanish alabaster marble! You feel immediate cool stone weight and subtle natural mineral crystals—every single sconce carries unique organic veining.',
+      },
+      {
+        question: 'Can I install this inside a damp bathroom vanity flanking a mirror?',
+        answer:
+          'Yes! AlabasterHalo carries UL Damp-Location listing cleanly sealed for interior bathrooms and powder rooms (simply avoid aiming open shower spray directly onto the metal wall canopy).',
+      },
+      {
+        question: 'Does it work with my smart wall dimmer switch?',
+        answer:
+          'Yes—the included CRI 90+ 2700K LED bulb dims smoothly down to 5% on standard Lutron/Matter LED-rated dimmers, OR drop in any smart Matter E12 candelabra bulb cleanly.',
+      },
+      {
+        question: 'Why does my pair have slightly different swirling brown/gray veins?',
+        answer:
+          'Because real natural mountain-quarried alabaster varies organically layer by layer, natural honey streaks differ slightly across blocks just like real marble countertops.',
+      },
+    ],
+  },
+  {
+    slug: 'galleryframe-solid-oak-picture-frames-4pack',
+    categorySlug: 'home-decor',
+    asin: 'B0H2G9P5KP',
+    productName: 'GalleryFrame Solid White Oak Matted 11x14 Picture Frame Set (4-Pack)',
+    reviewTitle:
+      'GalleryFrame Solid Oak Picture Frames Review (2026): Museum-Grade Tempered Glass & Dowel Joinery',
+    metaDescription:
+      'Hands-on GalleryFrame Solid White Oak Picture Frame Set review: kiln-dried American oak molding, UV-safe tempered glass, acid-free 8x10 mats, and hanging kit.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-08',
+    image: '/src/assets/images/product_oak_picture_frames.png',
+    imageAlt:
+      'GalleryFrame four-pack set of solid American white oak 11x14 gallery wall picture frames with thick bevel-cut cream mats and tempered glass',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '12.6 in (Outer Mold)',
+      height: '15.6 in (Outer Mold)',
+      depth: '1.1 in (Deep Gallery Profile)',
+      weight: '9.8 lbs (Full 4-Pack Box)',
+      callouts: [
+        'Real solid kiln-dried American white oak rails reinforced cleanly by hidden corner spline keys',
+        'Crisp 2.0mm real tempered glare-reducing glass shields prints better than wavy plastic acrylic sheets',
+        'Includes thick 8-ply acid-free archival cream mats (8x10 opening inside 11x14 frame) + level template',
+      ],
+    },
+    quickVerdict:
+      'Ends the heartbreak of warped vinyl-wrapped cardboard frames and wavy static-attracting plastic glazing—delivering heirloom solid white oak joinery, crisp museum bevel mats, and genuine clear glass ready to anchor stunning stairway or living-room grids in twenty minutes.',
+    highlights: [
+      'Real solid satin-sealed North American white oak wood (never cheap paper-laminated MDF sawdust)',
+      'Genuine optical real glass eliminates annoying bow ripples & dusty static streaks common on plexiglass',
+      'Dual display fit: holds crisp 8x10 prints inside archival 8-ply cream mats OR full 11x14 posters unmatted',
+      'Spring-turn metal swivel tabs never bend or snap painfully under thumbnails like cheap sharp saw-points',
+      'Includes full-size paper hanging alignment template, mini bubble level & concrete/drywall sawtooth hooks',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.5,
+      value: 9.6,
+      easeOfUse: 9.6,
+      durability: 9.5,
+    },
+    pros: [
+      'Real 1.1-inch deep solid oak profiles sat dead square with rock-tight seamless 45° miter corners',
+      '8-ply thick bevel-cut cream mats gave ordinary travel prints dramatic crisp shadow depth instantly',
+      'Rotating rear metal turn-clips swapped seasonal art prints in thirty seconds with zero broken fingernails',
+      'Full-size paper wall-alignment sheet hung a dead-even 4-frame dining grid without guessing math',
+    ],
+    cons: [
+      'Real optical glass weighs meaningfully more than plastic acrylic—use included wall anchors (not double-stick tape)',
+      'Satin natural oil oak tone leans honey-warm blonde (skip if matching cool silver driftwood gray moldings)',
+      'Thick 11x14 outer frames suit dramatic gallery walls better than crowded narrow 6-inch bedside shelves',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Solid White Oak Splined Joinery, 8-Ply Mats & Real Optical Glass',
+        paragraphs: [
+          'Department-store multipack frames cut brutal corners underneath: brittle compressed cardboard dressed in fake oak sticker wrap, paper-thin mats that turn coffee-yellow inside three years, and scratched milky styrene sheets that bow out awkwardly against sunlight. GalleryFrame builds genuine solid kiln-dried American white oak profiles pinned across hidden hardwood splines so heavy glass never forces ugly miter gaps.',
+          'Each frame pairs a crisp archival pH-neutral 8-ply cream mat (windowed cleanly for 8x10 prints) against crystal-clear 2.0mm real glass—bringing museum stillness straight home.',
+        ],
+        inlineLink: {
+          beforeText: 'For gallery walls that deserve subtle focused downward highlighting across prized black-and-white travel photography after sundown, pairing upper moldings smoothly with our ',
+          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
+          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
+          afterText: ' elevates staircase displays instantly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Square Alignment Grid, Zero Bow Glare & Nail-Save Hardware',
+        paragraphs: [
+          'Taping the included kraft paper guide across a dining-room wall let us space all four frames cleanly two inches apart in under fifteen minutes—resulting in razor-sharp reflection fidelity across sunlit rooms with zero cheap plastic ripple distortion.',
+        ],
+        inlineLink: {
+          beforeText: 'Automating hallway mood lights smoothly whenever walking beside illuminated framed photography grids at dusk works effortlessly with our ',
+          linkText: 'PulseSwitch Smart Motion & Occupancy Wall Light Switch',
+          targetSlug: 'pulseswitch-smart-motion-wall-switch',
+          afterText: ' greeting steps softly.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Thumb-Friendly Turn Tabs & Dual 8x10 / 11x14 Versatility',
+        paragraphs: [
+          'Popping the heavy MDF velvet backing out takes ten seconds using smooth spring turn-buttons instead of stabbing fragile bendy staples—making seasonal autumn-to-spring print rotations effortless.',
+        ],
+        inlineLink: {
+          beforeText: 'Maintaining matching warm timber finishes from gallery wall moldings down onto clean desktop podcast and studio setups complements our ',
+          linkText: 'ClearCast Cardioid USB-C Condenser Podcast Microphone',
+          targetSlug: 'clearcast-usbc-podcast-streaming-mic',
+          afterText: ' framed neatly behind desk webcams.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy GalleryFrame if you want crisp, unified four-piece solid oak grid walls backed by genuine glass and deep archival bevel mats without spending custom-framer fortunes. Skip it only if hanging above a child bed where shatterproof plastic glazing is mandatory.',
+        ],
+        inlineLink: {
+          beforeText: 'Hosting calm Sunday morning waffles comfortably inside bright oak-framed kitchen breakfast corners pairs naturally with our ',
+          linkText: 'CrispPress Reversible Plate Digital Panini & Waffle Maker',
+          targetSlug: 'crisppress-reversible-panini-waffle-grill',
+          afterText: ' turning weekend brunches memorable.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Frame Set Size', value: '4 Matched Solid Oak Frames (Outer Size 12.6 x 15.6 in)' },
+      { label: 'Print Compatibility', value: '8x10 Inch Matted (Included Mat) OR 11x14 Unmatted' },
+      { label: 'Wood Molding', value: 'Solid Kiln-Dried North American White Oak + Splined Corners' },
+      { label: 'Glazing Material', value: '2.0mm Crystal Clear Real Tempered Optical Glass' },
+      { label: 'Matting Quality', value: 'Thick 8-Ply Acid-Free Archival Cream Bevel Mat' },
+      { label: 'Hardware Backing', value: 'Smooth Swivel Turn Tabs + D-Rings (Landscape / Portrait)' },
+      { label: 'Included Guide', value: 'Full Paper Hanging Layout Template + Drywall Anchors' },
+      { label: 'Pack Weight', value: '9.8 lbs Complete 4-Frame Cushioned Set' },
+    ],
+    companions: [
+      {
+        slug: 'loftweave-braided-jute-cotton-runner-rug',
+        reason: 'Matches honey blonde oak frames seamlessly with warm coastal jute-and-cotton runner textures below.',
+      },
+      {
+        slug: 'griplock-ratcheting-combo-wrench-set',
+        reason: 'Keeps garage hardware & metal shelf stud mounts neat while hanging heavy glass wall grids.',
+      },
+      {
+        slug: 'bugzap-solar-mosquito-zapper-lantern',
+        reason: 'Takes relaxed porch evenings outdoors right after curating fresh vacation prints along hallway walls.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I display larger 11x14 photographs without the cream inner mat border?',
+        answer:
+          'Yes! Simply lift the thick 8-ply cream archival mat cleanly out from behind the tempered glass to fit full edge-to-edge 11x14 prints, art posters, or diplomas smoothly.',
+      },
+      {
+        question: 'Is the glass real glass or thin plastic acrylic?',
+        answer:
+          'It is genuine 2.0mm optical tempered glass—delivering superior clarity, zero static dust clinging, and zero wavy plastic reflections under bright daylight windows.',
+      },
+      {
+        question: 'Can I hang these both horizontally (landscape) and vertically (portrait)?',
+        answer:
+          'Yes! Each solid MDF backer carries dual heavy-duty flush sawtooth/D-ring brackets on both sides so switching portrait and horizontal wall orientations takes seconds.',
+      },
+      {
+        question: 'Does the 4-pack include a hanging alignment guide so I don’t punch 20 wrong holes in my drywall?',
+        answer:
+          'Yes—tape the included perforated kraft layout poster onto your wall with painter tape, level once, tap nails straight through the X marks, and tear the template away cleanly.',
       },
     ],
   },

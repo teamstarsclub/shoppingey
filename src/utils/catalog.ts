@@ -42,6 +42,9 @@ const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0E3C9M5NT: '2K Pan-Tilt Indoor Smart Security Pet Camera',
   B0G1A4K7MP: 'Smart Wi-Fi Garage Door Opener Controller',
   B0G2F9M3QW: 'Solar Outdoor 2K Floodlight Security Camera',
+  B0H1A2K8MP: 'Smart Motion Sensor Light Switch Neutral Wire',
+  B0H2F5N9QW: 'Smart Key Lock Box Fingerprint Keypad Outdoor',
+  B0H3L7V4VR: '16ft Matter Smart RGBIC LED Light Strip',
 
   // 2. Home Electronics
   B09SL7KP4M: '3.1.2 Dolby Atmos Soundbar Wireless Subwoofer',
@@ -57,6 +60,9 @@ const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0E6T1D7MZ: '40Gbps USB4 NVMe SSD Enclosure Hub',
   B0G3P2L8VR: '1500VA Pure Sine Wave UPS Battery Backup',
   B0G4M6N9KT: 'Dual Monitor Gas Spring Desk Mount Arm',
+  B0H4T8R2KT: 'Belt Drive Bluetooth Turntable Audio Technica AT3600L',
+  B0H5M3P6NP: 'USB C Dynamic Condenser Podcast Microphone Boom Arm',
+  B0H6D9W1XT: '10.1 Inch WiFi Digital Picture Frame IPS Touch',
 
   // 3. Home & Kitchen
   B089TQWJKK: '8-Quart Dual-Basket Air Fryer',
@@ -72,6 +78,9 @@ const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0E9M2F6HT: '8-Inch Hammered AUS-10 Japanese Chef Knife',
   B0G5C8R4NP: '12-Cup Programmable Thermal Carafe Coffee Maker',
   B0G6H1W5XT: '1800W Portable Countertop Induction Cooktop Burner',
+  B0H7K4J9YM: '6 Quart Bowl Lift Stand Mixer Stainless Bowl',
+  B0H8R2Q5BN: '5.5 Cup Fuzzy Logic Induction Rice Cooker',
+  B0H9W6L3PL: 'Electric Panini Press Sandwich Waffle Grill Removable Plates',
 
   // 4. Home Decor
   B0844YGLR8: 'Cordless Rechargeable Brass LED Table Lamp',
@@ -87,6 +96,9 @@ const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0F3R7H1KP: 'Smart Motorized Rechargeable Linen Roller Shade',
   B0G7W3J6YM: 'Acoustic Wood Slat Wall Panels 4-Pack',
   B0G8L5Q2BN: 'Modern Brass Glass Hurricane Candle Lantern Set',
+  B0H0C7V2CR: 'Braided Jute Cotton Entryway Runner Rug 2.5x8',
+  B0H1E4N8HN: 'Alabaster Marble Wall Sconce Brushed Brass Plug In',
+  B0H2G9P5KP: 'Solid Oak Wood Picture Frame Set 11x14 Matted',
 
   // 5. Tools
   B00ET5VMTU: '20V Brushless Cordless Drill Driver Kit',
@@ -102,6 +114,9 @@ const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0F6V4C6RY: '20V Cordless Wet Dry HEPA Shop Vacuum',
   B0G9S7K8PL: '20V Brushless Cordless Compact Reciprocating Saw',
   B0G0T4V9CR: 'Cordless Portable Digital Tire Inflator 150 PSI',
+  B0H3J1M6TW: '20V Brushless 6.5 Inch Cordless Circular Saw',
+  B0H4N6R3KV: 'Variable Temperature Digital LCD Heat Gun Kit',
+  B0H5P8T9MZ: 'Flex Head Ratcheting Wrench Set Metric Roll Bag',
 
   // 6. Gardening Gadgets
   B0758VJFS8: 'Smart Wi-Fi Dual-Zone Hose Watering Timer',
@@ -117,6 +132,9 @@ const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0F9F1L9VM: 'Wireless Outdoor Weather Station Rain Gauge',
   B0G1Y3D5HN: 'Electric Leaf Mulcher and Yard Shredder',
   B0G2R8N4KP: '50-Gallon Collapsible Rain Barrel with Brass Spigot',
+  B0H6Q2W7YP: '20V Cordless String Trimmer Lawn Edger Auto Feed',
+  B0H7S4Y8ZN: 'Seedling Heat Mat with Digital Thermostat Controller',
+  B0H8U6Z1RX: 'Rechargeable Solar Outdoor Mosquito Zapper Lantern',
 };
 
 export function resolveAmazonSearchQuery(asin: string, productName?: string): string {
