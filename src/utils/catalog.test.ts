@@ -1248,3 +1248,25 @@ test('global dark mode config, pre-paint index.html init, SSR theme helpers, and
     'Header dark mode toggle defaults to light mode in SSR'
   );
 });
+
+test('HomePage renders initial 9 reviews with scroll-to-load indicator instead of click toggle button', async () => {
+  const { HomePage } = await import('../pages/HomePage');
+  const homeHtml = renderToStaticMarkup(React.createElement(HomePage, {}));
+
+  const featuredSectionStart = homeHtml.indexOf('id="featured-reviews"');
+  const slot3Start = homeHtml.indexOf('data-ad-slot-number="3"');
+  assert.ok(featuredSectionStart > 0 && slot3Start > featuredSectionStart);
+
+  const featuredSectionHtml = homeHtml.slice(featuredSectionStart, slot3Start);
+  const articleCount = (featuredSectionHtml.match(/<article\b/g) || []).length;
+  assert.equal(articleCount, 9, 'HomePage must render initial batch of 9 featured review cards');
+  assert.ok(
+    !featuredSectionHtml.includes('Show All 96 Tested Reviews'),
+    'HomePage must not require clicking a Show All button to see more articles'
+  );
+  assert.ok(
+    featuredSectionHtml.includes(`Showing 9 of ${REVIEWS.length} tested reviews`),
+    'HomePage must render scroll-to-load indicator below initial batch'
+  );
+});
+

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   ArrowRight,
   CheckCircle2,
@@ -55,9 +55,13 @@ function CategoryIcon({ name }: { name: Category['iconName'] }) {
   }
 }
 
+const INITIAL_BATCH_SIZE = 9;
+const LOAD_BATCH_SIZE = 9;
+
 export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
   const [selectedDepartment, setSelectedDepartment] = useState<'all' | CategorySlug>('all');
-  const [showAllReviews, setShowAllReviews] = useState(false);
+  const [visibleCount, setVisibleCount] = useState<number>(INITIAL_BATCH_SIZE);
+  const loadMoreSentinelRef = useRef<HTMLDivElement | null>(null);
 
   const filteredByContext = initialQuery
     ? searchReviews(REVIEWS, initialQuery, 'all')
@@ -66,10 +70,72 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
       : getReviewsByCategory(selectedDepartment, REVIEWS);
 
   const orderedReviews = sortReviews(filteredByContext, 'rating');
-  const visibleReviews =
-    initialQuery || selectedDepartment !== 'all' || showAllReviews
-      ? orderedReviews
-      : orderedReviews.slice(0, 9);
+  const totalReviewsCount = orderedReviews.length;
+  const clampedVisibleCount = Math.min(visibleCount, totalReviewsCount);
+  const visibleReviews = orderedReviews.slice(0, clampedVisibleCount);
+  const hasMoreReviews = clampedVisibleCount < totalReviewsCount;
+
+  useEffect(() => {
+    setVisibleCount(INITIAL_BATCH_SIZE);
+  }, [selectedDepartment, initialQuery]);
+
+  const loadNextBatch = useCallback(() => {
+    setVisibleCount((prev) =>
+      prev >= totalReviewsCount ? prev : Math.min(prev + LOAD_BATCH_SIZE, totalReviewsCount)
+    );
+  }, [totalReviewsCount]);
+
+  useEffect(() => {
+    if (!hasMoreReviews || typeof window === 'undefined') {
+      return;
+    }
+
+    const sentinel = loadMoreSentinelRef.current;
+    if (!sentinel) {
+      return;
+    }
+
+    const THRESHOLD_PX = 450;
+
+    const isSentinelNearViewport = () => {
+      const rect = sentinel.getBoundingClientRect();
+      return rect.top <= window.innerHeight + THRESHOLD_PX;
+    };
+
+    let rafId = window.requestAnimationFrame(() => {
+      if (isSentinelNearViewport()) {
+        loadNextBatch();
+      }
+    });
+
+    const handleScroll = () => {
+      if (isSentinelNearViewport()) {
+        loadNextBatch();
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+
+    let observer: IntersectionObserver | undefined;
+    if (typeof IntersectionObserver !== 'undefined') {
+      observer = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((entry) => entry.isIntersecting)) {
+            loadNextBatch();
+          }
+        },
+        { rootMargin: `${THRESHOLD_PX}px 0px` }
+      );
+      observer.observe(sentinel);
+    }
+
+    return () => {
+      window.cancelAnimationFrame(rafId);
+      window.removeEventListener('scroll', handleScroll);
+      observer?.disconnect();
+    };
+  }, [hasMoreReviews, clampedVisibleCount, loadNextBatch]);
+
   const selectedCategoryObj =
     selectedDepartment === 'all'
       ? undefined
@@ -320,18 +386,20 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
                 ))}
               </div>
 
-              {!initialQuery && selectedDepartment === 'all' && orderedReviews.length > 9 && (
-                <div className="mt-8 flex justify-center">
-                  <button
-                    type="button"
-                    onClick={() => setShowAllReviews((prev) => !prev)}
-                    className="px-5 py-2.5 text-sm font-semibold text-[#111827] dark:text-[#F3F4F6] bg-white dark:bg-[#131B24] border border-[#D1D5DB] dark:border-[#283442] hover:border-[#131921] dark:hover:border-[#F59E0B] hover:bg-[#F9FAFB] dark:hover:bg-[#18222D] rounded-md transition-colors cursor-pointer"
-                  >
-                    {showAllReviews
-                      ? 'Show Top 9 Featured Picks'
-                      : `Show All ${orderedReviews.length} Tested Reviews`}
-                  </button>
+              {hasMoreReviews ? (
+                <div
+                  ref={loadMoreSentinelRef}
+                  aria-live="polite"
+                  className="mt-8 flex items-center justify-center py-2 text-xs font-medium text-[#4B5563] dark:text-[#9CA3AF] tabular-nums"
+                >
+                  Showing {visibleReviews.length} of {orderedReviews.length} tested reviews — scroll down to load more
                 </div>
+              ) : (
+                orderedReviews.length > INITIAL_BATCH_SIZE && (
+                  <div className="mt-8 flex items-center justify-center py-2 text-xs text-[#4B5563] dark:text-[#9CA3AF] tabular-nums">
+                    Showing all {orderedReviews.length} tested reviews
+                  </div>
+                )
               )}
             </>
           )}
@@ -340,7 +408,7 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
         {/* Ad Slot #3: Mid-Content Display Ad below Latest Featured Reviews */}
         <AdSlot
           slotNumber={3}
-          routeKey={initialQuery ? `q-${initialQuery}` : `${selectedDepartment}-${showAllReviews}`}
+          routeKey={initialQuery ? `q-${initialQuery}` : selectedDepartment}
         />
 
         {/* Section 3: Why Trust Shoppingey.com (E-E-A-T 3-Column Trust Section) */}
