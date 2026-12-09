@@ -1307,7 +1307,7 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Senior Home Tech Editor',
     },
     lastUpdated: '2026-12-06',
-    image: '/src/assets/images/product_matter_smart_plug_pack.png',
+    image: '/src/assets/images/product_matter_smart_plug_pack_1796798805251.jpg',
     imageAlt:
       'EchoBlink compact matte white rectangular Matter-certified 15A smart Wi-Fi plugs with subtle warm LED power button in four-pack view',
     detailZoomOrigin: '50% 48%',
@@ -1469,7 +1469,7 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Senior Home Tech Editor',
     },
     lastUpdated: '2026-12-06',
-    image: '/src/assets/images/product_pantilt_indoor_cam.png',
+    image: '/src/assets/images/product_pantilt_indoor_cam_1796799347496.jpg',
     imageAlt:
       'ClearView compact matte white and obsidian 2K QHD 360-degree motorized pan-tilt indoor smart security and pet camera',
     detailZoomOrigin: '50% 42%',
@@ -1793,7 +1793,7 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Senior Home Tech Editor',
     },
     lastUpdated: '2026-12-07',
-    image: '/src/assets/images/product_solar_floodlight_cam.png',
+    image: '/src/assets/images/product_solar_floodlight_cam_1796798417334.jpg',
     imageAlt:
       'LumiBlind matte charcoal 2K solar outdoor floodlight security camera with twin adjustable LED panels and integrated solar array',
     detailZoomOrigin: '50% 44%',

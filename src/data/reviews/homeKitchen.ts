@@ -1307,7 +1307,7 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Lead Kitchen & Culinary Editor',
     },
     lastUpdated: '2026-12-06',
-    image: '/src/assets/images/product_sous_vide_circulator.png',
+    image: '/src/assets/images/product_sous_vide_circulator_1796799347664.jpg',
     imageAlt:
       'PrecisionChef sleek matte charcoal and brushed stainless steel 1100W IPX7 waterproof sous vide immersion circulator wand',
     detailZoomOrigin: '50% 45%',
@@ -1469,7 +1469,7 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Lead Kitchen & Culinary Editor',
     },
     lastUpdated: '2026-12-06',
-    image: '/src/assets/images/product_aus10_chef_knife.png',
+    image: '/src/assets/images/product_aus10_chef_knife_1796798418006.jpg',
     imageAlt:
       'PureSlice 8-inch Japanese hammered tsuchime Damascus AUS-10 steel chef knife with ergonomic octagonal walnut handle',
     detailZoomOrigin: '48% 52%',
@@ -2117,7 +2117,7 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Lead Kitchen & Culinary Editor',
     },
     lastUpdated: '2026-12-08',
-    image: '/src/assets/images/product_fuzzy_rice_cooker.png',
+    image: '/src/assets/images/product_fuzzy_rice_cooker_1796798806552.jpg',
     imageAlt:
       'SteamRise sleek brushed stainless and charcoal 10-cup Japanese fuzzy-logic rice cooker with tilted digital LCD menu panel',
     detailZoomOrigin: '50% 45%',

@@ -1307,7 +1307,7 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Workshop & Power Tools Editor',
     },
     lastUpdated: '2026-12-06',
-    image: '/src/assets/images/product_digital_torque_wrench.png',
+    image: '/src/assets/images/product_digital_torque_wrench_1796799348560.jpg',
     imageAlt:
       'MicroTorque satin chrome 3/8-inch drive digital torque wrench with 72-tooth ratchet head and amber backlit OLED torque readout',
     detailZoomOrigin: '50% 48%',
@@ -1793,7 +1793,7 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Workshop & Power Tools Editor',
     },
     lastUpdated: '2026-12-07',
-    image: '/src/assets/images/product_digital_tire_inflator.png',
+    image: '/src/assets/images/product_digital_tire_inflator_1796798807174.jpg',
     imageAlt:
       'AirPulse rugged compact matte slate and safety-amber 150 PSI cordless rechargeable digital tire inflator air compressor with braided chuck hose',
     detailZoomOrigin: '50% 45%',
@@ -2279,7 +2279,7 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Workshop & Power Tools Editor',
     },
     lastUpdated: '2026-12-08',
-    image: '/src/assets/images/product_ratcheting_wrench_roll.png',
+    image: '/src/assets/images/product_ratcheting_wrench_roll_1796798419128.jpg',
     imageAlt:
       'GripLock 10-piece mirror chrome-vanadium 72-tooth flex-head ratcheting metric combination wrench set organized inside labeled black canvas roll',
     detailZoomOrigin: '50% 45%',

@@ -1468,7 +1468,7 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Home Decor & Lighting Editor',
     },
     lastUpdated: '2026-12-06',
-    image: '/src/assets/images/product_motorized_roller_shade.png',
+    image: '/src/assets/images/product_motorized_roller_shade_1796799350573.jpg',
     imageAlt:
       'BreezeWeave tailored oatmeal Belgian-linen textured smart wireless motorized roller window shade inside clean aluminum cassette header',
     detailZoomOrigin: '50% 45%',
@@ -2116,7 +2116,7 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Home Decor & Lighting Editor',
     },
     lastUpdated: '2026-12-08',
-    image: '/src/assets/images/product_alabaster_wall_sconce.png',
+    image: '/src/assets/images/product_alabaster_wall_sconce_1796798418273.jpg',
     imageAlt:
       'AlabasterHalo carved cylindrical real veined Spanish alabaster stone wall sconce with warm brushed champagne brass mount arm and wall backplate',
     detailZoomOrigin: '50% 45%',
@@ -2278,7 +2278,7 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Home Decor & Lighting Editor',
     },
     lastUpdated: '2026-12-08',
-    image: '/src/assets/images/product_oak_picture_frames.png',
+    image: '/src/assets/images/product_oak_picture_frames_1796798806869.jpg',
     imageAlt:
       'GalleryFrame four-pack set of solid American white oak 11x14 gallery wall picture frames with thick bevel-cut cream mats and tempered glass',
     detailZoomOrigin: '50% 45%',

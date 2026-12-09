@@ -1469,7 +1469,7 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Outdoor & Smart Gardening Editor',
     },
     lastUpdated: '2026-12-06',
-    image: '/src/assets/images/product_outdoor_weather_station.png',
+    image: '/src/assets/images/product_outdoor_weather_station_1796798418870.jpg',
     imageAlt:
       'FrostShield wireless outdoor garden rain-gauge weather transmitter with solar strip alongside sleek dark color LCD indoor console',
     detailZoomOrigin: '50% 48%',
@@ -1793,7 +1793,7 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Outdoor & Smart Gardening Editor',
     },
     lastUpdated: '2026-12-07',
-    image: '/src/assets/images/product_rainwater_barrel_system.png',
+    image: '/src/assets/images/product_rainwater_barrel_system_1796798809404.jpg',
     imageAlt:
       'RainCatch forest-green 50-gallon heavy-duty cylindrical collapsible rainwater harvesting barrel featuring zip mesh top screen, top overflow spout, and solid brass spigot',
     detailZoomOrigin: '50% 48%',
@@ -2117,7 +2117,7 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Outdoor & Smart Gardening Editor',
     },
     lastUpdated: '2026-12-08',
-    image: '/src/assets/images/product_seedling_heat_mat.png',
+    image: '/src/assets/images/product_seedling_heat_mat_1796799348911.jpg',
     imageAlt:
       'WarmRoot waterproof 10x20.75-inch black greenhouse seedling propagation heat mat paired with digital LCD temperature thermostat probe controller',
     detailZoomOrigin: '50% 45%',

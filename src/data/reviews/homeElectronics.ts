@@ -1479,7 +1479,7 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
       role: 'Senior Home Tech Editor',
     },
     lastUpdated: '2026-12-06',
-    image: '/src/assets/images/product_bookshelf_studio_speakers.png',
+    image: '/src/assets/images/product_bookshelf_studio_speakers_1796799346983.jpg',
     imageAlt:
       'BassCore pair of matte black and natural walnut active 80W stereo bookshelf studio monitors with carbon woofers and silk dome tweeters',
     detailZoomOrigin: '50% 50%',
@@ -1641,7 +1641,7 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
       role: 'Senior Home Tech Editor',
     },
     lastUpdated: '2026-12-06',
-    image: '/src/assets/images/product_usb4_nvme_enclosure.png',
+    image: '/src/assets/images/product_usb4_nvme_enclosure_1796798417329.jpg',
     imageAlt:
       'ThunderDock CNC-machined space-gray finned aluminum 40Gbps USB4 M.2 NVMe SSD enclosure with integrated SD 4.0 UHS-II card slot',
     detailZoomOrigin: '50% 48%',
@@ -2451,7 +2451,7 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
       role: 'Home Decor & Lighting Editor',
     },
     lastUpdated: '2026-12-08',
-    image: '/src/assets/images/product_wifi_photo_frame.png',
+    image: '/src/assets/images/product_wifi_photo_frame_1796798805977.jpg',
     imageAlt:
       'PixelFrame 10.1-inch matte charcoal and crisp white-matted Wi-Fi smart digital picture frame displaying bright coastal landscape IPS screen',
     detailZoomOrigin: '50% 45%',
