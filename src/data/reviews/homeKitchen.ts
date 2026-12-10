@@ -2388,8 +2388,8 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'whipcraft-6qt-digital-stand-mixer',
-        reason: 'Whips airy separated egg-white Belgian waffle batter effortlessly before spooning straight onto hot plates.',
+        slug: 'frostcube-countertop-nugget-ice-maker',
+        reason: 'Pairs hot crispy Belgian brunch waffles cleanly alongside icy cold iced lattes chilled by chewable pebble ice.',
       },
       {
         slug: 'glowstrip-matter-rgbic-led-light-strip',
@@ -2492,10 +2492,10 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
           'Its matte charcoal base wraps a heavy low-geared brushless DC motor that grips countertops solidly on four suction pads while occupying barely seven inches of width.',
         ],
         inlineLink: {
-          beforeText: 'For finishing crispy toasted sourdough alongside fresh morning juice inside compact modern galley kitchens, pairing counters with our ',
-          linkText: 'CrispBake 12-in-1 Convection Air Fry Countertop Toaster Oven',
-          targetSlug: 'crispbake-smart-countertop-toaster-oven',
-          afterText: ' covers both morning drinks and hot meals with minimal clutter.',
+          beforeText: 'For pouring fresh cold-pressed vegetable juice straight over soft chewable cafe-style pebble ice inside modern beverage stations, pairing counters with our ',
+          linkText: 'FrostCube Stainless Countertop Nugget Ice Maker',
+          targetSlug: 'frostcube-countertop-nugget-ice-maker',
+          afterText: ' elevates every afternoon mocktail or iced espresso.',
         },
       },
       {
@@ -2582,6 +2582,168 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Why does the auger sometimes pause briefly when squeezing dense carrots?',
         answer:
           'Built-in smart torque sensing occasionally reverses a quarter-turn automatically when chewing thick whole carrots to protect the brushless gearbox from jamming.',
+      },
+    ],
+  },
+  {
+    slug: 'frostcube-countertop-nugget-ice-maker',
+    categorySlug: 'home-kitchen',
+    asin: 'B0K3N6F9WQ',
+    productName: 'FrostCube Stainless Countertop Nugget Ice Maker',
+    reviewTitle:
+      'FrostCube Nugget Ice Maker Review (2026): 12-Minute Chewable Pebble Ice & Quiet Compressor',
+    metaDescription:
+      'Hands-on FrostCube Nugget Ice Maker review: tested 12-minute first batch chewable pebble ice speed, stainless reservoir sanitation, and quiet kitchen hum.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Premium',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Elena Vance',
+      role: 'Lead Kitchen & Culinary Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_nugget_ice_maker_1796901409772.jpg',
+    imageAlt:
+      'FrostCube brushed stainless steel countertop nugget ice maker with pull-out smoked clear drawer filled with soft chewable pebble ice on pale marble counter',
+    detailZoomOrigin: '50% 52%',
+    dimensionsSummary: {
+      width: '9.8 in',
+      height: '16.1 in',
+      depth: '14.4 in',
+      weight: '29.5 lbs',
+      callouts: [
+        'Produces soft, crunchy chewable pellet nugget ice in ~12 minutes (34 lbs daily output capacity)',
+        'Front pull-out smoked insulated drawer holds 3.0 lbs cleanly while recycling melted water automatically',
+        'One-touch automatic internal flush cleaning cycle + compact 9.8-inch width slides under upper cabinets',
+      ],
+    },
+    quickVerdict:
+      'Brings coveted crunchy Sonic-style chewable pebble ice straight to home coffee bars in twelve minutes flat—wrapping a whisper-tuned compressor inside brushed stainless steel narrow enough to stay parked permanently underneath standard upper kitchen cabinets.',
+    highlights: [
+      'Authentic extruded stainless auger shaves thin crisp flakes compacted into soft, airy flavor-soaking nuggets',
+      'First scoopable batch drops cleanly within 12 minutes; cranks up to 34 lbs fresh pebble ice every 24 hours',
+      'Melted drawer drip drains right back through an inline mesh screen into the chiller reservoir—zero wasted drops',
+      'Slide-out front acrylic ice drawer removes completely into dinner-party buffets like an insulated bar caddy',
+      'Dedicated 15-minute Self-Clean pump cycle rinses all internal stainless ice tubes effortlessly',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.6,
+      value: 9.4,
+      easeOfUse: 9.6,
+      durability: 9.4,
+    },
+    pros: [
+      'Genuine crunchy chewable nugget texture—crumbles effortlessly between teeth instead of cracking ice trays or molars',
+      '16.1-inch height squeezed cleanly underneath our 18-inch standard wall cabinets with breathing room left on top',
+      'Optical full-bin sensor paused auger extrusion cleanly before overflowing when the 3-lb drawer filled up',
+      'Rear magnetic drain hoses clipped tightly out of sight so weekly fresh-water flushes stayed spill-free',
+    ],
+    cons: [
+      'Draws a countertop ice maker (not an insulated freezer)—surplus nugget batches should move into Ziploc freezer bags if prepping ahead for parties',
+      'Use filtered or reverse-osmosis tap water rather than mineral-heavy well water to prevent crunchy calcium buildup on the auger',
+      'Compressor fans put out warm air from the right vent—leave at least 4 inches clearance away from appliances or drapes',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Extruded Auger Compression, Front Bin Drawer & Cabinet Clearance',
+        paragraphs: [
+          'Cheap hollow bullet ice makers freeze slick opaque thimbles onto cold metal prongs that splash iced coffee out of glasses and taste stiffly hard. FrostCube builds a real miniature commercial compressor-driven evaporator sleeve with an internal rotating stainless auger that scrapes compressed ice snow upward through curved extrusion ports—dropping soft, bubbly nuggets into a slide-out front basket.',
+          'At just 9.8 inches wide and 16.1 inches tall, its brushed stainless chassis parks neatly beside espresso stations without hijacking the entire kitchen counter.',
+        ],
+        inlineLink: {
+          beforeText: 'For roasting crisp morning sourdough tartines beside fresh iced cold brews poured cleanly over chewable ice inside compact kitchens, pairing counters with our ',
+          linkText: 'CrispBake 12-in-1 Convection Air Fry Countertop Toaster Oven',
+          targetSlug: 'crispbake-smart-countertop-toaster-oven',
+          afterText: ' rounds out busy breakfast bars.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '12-Minute Drop Speed, Chewability & 47 dB Kitchen Noise',
+        paragraphs: [
+          'Timed from pouring 64°F filtered tap water until crispy compressed nuggets rattled into the clear viewing drawer took 11 minutes and 40 seconds—filling the entire 3-pound basket in slightly under two hours while compressor hum measured a calm 47 dB across open kitchen islands.',
+        ],
+        inlineLink: {
+          beforeText: 'Chilling fresh iced green tea cleanly right after sweeping dry autumn porch walkways outdoors with our ',
+          linkText: 'GaleForce 20V Brushless 580 CFM Cordless Leaf Blower',
+          targetSlug: 'galeforce-20v-cordless-leaf-blower',
+          afterText: ' rewards hot weekend yard work instantly.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Self-Clean Rinse Cycle & Magnetic Back Drain Tubes',
+        paragraphs: [
+          'Holding Clean triggers a 15-minute recirculating sanitize flush right down the auger column, and twin magnetic rear silicone drain lines unclip cleanly right over your sink edge whenever swapping in fresh filtered water.',
+        ],
+        inlineLink: {
+          beforeText: 'Matching effortless automated kitchen beverage schedules comfortably alongside smart winter home humidity routines powered by our ',
+          linkText: 'MistoPure Smart Wi-Fi Ultrasonic Cool Mist Humidifier (6L)',
+          targetSlug: 'mistopure-smart-wifi-humidifier-6l',
+          afterText: ' elevates whole-home everyday wellness.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy FrostCube if your household buys drive-thru bags of soft pebble ice for daily iced coffee, diet sodas, and hydration tumblers and wants unlimited chewable nuggets right on the kitchen counter. Skip it only if wanting clear giant whiskey cocktail cubes rather than crunchy nugget ice.',
+        ],
+        inlineLink: {
+          beforeText: 'Serving crunchy backyard party cocktails smoothly alongside music streamed wirelessly across sunlit patios from our ',
+          linkText: 'PulseBoom 60W Waterproof Portable Bluetooth Stereo Speaker',
+          targetSlug: 'pulseboom-waterproof-bluetooth-speaker',
+          afterText: ' turns any deck into an instant summer host bar.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Ice Type & Output', value: 'Soft Chewable Pebble Nugget Ice · Up to 34 lbs / 24 Hrs' },
+      { label: 'First Batch Drop', value: '~12 Minutes From Startup Pour' },
+      { label: 'Bin & Tank Volume', value: '3.0 lb Pull-Out Clear Drawer · 2.2 Qt Internal Reservoir' },
+      { label: 'Noise Output', value: '~47 dB Whisper-Tuned Compressor Operation' },
+      { label: 'Maintenance Mode', value: 'One-Touch 15-Min Auto Self-Clean Flush Cycle' },
+      { label: 'Cabinet Fit Height', value: '16.1 Inches Tall (Fits Under Standard 18" Upper Cabinets)' },
+      { label: 'Safety & Sensors', value: 'Infrared Bin-Full Auto Pause + Low-Water Indicator' },
+      { label: 'Dimensions & Weight', value: '9.8 W x 14.4 D x 16.1 H in · 29.5 lbs Brushed Stainless' },
+    ],
+    companions: [
+      {
+        slug: 'whipcraft-6qt-digital-stand-mixer',
+        reason: 'Matches sleek brushed-metal kitchen craftsmanship—from fluffy weekend frostings right beside chilled iced drinks.',
+      },
+      {
+        slug: 'cloudweave-boucle-living-room-pouf',
+        reason: 'Sets down chilly pebble-iced mocktails comfortably nearby while sinking onto plush textured living-room ottomans.',
+      },
+      {
+        slug: 'drivepro-20v-brushless-brad-nailer',
+        reason: 'Builds tidy custom under-cabinet coffee-bar trim shelves cleanly right beside beverage prep alcoves.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the front ice drawer keep nugget ice frozen solid like a deep freezer for weeks?',
+        answer:
+          'No—like all countertop nugget ice makers, the basket is insulated rather than refrigerated so melting drops trickle neatly back into the cold water tank to automatically refreeze into fresh crunchy nuggets continuously.',
+      },
+      {
+        question: 'Can I leave it tucked permanently underneath my upper kitchen cabinets?',
+        answer:
+          'Yes! At just 16.1 inches tall and featuring front-pull water filling and slide-out basket access, FrostCube operates effortlessly under standard 18-inch upper wall cabinets with ~4 inches side/rear vent space.',
+      },
+      {
+        question: 'Why does the manual recommend filtered water instead of hard tap water?',
+        answer:
+          'Minerals in hard tap water leave white scale along the tight metal auger blades over months—using pitcher-filtered or RO water keeps nugget extrusion whisper-quiet and crisp.',
+      },
+      {
+        question: 'Does it require hooking up a permanent refrigerator waterline behind the counter?',
+        answer:
+          'No plumbing required! Simply slide open the front ice bin or top flip funnel to pour pitcher water manually and plug into any grounded 120V GFCI kitchen outlet.',
       },
     ],
   },

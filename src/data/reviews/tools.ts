@@ -2388,8 +2388,8 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'cleancut-20v-brushless-circular-saw',
-        reason: 'Completes homeowner shop kits smoothly—from precision 5° metric wrenches down to 20V cordless framing saws.',
+        slug: 'drivepro-20v-brushless-brad-nailer',
+        reason: 'Completes homeowner remodeling toolkits seamlessly—from crisp 5° metric wrenches to cordless oak baseboard trim nailing.',
       },
       {
         slug: 'bugzap-solar-mosquito-zapper-lantern',
@@ -2492,10 +2492,10 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
           'Pinching the forged stainless clamp jaw slides universal bi-metal wood/nail blades or carbide grout rasps cleanly onto a 12-pin anti-slip hub—locking rigid in three seconds flat.',
         ],
         inlineLink: {
-          beforeText: 'For driving long 3-inch structural framing screws cleanly right after opening flush drywall access pockets, pairing toolbags with our ',
-          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
-          targetSlug: 'torqimpact-20v-brushless-impact-driver',
-          afterText: ' covers every carpentry phase cleanly.',
+          beforeText: 'For pinning crisp baseboard moldings, shoe trim, and custom window casings tight right after undercutting door jambs flush cleanly, grabbing our ',
+          linkText: 'DrivePro 20V Brushless 18-Gauge Cordless Brad Nailer',
+          targetSlug: 'drivepro-20v-brushless-brad-nailer',
+          afterText: ' cuts noisy air compressor hoses out of finish carpentry forever.',
         },
       },
       {
@@ -2582,6 +2582,168 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Is one 2.0Ah battery enough for real flooring door-jamb trimming jobs?',
         answer:
           'Yes—the efficient brushless motor trims roughly 18 to 22 interior door casings per charge and tops back to full in ~55 minutes on the included charger.',
+      },
+    ],
+  },
+  {
+    slug: 'drivepro-20v-brushless-brad-nailer',
+    categorySlug: 'tools',
+    asin: 'B0K5G9T2KW',
+    productName: 'DrivePro 20V Brushless 18-Gauge Cordless Brad Nailer',
+    reviewTitle:
+      'DrivePro 20V 18-Gauge Brad Nailer Review (2026): Instant Trigger & Zero Compressor Noise',
+    metaDescription:
+      'Hands-on DrivePro 20V Brushless Brad Nailer review: tested zero air-hose trigger lag, oak trim countersink depth, tool-free jam release, and runtime.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'David Kowalski',
+      role: 'Workshop & Power Tools Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_cordless_brad_nailer_1796901411091.jpg',
+    imageAlt:
+      'DrivePro matte slate-navy and brushed aluminum 20V brushless 18-gauge cordless finish brad nailer standing upright on 2.0Ah lithium battery pack',
+    detailZoomOrigin: '45% 42%',
+    dimensionsSummary: {
+      width: '3.6 in',
+      height: '10.6 in',
+      depth: '11.2 in',
+      weight: '5.3 lbs (With 2.0Ah Pack)',
+      callouts: [
+        'Sealed nitrogen pneumatic compression piston fires instantly with ZERO flywheel spin-up lag',
+        'Drives 5/8" up to 2" 18-gauge finish brads cleanly flush into solid oak & MDF crown molding',
+        'Tool-free flip-top jam clear latch + thumb wheel countersink depth + 1,100 nails per 2.0Ah charge',
+      ],
+    },
+    quickVerdict:
+      'Leaves noisy garage air compressors and tangled 50-foot pneumatic hoses coiled in the basement permanently—firing 2-inch finish brads into tough red oak baseboards instantaneously with tight tool-free depth precision and up to 1,100 brads per charge.',
+    highlights: [
+      'Direct sealed-air nitrogen striker cylinder fires right on trigger pull without whining electric flywheel delay',
+      '100-nail angled brushed aluminum side magazine clears snug 90° cabinet corners with sharp sightlines',
+      'Dry-fire lockout halts firing with 6 brads left inside the track—protecting finished walnut trim from empty dent marks',
+      'Quick flip-lever jam gate pops completely clear over the nose anvil in 5 seconds without Allen keys',
+      'Includes 2.0Ah battery, charger, heavy-duty belt hook, 500 18-gauge assorted brads, and 4 no-mar rubber tips',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.7,
+      value: 9.6,
+      easeOfUse: 9.7,
+      durability: 9.5,
+    },
+    pros: [
+      'Consistent flush 1/32-inch brad countersink across both soft pine quarter-round and dense kiln-dried white oak casing',
+      'Instant rapid-bump sequential speed pinned four rooms of board-and-batten paneling in one quiet afternoon',
+      'Precision narrow tapered nose tip plus soft silicone no-mar pads fit crisply inside grooved shaker cabinet stiles',
+      'Drove over 1,050 two-inch brads before touching the reserve bar on the included 2.0Ah pack',
+    ],
+    cons: [
+      'Slightly heavier (5.3 lbs) than ultralight air-hose finish guns (tradeoff is total ladder freedom with zero compressor)',
+      'Always keep firm gentle two-finger pressure onto the rear handle in dense hardwood so recoil doesn’t leave proud heads',
+      '18-gauge brads excel for trim, shoe, and cabinetry (grab a 15-gauge nailer if hanging heavy exterior solid wood doors)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Zero-Lag Nitrogen Cylinder, Angled Magazine & Tool-Free Nose',
+        paragraphs: [
+          'Dragging an oil-splattering pancake air compressor up carpeted stairs and uncoiling stiff orange PVC hoses for six pieces of closet quarter-round ruins weekend projects before starting—and cheap cordless coil-spring nailers stutter awkwardly before every shot. DrivePro utilizes a sealed internal nitrogen compression piston paired with brushless cocking efficiency, delivering instant pneumatic snap without external tanks.',
+          'Knurled aluminum thumb wheels adjust nail depth effortlessly in crisp clicks, while an anodized slide magazine clears awkward tight inside room corners.',
+        ],
+        inlineLink: {
+          beforeText: 'For driving longer structural deck screws cleanly alongside finish cabinet installs during full room remodels, pairing shop bags with our ',
+          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
+          targetSlug: 'torqimpact-20v-brushless-impact-driver',
+          afterText: ' handles heavy structural fastening cleanly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Oak Baseboard Flush Setting, Dry-Fire Lock & 1,100-Shot Runtime',
+        paragraphs: [
+          'Tested back-to-back shooting 1-1/4 inch brads into birch plywood cabinet carcasses and full 2-inch finish brads into 3/4-inch red oak baseboards nailed into fir studs, zero nail heads hung proud or required clumsy hammer-and-nailset cleanup—cranking through 300+ trim shots in minutes while dual micro-LEDs brightly lit dim closet corners.',
+        ],
+        inlineLink: {
+          beforeText: 'Piping crisp shop tunes overhead wirelessly across dusty garage workshops right beside smooth finish nailing finishes cleanly via our ',
+          linkText: 'PulseBoom 60W Waterproof Portable Bluetooth Stereo Speaker',
+          targetSlug: 'pulseboom-waterproof-bluetooth-speaker',
+          afterText: ' shrugging off sawdust cleanly.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Sequential vs. Contact Trigger & 5-Second Jam Gate',
+        paragraphs: [
+          'Flipping the side mode slider switches between pinpoint single-shot placement on narrow trim beads and effortless bump-fire speed along flat wall wainscoting—and clearing a bent nail caught against a hidden framing stud pops open tool-free in five seconds.',
+        ],
+        inlineLink: {
+          beforeText: 'Trimming neat matching breakfast bar paneling smoothly around fresh coffee-and-ice kitchen alcoves highlights setups anchored by our ',
+          linkText: 'FrostCube Stainless Countertop Nugget Ice Maker',
+          targetSlug: 'frostcube-countertop-nugget-ice-maker',
+          afterText: ' elevating remodeled kitchen corners.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy DrivePro if you install baseboards, shoe molding, window casings, crown profiles, or custom wood accent walls and never want to haul a loud air compressor up interior stairs again. Skip it only if building heavy structural house framing requiring 3-1/2 inch framing spikes.',
+        ],
+        inlineLink: {
+          beforeText: 'Installing classic painted board-and-batten living room trim cleanly behind new sculptural seating pieces like our ',
+          linkText: 'CloudWeave Boucle Textured Living Room Pouf Ottoman',
+          targetSlug: 'cloudweave-boucle-living-room-pouf',
+          afterText: ' transforms builder-grade walls over one quiet Saturday.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Firing Mechanism', value: 'Brushless Sealed Nitrogen Compression Piston (Zero Lag)' },
+      { label: 'Fastener Gauge & Size', value: '18-Gauge Straight Brads · 5/8 in up to 2.0 in Lengths' },
+      { label: 'Magazine Capacity', value: '100-Brad Easy-Slide Brushed Aluminum Channel' },
+      { label: 'Protection Features', value: '6-Brad Dry-Fire Lockout + Silicone No-Mar Nose Tips' },
+      { label: 'Jam Clearance', value: '100% Tool-Free Quick-Flip Nose Anvil Latch' },
+      { label: 'Lighting & Hooks', value: 'Twin Trigger-Wake Work LEDs + Reversible Belt Clip' },
+      { label: 'Battery Kit Runtime', value: '20V 2.0Ah Li-Ion (~1,100 Brads Per Charge) + Charger' },
+      { label: 'Dimensions & Weight', value: '11.2 L x 3.6 W x 10.6 H in · 5.3 lbs w/ Pack' },
+    ],
+    companions: [
+      {
+        slug: 'cleancut-20v-brushless-circular-saw',
+        reason: 'Teams straight clean miter & board rips cleanly right before shooting custom 18-gauge finish trim.',
+      },
+      {
+        slug: 'galeforce-20v-cordless-leaf-blower',
+        reason: 'Clears garage floor sawdust clouds right out onto driveways in thirty seconds cleanly after long miter-saw cuts.',
+      },
+      {
+        slug: 'mistopure-smart-wifi-humidifier-6l',
+        reason: 'Keeps indoor dry winter hardwood woodwork stable so freshly nailed oak joints never shrink or crack gaps.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does DrivePro take a noticeable pause spinning up a flywheel before driving each nail?',
+        answer:
+          'No! Because it uses a direct nitrogen air-spring compression chamber rather than a noisy spinning flywheel ramp-up, brads drive the instant you squeeze the safety trigger.',
+      },
+      {
+        question: 'Are standard hardware-store Porter-Cable or DeWalt 18-gauge brads compatible?',
+        answer:
+          'Yes—any standard straight 18-gauge finish brad nail stick between 5/8 inch and 2 inches slides cleanly straight into the universal magazine.',
+      },
+      {
+        question: 'What happens if I hit a hardened screw or dense oak knot and a nail bends inside the nose?',
+        answer:
+          'Pop the battery pack off cleanly, flip the tool-free silver latch atop the nose guide, pull the bent wire straight out with pliers, and snap the gate shut in under ten seconds.',
+      },
+      {
+        question: 'Will it blow through delicate thin cabinet scribe molding without blowing out the edge?',
+        answer:
+          'Dialing the top depth wheel upward lets you dial nail heads gently flush or barely recessed even into delicate 1/4-inch softwood lattice trim.',
       },
     ],
   },

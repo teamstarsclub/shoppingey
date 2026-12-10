@@ -2388,8 +2388,8 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'pulseswitch-smart-motion-wall-switch',
-        reason: 'Automatically wakes under-cabinet warm-white strips softly whenever walking into midnight kitchens.',
+        slug: 'mistopure-smart-wifi-humidifier-6l',
+        reason: 'Matches soft 2700K evening nursery and bedroom bias lighting calmly alongside silent top-fill smart humidity control.',
       },
       {
         slug: 'pixelframe-wifi-digital-photo-frame-10',
@@ -2492,10 +2492,10 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
           'Each robot uses high-friction grooved silicone drive tires pressed cleanly up against the underside of round rods or track channels, delivering enough vertical torque to haul dense triple-weave insulated drapes up to 26 pounds.',
         ],
         inlineLink: {
-          beforeText: 'For grouping smart bedside sunrise routines cleanly alongside bedside lamps and air purifiers on one Matter schedule, linking rooms with our ',
-          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
-          targetSlug: 'echoblink-matter-smart-plug-4pack',
-          afterText: ' keeps morning wakeups completely hands-free.',
+          beforeText: 'For maintaining balanced indoor bedroom air moisture automatically alongside automated sunrise curtain schedules in Apple Home, pairing suites with our ',
+          linkText: 'MistoPure Smart Wi-Fi Ultrasonic Cool Mist Humidifier (6L)',
+          targetSlug: 'mistopure-smart-wifi-humidifier-6l',
+          afterText: ' keeps overnight sleep environments deeply restorative.',
         },
       },
       {
@@ -2582,6 +2582,168 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
         question: 'How often do the batteries need recharging?',
         answer:
           'Under two full open-and-close cycles daily on medium-weight lined drapes, a single USB-C charge lasts roughly 6 to 8 months.',
+      },
+    ],
+  },
+  {
+    slug: 'mistopure-smart-wifi-humidifier-6l',
+    categorySlug: 'home-tech',
+    asin: 'B0K1M4H7NR',
+    productName: 'MistoPure Smart Wi-Fi Ultrasonic Cool Mist Humidifier (6L)',
+    reviewTitle:
+      'MistoPure Smart 6L Humidifier Review (2026): Top-Fill Simplicity & Auto-Humidity Accuracy',
+    metaDescription:
+      'Hands-on MistoPure 6L Smart Ultrasonic Humidifier review: tested 50-hr runtime, Auto-Humidity sensor accuracy, top-fill cleaning, and whisper sleep mode.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_smart_ultrasonic_humidifier_1796901409854.jpg',
+    imageAlt:
+      'MistoPure matte-white cylindrical 6-liter smart ultrasonic cool mist humidifier with brushed aluminum nozzle and soft digital 48% humidity display on stone surface',
+    detailZoomOrigin: '50% 55%',
+    dimensionsSummary: {
+      width: '8.3 in',
+      height: '13.2 in',
+      depth: '8.3 in',
+      weight: '4.4 lbs (Empty)',
+      callouts: [
+        'Wide open-mouth 6L top-fill bucket cleans smoothly by hand with zero cramped screw-cap traps',
+        'High-precision remote-calibrated hygrometer auto-regulates indoor RH cleanly between 40%–60%',
+        'Ultra-quiet 24 dB Nursery Sleep Mode dims OLED digits completely dark + dual 360° aluminum nozzle',
+      ],
+    },
+    quickVerdict:
+      'Cures both classic humidifier frustrations—letting you pour pitcher water straight into an open top bucket and wipe every interior corner spotless in sixty seconds—while holding bedrooms rock-steady at 48% humidity with silent Wi-Fi voice scheduling.',
+    highlights: [
+      'Genuine open-top 6-liter tank eliminates heavy dripping upside-down reservoir flips forever',
+      'Runs up to 50 continuous hours on Low mist before demanding a single water refill',
+      'Zero-blind-spot internal tank radius opens completely smooth—no tight sponge corners or mineral nooks',
+      'Dedicated aromatherapy essential-oil drawer separates fragrance oils safely out of the ultrasonic transducer',
+      'Works seamlessly over Wi-Fi with Alexa, Google Home, and automatic circadian dry-air schedules',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.8,
+      durability: 9.4,
+    },
+    pros: [
+      'Held our dry 420-square-foot heated winter bedroom right at 48% RH (+/- 2%) all week on Auto mode',
+      'Top-pour carafe refills and smooth round inner wall cut weekly vinegar descaling time down to two minutes',
+      'Subtle amber digital LED screen blanks out 100% dark in Sleep Mode for pitch-black nurseries',
+      'Dual-nozzle fine atomizing plume dissolved completely mid-air without wetting nightstand coasters',
+    ],
+    cons: [
+      'Always use distilled or demineralized cartridge water in hard-water areas to avoid faint white mineral dust',
+      'Cool mist only (no warm heated pasteurization boil element—use cool mist year-round safely around pets/kids)',
+      'Supports 2.4 GHz Wi-Fi bands only during initial mobile app setup',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Seamless Open Top-Fill Tank & Brushed Aluminum Mist Cap',
+        paragraphs: [
+          'Old-school tabletop humidifiers force you to lug leaking 10-pound tanks backward across hardwood floors and wrestle tiny bottom caps stained orange after three weeks. MistoPure lifts off cleanly from its base like a matte minimalist stainless carafe—revealing a wide cylindrical basin with rounded corners you wipe crystal clean with a single kitchen cloth.',
+          'Waterproof capacitive touch controls and a soft amber percentage readout glow cleanly through the lower skirt, while dual ceramic demineralizing pads inside the base keep ultrasonic mist crisp.',
+        ],
+        inlineLink: {
+          beforeText: 'For grouping smart bedside sunrise routines cleanly alongside lamps and bedroom purifiers on one smart outlet schedule, pairing suites with our ',
+          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
+          targetSlug: 'echoblink-matter-smart-plug-4pack',
+          afterText: ' simplifies morning home automation cleanly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Hygrometer Accuracy, Plume Height & 50-Hour Endurance',
+        paragraphs: [
+          'Cross-checked against a calibrated lab hygrometer 12 feet across a winter bedroom with radiator heat blasting, MistoPure read within 2% RH—stepping mist smoothly up and down automatically to prevent sticky condensation on cold window glass while protecting hardwood guitar finishes and sore throats overnight.',
+        ],
+        inlineLink: {
+          beforeText: 'Resting quiet winter mist humidifiers beside sculptural living-room seating like our ',
+          linkText: 'CloudWeave Boucle Textured Living Room Pouf Ottoman',
+          targetSlug: 'cloudweave-boucle-living-room-pouf',
+          afterText: ' creates calm cozy dry-air winter sanctuaries.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Pitch-Black Sleep Display, Essential Oil Tray & Zero-Drip Top Pour',
+        paragraphs: [
+          'Pouring two water pitchers straight through the top lid takes twenty seconds with zero table spills, while activating Sleep Mode blanks out the 48% readout entirely and drops fan hum down to 24 dB—virtually silent.',
+        ],
+        inlineLink: {
+          beforeText: 'Trimming custom floating cedar radiator covers cleanly during winter room upgrades finishes swiftly with our ',
+          linkText: 'DrivePro 20V Brushless 18-Gauge Cordless Brad Nailer',
+          targetSlug: 'drivepro-20v-brushless-brad-nailer',
+          afterText: ' pinning crisp trim moldings cleanly.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy MistoPure if dry winter forced-air heating wakes you up parched and you want a quiet, effortless-to-clean 6L smart humidifier that holds exact target humidity without damp furniture puddles. Skip it only if heating a massive open 1,500 sq ft loft requiring a commercial console evaporative unit.',
+        ],
+        inlineLink: {
+          beforeText: 'Stepping outside after dry indoor winter maintenance once autumn yard cleanup returns pairs smoothly outdoors with our ',
+          linkText: 'GaleForce 20V Brushless 580 CFM Cordless Leaf Blower',
+          targetSlug: 'galeforce-20v-cordless-leaf-blower',
+          afterText: ' clearing damp fall leaves effortlessly.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Reservoir Capacity', value: '6.0 Liters (1.58 Gallons · Open Top-Fill Carafe)' },
+      { label: 'Max Runtime', value: 'Up to 50 Hours Continuous (Low Mist Setting)' },
+      { label: 'Room Coverage', value: 'Up to 500 Square Feet (Bedrooms, Nurseries, Studios)' },
+      { label: 'Auto Humidity Control', value: 'Built-In Digital Hygrometer (Target 35%–80% RH)' },
+      { label: 'Noise Floor', value: '24 dB Sleep Mode (Lights-Out Display Option)' },
+      { label: 'Mist Output', value: 'Up to 320 mL/hr Ultra-Fine Cool Mist · Dual 360° Nozzle' },
+      { label: 'Smart Support', value: '2.4 GHz Wi-Fi App Scheduling · Alexa & Google Voice' },
+      { label: 'Footprint & Size', value: '8.3 Dia x 13.2 H in · 4.4 lbs Empty Weight' },
+    ],
+    companions: [
+      {
+        slug: 'pulseswitch-smart-motion-wall-switch',
+        reason: 'Matches hands-free smart bedroom comfort—dimming hallway paths effortlessly while auto-humidity runs silent overnight.',
+      },
+      {
+        slug: 'pulseboom-waterproof-bluetooth-speaker',
+        reason: 'Streams peaceful white-noise rainfall playlists cleanly beside humidified bedrooms or steamy spa showers.',
+      },
+      {
+        slug: 'frostcube-countertop-nugget-ice-maker',
+        reason: 'Upgrades daily wellness routines indoors with both hydrated winter air and crisp chewable ice water.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to unscrew and flip a heavy wet tank upside down to refill MistoPure?',
+        answer:
+          'Never! Simply lift off the brushed top cap—or pour directly from a water pitcher straight through the wide top opening without lifting the heavy full tank at all.',
+      },
+      {
+        question: 'How bright is the 48% digital display at night if I sleep in a pitch-black bedroom?',
+        answer:
+          'Tapping Sleep Mode (or automating Sleep inside the app) dims every LED digit and status icon 100% black while still holding your target humidity silently.',
+      },
+      {
+        question: 'Can I drop essential oils right inside the main water bucket?',
+        answer:
+          'No—never pour essential oils into an ultrasonic water basin because oils crack resin seals. Instead, drop 3–4 drops of lavender or eucalyptus cleanly onto the separate slide-out aroma sponge tray on the rear base.',
+      },
+      {
+        question: 'Does cool ultrasonic mist soak wooden nightstands or laminate flooring?',
+        answer:
+          'Not on Auto mode! Its upward high-velocity chimney atomizes water droplets fine enough to evaporate cleanly mid-air above the dresser rather than settling wet below.',
       },
     ],
   },

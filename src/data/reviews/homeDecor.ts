@@ -2387,8 +2387,8 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'loftweave-braided-jute-cotton-runner-rug',
-        reason: 'Matches honey blonde oak frames seamlessly with warm coastal jute-and-cotton runner textures below.',
+        slug: 'cloudweave-boucle-living-room-pouf',
+        reason: 'Matches honey-warm white oak frame moldings effortlessly with solid oak plinth bases under plush textured seating.',
       },
       {
         slug: 'griplock-ratcheting-combo-wrench-set',
@@ -2491,10 +2491,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Instead of wrinkly fabric cords that never hang straight, four precision-threaded satin brass downrod sections lock rigidly together with a hidden sloped-ceiling ball swivel inside the 5-inch canopy.',
         ],
         inlineLink: {
-          beforeText: 'For balancing warm ceiling pendant lighting above curated hallway wall art illuminated softly by dedicated accent sconces, pairing rooms with our ',
-          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
-          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
-          afterText: ' echoes the exact antique brass hardware finish cleanly.',
+          beforeText: 'For grounding organic woven dining and lounge chandeliers smoothly atop tactile sculpted cream lounge accents underneath, pairing rooms with our ',
+          linkText: 'CloudWeave Boucle Textured Living Room Pouf Ottoman',
+          targetSlug: 'cloudweave-boucle-living-room-pouf',
+          afterText: ' ties warm modern textures together seamlessly.',
         },
       },
       {
@@ -2581,6 +2581,168 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
         question: 'How short can I adjust the height for an 8-foot ceiling?',
         answer:
           'Using just the included 6-inch stub rod trims total hanging drop down to roughly 18.5 inches from the ceiling—plenty of clearance over 8-foot dining tables or bedrooms.',
+      },
+    ],
+  },
+  {
+    slug: 'cloudweave-boucle-living-room-pouf',
+    categorySlug: 'home-decor',
+    asin: 'B0K4P7L3MX',
+    productName: 'CloudWeave Boucle Textured Living Room Pouf Ottoman',
+    reviewTitle:
+      'CloudWeave Boucle Pouf Ottoman Review (2026): Firm No-Sag Support & Solid White Oak Base',
+    metaDescription:
+      'Hands-on CloudWeave Boucle Living Room Pouf review: tested firm high-density foam sag resistance, woven stain cleanup, and solid oak base craft.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_boucle_pouf_ottoman_1796901411892.jpg',
+    imageAlt:
+      'CloudWeave tailored round cream wool boucle upholstered ottoman pouf with recessed solid white oak base on pale travertine stone floor',
+    detailZoomOrigin: '50% 52%',
+    dimensionsSummary: {
+      width: '21.5 in (Diameter)',
+      height: '16.5 in (Seat Height)',
+      depth: '21.5 in',
+      weight: '14.6 lbs',
+      callouts: [
+        'Solid kiln-dried plywood & molded multi-density foam core prevents messy beanbag pancake sag forever',
+        'Heavyweight 580 GSM stain-guarded ivory oatmeal wool-blend boucle upholstery w/ piped top seam',
+        'Recessed solid white oak wood plinth rim (supports 275 lbs extra guest seating cleanly)',
+      ],
+    },
+    quickVerdict:
+      'Solves the embarrassing flaw of cheap bean-stuffed poufs that deflate into lumpy pancakes in three months—wrapping high-resilience structured furniture foam and a recessed white oak plinth in tactile, stain-resistant cream boucle built for real footrests and guest seats.',
+    highlights: [
+      'True multi-density architectural polyurethane foam core springs straight back crisp—zero bead flattening',
+      'Heavy-gauge textured cream boucle resists snack crumbs and cat snags far better than delicate loose knits',
+      'Genuine recessed white oak base protects fabric corners from muddy shoe kicks and vacuums smoothly underneath',
+      '275-lb static load capacity converts effortlessly from sofa footrest to spare cocktail-hour seat or side tray stand',
+      'Concealed silicone anti-skid floor glides keep lightweight 14.6 lb sliding quiet over hardwood without scratching',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.5,
+      value: 9.5,
+      easeOfUse: 9.6,
+      durability: 9.4,
+    },
+    pros: [
+      'Retained dead-crisp architectural French-piped top seam cleanly even after six weeks supporting tired feet nightly',
+      'Beaded-ball beanbags shift awkwardly under heels—this solid foam core stays rock-steady even under a wooden drink tray',
+      'Spot-cleaned an accidental cold-brew coffee splash cleanly off with warm club soda and a white microfiber cloth',
+      'Recessed solid oak wood rim elevated visual craftsmanship far beyond plain boxy fabric drums',
+    ],
+    cons: [
+      'Outer boucle sleeve is fixed tailored upholstery (not zippered slip-off washer cover)—blot spills promptly with gentle upholstery spray',
+      'At 14.6 lbs solid structural weight, feels sturdier than featherweight bead bags (still lifts cleanly one-handed via bottom oak grip)',
+      'Structured crisp top cushion reads firm-supportive rather than sink-in feather-pillow mushy',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Structural Foam Architecture, Tailored French Piping & White Oak Base',
+        paragraphs: [
+          'Most affordable round poufs cheat inside with shredded packing foam scraps or polystyrene microbeads that compress down flat inside sixty days—turning sleek designer living rooms sloppy overnight. CloudWeave engineers an inner birch structural drum ringed in two layers of high-density upholstery foam, finished cleanly over a solid turned white oak skirt.',
+          'Deep ivory boucle loops add organic Scandinavian dimension cleanly against flat matte leather sofas, while tight tailored top piping keeps the round perimeter dead level.',
+        ],
+        inlineLink: {
+          beforeText: 'For balancing soft textural cream boucle living-room seating cleanly alongside subtle museum-grade wall lighting overhead, pairing spaces with our ',
+          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
+          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
+          afterText: ' bathes artwork and lounge nooks in rich gallery warmth.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '275-lb Seating Firmness, Tray Stability & Stain Blotting',
+        paragraphs: [
+          'Timed under daily household footrest duty, toddler climbing, and weekend espresso tray resting, the dense top cushion deflected barely half an inch evenly before bouncing dead flat again—never tipping coffee mugs when gently nudged by passing pets.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping dry forced-air winter textures comfortable around delicate wool-blend living room seating works quietly beside our ',
+          linkText: 'MistoPure Smart Wi-Fi Ultrasonic Cool Mist Humidifier (6L)',
+          targetSlug: 'mistopure-smart-wifi-humidifier-6l',
+          afterText: ' maintaining balanced 48% indoor humidity smoothly.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Solid Floor Glides & Multi-Room Reading-Nook Flexibility',
+        paragraphs: [
+          'Tucking two CloudWeave drums comfortably under console tables frees floor space effortlessly until dinner guests arrive—gliding effortlessly across oak planks on felt-tipped base rings.',
+        ],
+        inlineLink: {
+          beforeText: 'Turning crisp living-room lounging seamlessly into spontaneous wireless patio soundscapes happens effortlessly with our ',
+          linkText: 'PulseBoom 60W Waterproof Portable Bluetooth Stereo Speaker',
+          targetSlug: 'pulseboom-waterproof-bluetooth-speaker',
+          afterText: ' filling open living-dining rooms cleanly.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy CloudWeave if you want an upscale textured cream boucle ottoman tough enough for real everyday sofa feet and extra seating without ever collapsing flat like floppy beanbags. Skip it only if demanding flip-top hollow blanket storage inside (look for hinged trunk benches for hidden interior clutter bins).',
+        ],
+        inlineLink: {
+          beforeText: 'Serving crunchy cafe-style iced lattes comfortably onto wooden tray tops atop stable pouf seating pairs cleanly with our ',
+          linkText: 'FrostCube Stainless Countertop Nugget Ice Maker',
+          targetSlug: 'frostcube-countertop-nugget-ice-maker',
+          afterText: ' in nearby open kitchen spaces.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Upholstery Fabric', value: '580 GSM Ivory Cream Textured Wool-Blend Boucle' },
+      { label: 'Core Construction', value: 'Internal Wood Drum + Multi-Density No-Sag Foam' },
+      { label: 'Base Trim Material', value: 'Recessed Kiln-Dried Solid Natural White Oak Plinth' },
+      { label: 'Diameter & Height', value: '21.5 in Wide x 16.5 in Seat Height' },
+      { label: 'Load Rating', value: 'Tested Up to 275 lbs Static Guest Weight' },
+      { label: 'Floor Protection', value: 'Hidden Non-Marring Felt & Silicone Perimeter Glides' },
+      { label: 'Care Instructions', value: 'Vacuum Brush + Spot Clean w/ Mild Upholstery Mist' },
+      { label: 'Shipping Assembly', value: 'Arrives 100% Assembled Straight Out of Box (14.6 lbs)' },
+    ],
+    companions: [
+      {
+        slug: 'loftweave-braided-jute-cotton-runner-rug',
+        reason: 'Grounds soft ivory textured boucle loops gracefully atop organic hand-braided neutral floor weaves.',
+      },
+      {
+        slug: 'drivepro-20v-brushless-brad-nailer',
+        reason: 'Helps DIY homeowners install matching crisp white-oak living-room board-and-batten accent walls around cozy corners.',
+      },
+      {
+        slug: 'galeforce-20v-cordless-leaf-blower',
+        reason: 'Sweeps outdoor patio flagstones spotless quickly before carrying crisp wireless drinks back to indoor living lounges.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the boucle cushion flatten out mushy over months like bead-filled floor poufs?',
+        answer:
+          'Never! Instead of polystyrene beans that crush flat under body weight, CloudWeave molds solid furniture-grade upholstery foam around an internal structural drum so it keeps crisp architectural form.',
+      },
+      {
+        question: 'Is cream boucle impossibly delicate around kids or indoor cats?',
+        answer:
+          'Tight heavyweight 580 GSM factory stain-treated yarn shrugs off dry crumbs and damp spills readily when blotted clean—just keep claws away from open loose loops with trimmed nails or a gentle cat scratcher nearby.',
+      },
+      {
+        question: 'Can adults actually sit on CloudWeave as extra living room party seating?',
+        answer:
+          'Yes! Rated solidly up to 275 pounds at comfortable 16.5-inch sofa height, adults sit steadily without awkward side wobble.',
+      },
+      {
+        question: 'Does the oak bottom scratch bare hardwood oak floors when sliding closer to a sofa?',
+        answer:
+          'No—recessed soft felt pads lift the wood skirt about 3mm smoothly above floorboards so sliding it across hardwood stays whisper-quiet.',
       },
     ],
   },

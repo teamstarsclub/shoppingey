@@ -2560,8 +2560,8 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'spincraft-bluetooth-vinyl-record-player',
-        reason: 'Completes cozy warm console vignettes—rotating crisp family photos beside spinning vinyl albums.',
+        slug: 'pulseboom-waterproof-bluetooth-speaker',
+        reason: 'Matches serene countertop family photo slideshows effortlessly with rich room-filling wireless soundtrack warmth.',
       },
       {
         slug: 'glowstrip-matter-rgbic-led-light-strip',
@@ -2664,10 +2664,10 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
           'The flush front panel cleanly presents a gold-plated 6.35mm quarter-inch jack, a 4.4mm balanced Pentaconn port, a high-contrast monochrome OLED screen confirming live PCM/DSD sample rates, and rear RCA pre-outs.',
         ],
         inlineLink: {
-          beforeText: 'For matching clean big-screen living room cinema fidelity when stepping away from dedicated desk listening, pairing rooms with our ',
-          linkText: 'CineLux Compact 4K UHD Laser Home Theater Projector',
-          targetSlug: 'cinelux-4k-laser-ultra-short-throw-bar',
-          afterText: ' completes effortless home media rooms.',
+          beforeText: 'For taking rich room-filling wireless stereo playlists straight outdoors onto patios and pool decks after finishing desk headphone listening, grabbing our ',
+          linkText: 'PulseBoom 60W Waterproof Portable Bluetooth Stereo Speaker',
+          targetSlug: 'pulseboom-waterproof-bluetooth-speaker',
+          afterText: ' carries serious acoustic punch anywhere.',
         },
       },
       {
@@ -2754,6 +2754,168 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
         question: 'Can it power itself purely from my laptop USB port without the wall adapter?',
         answer:
           'No—unlike thin travel dongles, SonicDock uses a dedicated low-noise 12V desktop supply so the balanced amplifier stage maintains steady power without draining laptop batteries.',
+      },
+    ],
+  },
+  {
+    slug: 'pulseboom-waterproof-bluetooth-speaker',
+    categorySlug: 'home-electronics',
+    asin: 'B0K2B8S5VP',
+    productName: 'PulseBoom 60W Waterproof Portable Bluetooth Stereo Speaker',
+    reviewTitle:
+      'PulseBoom 60W Portable Bluetooth Speaker Review (2026): Deep Outdoor Bass & IP67 Ruggedness',
+    metaDescription:
+      'Hands-on PulseBoom 60W Waterproof Bluetooth Speaker review: tested outdoor bass punch, IP67 pool dunk durability, 24-hr battery life, and stereo pairing.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Mid-Range',
+    rating: 4.8,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Elena Vance',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_portable_bluetooth_speaker_1796901409373.jpg',
+    imageAlt:
+      'PulseBoom matte charcoal woven-fabric portable IP67 waterproof Bluetooth speaker with brushed titanium passive radiator end cap and paracord strap',
+    detailZoomOrigin: '50% 50%',
+    dimensionsSummary: {
+      width: '9.2 in',
+      height: '3.9 in',
+      depth: '3.9 in',
+      weight: '2.85 lbs',
+      callouts: [
+        'Bi-amplified 60W stereo array: twin racetrack woofers + dual 20mm silk-dome tweeters + side bass radiators',
+        'True IP67 waterproof & dustproof floatable seal (survives 30-minute pool/rain submersion effortlessly)',
+        'Bluetooth 5.4 multi-point pairing + TWS Stereo Party Mode + 24-hour USB-C power-bank reserve',
+      ],
+    },
+    quickVerdict:
+      'Delivers startlingly clean, tight mid-bass kick outdoors without screeching upper treble—packing IP67 pool-ready waterproofing, a rugged anodized titanium radiator grille, 24 hours of real-world charge, and instant True Wireless Stereo two-speaker pairing.',
+    highlights: [
+      'Dual-woofer + twin-tweeter 60W active crossover retains clear acoustic vocals outdoors even over wind',
+      'IP67 sealed woven acoustic fabric & anodized end-bumper rings shake off pool splashes, beach sand, and rain',
+      'Custom 6-band Parametric EQ in the companion app dials back boomy table bass for cozy bedroom nights',
+      'Doubles as an emergency 10,000mAh USB-C power bank to top off dead smartphones at campouts',
+      'Braided heavy-gauge paracord loop + titanium carabiner clip hang neatly off pergola beams or backpacks',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.5,
+      value: 9.6,
+      easeOfUse: 9.5,
+      durability: 9.6,
+    },
+    pros: [
+      'Filled an entire sunny backyard barbecue comfortably without shrill ear-fatiguing distortion at 85% volume',
+      'Dropped clean into three feet of chlorinated swimming pool water—floated right back up playing zero dropouts',
+      'Bluetooth 5.4 held rock-solid signal 75 feet clear across backyard shrubs with phones tucked inside pockets',
+      'Built-in USB-C reverse charge topped an iPhone 45% during a beach afternoon with hours of music left',
+    ],
+    cons: [
+      'Substantial 2.85 lb cylinder fills large daypacks (great for car camping and patios, heavy for ultralight backpacking)',
+      'Fast 27W charging brick sold separately—uses any standard laptop USB-C charger cleanly in ~3 hours',
+      'Lossless USB-C DAC wired mode disables when wireless TWS stereo link is active between two speakers',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Bi-Amped Acoustic Array, Anodized End Caps & IP67 Seal',
+        paragraphs: [
+          'Tinny single-driver travel speakers vanish into thin air the instant you step outside onto a patio—either pumping shrill piercing midrange or rattling cheap plastic passive end caps like loose tin foil. PulseBoom houses dual high-excursion woofers, independent silk-dome tweeters, and weighted machined titanium passive radiators inside an acoustic woven nylon cylinder.',
+          'Waterproof silicone port flaps protect USB-C fast charging and an aux 3.5mm line-in jack while the braided paracord handle clips neatly onto deck hooks.',
+        ],
+        inlineLink: {
+          beforeText: 'For turning compact backyard twilight movie nights indoors or outdoors smoothly beside portable wireless stereo audio, pairing projectors with our ',
+          linkText: 'CineLux Compact 4K UHD Laser Home Theater Projector',
+          targetSlug: 'cinelux-4k-laser-ultra-short-throw-bar',
+          afterText: ' makes backyard cinema setups cleanly portable.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '60W Outdoor Clarity, Sub-55Hz Bass Reach & 24-Hour Runtime',
+        paragraphs: [
+          'Tested outdoors against rival portable cylinders, DSP dynamic bass limiting preserved crisp bass guitar lines down to ~52 Hz at background dinner volumes while smoothly keeping voice clarity crisp at high patio levels—averaging 21.5 continuous hours at 50% volume before flashing low battery.',
+        ],
+        inlineLink: {
+          beforeText: 'Bringing lively wireless tunes straight into busy weekend trim-carpentry garages powered quietly beside our ',
+          linkText: 'DrivePro 20V Brushless 18-Gauge Cordless Brad Nailer',
+          targetSlug: 'drivepro-20v-brushless-brad-nailer',
+          afterText: ' keeps shop projects energized cleanly.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'TWS Dual-Speaker Pairing, Custom App EQ & Power-Bank Reserve',
+        paragraphs: [
+          'Holding the Pair button locks a second PulseBoom cleanly into true Left/Right stereo channels in five seconds flat—spreading true soundstage across wide poolside patios—while USB-C PD output doubles as an emergency phone charger outdoors.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping sunny patio beverage coolers fueled calmly alongside crisp outdoor stereo playlists pairs naturally with our ',
+          linkText: 'GaleForce 20V Brushless 580 CFM Cordless Leaf Blower',
+          targetSlug: 'galeforce-20v-cordless-leaf-blower',
+          afterText: ' tidying deck cushions beforehand in minutes.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy PulseBoom if you want one go-anywhere rugged IP67 Bluetooth speaker big enough for backyard pool parties, crisp enough for indoor kitchen listening, and tough enough for rainy weekend camping trips. Skip it only if chasing ultra-tiny jacket-pocket clip-on weight.',
+        ],
+        inlineLink: {
+          beforeText: 'Pairing cozy late-night ambient bedroom rain playlists effortlessly inside winter homes using our ',
+          linkText: 'MistoPure Smart Wi-Fi Ultrasonic Cool Mist Humidifier (6L)',
+          targetSlug: 'mistopure-smart-wifi-humidifier-6l',
+          afterText: ' keeps dry rooms calm and restful.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Acoustic Power', value: '60W RMS Bi-Amp (2x Woofers, 2x Silk Tweeters, Dual Radiators)' },
+      { label: 'Ingress Protection', value: 'IP67 Waterproof, Dustproof & Floatable (30 Min @ 1m)' },
+      { label: 'Wireless Protocol', value: 'Bluetooth 5.4 Multi-Point + True Wireless Stereo (TWS) Link' },
+      { label: 'Battery & Bank Out', value: 'Up to 24 Hrs Playtime · USB-C Reverse Power Bank Out' },
+      { label: 'Wired Audio Inputs', value: '3.5mm Aux In + USB-C Lossless Direct PC Audio Mode' },
+      { label: 'Custom Sound Control', value: '6-Band Parametric App EQ + Indoor/Outdoor Bass Mode' },
+      { label: 'Hardware Controls', value: 'Raised Silicone Volume, Play, PartySync & EQ Toggle' },
+      { label: 'Size & Weight', value: '9.2 L x 3.9 Dia in · 2.85 lbs w/ Paracord Carabiner' },
+    ],
+    companions: [
+      {
+        slug: 'spincraft-bluetooth-vinyl-record-player',
+        reason: 'Streams nostalgic warm vinyl warmth wirelessly out onto sunny balconies without dragging speaker wire outdoors.',
+      },
+      {
+        slug: 'frostcube-countertop-nugget-ice-maker',
+        reason: 'Completes ultimate weekend patio entertaining—chilling drinks with chewable pebble ice beside poolside playlists.',
+      },
+      {
+        slug: 'cloudweave-boucle-living-room-pouf',
+        reason: 'Matches tactile woven living-room acoustic speaker textures smoothly beside cozy upholstered floor seating.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is PulseBoom truly safe around pool splashes or rainstorms if the USB-C door is closed?',
+        answer:
+          'Yes! Sealed to IP67 standards, pressing the chunky silicone port seal shut lets PulseBoom shrug off backyard rain showers, splashes, sand, and brief pool dunks while floating right back up.',
+      },
+      {
+        question: 'Can I link two PulseBoom speakers together in true Left/Right stereo mode?',
+        answer:
+          'Yes—tap the infinity Sync link button on both units to pair them wirelessly as dedicated Left and Right stereo channels spanning up to 40 feet apart.',
+      },
+      {
+        question: 'Does it have a harsh artificial bass boost that ruins acoustic guitar or podcasts?',
+        answer:
+          'Only if you engage Outdoor Bass Boost! Default Balanced Signature stays clean and natural for vocals and podcasts, plus the free app gives full 6-band EQ control.',
+      },
+      {
+        question: 'Can I plug an old MP3 player or projector into it with a physical aux cable?',
+        answer:
+          'Yes—flipping back the silicone rear seal exposes both the USB-C port and a zero-latency 3.5mm stereo aux jack.',
       },
     ],
   },
