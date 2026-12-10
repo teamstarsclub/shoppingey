@@ -2550,8 +2550,8 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'glowstrip-matter-rgbic-led-light-strip',
-        reason: 'Matches sunset drape closures automatically with soft 2700K warm-white bias illumination behind media consoles.',
+        slug: 'airsense-smart-wifi-air-quality-monitor',
+        reason: 'Matches morning sunlight curtain schedules automatically with clean indoor CO2 & PM2.5 air ventilation alerts.',
       },
       {
         slug: 'sonicdock-desktop-dac-headphone-amp',
@@ -2654,10 +2654,10 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
           'Waterproof capacitive touch controls and a soft amber percentage readout glow cleanly through the lower skirt, while dual ceramic demineralizing pads inside the base keep ultrasonic mist crisp.',
         ],
         inlineLink: {
-          beforeText: 'For grouping smart bedside sunrise routines cleanly alongside lamps and bedroom purifiers on one smart outlet schedule, pairing suites with our ',
-          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
-          targetSlug: 'echoblink-matter-smart-plug-4pack',
-          afterText: ' simplifies morning home automation cleanly.',
+          beforeText: 'For tracking exact real-time room CO2 buildup and microscopic particulate levels alongside clean overnight indoor humidity control, pairing bedrooms with our ',
+          linkText: 'AirSense Pro Smart Wi-Fi Air Quality Monitor',
+          targetSlug: 'airsense-smart-wifi-air-quality-monitor',
+          afterText: ' turns healthy indoor air quality effortless.',
         },
       },
       {
@@ -2744,6 +2744,168 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Does cool ultrasonic mist soak wooden nightstands or laminate flooring?',
         answer:
           'Not on Auto mode! Its upward high-velocity chimney atomizes water droplets fine enough to evaporate cleanly mid-air above the dresser rather than settling wet below.',
+      },
+    ],
+  },
+  {
+    slug: 'airsense-smart-wifi-air-quality-monitor',
+    categorySlug: 'home-tech',
+    asin: 'B0L1A5Q8KT',
+    productName: 'AirSense Pro Smart Wi-Fi Indoor Air Quality Monitor (CO2 & PM2.5)',
+    reviewTitle:
+      'AirSense Pro Smart Air Quality Monitor Review (2026): Lab-Grade NDIR CO2 & Laser PM2.5 Tracking',
+    metaDescription:
+      'Hands-on AirSense Pro Smart Air Quality Monitor review: tested dual-beam NDIR CO2 drift, laser PM2.5 smoke speed, VOC alerts, and historical Wi-Fi graphs.',
+    editorialBadge: 'Editor Tested',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_smart_air_quality_monitor_1796901933320.jpg',
+    imageAlt:
+      'AirSense Pro matte charcoal anodized aluminum smart indoor air quality monitor with sloped crisp screen displaying 428 ppm CO2 and 8 ug/m3 PM2.5',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '4.6 in',
+      height: '3.2 in',
+      depth: '3.4 in',
+      weight: '0.78 lbs',
+      callouts: [
+        'True optical dual-beam NDIR CO2 sensor (eliminates erratic calculated fake eCO2 readings)',
+        'Laser scattering PM2.5 / PM10 particulate counter + calibrated TVOC chemical + temp/RH probes',
+        'High-contrast 3.5-inch anti-glare sloped display + Wi-Fi 12-month CSV history + Apple Home/Alexa alerts',
+      ],
+    },
+    quickVerdict:
+      'Separates true NDIR optical CO2 sensing from cheap fluctuating toy gauges—catching stuffy home-office brain fog at 1,400 ppm and kitchen pan smoke spikes inside four seconds while charting crisp twelve-month air history over local Wi-Fi.',
+    highlights: [
+      'Real photo-acoustic dual-beam NDIR CO2 capsule updates accurate ppm readings every 2 seconds',
+      'Laser-fan PM2.5 sensor spiked cleanly from 6 ug/m3 to 180 ug/m3 within five seconds of searing steak',
+      'Sloped CNC-anodized aluminum console rests solid on desks without tipping under stiff USB-C cords',
+      'Programmable audible & mobile push chimes nudge you to crack a window before CO2 exceeds 1,000 ppm',
+      'Backup 3-hour internal lithium buffer lets you carry it room-to-room auditing basement closets & nurseries',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.6,
+      value: 9.4,
+      easeOfUse: 9.5,
+      durability: 9.5,
+    },
+    pros: [
+      'Side-by-side validation outdoors held steady at fresh ambient 425–430 ppm CO2 right out of the shipping sleeve',
+      'Sharp sloped anti-glare IPS digits remained effortlessly legible across sunny home offices with zero harsh glare',
+      'Exposed instant morning pan-fry aerosol spikes (PM2.5) and stuffy closed-door bedroom CO2 climbs clearly on hourly charts',
+      'Zero mandatory cloud fees—full 365-day historical CSV air log export stays completely free',
+    ],
+    cons: [
+      'Designed primarily plugged in via USB-C for continuous 24/7 fan aspiration (internal battery covers ~3 hours room walks)',
+      'Auto-dimming night sleep mode dims nicely dark, though light sleepers in tight rooms may aim it slightly away',
+      'TVOC gas index tracks relative kitchen alcohol/paint/cleaning spikes cleanly rather than specific benzene ppm',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'CNC Charcoal Aluminum Chassis, True NDIR Cell & Laser PM Fan',
+        paragraphs: [
+          'Cheap budget air monitors fake CO2 numbers mathematically from sluggish metal-oxide humidity resistance—jumping wildly to 2,000 ppm the second someone peels an orange nearby. AirSense invests in an authentic optical dual-beam NDIR infrared CO2 core alongside a quiet micro-fan laser PM2.5 nephelometer inside a slanted gunmetal aluminum wedge.',
+          'Deep machined side louver vents draw steady room convection across isolated Swiss temp/RH chips away from internal circuit heat.',
+        ],
+        inlineLink: {
+          beforeText: 'For turning live air-quality threshold triggers into instant automatic HEPA purifier or smart exhaust plug activation, pairing outlets with our ',
+          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
+          targetSlug: 'echoblink-matter-smart-plug-4pack',
+          afterText: ' automates clean indoor ventilation seamlessly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Bedroom CO2 Brain-Fog Alerts & Wildfire Smoke Speed',
+        paragraphs: [
+          'Parked on a bedroom credenza overnight with windows latched shut for two adults, readings steadily climbed from 440 ppm at 10 PM up to 1,380 ppm by 5 AM—pinpointing exactly why morning grogginess strikes closed bedrooms and confirming cracking a bedroom transom one inch drops levels below 750 ppm all night.',
+        ],
+        inlineLink: {
+          beforeText: 'Balancing serene glowing bedside home decor lighting cleanly beside real-time bedroom wellness displays works beautifully next to our ',
+          linkText: 'TierraStone Solid Travertine & Linen Drum Table Lamp',
+          targetSlug: 'tierrastone-travertine-linen-table-lamp',
+          afterText: ' on sunlit bedroom nightstands.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Desktop Walk-Around Buffer & Custom Nighttime Auto-Dim',
+        paragraphs: [
+          'Unplugging USB-C switches cleanly onto the three-hour backup pack—handy for checking kitchen range-hood suction, newly painted nursery off-gassing, or garage workshop exhaust airflow—while ambient daylight dimming softens brightness calmly after sunset.',
+        ],
+        inlineLink: {
+          beforeText: 'Monitoring dusty fine metallic particulates cleanly inside garage workshops right after grinding rusted brackets with our ',
+          linkText: 'EdgeGrind 20V Brushless 4.5-Inch Cordless Angle Grinder',
+          targetSlug: 'edgegrind-20v-brushless-angle-grinder',
+          afterText: ' confirms exactly when to vent shop bays clear.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy AirSense if you work long focused days indoors, live in tight modern foam-insulated homes prone to elevated CO2 drowsiness, or live near seasonal wildfire smoke plumes and demand fast verified sensor truth. Skip it only if chasing dedicated radioactive cellar radon detection (requires an ion-chamber radon detector).',
+        ],
+        inlineLink: {
+          beforeText: 'Watching outdoor autumn smoke & backyard pruning conditions settle smoothly clear outdoors beside our ',
+          linkText: 'TimberCut 20V 8-Inch Brushless Cordless Pruning Chainsaw',
+          targetSlug: 'timbercut-20v-mini-pruning-chainsaw',
+          afterText: ' keeps outdoor chores cleanly timed after winds clear.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Measured Pollutants', value: 'True NDIR CO2, PM2.5, PM10, VOC Index, Temp & RH%' },
+      { label: 'CO2 Accuracy', value: '±(30 ppm + 3% Reading) · Range 400–5,000 ppm' },
+      { label: 'PM2.5 Detection', value: 'Laser Scattering 0.3–10 Microns (2-Sec Refresh)' },
+      { label: 'Display Panel', value: '3.5-Inch Sloped High-Contrast Matte IPS Color LCD' },
+      { label: 'Smart Alerts', value: '2.4 GHz Wi-Fi App Push · Alexa, Google & Matter Hooks' },
+      { label: 'Power & Backup', value: 'USB-C 5V Continuous + 3-Hr Internal Carry Battery' },
+      { label: 'Data Logging', value: 'Free 12-Month Cloud Charts + CSV Spreadsheet Export' },
+      { label: 'Enclosure & Weight', value: 'CNC Aluminum · 4.6 W x 3.2 H x 3.4 D in (0.78 lbs)' },
+    ],
+    companions: [
+      {
+        slug: 'glowstrip-matter-rgbic-led-light-strip',
+        reason: 'Backs home-office setups with calming bias illumination beside slanted matte CO2 desk displays.',
+      },
+      {
+        slug: 'keycraft-wireless-mechanical-keyboard-75',
+        reason: 'Pairs tactile aluminum coding desks effortlessly with sharp real-time workspace air quality awareness.',
+      },
+      {
+        slug: 'grampro-precision-digital-kitchen-scale',
+        reason: 'Matches brushed stainless precision craftsmanship across tidy minimalist home espresso & coffee bars.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does AirSense use a genuine NDIR optical CO2 sensor or cheap fake estimated VOC math?',
+        answer:
+          'It embeds a real photo-acoustic dual-beam NDIR CO2 optical sensor—meaning cooking alcohol steam or hand sanitizer fumes will not artificially crash or spike the CO2 reading.',
+      },
+      {
+        question: 'Does it detect deadly carbon monoxide gas (CO) from a faulty furnace?',
+        answer:
+          'No! Carbon dioxide (CO2, what humans exhale in stuffy rooms) is completely different from toxic Carbon Monoxide (CO). Always keep certified UL wall Carbon Monoxide alarms installed independently near bedrooms and furnaces.',
+      },
+      {
+        question: 'Can I turn the bright LCD screen dim or completely off while sleeping?',
+        answer:
+          'Yes—enable Scheduled Night Dim inside the app or tap the recessed top dim pad to fade the backlight down to subtle 5% amber or completely off overnight while monitoring continues.',
+      },
+      {
+        question: 'Is a paid monthly app subscription needed to view 7-day or annual charts?',
+        answer:
+          'Zero subscription fees—full multi-month trend lines and raw CSV data exports inside the companion iOS/Android app remain 100% free.',
       },
     ],
   },

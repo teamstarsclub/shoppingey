@@ -4,6 +4,7 @@ import { CATEGORIES, REVIEWS, type PriceTier } from '../data/reviews';
 import {
   buildBreadcrumbJsonLd,
   buildCategoryCollectionJsonLd,
+  buildCategorySeoTitle,
   formatDisplayDate,
   getCategoryBySlug,
   getCategoryReviewCount,
@@ -62,7 +63,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
   return (
     <>
       <SEOHead
-        title={`${category.name} Reviews (2026): Tested Amazon Picks | Shoppingey.com`}
+        title={buildCategorySeoTitle(category.name)}
         description={category.metaDescription}
         canonicalPath={`/category/${category.slug}`}
         ogType="website"
@@ -195,7 +196,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                     />
                   </Link>
                   <p className="mt-2 text-[11px] text-[#4B5563] dark:text-[#9CA3AF] text-center">
-                    Updated {formatDisplayDate(review.lastUpdated)} · By {review.author.name}
+                    Updated <time dateTime={review.lastUpdated}>{formatDisplayDate(review.lastUpdated)}</time> · By {review.author.name}
                   </p>
                 </div>
 

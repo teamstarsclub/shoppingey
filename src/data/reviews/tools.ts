@@ -328,7 +328,7 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
     productName: 'StudScan Pro 5-in-1 Digital Wall Stud & Wire Finder',
     reviewTitle: 'StudScan Pro Wall Stud Finder Review (2026): 13-Sensor Instant Width Display & Zero False Beeps',
     metaDescription:
-      'Hands-on StudScan Pro Digital Stud & Wire Finder review: multi-sensor LED width tracking, deep 1.7-inch drywall scan, live AC warning, and zero calibration fuss.',
+      'Hands-on StudScan Pro Digital Stud Finder review: 13-sensor LED width tracking, deep 1.7-inch drywall scan, live AC warning, and calibration speed.',
     editorialBadge: 'Shoppingey Top Pick',
     priceTier: 'Mid-Range',
     rating: 4.9,
@@ -809,7 +809,7 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
     reviewTitle:
       'VoltClamp True-RMS 600A Clamp Multimeter Review (2026): AC/DC Inrush Accuracy & Safe NCV Detection',
     metaDescription:
-      'Bench-tested VoltClamp True-RMS 600A Digital Clamp Multimeter review: AC/DC inrush current accuracy, non-contact voltage detection, backlit OLED, and safety test.',
+      'Bench-tested VoltClamp True-RMS 600A Clamp Multimeter review: AC/DC inrush current accuracy, non-contact voltage alerts, OLED screen & safety rating.',
     editorialBadge: 'Best Value',
     priceTier: 'Mid-Range',
     rating: 4.9,
@@ -1135,7 +1135,7 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
     reviewTitle:
       'TorqImpact 20V Brushless Impact Driver Review (2026): 1,850 in-lbs Deck-Screw Muscle & Pocket-Short Head',
     metaDescription:
-      'Hands-on TorqImpact 20V Brushless Impact Driver review: 1,850 in-lbs torque, 4-speed precision assist, compact 4.8-inch head, 3-LED shadowless chuck, and runtime.',
+      'Hands-on TorqImpact 20V Brushless Impact Driver review: 1,850 in-lbs torque, 4-speed precision assist, compact 4.8-inch head & battery runtime test.',
     editorialBadge: 'Shoppingey Top Pick',
     priceTier: 'Mid-Range',
     rating: 4.9,
@@ -2550,8 +2550,8 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'griplock-ratcheting-combo-wrench-set',
-        reason: 'Teams snug tight-space mechanical nut fastening effortlessly with tight flush multi-tool plunge cutting.',
+        slug: 'edgegrind-20v-brushless-angle-grinder',
+        reason: 'Completes heavy garage metal fabrication pairs seamlessly—from delicate wood plunge cuts to sparking steel rebar cuts.',
       },
       {
         slug: 'terratill-20v-cordless-garden-tiller-cultivator',
@@ -2654,10 +2654,10 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
           'Knurled aluminum thumb wheels adjust nail depth effortlessly in crisp clicks, while an anodized slide magazine clears awkward tight inside room corners.',
         ],
         inlineLink: {
-          beforeText: 'For driving longer structural deck screws cleanly alongside finish cabinet installs during full room remodels, pairing shop bags with our ',
-          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
-          targetSlug: 'torqimpact-20v-brushless-impact-driver',
-          afterText: ' handles heavy structural fastening cleanly.',
+          beforeText: 'For cleanly slicing rusty rebar, welded lawnmower deck mounts, or galvanized steel shelf brackets swiftly alongside wood trim projects, pairing workshops with our ',
+          linkText: 'EdgeGrind 20V Brushless 4.5-Inch Cordless Angle Grinder',
+          targetSlug: 'edgegrind-20v-brushless-angle-grinder',
+          afterText: ' completes heavy fabrication without shop cords.',
         },
       },
       {
@@ -2744,6 +2744,168 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Will it blow through delicate thin cabinet scribe molding without blowing out the edge?',
         answer:
           'Dialing the top depth wheel upward lets you dial nail heads gently flush or barely recessed even into delicate 1/4-inch softwood lattice trim.',
+      },
+    ],
+  },
+  {
+    slug: 'edgegrind-20v-brushless-angle-grinder',
+    categorySlug: 'tools',
+    asin: 'B0L5G4C7RW',
+    productName: 'EdgeGrind 20V Brushless 4.5-Inch Paddle-Switch Cordless Angle Grinder',
+    reviewTitle:
+      'EdgeGrind 20V 4.5-Inch Angle Grinder Review (2026): 9,000 RPM Torque & Anti-Kickback Brake',
+    metaDescription:
+      'Hands-on EdgeGrind 20V Brushless Angle Grinder review: tested rebar cut speed, electronic kickback brake safety, 2-sec wheel stop, and battery runtime.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'David Kowalski',
+      role: 'Workshop & Power Tools Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_cordless_angle_grinder_1796901936429.jpg',
+    imageAlt:
+      'EdgeGrind matte dark teal and brushed aluminum 20V brushless 4.5-inch cordless paddle-switch angle grinder with metal wheel guard and auxiliary side handle',
+    detailZoomOrigin: '45% 42%',
+    dimensionsSummary: {
+      width: '3.1 in (Grip Width)',
+      height: '4.9 in',
+      depth: '13.8 in (With Guard)',
+      weight: '4.8 lbs (With 4.0Ah Pack)',
+      callouts: [
+        'Electronic Kickback Brake cuts motor power + stops spinning wheels in <1.8 seconds when releasing paddle',
+        'High-efficiency 9,000 RPM brushless motor resists bogging down cutting 1/2" rebar & steel angle iron',
+        'Tool-free rotating wheel guard + quick-lock arbor flange + removable dual mesh dust intake screens',
+      ],
+    },
+    quickVerdict:
+      'Brings pro-grade electronic safety braking and brisk 9,000 RPM brushless cutting muscle cordless everywhere outdoors—stopping wheels cold in under two seconds the instant you release the paddle while powering swiftly through rusted bolts, steel pipe, and ceramic tile.',
+    highlights: [
+      'Instant electronic safety brake halts fast-spinning cut-off wheels inside ~1.8 seconds instead of coasting 12 seconds',
+      'Anti-pinch kickback sensor shuts torque off immediately if thick masonry or steel pinches a bound disc',
+      'Dead-man paddle switch stops power automatically if you drop grip—safer than sticky locking slide switches',
+      '1-second spring lever rotates the solid steel spark guard cleanly away from hands without hunting screwdrivers',
+      'Slide-out stainless intake dust filters keep iron filings and masonry grit cleanly off sensitive internal windings',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.7,
+      value: 9.6,
+      easeOfUse: 9.6,
+      durability: 9.6,
+    },
+    pros: [
+      'Sliced six pieces of 1/2-inch cold-rolled steel rebar and four seized trailer hitch U-bolts cleanly on one 4.0Ah battery',
+      '1.8-second regenerative disc brake felt dramatically safer around tight automotive wheel wells than coasting grinders',
+      'Slim rubberized 1.9-inch waist barrel plus 2-position vibration-damped side handle offered pinpoint one- or two-hand control',
+      'Tool-free thumb latch spun the wheel guard 180 degrees smoothly in one second flat when switching spark direction',
+    ],
+    cons: [
+      'Angle grinders devour battery capacity on heavy prolonged steel flap-disc weld flattening (pair with at least a 4.0Ah or 5.0Ah pack)',
+      'Always wear polycarbonate safety face shield + leather gloves—never run bare-eye cutting sparks or cracked cutoff wheels',
+      'Standard 4.5-inch Type 27 grinding wheel included; grab thin 1/16" metal cut-off discs or diamond masonry blades per project',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Paddle Dead-Man Safety, Tool-Free Guard & Electronic Disc Brake',
+        paragraphs: [
+          'Cheap old corded angle grinders keep screaming at 10,000 RPM for twelve terrifying seconds after switching off—and jump violently out of hands if a thin cut-off wheel binds mid-cut inside a rusted trailer bolt. EdgeGrind adds both an active Kickback Brake chip (cutting drive power inside milliseconds on wheel pinch) AND an electric regenerative brake that halts the 4.5-inch arbor smoothly inside two seconds of releasing your fingers.',
+          'Removable stainless intake dust filters along the bottom battery neck trap steel filings cleanly before rusting copper windings.',
+        ],
+        inlineLink: {
+          beforeText: 'For driving tough rusted structural concrete lag bolts cleanly tight right after cutting smooth custom metal mounting tabs, pairing kits with our ',
+          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
+          targetSlug: 'torqimpact-20v-brushless-impact-driver',
+          afterText: ' powers structural anchor installs smoothly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Rebar Slice Times, Lawn Mower Sharpening & Brake Stopping',
+        paragraphs: [
+          'Tested with thin 0.045-inch metal cutoff wheels across half-inch steel rebar, quarter-inch thick flat plate, and rusty galvanized fence pipes, full brushless 9,000 RPM speed held steady without thermal throttling—zipping through half-inch rebar in 7 seconds and dropping steel mower blade bevels razor sharp in two minutes.',
+        ],
+        inlineLink: {
+          beforeText: 'Setting up sleek metal desk keyboard brackets and custom shop workstation shelves anchored cleanly around our ',
+          linkText: 'KeyCraft 75% Wireless Aluminum Mechanical Keyboard',
+          targetSlug: 'keycraft-wireless-mechanical-keyboard-75',
+          afterText: ' leaves precision garage offices streamlined.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '1-Second Guard Rotation & Two-Position Vibration Grip',
+        paragraphs: [
+          'Flipping the chrome guard collar lever aims sparks straight down away from cotton work sleeves instantly—no Phillips drivers required—while dual M10 side-handle mounts suit left- or right-handed cutting.',
+        ],
+        inlineLink: {
+          beforeText: 'Custom-cutting steel espresso-bar wall rack brackets smoothly cleanly to outfit counters beside our ',
+          linkText: 'GramPro Rechargeable 0.1g Digital Coffee & Kitchen Scale',
+          targetSlug: 'grampro-precision-digital-kitchen-scale',
+          afterText: ' lets creative metalwork meet refined kitchens.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy EdgeGrind if you cut rusted trailer bolts, grind lawnmower blades, notch outdoor porcelain paver tiles, or weld garage racks and value fast cordless mobility with critical kickback safety braking. Skip it only if grinding industrial shipyard 7-inch thick steel beams daily (buy a high-amp corded 7-inch workshop grinder).',
+        ],
+        inlineLink: {
+          beforeText: 'Bringing sleek hand-finished custom blackened-steel brackets home smoothly underneath natural stone lamps like our ',
+          linkText: 'TierraStone Solid Travertine & Linen Drum Table Lamp',
+          targetSlug: 'tierrastone-travertine-linen-table-lamp',
+          afterText: ' turns workshop metal skills into architectural furniture.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Wheel Diameter & Arbor', value: '4.5 in (115mm) · Standard 5/8"-11 NC Thread Spindle' },
+      { label: 'No-Load Speed', value: '9,000 RPM High-Torque Brushless Outrunner' },
+      { label: 'Safety Braking System', value: 'Electronic Kickback Clutch + 1.8-Sec Active Wheel Brake' },
+      { label: 'Switch & Ergonomics', value: 'Non-Locking Dead-Man Paddle Trigger + 2-Pos Side Handle' },
+      { label: 'Guard Adjustment', value: '1-Second Tool-Free Spring Lever Rotating Guard' },
+      { label: 'Motor Protection', value: 'Removable Dual Fine Stainless Mesh Dust Screens' },
+      { label: 'Battery Compatibility', value: '20V High-Output Lithium (4.0Ah Pack & Charger Included)' },
+      { label: 'Length & Weight', value: '13.8 L x 3.1 Grip x 4.9 H in · 4.8 lbs w/ 4.0Ah Battery' },
+    ],
+    companions: [
+      {
+        slug: 'griplock-ratcheting-combo-wrench-set',
+        reason: 'Matches chrome workshop tools smoothly—cutting away seized frozen rust nuts effortlessly before spinning new clean hardware.',
+      },
+      {
+        slug: 'timbercut-20v-mini-pruning-chainsaw',
+        reason: 'Sharpening chain saw files or grinding custom yard gate steel hinges completes complete outdoor shed prep.',
+      },
+      {
+        slug: 'airsense-smart-wifi-air-quality-monitor',
+        reason: 'Tracks fine metallic particulate spikes inside basement shops cleanly reminding you when to crack bay garage doors open.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the spinning wheel actually brake to a fast stop when letting go of the trigger?',
+        answer:
+          'Yes! Unlike older cheap grinders that spin loosely for 12+ seconds, active regenerative electric braking slows even a chunky grinding disc to a dead stop inside roughly 1.8 seconds.',
+      },
+      {
+        question: 'Does EdgeGrind accept standard hardware-store 4.5-inch blades from DeWalt or Diablo?',
+        answer:
+          'Completely universal! It uses the standard North American 5/8"-11 threaded arbor and accepts any 4.5-inch metal cut-off, flap sanding, wire cup brush, or diamond masonry disc with a 7/8" center hole.',
+      },
+      {
+        question: 'How long does one 4.0Ah battery last cutting metal or pavers?',
+        answer:
+          'Intermittent rebar slicing, rusted lock-bolt cutting, or tile notching easily nets ~20–25 minutes active cut time (~30+ rebar cuts)—if planning hours of solid weld grinding, grab an extra 5.0Ah pack.',
+      },
+      {
+        question: 'Why are there removable screen grates near the battery foot?',
+        answer:
+          'Metal grinding spray and concrete powder shred unshielded motor coils quickly; these pull-out stainless filters catch dust early and blow clear cleanly in two seconds with air or a soft brush.',
       },
     ],
   },

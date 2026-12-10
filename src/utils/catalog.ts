@@ -291,6 +291,52 @@ export function formatDisplayDate(isoDate: string): string {
   }).format(date);
 }
 
+export function getLatestReviewIsoDate(reviews: ProductReview[] = REVIEWS): string {
+  const sorted = reviews
+    .map((r) => r.lastUpdated)
+    .filter(Boolean)
+    .sort((a, b) => b.localeCompare(a));
+  return sorted[0] ?? '2026-12-10';
+}
+
+export function formatMonthYear(isoDate: string): string {
+  const [year, month] = isoDate.split('-').map(Number);
+  if (!year || !month) return isoDate;
+  const date = new Date(Date.UTC(year, month - 1, 1));
+  return new Intl.DateTimeFormat('en-US', {
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'UTC',
+  }).format(date);
+}
+
+export const HOME_SEO_TITLE = 'Shoppingey.com — Independent Amazon Reviews (2026)';
+export const HOME_META_DESCRIPTION =
+  'Independent hands-on Amazon product reviews tested across Home Tech, Electronics, Kitchen, Decor, Tools & Garden. Honest verdicts, specs & FAQs.';
+
+export function buildCategorySeoTitle(categoryName: string): string {
+  return `Best ${categoryName} Reviews (2026) | Shoppingey.com`;
+}
+
+export function buildReviewSeoTitle(productName: string, reviewTitle?: string): string {
+  const base = (reviewTitle?.split(':')[0] ?? `${productName} Review (2026)`).trim();
+  const branded = `${base} | Shoppingey`;
+  if (branded.length <= 60) {
+    return branded;
+  }
+  if (base.length <= 60) {
+    return base;
+  }
+  const tightened = base
+    .replace(/\b(Dual-Basket|Rechargeable|Dual-Zone|Compact|& Driver Kit)\b\s*/gi, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+  if (tightened.length <= 60) {
+    return tightened;
+  }
+  return base.slice(0, 60).trim();
+}
+
 // ============================================================================
 // GOOGLE RICH RESULTS JSON-LD BUILDERS
 // ============================================================================
@@ -416,15 +462,16 @@ export function buildBreadcrumbJsonLd(items: BreadcrumbItem[]): Record<string, u
 
 export function buildHomePageJsonLd(): Record<string, unknown>[] {
   const homeUrl = `${SITE_CONFIG.domain}/`;
+  const latestDate = getLatestReviewIsoDate(REVIEWS);
   return [
     {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
       '@id': `${SITE_CONFIG.domain}/#webpage`,
-      name: 'Shoppingey.com — Independent Amazon Product Reviews (2026)',
-      description:
-        'Honest, hands-on Amazon product reviews tested and organized by department: Home & Tech, Home Electronics, Home & Kitchen, Home Decor, Tools, and Gardening Gadgets.',
+      name: HOME_SEO_TITLE,
+      description: HOME_META_DESCRIPTION,
       url: homeUrl,
+      dateModified: latestDate,
       inLanguage: 'en-US',
       isPartOf: {
         '@id': `${SITE_CONFIG.domain}/#website`,
@@ -487,6 +534,7 @@ export function buildCategoryCollectionJsonLd(
   const featuredImageUrl = category.featuredImage.startsWith('http')
     ? category.featuredImage
     : `${SITE_CONFIG.domain}${category.featuredImage}`;
+  const catLastMod = getLatestReviewIsoDate(categoryReviews);
 
   return {
     '@context': 'https://schema.org',
@@ -495,6 +543,7 @@ export function buildCategoryCollectionJsonLd(
     name: `${category.name} Reviews — ${SITE_CONFIG.name}`,
     description: category.metaDescription,
     url: categoryUrl,
+    dateModified: catLastMod,
     inLanguage: 'en-US',
     primaryImageOfPage: {
       '@type': 'ImageObject',
@@ -580,6 +629,9 @@ export function buildProductReviewJsonLd(
       '@id': `${reviewUrl}#webpage`,
       url: reviewUrl,
       name: review.reviewTitle,
+      description: review.metaDescription,
+      datePublished: review.lastUpdated,
+      dateModified: review.lastUpdated,
       inLanguage: 'en-US',
       isPartOf: {
         '@id': `${SITE_CONFIG.domain}/#website`,
@@ -660,6 +712,7 @@ export function buildFaqJsonLd(review: ProductReview): Record<string, unknown> {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     '@id': `${reviewUrl}#faq`,
+    url: reviewUrl,
     mainEntityOfPage: {
       '@id': `${reviewUrl}#webpage`,
     },

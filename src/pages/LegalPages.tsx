@@ -24,14 +24,14 @@ const PAGE_META: Record<
   { title: string; heading: string; description: string; path: string }
 > = {
   about: {
-    title: 'About Shoppingey.com — Independent Amazon Product Review Publication',
+    title: 'About Shoppingey.com — Independent Review Lab',
     heading: 'About Shoppingey.com',
     description:
       'Learn about Shoppingey.com, our independent editorial mission, and how we review everyday Amazon products without brand sponsorships.',
     path: '/about',
   },
   'how-we-review': {
-    title: 'How We Review Products — 5-Point Testing Criteria | Shoppingey.com',
+    title: 'How We Test & Review Products | Shoppingey.com',
     heading: 'How We Review Products',
     description:
       'Discover Shoppingey.com’s transparent 5-point product testing rubric covering Build Quality, Performance, Value, Ease of Use, and Durability.',

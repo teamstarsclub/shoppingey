@@ -21,8 +21,12 @@ import {
 } from '../data/reviews';
 import {
   buildHomePageJsonLd,
+  formatMonthYear,
   getCategoryReviewCount,
+  getLatestReviewIsoDate,
   getReviewsByCategory,
+  HOME_META_DESCRIPTION,
+  HOME_SEO_TITLE,
   searchReviews,
   sortReviews,
 } from '../utils/catalog';
@@ -147,9 +151,9 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
         title={
           initialQuery
             ? `Search: ${initialQuery} | Shoppingey.com`
-            : 'Shoppingey.com — Independent Amazon Product Reviews (2026)'
+            : HOME_SEO_TITLE
         }
-        description="Honest, hands-on Amazon product reviews tested and organized by department: Home & Tech, Home Electronics, Home & Kitchen, Home Decor, Tools, and Gardening Gadgets."
+        description={HOME_META_DESCRIPTION}
         canonicalPath="/"
         ogType="website"
         image={REVIEWS[1]?.image ?? REVIEWS[0].image}
@@ -170,7 +174,10 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 py-8 md:py-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold tracking-wide text-[#B45309] dark:text-[#F59E0B]">
-              Independent Product Testing · Updated November 2026
+              Independent Product Testing · Updated{' '}
+              <time dateTime={getLatestReviewIsoDate(REVIEWS)}>
+                {formatMonthYear(getLatestReviewIsoDate(REVIEWS))}
+              </time>
             </p>
             <h1 className="mt-2 text-2xl sm:text-3xl lg:text-[34px] font-extrabold tracking-tight text-[#111827] dark:text-[#F3F4F6] leading-[1.18]">
               Honest Amazon Product Reviews — Tested, Compared &amp; Organized by Department
@@ -228,8 +235,9 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {CATEGORIES.map((category) => {
+            {CATEGORIES.map((category, idx) => {
               const count = getCategoryReviewCount(category.slug, REVIEWS);
+              const isAboveFold = idx < 3;
               return (
                 <Link
                   key={category.slug}
@@ -242,8 +250,9 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
                       alt={`${category.name} featured product`}
                       width={400}
                       height={300}
-                      loading="lazy"
-                      decoding="async"
+                      loading={isAboveFold ? 'eager' : 'lazy'}
+                      decoding={isAboveFold ? 'sync' : 'async'}
+                      fetchPriority={idx === 0 ? 'high' : 'auto'}
                       referrerPolicy="no-referrer"
                       className="w-full h-full object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105"
                     />

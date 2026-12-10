@@ -2722,8 +2722,8 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'pixelframe-wifi-digital-photo-frame-10',
-        reason: 'Sits cleanly beside desktop audio racks displaying soothing family photography during lossless listening sessions.',
+        slug: 'keycraft-wireless-mechanical-keyboard-75',
+        reason: 'Matches precision machined gunmetal audio hardware effortlessly beside gasket-mounted wireless aluminum keyboards.',
       },
       {
         slug: 'coldpress-slow-masticating-vertical-juicer',
@@ -2826,10 +2826,10 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
           'Waterproof silicone port flaps protect USB-C fast charging and an aux 3.5mm line-in jack while the braided paracord handle clips neatly onto deck hooks.',
         ],
         inlineLink: {
-          beforeText: 'For turning compact backyard twilight movie nights indoors or outdoors smoothly beside portable wireless stereo audio, pairing projectors with our ',
-          linkText: 'CineLux Compact 4K UHD Laser Home Theater Projector',
-          targetSlug: 'cinelux-4k-laser-ultra-short-throw-bar',
-          afterText: ' makes backyard cinema setups cleanly portable.',
+          beforeText: 'For finishing out quiet late-night creative productivity workstations alongside crisp portable audio gear, pairing desks with our ',
+          linkText: 'KeyCraft 75% Wireless Aluminum Mechanical Keyboard',
+          targetSlug: 'keycraft-wireless-mechanical-keyboard-75',
+          afterText: ' delivers quiet thocky tactile keystrokes anywhere.',
         },
       },
       {
@@ -2916,6 +2916,168 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
         question: 'Can I plug an old MP3 player or projector into it with a physical aux cable?',
         answer:
           'Yes—flipping back the silicone rear seal exposes both the USB-C port and a zero-latency 3.5mm stereo aux jack.',
+      },
+    ],
+  },
+  {
+    slug: 'keycraft-wireless-mechanical-keyboard-75',
+    categorySlug: 'home-electronics',
+    asin: 'B0L2K7M4WP',
+    productName: 'KeyCraft 75% Wireless Gasket-Mount Aluminum Mechanical Keyboard',
+    reviewTitle:
+      'KeyCraft 75% Wireless Mechanical Keyboard Review (2026): Quiet Thocky Feel & CNC Aluminum Build',
+    metaDescription:
+      'Hands-on KeyCraft 75% Wireless Mechanical Keyboard review: tested tri-mode 2.4GHz latency, gasket-mounted acoustics, QMK/VIA remapping, and battery life.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.7,
+    author: {
+      name: 'Elena Vance',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_wireless_mechanical_keyboard_1796901934340.jpg',
+    imageAlt:
+      'KeyCraft bead-blasted gunmetal CNC aluminum 75% wireless mechanical keyboard with matte slate and cream PBT keycaps, terracotta Esc cap, and volume knob',
+    detailZoomOrigin: '50% 52%',
+    dimensionsSummary: {
+      width: '12.7 in',
+      height: '1.25 in (Front Lip)',
+      depth: '5.4 in',
+      weight: '3.65 lbs',
+      callouts: [
+        'Machined 6063 CNC aluminum case with Poron gasket mount + 5 acoustic foam dampening sheets',
+        'Tri-mode wireless (1000Hz 2.4GHz USB dongle + 3x Bluetooth 5.3 + USB-C) w/ macOS/Windows toggle',
+        'Double-shot matte PBT keycaps + hot-swappable factory-lubed tactile switches + knurled rotary volume knob',
+      ],
+    },
+    quickVerdict:
+      'Brings boutique four-hundred-dollar custom keyboard acoustics and machined 6063 aluminum heft straight out of the box—pairing quiet factory-lubed tactile feel, zero-lag 1000Hz wireless response, and effortless QMK/VIA macOS-Windows switching.',
+    highlights: [
+      'True Poron gasket-mount silicone socks isolate harsh aluminum plate pinging into deep creamy low-pitched thock',
+      '1000Hz 2.4GHz wireless USB receiver eliminates perceptible gaming/coding lag + switches across 3 Bluetooth hosts',
+      'Open-source QMK / VIA browser customization maps media knobs, macros, and layers cleanly with zero bloatware',
+      'Hot-swappable 5-pin PCB sockets let you swap silent linear or clicky switches in seconds without soldering irons',
+      'Massive 4,000mAh Li-Po cell powers ~240 typing hours with south-facing per-key RGB dimmed or turned off',
+    ],
+    criteriaScores: {
+      buildQuality: 9.8,
+      performance: 9.7,
+      value: 9.7,
+      easeOfUse: 9.6,
+      durability: 9.7,
+    },
+    pros: [
+      'Dense 3.65-pound bead-blasted aluminum chassis stays rock-dead motionless across desks with crisp damped spacebar sound',
+      'Textured double-shot PBT keycaps completely resisted greasy finger shine after five intense writing weeks',
+      'Hardware rear toggle instantly flipped Cmd/Option legends neatly between MacBook Pro and Windows 11 desktops',
+      'Knurled steel upper-right rotary knob adjusted Zoom/Spotify volumes effortlessly without hunting F-keys',
+    ],
+    cons: [
+      'CNC machined aluminum chassis weighs 3.65 lbs—planted bliss for desks, heavier if tossed into daily commuter backpacks',
+      'Zero backlit shine-through legends on opaque matte PBT keycaps (pairs best with overhead desk monitor light bars)',
+      'Requires pulling keycaps cleanly if swapping Windows keys onto included Mac Option/Command legends',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: '6063 CNC Aluminum Chassis, Poron Gaskets & Double-Shot PBT',
+        paragraphs: [
+          'Hollow plastic retail keyboards chatter and ring metallically off desktops every time your thumb hits the spacebar—while shiny ABS plastic keys turn slick like butter within six months. KeyCraft mills solid 6063 aluminum upper and lower shells lined inside with silicone gaskets and five sound-absorbing Poron foam/PET sheets, paired with oil-resistant matte PBT caps.',
+          'South-facing pre-lubed stabilizers completely erase metallic wire rattle on Shift, Enter, and Space right out of the foam carry sleeve.',
+        ],
+        inlineLink: {
+          beforeText: 'For finishing out full-room big-screen home workspace and lounge setups cleanly away from compact desk gear, pairing living areas with our ',
+          linkText: 'CineLux Compact 4K UHD Laser Home Theater Projector',
+          targetSlug: 'cinelux-4k-laser-ultra-short-throw-bar',
+          afterText: ' elevates downtime movies effortlessly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Office-Friendly Quiet Acoustics, 1000Hz Wireless & QMK Macros',
+        paragraphs: [
+          'Logged over 120,000 test keystrokes across technical writing, terminal coding, and casual FPS gaming via the flush-stored 2.4GHz USB-A/C dongle—delivering brisk zero-drop input speed and calm damped sound quiet enough for live video calls.',
+        ],
+        inlineLink: {
+          beforeText: 'Installing quiet solid-oak bookshelf ledges or trim trims cleanly around streamlined computer rooms finishes swiftly using our ',
+          linkText: 'EdgeGrind 20V Brushless 4.5-Inch Cordless Angle Grinder',
+          targetSlug: 'edgegrind-20v-brushless-angle-grinder',
+          afterText: ' cutting metal desk brackets flush cleanly.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Three-Device Fast Switch, Rotary Knob & 240-Hour Endurance',
+        paragraphs: [
+          'Pressing Fn+1/2/3 hops smoothly between an iPad, Mac laptop, and Windows workstation in ~0.8 seconds—zero dongle crawling behind PCs—and three weeks of writing barely nudged battery charge past halfway.',
+        ],
+        inlineLink: {
+          beforeText: 'Taking well-earned midday mental resets outdoors trimming ornamental backyard fruit trees cleanly with our ',
+          linkText: 'TimberCut 20V 8-Inch Brushless Cordless Pruning Chainsaw',
+          targetSlug: 'timbercut-20v-mini-pruning-chainsaw',
+          afterText: ' balances full computer days outdoors.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy KeyCraft if you type daily and crave custom-grade lubricated tactile acoustics, solid CNC metal weight, cross-OS QMK versatility, and multi-device wireless freedom without tinkering for hours lubricating switches manually. Skip it only if you demand a built-in right-hand numeric Numpad for full-time accounting spreadsheets.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping closed-door coding dens fresh, alert, and oxygen-rich alongside ergonomic keyboards depends seamlessly on our ',
+          linkText: 'AirSense Pro Smart Wi-Fi Air Quality Monitor',
+          targetSlug: 'airsense-smart-wifi-air-quality-monitor',
+          afterText: ' catching stuffy indoor CO2 peaks early.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Form Factor & Layout', value: '75% Compact (82 Keys + Machined Metal Rotary Knob)' },
+      { label: 'Case & Mounting', value: '6063 CNC Bead-Blasted Aluminum · Poron Gasket Mount' },
+      { label: 'Switch Support', value: '5-Pin Hot-Swappable · Pre-Lubed Tactile Switches Included' },
+      { label: 'Keycap Material', value: '1.6mm Double-Shot Matte Oil-Resistant PBT (Win + Mac)' },
+      { label: 'Connectivity Modes', value: '2.4 GHz (1000Hz) + Bluetooth 5.3 (x3) + Braided USB-C' },
+      { label: 'Firmware & Mapping', value: '100% Open QMK & Browser VIA Remappable (No Bloat App)' },
+      { label: 'Battery & Runtime', value: '4,000 mAh Li-Po · Up to 240 Hrs (LED Off) / 60 Hrs RGB' },
+      { label: 'Dimensions & Weight', value: '12.7 W x 5.4 D x 1.25 H in · 3.65 lbs Solid Alloy' },
+    ],
+    companions: [
+      {
+        slug: 'pixelframe-wifi-digital-photo-frame-10',
+        reason: 'Sits cleanly behind wireless compact aluminum keyboards rotating crisp family photos atop tidy desk shelves.',
+      },
+      {
+        slug: 'grampro-precision-digital-kitchen-scale',
+        reason: 'Matches tactile espresso-bar workflow precision for weighing single-origin morning coffee straight beside work desks.',
+      },
+      {
+        slug: 'tierrastone-travertine-linen-table-lamp',
+        reason: 'Backs gunmetal architectural computer desks gently with natural honed stone and pleated warm ambient room light.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does KeyCraft work properly with macOS Command and Option keys without awkward driver installs?',
+        answer:
+          'Yes! Flip the tactile physical switch along the rear rail to Mac mode and swap the four included macOS Command/Option PBT keycaps cleanly with the bundled wire puller.',
+      },
+      {
+        question: 'Can I customize key macros or make the metal knob scrub video timelines instead of volume?',
+        answer:
+          'Yes—plug briefly via USB-C and open the official browser-based VIA configurator with zero installed background software to map macros, knob rotation, and layers directly onto onboard keyboard memory.',
+      },
+      {
+        question: 'Will it sound annoyingly loud on work Zoom calls compared to blue clicky mechanical boards?',
+        answer:
+          'Not at all! Factory hand-lubed tactile switches suspended inside gasket foam produce a muted, satisfying warm low thock rather than sharp brittle plastic clicks.',
+      },
+      {
+        question: 'What is hot-swappable and why does it matter years later?',
+        answer:
+          'If a single key switch wears out five years from now—or you want lighter silent keys—just pull that single key switch straight out with the included extractor tool and press a replacement switch in without soldering.',
       },
     ],
   },

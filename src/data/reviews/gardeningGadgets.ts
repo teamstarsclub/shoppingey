@@ -2550,8 +2550,8 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'bugzap-solar-mosquito-zapper-lantern',
-        reason: 'Protects gardeners comfortably once sunset falls over freshly worked, moist raised garden beds.',
+        slug: 'timbercut-20v-mini-pruning-chainsaw',
+        reason: 'Clears chunky overgrown fruit limbs & raised-bed timber rot smoothly right beside deep backyard garden cultivating.',
       },
       {
         slug: 'aeroshade-smart-curtain-robot-opener',
@@ -2654,10 +2654,10 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
           'Balancing the 4.0Ah lithium pack neatly behind the forearm grip offsets the forward nozzle tube naturally so your wrist stays relaxed pointing 30 degrees down toward lawns.',
         ],
         inlineLink: {
-          beforeText: 'For turning freshly cleared raised-bed vegetable rows effortlessly into self-watering summer boxes right after sweeping yard debris clear, pairing tools with our ',
-          linkText: 'SunHarvester Solar-Powered Patio Drip Irrigation Kit',
-          targetSlug: 'sunharvester-solar-drip-irrigation-kit',
-          afterText: ' waters thriving vegetable gardens hands-free.',
+          beforeText: 'For limbing heavy downed storm branches cleanly up into neat fireplace logs right before blowing stray sawdust off driveways effortlessly, pairing yard sheds with our ',
+          linkText: 'TimberCut 20V 8-Inch Brushless Cordless Pruning Chainsaw',
+          targetSlug: 'timbercut-20v-mini-pruning-chainsaw',
+          afterText: ' makes quick yard tree pruning completely gas-free.',
         },
       },
       {
@@ -2744,6 +2744,168 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
         question: 'How long does the included 4.0Ah lithium battery last?',
         answer:
           'For normal mixed patio, deck, and driveway sweeping at 50–70% throttle, expect 25 to 30 minutes comfortably—or roughly 14 minutes running locked full-throttle Turbo.',
+      },
+    ],
+  },
+  {
+    slug: 'timbercut-20v-mini-pruning-chainsaw',
+    categorySlug: 'gardening-gadgets',
+    asin: 'B0L6C8P3HN',
+    productName: 'TimberCut 20V 8-Inch Brushless Cordless Mini Pruning Chainsaw (Auto-Oiler)',
+    reviewTitle:
+      'TimberCut 20V 8-Inch Mini Chainsaw Review (2026): Fast Auto-Oiler Cuts & Tool-Free Tension',
+    metaDescription:
+      'Hands-on TimberCut 20V 8-Inch Brushless Mini Chainsaw review: tested 6-inch oak limb speed, automatic bar-oil pump, tool-free tension knob, and safety guard.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Hannah Alvarez',
+      role: 'Outdoor & Smart Gardening Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_cordless_mini_chainsaw_1796901935746.jpg',
+    imageAlt:
+      'TimberCut forest-green and matte charcoal 20V 8-inch brushless cordless pruning chainsaw with translucent bar-oil window, chain guard, and 4.0Ah battery',
+    detailZoomOrigin: '45% 50%',
+    dimensionsSummary: {
+      width: '4.5 in',
+      height: '8.9 in',
+      depth: '19.8 in (With 8" Bar)',
+      weight: '4.6 lbs (With 4.0Ah Pack)',
+      callouts: [
+        'Full 8-inch heat-treated Oregon-style bar slices chunky 6-inch fallen oak limbs smoothly in seconds',
+        'Built-in Automatic Chain Oiler Pump w/ clear level sight glass eliminates messy dry squeeze bottles',
+        'Tool-free rotating chain tension dial + upper pivoting splash baffle + kickback thumb safety lock',
+      ],
+    },
+    quickVerdict:
+      'Leaves toy 4-inch bottle-oil mini pruners completely outclassed—packing a genuine automatic bar oil pump, tool-free chain tension dial, high-torque 8-inch brushless motor, and safe anti-splash guard that bucks six-inch firewood limbs effortlessly at only 4.6 pounds.',
+    highlights: [
+      'Automatic gear-driven chain oil pump lubricates every bar link steadily—no stopping every five cuts to squeeze oil',
+      'Generous 8-inch hardened guide bar tackles thick 6-inch storm limbs, crepe myrtle stumps, and green fruit branches',
+      'True tool-free knurled side tension dial snaps sagging chains snug inside 4 seconds without scrench wrenches',
+      'Clear amber oil sight glass confirms reservoir fill at a glance + top quarter-turn leakproof filler cap',
+      'Includes 4.0Ah high-discharge lithium pack (70+ 4-inch cuts per charge), rapid charger, and 2 replacement chains',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.7,
+      value: 9.7,
+      easeOfUse: 9.7,
+      durability: 9.5,
+    },
+    pros: [
+      'Bucked twenty 5-inch dense seasoned oak branches smoothly in five minutes—zero stalling, zero pull-cords, zero gas mixing',
+      'Automatic internal oiler kept bar-groove temperature drastically cooler than manual squeeze-bottle mini saws',
+      'Featherweight 4.6-pound ergonomics let you clear tangled fallen winter brush effortlessly without sore lower backs',
+      'Large rotating upper chain shield blocked flying wet maple chips cleanly away from forearm sleeves',
+    ],
+    cons: [
+      'Always drain or top bar oil conservatively over long summer shed storage (like any real auto-oiling saw, rest over a shop tray)',
+      'Designed specifically for light limb cleanup, orchard pruning, and 1–6" firewood bucking—not felling full 20-inch oak tree trunks',
+      'Wear chainsaw safety glasses, ear protection, and sturdy leather work gloves—8-inch toothed chains bite fast',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Automatic Gear Oiler, 8-Inch Guide Bar & Tool-Free Chain Tension',
+        paragraphs: [
+          'Cheap thirty-dollar mini chainsaws omit bar oilers entirely and ship with tiny 4-inch chains that stretch loose after four cuts—forcing constant wrench fiddling and burning blue bar grooves inside two months. TimberCut steps cleanly into legitimate light arborist territory: an automatic internal plunger pump feeds oil steadily out onto a genuine 8-inch low-kickback chain locked by a hand-twist side tension dial.',
+          'Its matte dark-green chassis balances neatly atop the 4.0Ah battery heel with both an upper pivoting chip guard and a two-step thumb trigger safety lock.',
+        ],
+        inlineLink: {
+          beforeText: 'For turning sunlit backyard orchard rows effortlessly into self-watering high-yield stone-fruit beds once annual winter pruning finishes cleanly, pairing plots with our ',
+          linkText: 'SunHarvester Solar-Powered Patio Drip Irrigation Kit',
+          targetSlug: 'sunharvester-solar-drip-irrigation-kit',
+          afterText: ' hydrates newly pruned root balls cleanly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '6-Inch Hardwood Limbs, Chain Speed & 4.0Ah Cut Count',
+        paragraphs: [
+          'Tested against storm-downed green maple branches and seasoned white-oak fire logs up to 6 inches thick, the 20V brushless outrunner zipped through 4-inch limbs inside three seconds flat—averaging over 72 clean cuts on the included 4.0Ah pack before the gauge blinked low.',
+        ],
+        inlineLink: {
+          beforeText: 'Bringing fresh cut culinary herb bundles or finely weighed smoked barbecue wood chunks cleanly straight to kitchens weighed on our ',
+          linkText: 'GramPro Rechargeable 0.1g Digital Coffee & Kitchen Scale',
+          targetSlug: 'grampro-precision-digital-kitchen-scale',
+          afterText: ' makes backyard smokehouse prep remarkably accurate.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '4-Second Tension Dial & Clear Amber Oil Gauge',
+        paragraphs: [
+          'Giving the black side ring a half-twist back tightens warm expanded saw teeth cleanly without hunting hex tools in deep grass, while the amber window clearly confirms bar-oil level before stepping onto yard chores.',
+        ],
+        inlineLink: {
+          beforeText: 'Arranging freshly trimmed rustic winter orchard greenery artfully inside bright rooms illuminated softly beside our ',
+          linkText: 'TierraStone Solid Travertine & Linen Drum Table Lamp',
+          targetSlug: 'tierrastone-travertine-linen-table-lamp',
+          afterText: ' fills cold winter days with natural calm.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy TimberCut if you prune residential fruit trees, chop tangled winter brush down into tidy trash-can bundle lengths, and refuse wrestling screaming smelly gas chainsaws for fifteen-minute Saturday yard tidyups. Skip it only if felling mature half-acre timber stands.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping spare shed chain teeth sharp and tackling welded garden gate steel hinge repairs easily beside yard tools using our ',
+          linkText: 'EdgeGrind 20V Brushless 4.5-Inch Cordless Angle Grinder',
+          targetSlug: 'edgegrind-20v-brushless-angle-grinder',
+          afterText: ' turns home maintenance cleanly self-reliant.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Bar Length & Pitch', value: '8.0-Inch Hardened Guide Bar · 1/4" Low-Kickback Chain' },
+      { label: 'Lubrication System', value: 'Built-In Automatic Oil Pump w/ Clear Level Sight Glass' },
+      { label: 'Motor Speed', value: '20V Brushless High-Torque Drive · 22 ft/s Chain Speed' },
+      { label: 'Chain Adjustment', value: 'Tool-Free Quick-Lock Side Tension Knob (Zero Wrenches)' },
+      { label: 'Safety Protection', value: 'Pivoting Top Hand Guard + Two-Step Thumb Interlock' },
+      { label: 'Battery & Runtime', value: '20V 4.0Ah Li-Ion (~70+ 4" Cuts Per Charge) + Charger' },
+      { label: 'Included Spares', value: '2 Spare Hardened 8" Saw Chains + Bar Scabbard Cover' },
+      { label: 'Total Weight', value: '4.6 lbs Complete w/ 4.0Ah Pack Installed' },
+    ],
+    companions: [
+      {
+        slug: 'bugzap-solar-mosquito-zapper-lantern',
+        reason: 'Keeps mosquitoes clear around freshly cleared twilight woodpiles and shaded garden tool sheds.',
+      },
+      {
+        slug: 'airsense-smart-wifi-air-quality-monitor',
+        reason: 'Monitors indoor living-room wood-stove or fireplace soot particulates cleanly after burning neatly bucked yard oak logs.',
+      },
+      {
+        slug: 'keycraft-wireless-mechanical-keyboard-75',
+        reason: 'Balances brisk Saturday afternoon backyard firewood chores effortlessly with crisp clean indoor desk projects.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does TimberCut pump bar oil automatically, or do I keep dripping it manually out of a tiny bottle?',
+        answer:
+          'It includes a built-in automatic gear-driven pump reservoir with a clear amber window! Fill with standard Bar & Chain Oil, and the pump lubricates the chain continuously while sawing.',
+      },
+      {
+        question: 'How thick of a backyard tree branch can an 8-inch cordless mini chainsaw cut safely?',
+        answer:
+          'Branches between 1 inch and 6.5 inches cut cleanly in a single pass with plenty of tip clearance—avoid burying the full 8-inch nose deeply inside giant trunks to prevent kickback pinching.',
+      },
+      {
+        question: 'Do I need tools to tighten the chain when a new chain stretches slightly after its first 10 cuts?',
+        answer:
+          'Zero tools needed! Slightly loosen the center hand-turn lock wheel, twist the outer tension ring two clicks clockwise until chains hug cleanly with subtle slack, and tighten the center knob again.',
+      },
+      {
+        question: 'Can I use vegetable oil or WD-40 inside the oil reservoir instead of real bar oil?',
+        answer:
+          'Always pour genuine sticky Bar & Chain oil (standard quart bottles cost very little at any hardware aisle)—thin oils fling right off fast spinning teeth and wear out aluminum bar rails prematurely.',
       },
     ],
   },

@@ -1944,7 +1944,7 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
     reviewTitle:
       'LoftWeave Braided Jute & Cotton Runner Rug Review (2026): Barefoot Softness & Zero Scratchy Shedding',
     metaDescription:
-      'Hands-on LoftWeave Hand-Braided Jute & Cotton Runner Rug review: soft zero-shed cotton-jute blend, dense herringbone weave, non-slip pad fit, and hallway styling.',
+      'Hands-on LoftWeave Braided Jute & Cotton Runner Rug review: soft zero-shed weave, dense herringbone texture, non-slip pad fit, and hallway durability.',
     editorialBadge: 'Best Value',
     priceTier: 'Budget-Friendly',
     rating: 4.8,
@@ -2549,8 +2549,8 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'galleryframe-solid-oak-picture-frames-4pack',
-        reason: 'Matches honey-warm natural woven rattan tones seamlessly against solid American white oak wall frames.',
+        slug: 'tierrastone-travertine-linen-table-lamp',
+        reason: 'Matches woven organic dining chandelier light effortlessly with warm honed stone lamps on entryway consoles.',
       },
       {
         slug: 'oscilpro-20v-brushless-oscillating-multi-tool',
@@ -2653,10 +2653,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Deep ivory boucle loops add organic Scandinavian dimension cleanly against flat matte leather sofas, while tight tailored top piping keeps the round perimeter dead level.',
         ],
         inlineLink: {
-          beforeText: 'For balancing soft textural cream boucle living-room seating cleanly alongside subtle museum-grade wall lighting overhead, pairing spaces with our ',
-          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
-          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
-          afterText: ' bathes artwork and lounge nooks in rich gallery warmth.',
+          beforeText: 'For grounding textured ivory cream boucle accent poufs comfortably beside warm sculptural bedside stone lighting, pairing seating with our ',
+          linkText: 'TierraStone Solid Travertine & Linen Drum Table Lamp',
+          targetSlug: 'tierrastone-travertine-linen-table-lamp',
+          afterText: ' fills reading rooms with timeless architectural calm.',
         },
       },
       {
@@ -2743,6 +2743,168 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Does the oak bottom scratch bare hardwood oak floors when sliding closer to a sofa?',
         answer:
           'No—recessed soft felt pads lift the wood skirt about 3mm smoothly above floorboards so sliding it across hardwood stays whisper-quiet.',
+      },
+    ],
+  },
+  {
+    slug: 'tierrastone-travertine-linen-table-lamp',
+    categorySlug: 'home-decor',
+    asin: 'B0L4T6M9JP',
+    productName: 'TierraStone Honed Travertine & Pleated Linen Drum Table Lamp',
+    reviewTitle:
+      'TierraStone Travertine Table Lamp Review (2026): Real Natural Stone Heft & Warm Pleated Glow',
+    metaDescription:
+      'Hands-on TierraStone Honed Travertine & Linen Table Lamp review: tested solid natural stone base stability, brass rotary dimmer, and ambient room warmth.',
+    editorialBadge: 'Editor Tested',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_travertine_table_lamp_1796901933248.jpg',
+    imageAlt:
+      'TierraStone natural cream honed solid travertine stone column table lamp with brushed brass neck collar and tailored oatmeal pleated linen drum shade',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '13.5 in (Shade Diameter)',
+      height: '22.5 in (Total Height)',
+      depth: '13.5 in',
+      weight: '11.4 lbs',
+      callouts: [
+        'Carved from genuine porous beige-cream natural Italian-style honed travertine limestone (zero resin)',
+        'Tailored box-pleated organic oat linen drum shade diffuses crisp soft evening light upward & down',
+        'Heavy brushed antique brass neck + full-range stepless brass neck rotary dimmer + woven linen cord',
+      ],
+    },
+    quickVerdict:
+      'Brings museum gallery presence to ordinary oak nightstands and entry consoles—pairing an eleven-pound column of genuine porous natural travertine stone and solid antique brass hardware with a pleated oat linen drum that casts calm evening glow.',
+    highlights: [
+      'Authentic carved solid natural travertine stone column—zero hollow painted resin or flimsy ceramic imitation',
+      'Stepless rotary brass socket dimmer dials cleanly from soft candlelit bedtime amber up to bright page-reading clarity',
+      'Tailored hard-back oatmeal box-pleated linen shade hides exposed harp hardware completely cleanly from eye level',
+      'Heavy 11.4-pound low center of gravity stays completely tip-resistant even around tail-wagging golden retrievers',
+      'Braided natural linen 72-inch power cord keeps unsightly shiny plastic black wires off curated console tables',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.6,
+      durability: 9.7,
+    },
+    pros: [
+      'Real geological travertine pores & subtle fossil mineral veins made each lamp look genuinely heirloom bespoke',
+      'Built-in brass stepless dimmer knob worked silently without high-pitched humming using a standard dimmable 2700K LED bulb',
+      '22.5-inch height and 13.5-inch pleated drum balanced effortlessly atop 14-inch narrow entryway console tables',
+      'Felt bottom pad prevented stone grit from scuffing lacquered walnut credenzas',
+    ],
+    cons: [
+      'Natural unsealed travertine is real mineral stone (keep oily essential oils or coffee cups safely clear of the column top)',
+      'Because every stone slab shows unique organic pores and color warmth, pairing two nightstands varies subtly naturally',
+      'Shipped flat-assembled shade clips neatly onto the top UNO ring (add your preferred dimmable A19 2700K LED bulb)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Solid Honed Travertine Column, Brass Rotary Dimmer & Pleated Linen',
+        paragraphs: [
+          'Budget big-box "stone-look" lamps mold featherweight painted fiberglass resin over lead weights inside cardboard boxes—sounding hollow the instant your wedding ring taps the base. TierraStone turns a massive solid core of natural honed pale beige travertine stone anchored beneath a brushed brass neck collar and tailored oatmeal pleated shade.',
+          'Crucially, the continuous mechanical brass dimmer knob built straight onto the harp neck saves digging behind nightstands hunting tiny inline plastic clickers.',
+        ],
+        inlineLink: {
+          beforeText: 'For layering intimate architectural brass accent illumination across curated framed wall art opposite softly dimmed stone table lamps, pairing walls with our ',
+          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
+          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
+          afterText: ' echoes authentic brushed antique brass warmth seamlessly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Glare-Free Bedtime Dimming & Console Scale Proportion',
+        paragraphs: [
+          'Outfitted with a crisp CRI 95 2700K warm-dimming LED bulb on an entry console beside hardcover art books, rotating the brass neck dial delivered glare-free perimeter luminance across warm linen pleats—reading effortlessly at full brightness and whispering calm amber candlelight before sleep.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping bedrooms featuring quiet natural limestone bedside decor crisp, allergen-checked, and cleanly ventilated works smoothly alongside our ',
+          linkText: 'AirSense Pro Smart Wi-Fi Air Quality Monitor',
+          targetSlug: 'airsense-smart-wifi-air-quality-monitor',
+          afterText: ' tracking evening indoor air health quietly.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Tip-Proof 11.4-lb Footing & Woven Linen Plug Cord',
+        paragraphs: [
+          'Thick natural stone stability anchors narrow hallway consoles securely against pet tail bumps, while the soft cream cloth-sheathed power cord disappears effortlessly along sunlit wainscoting compared to glaring shiny black PVC cable.',
+        ],
+        inlineLink: {
+          beforeText: 'Complementing modern natural stone interior aesthetics cleanly right onto streamlined architectural aluminum workspaces anchored by our ',
+          linkText: 'KeyCraft 75% Wireless Aluminum Mechanical Keyboard',
+          targetSlug: 'keycraft-wireless-mechanical-keyboard-75',
+          afterText: ' unites cozy organic warmth with crisp hardware.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy TierraStone if you love quiet European organic minimalism and want heavy, authentic stone lamp presence with crisp tailored linen pleats and smooth stepless dimming. Skip it only if chasing plug-in battery wireless portability across windowless shelves (go cordless LED for wire-free bookcases).',
+        ],
+        inlineLink: {
+          beforeText: 'Finishing relaxed sunlit travertine kitchen islands cleanly alongside precise 0.1g morning coffee bars uses our ',
+          linkText: 'GramPro Rechargeable 0.1g Digital Coffee & Kitchen Scale',
+          targetSlug: 'grampro-precision-digital-kitchen-scale',
+          afterText: ' matching warm natural stone morning tones.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Column Material', value: '100% Solid Natural Honed Porous Travertine Stone' },
+      { label: 'Metal & Switch', value: 'Brushed Antique Brass Collar + Stepless Neck Dimmer' },
+      { label: 'Shade Geometry', value: '13.5 Dia x 9.5 H in Box-Pleated Oat Linen Drum' },
+      { label: 'Total Dimensions', value: '22.5 H x 13.5 Dia in (Base Cylinder 5.2 in Wide)' },
+      { label: 'Bulb Compatibility', value: 'Standard E26 Dimmable LED (Max 15W LED / 60W Incand)' },
+      { label: 'Power Cord Spec', value: '72-Inch Woven Neutral Linen Cloth Cord (2-Prong Polarized)' },
+      { label: 'Furniture Safe Base', value: 'Full Recessed Dark Wool Felt Protective Under-Pad' },
+      { label: 'Total Weight', value: '11.4 lbs Natural Solid Stone Ballast' },
+    ],
+    companions: [
+      {
+        slug: 'galleryframe-solid-oak-picture-frames-4pack',
+        reason: 'Echoes pale honey neutral beige travertine undertones right beneath warm solid white oak wall gallery grids.',
+      },
+      {
+        slug: 'edgegrind-20v-brushless-angle-grinder',
+        reason: 'Helps fabricators trim clean brass pipe lighting conduit or sleek floating shelving steel cleats cleanly.',
+      },
+      {
+        slug: 'timbercut-20v-mini-pruning-chainsaw',
+        reason: 'Harvests natural dried backyard oak branches & rustic winter greens ready for vase arrangements beside table lamps.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is the stone column genuinely solid cut natural travertine stone or heavy plastic resin?',
+        answer:
+          'It is carved cleanly from real solid porous travertine limestone (roughly 11.4 pounds total), showing natural organic mineral voids and warm beige geological texture rather than repeating resin mold seams.',
+      },
+      {
+        question: 'Can I use a smart Matter Wi-Fi lightbulb with the built-in brass dimmer switch?',
+        answer:
+          'Turn the brass rotary dimmer strictly to 100% Full On whenever using Wi-Fi smart bulbs (since smart bulbs control brightness digitally inside their electronics)—for standard dimmable 2700K LEDs, the rotary brass dimmer sweeps smoothly from 10% to 100%.',
+      },
+      {
+        question: 'Are lightbulbs included inside the shipping box?',
+        answer:
+          'A standard E26 dimmable bulb is sold separately so you can pick your ideal 2700K warm or 3000K soft white dimmable A19 LED output (be sure to pick a dimmable-rated LED bulb!).',
+      },
+      {
+        question: 'How narrow of an entryway console table or nightstand can hold TierraStone safely?',
+        answer:
+          'With its tight 5.2-inch stone base diameter and balanced 13.5-inch linen drum, it fits effortlessly atop consoles as slender as 11–12 inches deep without looking overcrowded.',
       },
     ],
   },

@@ -2550,8 +2550,8 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'crisppress-reversible-panini-waffle-grill',
-        reason: 'Matches vibrant morning vegetable juice effortlessly with hot crisp sourdough melts and Belgian waffles.',
+        slug: 'grampro-precision-digital-kitchen-scale',
+        reason: 'Weighs exact fresh ginger, leafy greens, and baking ingredients to 0.1g cleanly beside quiet cold-pressed juice bars.',
       },
       {
         slug: 'canehalo-woven-rattan-drum-pendant-light',
@@ -2654,10 +2654,10 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
           'At just 9.8 inches wide and 16.1 inches tall, its brushed stainless chassis parks neatly beside espresso stations without hijacking the entire kitchen counter.',
         ],
         inlineLink: {
-          beforeText: 'For roasting crisp morning sourdough tartines beside fresh iced cold brews poured cleanly over chewable ice inside compact kitchens, pairing counters with our ',
-          linkText: 'CrispBake 12-in-1 Convection Air Fry Countertop Toaster Oven',
-          targetSlug: 'crispbake-smart-countertop-toaster-oven',
-          afterText: ' rounds out busy breakfast bars.',
+          beforeText: 'For dialing repeatable cafe-grade 18-gram iced espresso shots poured straight over fresh cold nugget ice effortlessly, pairing beverage counters with our ',
+          linkText: 'GramPro Rechargeable 0.1g Digital Coffee & Kitchen Scale',
+          targetSlug: 'grampro-precision-digital-kitchen-scale',
+          afterText: ' brings precision micro-gram weighing to every cup.',
         },
       },
       {
@@ -2744,6 +2744,168 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Does it require hooking up a permanent refrigerator waterline behind the counter?',
         answer:
           'No plumbing required! Simply slide open the front ice bin or top flip funnel to pour pitcher water manually and plug into any grounded 120V GFCI kitchen outlet.',
+      },
+    ],
+  },
+  {
+    slug: 'grampro-precision-digital-kitchen-scale',
+    categorySlug: 'home-kitchen',
+    asin: 'B0L3S9G2VN',
+    productName: 'GramPro Rechargeable 0.1g Precision Digital Kitchen & Coffee Scale',
+    reviewTitle:
+      'GramPro 0.1g Digital Kitchen Scale Review (2026): Waterproof Stainless Speed & Auto Shot Timer',
+    metaDescription:
+      'Hands-on GramPro 0.1g Digital Kitchen Scale review: tested 0.1g yeast & espresso accuracy, 22-lb sourdough loaf headroom, USB-C charge, and fast tare lag.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Budget-Friendly',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Elena Vance',
+      role: 'Lead Kitchen & Culinary Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_digital_kitchen_scale_1796901935101.jpg',
+    imageAlt:
+      'GramPro brushed stainless steel and matte waterproof digital kitchen coffee scale displaying 18.4 grams beside minimalist black ceramic espresso cup on marble',
+    detailZoomOrigin: '50% 52%',
+    dimensionsSummary: {
+      width: '6.1 in',
+      height: '1.05 in',
+      depth: '8.2 in',
+      weight: '1.18 lbs',
+      callouts: [
+        'True 0.1-gram micro graduation from 0.3g all the way to 10kg (22 lb) heavy Dutch oven baking capacity',
+        'IPX5 waterproof brushed 304 stainless steel + silicone heat mat pad rinses spills cleanly in seconds',
+        'Instant 50ms zero-lag load cell + Auto-Start Espresso Shot Timer + 6-month USB-C battery runtime',
+      ],
+    },
+    quickVerdict:
+      'Retires frustrating sluggish button-cell cooking scales and separate tiny coffee timers simultaneously—combining instantaneous 0.1g sourdough yeast and espresso dosing accuracy inside an IPX5 waterproof stainless pan roomy enough for big 22-pound mixing bowls.',
+    highlights: [
+      'Reads tiny 0.1g espresso doses, kosher salt, and active dry yeast just cleanly as heavy 10kg (22 lb) soup stockpots',
+      'Instantaneous load-cell refresh updates live grams cleanly as slow pour-over water hits dripper cones without overshoot lag',
+      'Built-in Auto-Tare & Auto-Timer tracks pour-over blooms and espresso extraction pulls simultaneously',
+      'Recessed backlit crisp white LCD display stays clearly readable even underneath wide flared stainless baking bowls',
+      'USB-C rechargeable lithium cell runs ~6 months daily coffee & baking use without hunting coin batteries',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.8,
+      value: 9.7,
+      easeOfUse: 9.7,
+      durability: 9.5,
+    },
+    pros: [
+      'Matched calibrated 50g and 500g reference test weights spot-on (50.0g and 500.0g) with zero jitter drift',
+      'Generous elongated front display bezel extends clear past standard 10-inch Stand Mixer bowls so digits never get hidden',
+      'Removable textured heatproof silicone mat peels flat cleanly to wipe espresso dribbles or scorch-hot pour-over kettles',
+      'Capacitive sealed Tare/Mode controls responded cleanly even with flour-dusted fingertips',
+    ],
+    cons: [
+      'Always set onto flat rigid countertops (resting over soft silicone drying mats or uneven tile seams wobbles load feet)',
+      'Auto-off timer pauses after 4 minutes idle during normal baking weighing (can override smoothly up to 15 min inside Timer mode)',
+      'Submerging the entire unit deep inside sink dishwater is still off-limits despite IPX5 rinse splash seals',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'IPX5 Brushed 304 Stainless Chassis, Removable Mat & Extended Readout',
+        paragraphs: [
+          'Cheap twenty-dollar kitchen scales force miserable compromises: either the platform is tiny so broad mixing bowls block the screen completely, OR sluggish 1-gram jumps dump way too much yeast and over-extract morning espresso shots while coin-cell plastic doors rust shut from coffee spills. GramPro stretches an offset brushed 304 stainless housing well ahead of the weighing pan so wide baking bowls leave every bright digit visible.',
+          'An included heat-resistant matte black silicone topper prevents cold scale drift under boiling pour-over carafes while protecting stainless metal from messy cacao flour.',
+        ],
+        inlineLink: {
+          beforeText: 'For turning accurately weighed 1:17 coffee-to-water grounds straight into golden bakery mornings alongside crisp toasted paninis, pairing counters with our ',
+          linkText: 'CrispBake 12-in-1 Convection Air Fry Countertop Toaster Oven',
+          targetSlug: 'crispbake-smart-countertop-toaster-oven',
+          afterText: ' turns small galley kitchens genuinely artisanal.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Zero-Lag Pour-Over Speed & 0.1g to 22-lb Dual Resolution',
+        paragraphs: [
+          'Trickling fine salt and slowly pouring kettle streams into ceramic V60 cones tracked continuous tenth-gram increments instantaneously without waiting three full seconds for sluggish frozen digits to catch up—stopping sourdough hydration right at 375.0 grams cleanly every bake.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping outdoor backyard firewood splitting and heavy limb pruning chores tidy right alongside indoor kitchen prep pairs smoothly with our ',
+          linkText: 'TimberCut 20V 8-Inch Brushless Cordless Pruning Chainsaw',
+          targetSlug: 'timbercut-20v-mini-pruning-chainsaw',
+          afterText: ' clearing yard branches briskly beforehand.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Auto Espresso Shot Timer, USB-C Charge & Easy Rinse',
+        paragraphs: [
+          'Tapping Mode twice wakes the automatic Espresso Drip Timer—zeroing the cup cleanly automatically and starting seconds the instant dark crema hits porcelain—while USB-C recharging takes 90 minutes once every half year.',
+        ],
+        inlineLink: {
+          beforeText: 'Maintaining comfortable, stuffy-free bakery kitchen air while simmering hearty stews over winter afternoons pairs smartly with our ',
+          linkText: 'AirSense Pro Smart Wi-Fi Air Quality Monitor',
+          targetSlug: 'airsense-smart-wifi-air-quality-monitor',
+          afterText: ' reminding cooks when gas stoves need hood exhaust.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy GramPro if you brew manual espresso or pour-over coffee AND bake sourdough loaves or weigh macro meal-prep portions—one streamlined waterproof stainless tool nails every precision kitchen measurement effortlessly. Skip it only if chasing commercial 50-pound shipping parcel scales.',
+        ],
+        inlineLink: {
+          beforeText: 'Pairing crisp morning weighed pour-over focus sessions directly beside quiet aluminum coding desks anchored by our ',
+          linkText: 'KeyCraft 75% Wireless Aluminum Mechanical Keyboard',
+          targetSlug: 'keycraft-wireless-mechanical-keyboard-75',
+          afterText: ' gets deep creative work mornings off strong.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Capacity & Increment', value: '0.3g to 10,000g (22 lbs) · Precise 0.1g Resolution' },
+      { label: 'Measurement Units', value: 'Grams (g), Ounces (oz), Pounds:Oz, Milliliters (ml)' },
+      { label: 'Built-In Barista Timer', value: 'Dual Auto-Start Espresso Shot & Pour-Over Flow Timer' },
+      { label: 'Water Resistance', value: 'IPX5 Splash-Sealed + Removable Matte Silicone Heat Pad' },
+      { label: 'Response Speed', value: '50ms Instant High-Precision Strain Gauge Sensor' },
+      { label: 'Power Supply', value: 'Built-In 800 mAh Li-Ion · USB-C Charge (~6 Mo Runtime)' },
+      { label: 'Display Visibility', value: 'Extended Front Angled High-Contrast White Backlit LCD' },
+      { label: 'Footprint & Weight', value: '8.2 L x 6.1 W x 1.05 H in · 1.18 lbs Brushed 304 Stainless' },
+    ],
+    companions: [
+      {
+        slug: 'crisppress-reversible-panini-waffle-grill',
+        reason: 'Measures exact pancake and sourdough waffle batter ratios cleanly right before heating Sunday brunch plates.',
+      },
+      {
+        slug: 'tierrastone-travertine-linen-table-lamp',
+        reason: 'Echoes calm neutral travertine kitchen countertops inside serene warm breakfast dining zones.',
+      },
+      {
+        slug: 'edgegrind-20v-brushless-angle-grinder',
+        reason: 'Fabricates sleek custom DIY open pantry steel brackets smoothly for showcasing kitchen coffee bars.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does GramPro measure tiny 0.1g espresso salt/yeast weights AND heavy 15-lb Dutch ovens cleanly?',
+        answer:
+          'Yes! Unlike flimsy jewelry scales capped at 500 grams, its industrial dual-range load cell stays dead accurate to 0.1g across spice jars AND holds full 10 kg (22 lb) soup stockpots comfortably.',
+      },
+      {
+        question: 'How does the Auto-Start espresso coffee timer feature work?',
+        answer:
+          'Tap the Mode pad to switch into Barista Flow mode—setting an empty espresso cup down tares automatically to 0.0g, and the timer starts counting automatically the second espresso drops or kettle water touches grounds.',
+      },
+      {
+        question: 'Can baking bowls block the weight screen while pouring flour?',
+        answer:
+          'Because GramPro extends its tilted readout apron forward well ahead of the brushed stainless platform, even large 10-inch stand mixer bowls leave every number clearly legible.',
+      },
+      {
+        question: 'What happens if I spill coffee or maple syrup across the top panel?',
+        answer:
+          'Peel off the flexible black silicone mat, rinse it under warm sink water, and wipe the sealed IPX5 stainless deck cleanly with a damp towel (avoid dumping the unit underwater inside dish tubs).',
       },
     ],
   },

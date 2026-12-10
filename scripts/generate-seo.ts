@@ -5,7 +5,7 @@
  * - `--sitemap`: Generates /public/sitemap.xml directly from TypeScript data
  *   with zero duplicates and Google Image Sitemap annotations.
  * - `--prerender`: Generates static HTTP-200 HTML entry files in /dist for
- *   every route (Homepage, 5 Category Hubs, 5 Reviews, 6 Editorial/Legal Pages)
+ *   every route (Homepage, 6 Category Hubs, 114+ Reviews, 6 Editorial/Legal Pages)
  *   complete with route-specific meta tags, OpenGraph/Twitter social cards,
  *   JSON-LD structured data, and server-rendered semantic HTML.
  */
@@ -20,16 +20,21 @@ import { CATEGORIES, REVIEWS, SITE_CONFIG } from '../src/data/reviews';
 import {
   buildBreadcrumbJsonLd,
   buildCategoryCollectionJsonLd,
+  buildCategorySeoTitle,
   buildFaqJsonLd,
   buildHomePageJsonLd,
   buildProductReviewJsonLd,
+  buildReviewSeoTitle,
   buildReviewSocialMeta,
   buildSchemaGraphJsonLd,
   buildSitewideJsonLd,
   buildWebPageJsonLd,
   getCategoryBySlug,
+  getLatestReviewIsoDate,
   getReviewsByCategory,
   getSameCategoryCrossLinks,
+  HOME_META_DESCRIPTION,
+  HOME_SEO_TITLE,
   serializeJsonLd,
 } from '../src/utils/catalog';
 
@@ -97,11 +102,7 @@ function toAbsoluteUrl(relativeOrAbsolute: string): string {
 }
 
 function latestReviewDate(): string {
-  const sorted = [...REVIEWS]
-    .map((r) => r.lastUpdated)
-    .filter(Boolean)
-    .sort((a, b) => b.localeCompare(a));
-  return sorted[0] ?? new Date().toISOString().slice(0, 10);
+  return getLatestReviewIsoDate(REVIEWS);
 }
 
 export function buildAllSeoRoutes(): StaticRouteSpec[] {
@@ -109,9 +110,8 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
 
   const homeRoute: StaticRouteSpec = {
     path: '/',
-    title: 'Shoppingey.com — Independent Amazon Product Reviews (2026)',
-    description:
-      'Honest, hands-on Amazon product reviews tested and organized by department: Home & Tech, Home Electronics, Home & Kitchen, Home Decor, Tools, and Gardening Gadgets.',
+    title: HOME_SEO_TITLE,
+    description: HOME_META_DESCRIPTION,
     ogType: 'website',
     image: DEFAULT_OG_IMAGE,
     imageAlt: 'Shoppingey.com independent Amazon product reviews and buying guides',
@@ -140,7 +140,7 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
       path: '/about',
       pageKey: 'about',
       schemaType: 'AboutPage',
-      title: 'About Shoppingey.com — Independent Amazon Product Review Publication',
+      title: 'About Shoppingey.com — Independent Review Lab',
       heading: 'About Shoppingey.com',
       description:
         'Learn about Shoppingey.com, our independent editorial mission, and how we review everyday Amazon products without brand sponsorships.',
@@ -153,7 +153,7 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
       path: '/how-we-review',
       pageKey: 'how-we-review',
       schemaType: 'WebPage',
-      title: 'How We Review Products — 5-Point Testing Criteria | Shoppingey.com',
+      title: 'How We Test & Review Products | Shoppingey.com',
       heading: 'How We Review Products',
       description:
         'Discover Shoppingey.com’s transparent 5-point product testing rubric covering Build Quality, Performance, Value, Ease of Use, and Durability.',
@@ -248,7 +248,7 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
 
     return {
       path: `/category/${category.slug}`,
-      title: `${category.name} Reviews (2026): Tested Amazon Picks | Shoppingey.com`,
+      title: buildCategorySeoTitle(category.name),
       description: category.metaDescription,
       ogType: 'website',
       image: toAbsoluteUrl(category.featuredImage),
@@ -280,7 +280,7 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
 
     return {
       path: `/review/${review.slug}`,
-      title: `${review.productName} Review (2026): Worth Buying? | Shoppingey.com`,
+      title: buildReviewSeoTitle(review.productName, review.reviewTitle),
       description: review.metaDescription,
       socialTitle: socialMeta.socialTitle,
       socialDescription: socialMeta.socialDescription,
@@ -356,7 +356,9 @@ export function generateSitemapXml(): string {
     seen.add(loc);
 
     const includeImageTag =
-      route.path.startsWith('/review/') || route.path.startsWith('/category/');
+      route.path === '/' ||
+      route.path.startsWith('/review/') ||
+      route.path.startsWith('/category/');
     if (includeImageTag && route.image.startsWith(SITE_CONFIG.domain)) {
       const localImageRel = route.image.slice(SITE_CONFIG.domain.length).replace(/^\/+/, '');
       const localImageAbs = path.join(ROOT_DIR, localImageRel);
@@ -623,13 +625,16 @@ export function renderRouteHtml(baseTemplate: string, route: StaticRouteSpec): s
     html = html.replace('</head>', `    ${dynamicSocialTags.join('\n    ')}\n  </head>`);
   }
 
-  // Remove any previous hero preload links and add high-priority LCP preload on review pages
+  // Remove any previous hero preload links and add high-priority LCP preload on homepage & review pages
   html = html.replace(/\s*<link\s+rel=["']preload["'][^>]*data-lcp-preload=["']true["'][^>]*>/gi, '');
-  if (route.path.startsWith('/review/')) {
-    const relativeHeroImg = route.image.replace(SITE_CONFIG.domain, '');
+  if (route.path === '/' || route.path.startsWith('/review/')) {
+    const lcpAssetPath =
+      route.path === '/'
+        ? CATEGORIES[0].featuredImage
+        : route.image.replace(SITE_CONFIG.domain, '');
     html = html.replace(
       '</head>',
-      `    <link rel="preload" as="image" href="${escapeHtml(relativeHeroImg)}" fetchpriority="high" data-lcp-preload="true" />\n  </head>`
+      `    <link rel="preload" as="image" href="${escapeHtml(lcpAssetPath)}" fetchpriority="high" data-lcp-preload="true" />\n  </head>`
     );
   }
 

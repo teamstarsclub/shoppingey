@@ -451,7 +451,7 @@ export const REVIEWS: ProductReview[] = [
     productName: 'AeroVanc CrispDuo 8-Quart Dual-Basket Air Fryer',
     reviewTitle: 'AeroVanc CrispDuo 8-Quart Dual-Basket Air Fryer Review (2026): Synchronized Weeknight Cooking Perfected',
     metaDescription:
-      'In-depth AeroVanc CrispDuo 8-Quart Dual-Basket Digital Air Fryer review. Tested for crispness, Sync-Finish timing accuracy, noise levels, and dishwasher cleanup.',
+      'Hands-on AeroVanc CrispDuo 8-Quart Dual-Basket Air Fryer review. Tested for crispness, Sync-Finish accuracy, noise levels, and dishwasher cleanup.',
     editorialBadge: 'Shoppingey Top Pick',
     priceTier: 'Mid-Range',
     rating: 4.9,
@@ -979,7 +979,7 @@ export const REVIEWS: ProductReview[] = [
     productName: 'HydroFlow Smart Wi-Fi Dual-Zone Hose Watering Timer',
     reviewTitle: 'HydroFlow Smart Wi-Fi Dual-Zone Hose Watering Timer Review (2026): Leakproof Brass Valves Meet Weather-Smart Automation',
     metaDescription:
-      'Field-tested HydroFlow Smart Wi-Fi Dual-Zone Hose Watering Timer review. Tested for brass thread sealing, rain-delay accuracy, dual-zone schedules, and app range.',
+      'Field-tested HydroFlow Smart Wi-Fi Dual-Zone Hose Timer review. Tested for brass thread sealing, rain-delay accuracy, zone schedules, and app range.',
     editorialBadge: 'Best Value',
     priceTier: 'Budget-Friendly',
     rating: 4.6,

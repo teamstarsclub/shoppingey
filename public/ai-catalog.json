@@ -15,42 +15,42 @@
       "name": "Home & Tech",
       "url": "https://www.shoppingey.com/category/home-tech",
       "description": "Independent Amazon Home & Tech product reviews tested for reliability, app latency, local storage, and long-term value at Shoppingey.com.",
-      "reviewCount": 18
+      "reviewCount": 19
     },
     {
       "slug": "home-electronics",
       "name": "Home Electronics",
       "url": "https://www.shoppingey.com/category/home-electronics",
       "description": "Independent Amazon Home Electronics reviews testing Dolby Atmos soundbars, 4K streamers, projectors, ANC headphones, and GaN USB-C chargers.",
-      "reviewCount": 18
+      "reviewCount": 19
     },
     {
       "slug": "home-kitchen",
       "name": "Home & Kitchen",
       "url": "https://www.shoppingey.com/category/home-kitchen",
       "description": "Hands-on Amazon Home & Kitchen appliance reviews covering cooking performance, build quality, cleanup ease, and real durability.",
-      "reviewCount": 18
+      "reviewCount": 19
     },
     {
       "slug": "home-decor",
       "name": "Home Decor",
       "url": "https://www.shoppingey.com/category/home-decor",
       "description": "Honest Amazon Home Decor reviews evaluating lighting quality, finish durability, materials, and room-ready design at Shoppingey.com.",
-      "reviewCount": 18
+      "reviewCount": 19
     },
     {
       "slug": "tools",
       "name": "Tools",
       "url": "https://www.shoppingey.com/category/tools",
       "description": "Bench-tested Amazon Tools reviews covering cordless drills, torque output, ergonomics, and battery endurance by Shoppingey.com editors.",
-      "reviewCount": 18
+      "reviewCount": 19
     },
     {
       "slug": "gardening-gadgets",
       "name": "Gardening Gadgets",
       "url": "https://www.shoppingey.com/category/gardening-gadgets",
       "description": "Field-tested Amazon Gardening Gadgets reviews for smart watering timers, leakproof brass valves, and outdoor durability at Shoppingey.com.",
-      "reviewCount": 18
+      "reviewCount": 19
     }
   ],
   "reviews": [
@@ -284,7 +284,7 @@
         {
           "slug": "crispbake-smart-countertop-toaster-oven",
           "url": "https://www.shoppingey.com/review/crispbake-smart-countertop-toaster-oven",
-          "relevanceScore": 107.66,
+          "relevanceScore": 109.66,
           "sharedTopics": [
             "Air",
             "and",
@@ -306,7 +306,7 @@
         {
           "slug": "heatwave-smart-wireless-meat-thermometer",
           "url": "https://www.shoppingey.com/review/heatwave-smart-wireless-meat-thermometer",
-          "relevanceScore": 86.5,
+          "relevanceScore": 87.5,
           "sharedTopics": [
             "and",
             "Air",
@@ -435,14 +435,14 @@
           ]
         },
         {
-          "slug": "alabasterhalo-marble-wall-sconce",
-          "url": "https://www.shoppingey.com/review/alabasterhalo-marble-wall-sconce",
-          "relevanceScore": 97.72,
+          "slug": "tierrastone-travertine-linen-table-lamp",
+          "url": "https://www.shoppingey.com/review/tierrastone-travertine-linen-table-lamp",
+          "relevanceScore": 104.72,
           "sharedTopics": [
             "Brass",
-            "Warm",
-            "LED",
-            "Brushed"
+            "Stepless",
+            "and",
+            "LED"
           ]
         }
       ]
@@ -546,12 +546,12 @@
         {
           "slug": "torqimpact-20v-brushless-impact-driver",
           "url": "https://www.shoppingey.com/review/torqimpact-20v-brushless-impact-driver",
-          "relevanceScore": 173.72,
+          "relevanceScore": 172.72,
           "sharedTopics": [
             "Brushless",
             "Chuck",
-            "and",
-            "20V"
+            "20V",
+            "and"
           ]
         },
         {
@@ -566,14 +566,14 @@
           ]
         },
         {
-          "slug": "snapcut-20v-brushless-reciprocating-saw",
-          "url": "https://www.shoppingey.com/review/snapcut-20v-brushless-reciprocating-saw",
-          "relevanceScore": 119.66,
+          "slug": "edgegrind-20v-brushless-angle-grinder",
+          "url": "https://www.shoppingey.com/review/edgegrind-20v-brushless-angle-grinder",
+          "relevanceScore": 120.72,
           "sharedTopics": [
             "Brushless",
-            "20V",
-            "Chuck",
-            "and"
+            "and",
+            "Battery",
+            "Motor"
           ]
         }
       ]
@@ -1336,6 +1336,17 @@
           ]
         },
         {
+          "slug": "airsense-smart-wifi-air-quality-monitor",
+          "url": "https://www.shoppingey.com/review/airsense-smart-wifi-air-quality-monitor",
+          "relevanceScore": 119.66,
+          "sharedTopics": [
+            "PM2",
+            "Air",
+            "and",
+            "sensor"
+          ]
+        },
+        {
           "slug": "thermosense-smart-learning-thermostat",
           "url": "https://www.shoppingey.com/review/thermosense-smart-learning-thermostat",
           "relevanceScore": 102.5,
@@ -1344,17 +1355,6 @@
             "Sensor",
             "Smart",
             "Air"
-          ]
-        },
-        {
-          "slug": "aeroshade-smart-curtain-robot-opener",
-          "url": "https://www.shoppingey.com/review/aeroshade-smart-curtain-robot-opener",
-          "relevanceScore": 101.56,
-          "sharedTopics": [
-            "Sensors",
-            "and",
-            "Smart",
-            "lbs"
           ]
         }
       ]
@@ -1596,6 +1596,17 @@
           ]
         },
         {
+          "slug": "airsense-smart-wifi-air-quality-monitor",
+          "url": "https://www.shoppingey.com/review/airsense-smart-wifi-air-quality-monitor",
+          "relevanceScore": 105.66,
+          "sharedTopics": [
+            "Wi-Fi",
+            "and",
+            "sensor",
+            "Alerts"
+          ]
+        },
+        {
           "slug": "aeroshade-smart-curtain-robot-opener",
           "url": "https://www.shoppingey.com/review/aeroshade-smart-curtain-robot-opener",
           "relevanceScore": 104.56,
@@ -1603,17 +1614,6 @@
             "Sensors",
             "and",
             "lbs",
-            "Smart"
-          ]
-        },
-        {
-          "slug": "voltguard-smart-wifi-surge-power-strip",
-          "url": "https://www.shoppingey.com/review/voltguard-smart-wifi-surge-power-strip",
-          "relevanceScore": 101.4,
-          "sharedTopics": [
-            "and",
-            "Wi-Fi",
-            "Hub",
             "Smart"
           ]
         }
@@ -2766,17 +2766,6 @@
           ]
         },
         {
-          "slug": "glowstrip-matter-rgbic-led-light-strip",
-          "url": "https://www.shoppingey.com/review/glowstrip-matter-rgbic-led-light-strip",
-          "relevanceScore": 106.5,
-          "sharedTopics": [
-            "Matter",
-            "and",
-            "Smart",
-            "Apple"
-          ]
-        },
-        {
           "slug": "aquaguard-smart-wifi-water-leak-detector-kit",
           "url": "https://www.shoppingey.com/review/aquaguard-smart-wifi-water-leak-detector-kit",
           "relevanceScore": 104.56,
@@ -2785,6 +2774,17 @@
             "and",
             "lbs",
             "Smart"
+          ]
+        },
+        {
+          "slug": "aeropure-smart-hepa-air-purifier",
+          "url": "https://www.shoppingey.com/review/aeropure-smart-hepa-air-purifier",
+          "relevanceScore": 101.56,
+          "sharedTopics": [
+            "Sensor",
+            "and",
+            "Smart",
+            "lbs"
           ]
         }
       ]
@@ -2907,14 +2907,144 @@
           ]
         },
         {
-          "slug": "aeroshade-smart-curtain-robot-opener",
-          "url": "https://www.shoppingey.com/review/aeroshade-smart-curtain-robot-opener",
-          "relevanceScore": 96.56,
+          "slug": "airsense-smart-wifi-air-quality-monitor",
+          "url": "https://www.shoppingey.com/review/airsense-smart-wifi-air-quality-monitor",
+          "relevanceScore": 103.66,
           "sharedTopics": [
-            "and",
+            "Wi-Fi",
             "Smart",
-            "lbs",
-            "Sensors"
+            "and",
+            "Display"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "airsense-smart-wifi-air-quality-monitor",
+      "url": "https://www.shoppingey.com/review/airsense-smart-wifi-air-quality-monitor",
+      "asin": "B0L1A5Q8KT",
+      "categorySlug": "home-tech",
+      "productName": "AirSense Pro Smart Wi-Fi Indoor Air Quality Monitor (CO2 & PM2.5)",
+      "reviewTitle": "AirSense Pro Smart Air Quality Monitor Review (2026): Lab-Grade NDIR CO2 & Laser PM2.5 Tracking",
+      "editorialBadge": "Editor Tested",
+      "priceTier": "Mid-Range",
+      "rating": 4.9,
+      "scoreOutOf10": 9.5,
+      "criteriaScores": {
+        "buildQuality": 9.6,
+        "performance": 9.6,
+        "value": 9.4,
+        "easeOfUse": 9.5,
+        "durability": 9.5
+      },
+      "lastUpdated": "2026-12-10",
+      "author": {
+        "name": "Marcus Halvorsen",
+        "role": "Senior Home Tech Editor"
+      },
+      "quickVerdict": "Separates true NDIR optical CO2 sensing from cheap fluctuating toy gauges—catching stuffy home-office brain fog at 1,400 ppm and kitchen pan smoke spikes inside four seconds while charting crisp twelve-month air history over local Wi-Fi.",
+      "highlights": [
+        "Real photo-acoustic dual-beam NDIR CO2 capsule updates accurate ppm readings every 2 seconds",
+        "Laser-fan PM2.5 sensor spiked cleanly from 6 ug/m3 to 180 ug/m3 within five seconds of searing steak",
+        "Sloped CNC-anodized aluminum console rests solid on desks without tipping under stiff USB-C cords",
+        "Programmable audible & mobile push chimes nudge you to crack a window before CO2 exceeds 1,000 ppm",
+        "Backup 3-hour internal lithium buffer lets you carry it room-to-room auditing basement closets & nurseries"
+      ],
+      "pros": [
+        "Side-by-side validation outdoors held steady at fresh ambient 425–430 ppm CO2 right out of the shipping sleeve",
+        "Sharp sloped anti-glare IPS digits remained effortlessly legible across sunny home offices with zero harsh glare",
+        "Exposed instant morning pan-fry aerosol spikes (PM2.5) and stuffy closed-door bedroom CO2 climbs clearly on hourly charts",
+        "Zero mandatory cloud fees—full 365-day historical CSV air log export stays completely free"
+      ],
+      "cons": [
+        "Designed primarily plugged in via USB-C for continuous 24/7 fan aspiration (internal battery covers ~3 hours room walks)",
+        "Auto-dimming night sleep mode dims nicely dark, though light sleepers in tight rooms may aim it slightly away",
+        "TVOC gas index tracks relative kitchen alcohol/paint/cleaning spikes cleanly rather than specific benzene ppm"
+      ],
+      "specs": [
+        {
+          "label": "Measured Pollutants",
+          "value": "True NDIR CO2, PM2.5, PM10, VOC Index, Temp & RH%"
+        },
+        {
+          "label": "CO2 Accuracy",
+          "value": "±(30 ppm + 3% Reading) · Range 400–5,000 ppm"
+        },
+        {
+          "label": "PM2.5 Detection",
+          "value": "Laser Scattering 0.3–10 Microns (2-Sec Refresh)"
+        },
+        {
+          "label": "Display Panel",
+          "value": "3.5-Inch Sloped High-Contrast Matte IPS Color LCD"
+        },
+        {
+          "label": "Smart Alerts",
+          "value": "2.4 GHz Wi-Fi App Push · Alexa, Google & Matter Hooks"
+        },
+        {
+          "label": "Power & Backup",
+          "value": "USB-C 5V Continuous + 3-Hr Internal Carry Battery"
+        },
+        {
+          "label": "Data Logging",
+          "value": "Free 12-Month Cloud Charts + CSV Spreadsheet Export"
+        },
+        {
+          "label": "Enclosure & Weight",
+          "value": "CNC Aluminum · 4.6 W x 3.2 H x 3.4 D in (0.78 lbs)"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does AirSense use a genuine NDIR optical CO2 sensor or cheap fake estimated VOC math?",
+          "answer": "It embeds a real photo-acoustic dual-beam NDIR CO2 optical sensor—meaning cooking alcohol steam or hand sanitizer fumes will not artificially crash or spike the CO2 reading."
+        },
+        {
+          "question": "Does it detect deadly carbon monoxide gas (CO) from a faulty furnace?",
+          "answer": "No! Carbon dioxide (CO2, what humans exhale in stuffy rooms) is completely different from toxic Carbon Monoxide (CO). Always keep certified UL wall Carbon Monoxide alarms installed independently near bedrooms and furnaces."
+        },
+        {
+          "question": "Can I turn the bright LCD screen dim or completely off while sleeping?",
+          "answer": "Yes—enable Scheduled Night Dim inside the app or tap the recessed top dim pad to fade the backlight down to subtle 5% amber or completely off overnight while monitoring continues."
+        },
+        {
+          "question": "Is a paid monthly app subscription needed to view 7-day or annual charts?",
+          "answer": "Zero subscription fees—full multi-month trend lines and raw CSV data exports inside the companion iOS/Android app remain 100% free."
+        }
+      ],
+      "relatedSameCategory": [
+        {
+          "slug": "aeropure-smart-hepa-air-purifier",
+          "url": "https://www.shoppingey.com/review/aeropure-smart-hepa-air-purifier",
+          "relevanceScore": 119.56,
+          "sharedTopics": [
+            "PM2",
+            "Air",
+            "and",
+            "Sensor"
+          ]
+        },
+        {
+          "slug": "aquaguard-smart-wifi-water-leak-detector-kit",
+          "url": "https://www.shoppingey.com/review/aquaguard-smart-wifi-water-leak-detector-kit",
+          "relevanceScore": 105.56,
+          "sharedTopics": [
+            "Wi-Fi",
+            "and",
+            "Sensors",
+            "Alert"
+          ]
+        },
+        {
+          "slug": "thermosense-smart-learning-thermostat",
+          "url": "https://www.shoppingey.com/review/thermosense-smart-learning-thermostat",
+          "relevanceScore": 103.5,
+          "sharedTopics": [
+            "Smart",
+            "Wi-Fi",
+            "and",
+            "Sensor"
           ]
         }
       ]
@@ -3557,14 +3687,14 @@
           ]
         },
         {
-          "slug": "basscore-bookshelf-powered-studio-monitors",
-          "url": "https://www.shoppingey.com/review/basscore-bookshelf-powered-studio-monitors",
-          "relevanceScore": 89.56,
+          "slug": "keycraft-wireless-mechanical-keyboard-75",
+          "url": "https://www.shoppingey.com/review/keycraft-wireless-mechanical-keyboard-75",
+          "relevanceScore": 96.78,
           "sharedTopics": [
+            "and",
             "Bluetooth",
             "USB-C",
-            "and",
-            "Active"
+            "Wireless"
           ]
         }
       ]
@@ -4857,14 +4987,14 @@
           ]
         },
         {
-          "slug": "acoustipro-anc-over-ear-wireless-headphones",
-          "url": "https://www.shoppingey.com/review/acoustipro-anc-over-ear-wireless-headphones",
-          "relevanceScore": 99.56,
+          "slug": "keycraft-wireless-mechanical-keyboard-75",
+          "url": "https://www.shoppingey.com/review/keycraft-wireless-mechanical-keyboard-75",
+          "relevanceScore": 100.78,
           "sharedTopics": [
-            "USB-C",
-            "Headphones",
             "and",
-            "5mm"
+            "Knob",
+            "USB-C",
+            "Keyboard"
           ]
         }
       ]
@@ -5117,14 +5247,14 @@
           ]
         },
         {
-          "slug": "crispview-16inch-2k-portable-usb-c-monitor",
-          "url": "https://www.shoppingey.com/review/crispview-16inch-2k-portable-usb-c-monitor",
-          "relevanceScore": 89.62,
+          "slug": "keycraft-wireless-mechanical-keyboard-75",
+          "url": "https://www.shoppingey.com/review/keycraft-wireless-mechanical-keyboard-75",
+          "relevanceScore": 93.78,
           "sharedTopics": [
             "and",
             "Aluminum",
-            "USB-C",
-            "CNC"
+            "Knob",
+            "volume"
           ]
         }
       ]
@@ -5236,6 +5366,17 @@
           ]
         },
         {
+          "slug": "keycraft-wireless-mechanical-keyboard-75",
+          "url": "https://www.shoppingey.com/review/keycraft-wireless-mechanical-keyboard-75",
+          "relevanceScore": 111.78,
+          "sharedTopics": [
+            "Bluetooth",
+            "Wireless",
+            "and",
+            "USB-C"
+          ]
+        },
+        {
           "slug": "acoustipro-anc-over-ear-wireless-headphones",
           "url": "https://www.shoppingey.com/review/acoustipro-anc-over-ear-wireless-headphones",
           "relevanceScore": 107.56,
@@ -5245,16 +5386,135 @@
             "and",
             "Audio"
           ]
+        }
+      ]
+    },
+    {
+      "slug": "keycraft-wireless-mechanical-keyboard-75",
+      "url": "https://www.shoppingey.com/review/keycraft-wireless-mechanical-keyboard-75",
+      "asin": "B0L2K7M4WP",
+      "categorySlug": "home-electronics",
+      "productName": "KeyCraft 75% Wireless Gasket-Mount Aluminum Mechanical Keyboard",
+      "reviewTitle": "KeyCraft 75% Wireless Mechanical Keyboard Review (2026): Quiet Thocky Feel & CNC Aluminum Build",
+      "editorialBadge": "Shoppingey Top Pick",
+      "priceTier": "Mid-Range",
+      "rating": 4.9,
+      "scoreOutOf10": 9.7,
+      "criteriaScores": {
+        "buildQuality": 9.8,
+        "performance": 9.7,
+        "value": 9.7,
+        "easeOfUse": 9.6,
+        "durability": 9.7
+      },
+      "lastUpdated": "2026-12-10",
+      "author": {
+        "name": "Elena Vance",
+        "role": "Senior Home Tech Editor"
+      },
+      "quickVerdict": "Brings boutique four-hundred-dollar custom keyboard acoustics and machined 6063 aluminum heft straight out of the box—pairing quiet factory-lubed tactile feel, zero-lag 1000Hz wireless response, and effortless QMK/VIA macOS-Windows switching.",
+      "highlights": [
+        "True Poron gasket-mount silicone socks isolate harsh aluminum plate pinging into deep creamy low-pitched thock",
+        "1000Hz 2.4GHz wireless USB receiver eliminates perceptible gaming/coding lag + switches across 3 Bluetooth hosts",
+        "Open-source QMK / VIA browser customization maps media knobs, macros, and layers cleanly with zero bloatware",
+        "Hot-swappable 5-pin PCB sockets let you swap silent linear or clicky switches in seconds without soldering irons",
+        "Massive 4,000mAh Li-Po cell powers ~240 typing hours with south-facing per-key RGB dimmed or turned off"
+      ],
+      "pros": [
+        "Dense 3.65-pound bead-blasted aluminum chassis stays rock-dead motionless across desks with crisp damped spacebar sound",
+        "Textured double-shot PBT keycaps completely resisted greasy finger shine after five intense writing weeks",
+        "Hardware rear toggle instantly flipped Cmd/Option legends neatly between MacBook Pro and Windows 11 desktops",
+        "Knurled steel upper-right rotary knob adjusted Zoom/Spotify volumes effortlessly without hunting F-keys"
+      ],
+      "cons": [
+        "CNC machined aluminum chassis weighs 3.65 lbs—planted bliss for desks, heavier if tossed into daily commuter backpacks",
+        "Zero backlit shine-through legends on opaque matte PBT keycaps (pairs best with overhead desk monitor light bars)",
+        "Requires pulling keycaps cleanly if swapping Windows keys onto included Mac Option/Command legends"
+      ],
+      "specs": [
+        {
+          "label": "Form Factor & Layout",
+          "value": "75% Compact (82 Keys + Machined Metal Rotary Knob)"
         },
         {
-          "slug": "lumebeam-1080p-portable-smart-projector",
-          "url": "https://www.shoppingey.com/review/lumebeam-1080p-portable-smart-projector",
-          "relevanceScore": 93.56,
+          "label": "Case & Mounting",
+          "value": "6063 CNC Bead-Blasted Aluminum · Poron Gasket Mount"
+        },
+        {
+          "label": "Switch Support",
+          "value": "5-Pin Hot-Swappable · Pre-Lubed Tactile Switches Included"
+        },
+        {
+          "label": "Keycap Material",
+          "value": "1.6mm Double-Shot Matte Oil-Resistant PBT (Win + Mac)"
+        },
+        {
+          "label": "Connectivity Modes",
+          "value": "2.4 GHz (1000Hz) + Bluetooth 5.3 (x3) + Braided USB-C"
+        },
+        {
+          "label": "Firmware & Mapping",
+          "value": "100% Open QMK & Browser VIA Remappable (No Bloat App)"
+        },
+        {
+          "label": "Battery & Runtime",
+          "value": "4,000 mAh Li-Po · Up to 240 Hrs (LED Off) / 60 Hrs RGB"
+        },
+        {
+          "label": "Dimensions & Weight",
+          "value": "12.7 W x 5.4 D x 1.25 H in · 3.65 lbs Solid Alloy"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does KeyCraft work properly with macOS Command and Option keys without awkward driver installs?",
+          "answer": "Yes! Flip the tactile physical switch along the rear rail to Mac mode and swap the four included macOS Command/Option PBT keycaps cleanly with the bundled wire puller."
+        },
+        {
+          "question": "Can I customize key macros or make the metal knob scrub video timelines instead of volume?",
+          "answer": "Yes—plug briefly via USB-C and open the official browser-based VIA configurator with zero installed background software to map macros, knob rotation, and layers directly onto onboard keyboard memory."
+        },
+        {
+          "question": "Will it sound annoyingly loud on work Zoom calls compared to blue clicky mechanical boards?",
+          "answer": "Not at all! Factory hand-lubed tactile switches suspended inside gasket foam produce a muted, satisfying warm low thock rather than sharp brittle plastic clicks."
+        },
+        {
+          "question": "What is hot-swappable and why does it matter years later?",
+          "answer": "If a single key switch wears out five years from now—or you want lighter silent keys—just pull that single key switch straight out with the included extractor tool and press a replacement switch in without soldering."
+        }
+      ],
+      "relatedSameCategory": [
+        {
+          "slug": "pulseboom-waterproof-bluetooth-speaker",
+          "url": "https://www.shoppingey.com/review/pulseboom-waterproof-bluetooth-speaker",
+          "relevanceScore": 109.62,
           "sharedTopics": [
-            "USB-C",
             "Bluetooth",
+            "Wireless",
             "and",
-            "stereo"
+            "USB-C"
+          ]
+        },
+        {
+          "slug": "clearcast-usbc-podcast-streaming-mic",
+          "url": "https://www.shoppingey.com/review/clearcast-usbc-podcast-streaming-mic",
+          "relevanceScore": 100.56,
+          "sharedTopics": [
+            "and",
+            "Knob",
+            "USB-C",
+            "Keyboard"
+          ]
+        },
+        {
+          "slug": "crispview-16inch-2k-portable-usb-c-monitor",
+          "url": "https://www.shoppingey.com/review/crispview-16inch-2k-portable-usb-c-monitor",
+          "relevanceScore": 96.62,
+          "sharedTopics": [
+            "Aluminum",
+            "and",
+            "CNC",
+            "USB-C"
           ]
         }
       ]
@@ -5507,14 +5767,14 @@
           ]
         },
         {
-          "slug": "frostcube-countertop-nugget-ice-maker",
-          "url": "https://www.shoppingey.com/review/frostcube-countertop-nugget-ice-maker",
-          "relevanceScore": 88.66,
+          "slug": "grampro-precision-digital-kitchen-scale",
+          "url": "https://www.shoppingey.com/review/grampro-precision-digital-kitchen-scale",
+          "relevanceScore": 88.72,
           "sharedTopics": [
+            "Espresso",
+            "AND",
             "Stainless",
-            "Cabinet",
-            "and",
-            "the"
+            "extraction"
           ]
         }
       ]
@@ -5745,9 +6005,20 @@
       ],
       "relatedSameCategory": [
         {
+          "slug": "grampro-precision-digital-kitchen-scale",
+          "url": "https://www.shoppingey.com/review/grampro-precision-digital-kitchen-scale",
+          "relevanceScore": 94.72,
+          "sharedTopics": [
+            "AND",
+            "oven",
+            "Stainless",
+            "Sensor"
+          ]
+        },
+        {
           "slug": "aerovanc-crispduo-8qt-dual-basket-air-fryer",
           "url": "https://www.shoppingey.com/review/aerovanc-crispduo-8qt-dual-basket-air-fryer",
-          "relevanceScore": 88.72,
+          "relevanceScore": 89.72,
           "sharedTopics": [
             "and",
             "Air",
@@ -5764,17 +6035,6 @@
             "Waterproof",
             "Temp",
             "App"
-          ]
-        },
-        {
-          "slug": "hearthcast-6qt-enameled-cast-iron-dutch-oven",
-          "url": "https://www.shoppingey.com/review/hearthcast-6qt-enameled-cast-iron-dutch-oven",
-          "relevanceScore": 68.72,
-          "sharedTopics": [
-            "Oven",
-            "and",
-            "Stainless",
-            "Temp"
           ]
         }
       ]
@@ -6005,6 +6265,17 @@
       ],
       "relatedSameCategory": [
         {
+          "slug": "grampro-precision-digital-kitchen-scale",
+          "url": "https://www.shoppingey.com/review/grampro-precision-digital-kitchen-scale",
+          "relevanceScore": 123.72,
+          "sharedTopics": [
+            "AND",
+            "Espresso",
+            "Stainless",
+            "Timer"
+          ]
+        },
+        {
           "slug": "whipcraft-6qt-digital-stand-mixer",
           "url": "https://www.shoppingey.com/review/whipcraft-6qt-digital-stand-mixer",
           "relevanceScore": 112.72,
@@ -6024,17 +6295,6 @@
             "Stainless",
             "Steel",
             "the"
-          ]
-        },
-        {
-          "slug": "coldpress-slow-masticating-vertical-juicer",
-          "url": "https://www.shoppingey.com/review/coldpress-slow-masticating-vertical-juicer",
-          "relevanceScore": 93.62,
-          "sharedTopics": [
-            "and",
-            "Hopper",
-            "the",
-            "Chute"
           ]
         }
       ]
@@ -6157,14 +6417,14 @@
           ]
         },
         {
-          "slug": "steamrise-fuzzy-logic-rice-cooker",
-          "url": "https://www.shoppingey.com/review/steamrise-fuzzy-logic-rice-cooker",
-          "relevanceScore": 88.66,
+          "slug": "grampro-precision-digital-kitchen-scale",
+          "url": "https://www.shoppingey.com/review/grampro-precision-digital-kitchen-scale",
+          "relevanceScore": 89.72,
           "sharedTopics": [
-            "Lid",
-            "and",
-            "Brown",
-            "Stainless"
+            "Stainless",
+            "AND",
+            "oven",
+            "baking"
           ]
         }
       ]
@@ -6267,7 +6527,7 @@
         {
           "slug": "aerovanc-crispduo-8qt-dual-basket-air-fryer",
           "url": "https://www.shoppingey.com/review/aerovanc-crispduo-8qt-dual-basket-air-fryer",
-          "relevanceScore": 107.72,
+          "relevanceScore": 109.72,
           "sharedTopics": [
             "Air",
             "and",
@@ -6406,6 +6666,17 @@
           ]
         },
         {
+          "slug": "grampro-precision-digital-kitchen-scale",
+          "url": "https://www.shoppingey.com/review/grampro-precision-digital-kitchen-scale",
+          "relevanceScore": 98.72,
+          "sharedTopics": [
+            "AND",
+            "Stainless",
+            "waterproof",
+            "Timer"
+          ]
+        },
+        {
           "slug": "steamrise-fuzzy-logic-rice-cooker",
           "url": "https://www.shoppingey.com/review/steamrise-fuzzy-logic-rice-cooker",
           "relevanceScore": 96.66,
@@ -6414,17 +6685,6 @@
             "Steam",
             "Stainless",
             "the"
-          ]
-        },
-        {
-          "slug": "cremapro-15-bar-espresso-machine-grinder",
-          "url": "https://www.shoppingey.com/review/cremapro-15-bar-espresso-machine-grinder",
-          "relevanceScore": 88.62,
-          "sharedTopics": [
-            "Stainless",
-            "Wand",
-            "and",
-            "Steam"
           ]
         }
       ]
@@ -6926,6 +7186,17 @@
           ]
         },
         {
+          "slug": "grampro-precision-digital-kitchen-scale",
+          "url": "https://www.shoppingey.com/review/grampro-precision-digital-kitchen-scale",
+          "relevanceScore": 110.72,
+          "sharedTopics": [
+            "Timer",
+            "Stainless",
+            "AND",
+            "Digital"
+          ]
+        },
+        {
           "slug": "coldpress-slow-masticating-vertical-juicer",
           "url": "https://www.shoppingey.com/review/coldpress-slow-masticating-vertical-juicer",
           "relevanceScore": 96.62,
@@ -6934,17 +7205,6 @@
             "and",
             "DC",
             "Motor"
-          ]
-        },
-        {
-          "slug": "frostcube-countertop-nugget-ice-maker",
-          "url": "https://www.shoppingey.com/review/frostcube-countertop-nugget-ice-maker",
-          "relevanceScore": 94.66,
-          "sharedTopics": [
-            "Stainless",
-            "lbs",
-            "Speed",
-            "Front"
           ]
         }
       ]
@@ -7056,6 +7316,17 @@
           ]
         },
         {
+          "slug": "grampro-precision-digital-kitchen-scale",
+          "url": "https://www.shoppingey.com/review/grampro-precision-digital-kitchen-scale",
+          "relevanceScore": 97.72,
+          "sharedTopics": [
+            "AND",
+            "Timer",
+            "Stainless",
+            "the"
+          ]
+        },
+        {
           "slug": "steepcraft-thermal-carafe-coffee-maker",
           "url": "https://www.shoppingey.com/review/steepcraft-thermal-carafe-coffee-maker",
           "relevanceScore": 94.66,
@@ -7064,17 +7335,6 @@
             "Thermal",
             "and",
             "24-Hour"
-          ]
-        },
-        {
-          "slug": "brewcraft-precision-gooseneck-electric-kettle",
-          "url": "https://www.shoppingey.com/review/brewcraft-precision-gooseneck-electric-kettle",
-          "relevanceScore": 91.56,
-          "sharedTopics": [
-            "and",
-            "the",
-            "Warm",
-            "Hold"
           ]
         }
       ]
@@ -7446,6 +7706,17 @@
           ]
         },
         {
+          "slug": "grampro-precision-digital-kitchen-scale",
+          "url": "https://www.shoppingey.com/review/grampro-precision-digital-kitchen-scale",
+          "relevanceScore": 94.72,
+          "sharedTopics": [
+            "Stainless",
+            "lbs",
+            "AND",
+            "Brushed"
+          ]
+        },
+        {
           "slug": "coldpress-slow-masticating-vertical-juicer",
           "url": "https://www.shoppingey.com/review/coldpress-slow-masticating-vertical-juicer",
           "relevanceScore": 89.62,
@@ -7455,16 +7726,135 @@
             "and",
             "stainless"
           ]
+        }
+      ]
+    },
+    {
+      "slug": "grampro-precision-digital-kitchen-scale",
+      "url": "https://www.shoppingey.com/review/grampro-precision-digital-kitchen-scale",
+      "asin": "B0L3S9G2VN",
+      "categorySlug": "home-kitchen",
+      "productName": "GramPro Rechargeable 0.1g Precision Digital Kitchen & Coffee Scale",
+      "reviewTitle": "GramPro 0.1g Digital Kitchen Scale Review (2026): Waterproof Stainless Speed & Auto Shot Timer",
+      "editorialBadge": "Best Value",
+      "priceTier": "Budget-Friendly",
+      "rating": 4.9,
+      "scoreOutOf10": 9.6,
+      "criteriaScores": {
+        "buildQuality": 9.6,
+        "performance": 9.8,
+        "value": 9.7,
+        "easeOfUse": 9.7,
+        "durability": 9.5
+      },
+      "lastUpdated": "2026-12-10",
+      "author": {
+        "name": "Elena Vance",
+        "role": "Lead Kitchen & Culinary Editor"
+      },
+      "quickVerdict": "Retires frustrating sluggish button-cell cooking scales and separate tiny coffee timers simultaneously—combining instantaneous 0.1g sourdough yeast and espresso dosing accuracy inside an IPX5 waterproof stainless pan roomy enough for big 22-pound mixing bowls.",
+      "highlights": [
+        "Reads tiny 0.1g espresso doses, kosher salt, and active dry yeast just cleanly as heavy 10kg (22 lb) soup stockpots",
+        "Instantaneous load-cell refresh updates live grams cleanly as slow pour-over water hits dripper cones without overshoot lag",
+        "Built-in Auto-Tare & Auto-Timer tracks pour-over blooms and espresso extraction pulls simultaneously",
+        "Recessed backlit crisp white LCD display stays clearly readable even underneath wide flared stainless baking bowls",
+        "USB-C rechargeable lithium cell runs ~6 months daily coffee & baking use without hunting coin batteries"
+      ],
+      "pros": [
+        "Matched calibrated 50g and 500g reference test weights spot-on (50.0g and 500.0g) with zero jitter drift",
+        "Generous elongated front display bezel extends clear past standard 10-inch Stand Mixer bowls so digits never get hidden",
+        "Removable textured heatproof silicone mat peels flat cleanly to wipe espresso dribbles or scorch-hot pour-over kettles",
+        "Capacitive sealed Tare/Mode controls responded cleanly even with flour-dusted fingertips"
+      ],
+      "cons": [
+        "Always set onto flat rigid countertops (resting over soft silicone drying mats or uneven tile seams wobbles load feet)",
+        "Auto-off timer pauses after 4 minutes idle during normal baking weighing (can override smoothly up to 15 min inside Timer mode)",
+        "Submerging the entire unit deep inside sink dishwater is still off-limits despite IPX5 rinse splash seals"
+      ],
+      "specs": [
+        {
+          "label": "Capacity & Increment",
+          "value": "0.3g to 10,000g (22 lbs) · Precise 0.1g Resolution"
         },
         {
-          "slug": "crispbake-smart-countertop-toaster-oven",
-          "url": "https://www.shoppingey.com/review/crispbake-smart-countertop-toaster-oven",
-          "relevanceScore": 88.66,
+          "label": "Measurement Units",
+          "value": "Grams (g), Ounces (oz), Pounds:Oz, Milliliters (ml)"
+        },
+        {
+          "label": "Built-In Barista Timer",
+          "value": "Dual Auto-Start Espresso Shot & Pour-Over Flow Timer"
+        },
+        {
+          "label": "Water Resistance",
+          "value": "IPX5 Splash-Sealed + Removable Matte Silicone Heat Pad"
+        },
+        {
+          "label": "Response Speed",
+          "value": "50ms Instant High-Precision Strain Gauge Sensor"
+        },
+        {
+          "label": "Power Supply",
+          "value": "Built-In 800 mAh Li-Ion · USB-C Charge (~6 Mo Runtime)"
+        },
+        {
+          "label": "Display Visibility",
+          "value": "Extended Front Angled High-Contrast White Backlit LCD"
+        },
+        {
+          "label": "Footprint & Weight",
+          "value": "8.2 L x 6.1 W x 1.05 H in · 1.18 lbs Brushed 304 Stainless"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does GramPro measure tiny 0.1g espresso salt/yeast weights AND heavy 15-lb Dutch ovens cleanly?",
+          "answer": "Yes! Unlike flimsy jewelry scales capped at 500 grams, its industrial dual-range load cell stays dead accurate to 0.1g across spice jars AND holds full 10 kg (22 lb) soup stockpots comfortably."
+        },
+        {
+          "question": "How does the Auto-Start espresso coffee timer feature work?",
+          "answer": "Tap the Mode pad to switch into Barista Flow mode—setting an empty espresso cup down tares automatically to 0.0g, and the timer starts counting automatically the second espresso drops or kettle water touches grounds."
+        },
+        {
+          "question": "Can baking bowls block the weight screen while pouring flour?",
+          "answer": "Because GramPro extends its tilted readout apron forward well ahead of the brushed stainless platform, even large 10-inch stand mixer bowls leave every number clearly legible."
+        },
+        {
+          "question": "What happens if I spill coffee or maple syrup across the top panel?",
+          "answer": "Peel off the flexible black silicone mat, rinse it under warm sink water, and wipe the sealed IPX5 stainless deck cleanly with a damp towel (avoid dumping the unit underwater inside dish tubs)."
+        }
+      ],
+      "relatedSameCategory": [
+        {
+          "slug": "millstone-48-setting-conical-burr-coffee-grinder",
+          "url": "https://www.shoppingey.com/review/millstone-48-setting-conical-burr-coffee-grinder",
+          "relevanceScore": 123.72,
           "sharedTopics": [
-            "Stainless",
-            "lbs",
             "and",
-            "cabinets"
+            "Espresso",
+            "Stainless",
+            "Timer"
+          ]
+        },
+        {
+          "slug": "whipcraft-6qt-digital-stand-mixer",
+          "url": "https://www.shoppingey.com/review/whipcraft-6qt-digital-stand-mixer",
+          "relevanceScore": 110.72,
+          "sharedTopics": [
+            "Timer",
+            "Stainless",
+            "and",
+            "Digital"
+          ]
+        },
+        {
+          "slug": "rapidheat-1800w-portable-induction-cooktop",
+          "url": "https://www.shoppingey.com/review/rapidheat-1800w-portable-induction-cooktop",
+          "relevanceScore": 104.56,
+          "sharedTopics": [
+            "and",
+            "Timer",
+            "Heavy",
+            "stainless"
           ]
         }
       ]
@@ -8085,6 +8475,17 @@
       ],
       "relatedSameCategory": [
         {
+          "slug": "tierrastone-travertine-linen-table-lamp",
+          "url": "https://www.shoppingey.com/review/tierrastone-travertine-linen-table-lamp",
+          "relevanceScore": 176.72,
+          "sharedTopics": [
+            "Brass",
+            "Linen",
+            "Natural",
+            "Drum"
+          ]
+        },
+        {
           "slug": "canehalo-woven-rattan-drum-pendant-light",
           "url": "https://www.shoppingey.com/review/canehalo-woven-rattan-drum-pendant-light",
           "relevanceScore": 169.72,
@@ -8104,17 +8505,6 @@
             "Brushed",
             "Bulb",
             "LED"
-          ]
-        },
-        {
-          "slug": "hearthaura-brass-glass-hurricane-lantern-set",
-          "url": "https://www.shoppingey.com/review/hearthaura-brass-glass-hurricane-lantern-set",
-          "relevanceScore": 118.56,
-          "sharedTopics": [
-            "Brass",
-            "Brushed",
-            "Base",
-            "and"
           ]
         }
       ]
@@ -8616,6 +9006,17 @@
           ]
         },
         {
+          "slug": "tierrastone-travertine-linen-table-lamp",
+          "url": "https://www.shoppingey.com/review/tierrastone-travertine-linen-table-lamp",
+          "relevanceScore": 92.72,
+          "sharedTopics": [
+            "and",
+            "Travertine",
+            "ceramic",
+            "Stone"
+          ]
+        },
+        {
           "slug": "oakridge-floating-walnut-wall-shelves-set",
           "url": "https://www.shoppingey.com/review/oakridge-floating-walnut-wall-shelves-set",
           "relevanceScore": 83.5,
@@ -8624,17 +9025,6 @@
             "ceramic",
             "Set",
             "Wall"
-          ]
-        },
-        {
-          "slug": "cloudweave-boucle-living-room-pouf",
-          "url": "https://www.shoppingey.com/review/cloudweave-boucle-living-room-pouf",
-          "relevanceScore": 80.66,
-          "sharedTopics": [
-            "and",
-            "Foam",
-            "Oak",
-            "lbs"
           ]
         }
       ]
@@ -9006,6 +9396,17 @@
           ]
         },
         {
+          "slug": "tierrastone-travertine-linen-table-lamp",
+          "url": "https://www.shoppingey.com/review/tierrastone-travertine-linen-table-lamp",
+          "relevanceScore": 115.72,
+          "sharedTopics": [
+            "Brass",
+            "and",
+            "Base",
+            "Brushed"
+          ]
+        },
+        {
           "slug": "archview-brushed-gold-arched-wall-mirror",
           "url": "https://www.shoppingey.com/review/archview-brushed-gold-arched-wall-mirror",
           "relevanceScore": 108.66,
@@ -9014,17 +9415,6 @@
             "Brushed",
             "Glass",
             "and"
-          ]
-        },
-        {
-          "slug": "alabasterhalo-marble-wall-sconce",
-          "url": "https://www.shoppingey.com/review/alabasterhalo-marble-wall-sconce",
-          "relevanceScore": 107.72,
-          "sharedTopics": [
-            "Brass",
-            "Brushed",
-            "and",
-            "LED"
           ]
         }
       ]
@@ -9138,7 +9528,7 @@
         {
           "slug": "terralinen-belgian-waffle-throw-cushion-set",
           "url": "https://www.shoppingey.com/review/terralinen-belgian-waffle-throw-cushion-set",
-          "relevanceScore": 77.56,
+          "relevanceScore": 78.56,
           "sharedTopics": [
             "and",
             "Weave",
@@ -9255,6 +9645,17 @@
       ],
       "relatedSameCategory": [
         {
+          "slug": "tierrastone-travertine-linen-table-lamp",
+          "url": "https://www.shoppingey.com/review/tierrastone-travertine-linen-table-lamp",
+          "relevanceScore": 170.72,
+          "sharedTopics": [
+            "Brass",
+            "Stone",
+            "Solid",
+            "Natural"
+          ]
+        },
+        {
           "slug": "lumaarc-brass-linen-floor-lamp",
           "url": "https://www.shoppingey.com/review/lumaarc-brass-linen-floor-lamp",
           "relevanceScore": 153.56,
@@ -9274,17 +9675,6 @@
             "Natural",
             "bulb",
             "Solid"
-          ]
-        },
-        {
-          "slug": "velvetglow-rechargeable-picture-wall-light",
-          "url": "https://www.shoppingey.com/review/velvetglow-rechargeable-picture-wall-light",
-          "relevanceScore": 116.66,
-          "sharedTopics": [
-            "Brass",
-            "2700K",
-            "Brushed",
-            "Wall"
           ]
         }
       ]
@@ -9515,6 +9905,17 @@
       ],
       "relatedSameCategory": [
         {
+          "slug": "tierrastone-travertine-linen-table-lamp",
+          "url": "https://www.shoppingey.com/review/tierrastone-travertine-linen-table-lamp",
+          "relevanceScore": 206.72,
+          "sharedTopics": [
+            "Brass",
+            "Drum",
+            "Linen",
+            "Natural"
+          ]
+        },
+        {
           "slug": "lumaarc-brass-linen-floor-lamp",
           "url": "https://www.shoppingey.com/review/lumaarc-brass-linen-floor-lamp",
           "relevanceScore": 169.56,
@@ -9534,17 +9935,6 @@
             "Natural",
             "Bulb",
             "Solid"
-          ]
-        },
-        {
-          "slug": "velvetglow-rechargeable-picture-wall-light",
-          "url": "https://www.shoppingey.com/review/velvetglow-rechargeable-picture-wall-light",
-          "relevanceScore": 109.66,
-          "sharedTopics": [
-            "Brass",
-            "and",
-            "CRI",
-            "Light"
           ]
         }
       ]
@@ -9680,6 +10070,136 @@
       ]
     },
     {
+      "slug": "tierrastone-travertine-linen-table-lamp",
+      "url": "https://www.shoppingey.com/review/tierrastone-travertine-linen-table-lamp",
+      "asin": "B0L4T6M9JP",
+      "categorySlug": "home-decor",
+      "productName": "TierraStone Honed Travertine & Pleated Linen Drum Table Lamp",
+      "reviewTitle": "TierraStone Travertine Table Lamp Review (2026): Real Natural Stone Heft & Warm Pleated Glow",
+      "editorialBadge": "Editor Tested",
+      "priceTier": "Mid-Range",
+      "rating": 4.9,
+      "scoreOutOf10": 9.6,
+      "criteriaScores": {
+        "buildQuality": 9.7,
+        "performance": 9.6,
+        "value": 9.5,
+        "easeOfUse": 9.6,
+        "durability": 9.7
+      },
+      "lastUpdated": "2026-12-10",
+      "author": {
+        "name": "Clara Lindqvist",
+        "role": "Home Decor & Lighting Editor"
+      },
+      "quickVerdict": "Brings museum gallery presence to ordinary oak nightstands and entry consoles—pairing an eleven-pound column of genuine porous natural travertine stone and solid antique brass hardware with a pleated oat linen drum that casts calm evening glow.",
+      "highlights": [
+        "Authentic carved solid natural travertine stone column—zero hollow painted resin or flimsy ceramic imitation",
+        "Stepless rotary brass socket dimmer dials cleanly from soft candlelit bedtime amber up to bright page-reading clarity",
+        "Tailored hard-back oatmeal box-pleated linen shade hides exposed harp hardware completely cleanly from eye level",
+        "Heavy 11.4-pound low center of gravity stays completely tip-resistant even around tail-wagging golden retrievers",
+        "Braided natural linen 72-inch power cord keeps unsightly shiny plastic black wires off curated console tables"
+      ],
+      "pros": [
+        "Real geological travertine pores & subtle fossil mineral veins made each lamp look genuinely heirloom bespoke",
+        "Built-in brass stepless dimmer knob worked silently without high-pitched humming using a standard dimmable 2700K LED bulb",
+        "22.5-inch height and 13.5-inch pleated drum balanced effortlessly atop 14-inch narrow entryway console tables",
+        "Felt bottom pad prevented stone grit from scuffing lacquered walnut credenzas"
+      ],
+      "cons": [
+        "Natural unsealed travertine is real mineral stone (keep oily essential oils or coffee cups safely clear of the column top)",
+        "Because every stone slab shows unique organic pores and color warmth, pairing two nightstands varies subtly naturally",
+        "Shipped flat-assembled shade clips neatly onto the top UNO ring (add your preferred dimmable A19 2700K LED bulb)"
+      ],
+      "specs": [
+        {
+          "label": "Column Material",
+          "value": "100% Solid Natural Honed Porous Travertine Stone"
+        },
+        {
+          "label": "Metal & Switch",
+          "value": "Brushed Antique Brass Collar + Stepless Neck Dimmer"
+        },
+        {
+          "label": "Shade Geometry",
+          "value": "13.5 Dia x 9.5 H in Box-Pleated Oat Linen Drum"
+        },
+        {
+          "label": "Total Dimensions",
+          "value": "22.5 H x 13.5 Dia in (Base Cylinder 5.2 in Wide)"
+        },
+        {
+          "label": "Bulb Compatibility",
+          "value": "Standard E26 Dimmable LED (Max 15W LED / 60W Incand)"
+        },
+        {
+          "label": "Power Cord Spec",
+          "value": "72-Inch Woven Neutral Linen Cloth Cord (2-Prong Polarized)"
+        },
+        {
+          "label": "Furniture Safe Base",
+          "value": "Full Recessed Dark Wool Felt Protective Under-Pad"
+        },
+        {
+          "label": "Total Weight",
+          "value": "11.4 lbs Natural Solid Stone Ballast"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is the stone column genuinely solid cut natural travertine stone or heavy plastic resin?",
+          "answer": "It is carved cleanly from real solid porous travertine limestone (roughly 11.4 pounds total), showing natural organic mineral voids and warm beige geological texture rather than repeating resin mold seams."
+        },
+        {
+          "question": "Can I use a smart Matter Wi-Fi lightbulb with the built-in brass dimmer switch?",
+          "answer": "Turn the brass rotary dimmer strictly to 100% Full On whenever using Wi-Fi smart bulbs (since smart bulbs control brightness digitally inside their electronics)—for standard dimmable 2700K LEDs, the rotary brass dimmer sweeps smoothly from 10% to 100%."
+        },
+        {
+          "question": "Are lightbulbs included inside the shipping box?",
+          "answer": "A standard E26 dimmable bulb is sold separately so you can pick your ideal 2700K warm or 3000K soft white dimmable A19 LED output (be sure to pick a dimmable-rated LED bulb!)."
+        },
+        {
+          "question": "How narrow of an entryway console table or nightstand can hold TierraStone safely?",
+          "answer": "With its tight 5.2-inch stone base diameter and balanced 13.5-inch linen drum, it fits effortlessly atop consoles as slender as 11–12 inches deep without looking overcrowded."
+        }
+      ],
+      "relatedSameCategory": [
+        {
+          "slug": "canehalo-woven-rattan-drum-pendant-light",
+          "url": "https://www.shoppingey.com/review/canehalo-woven-rattan-drum-pendant-light",
+          "relevanceScore": 204.72,
+          "sharedTopics": [
+            "Brass",
+            "Drum",
+            "Linen",
+            "Natural"
+          ]
+        },
+        {
+          "slug": "lumaarc-brass-linen-floor-lamp",
+          "url": "https://www.shoppingey.com/review/lumaarc-brass-linen-floor-lamp",
+          "relevanceScore": 176.56,
+          "sharedTopics": [
+            "Brass",
+            "Linen",
+            "Natural",
+            "Drum"
+          ]
+        },
+        {
+          "slug": "alabasterhalo-marble-wall-sconce",
+          "url": "https://www.shoppingey.com/review/alabasterhalo-marble-wall-sconce",
+          "relevanceScore": 170.72,
+          "sharedTopics": [
+            "Brass",
+            "Stone",
+            "Solid",
+            "Natural"
+          ]
+        }
+      ]
+    },
+    {
       "slug": "lasersight-digital-laser-distance-measure",
       "url": "https://www.shoppingey.com/review/lasersight-digital-laser-distance-measure",
       "asin": "B076C3TB8P",
@@ -9799,7 +10319,7 @@
         {
           "slug": "studscan-pro-deep-wall-scanner-detector",
           "url": "https://www.shoppingey.com/review/studscan-pro-deep-wall-scanner-detector",
-          "relevanceScore": 78.72,
+          "relevanceScore": 79.72,
           "sharedTopics": [
             "and",
             "Calibration",
@@ -9907,7 +10427,7 @@
         {
           "slug": "torqimpact-20v-brushless-impact-driver",
           "url": "https://www.shoppingey.com/review/torqimpact-20v-brushless-impact-driver",
-          "relevanceScore": 122.72,
+          "relevanceScore": 119.72,
           "sharedTopics": [
             "screws",
             "Torque",
@@ -10048,7 +10568,7 @@
         {
           "slug": "lasersight-digital-laser-distance-measure",
           "url": "https://www.shoppingey.com/review/lasersight-digital-laser-distance-measure",
-          "relevanceScore": 76.56,
+          "relevanceScore": 77.56,
           "sharedTopics": [
             "and",
             "Calibration",
@@ -10059,7 +10579,7 @@
         {
           "slug": "levelline-green-beam-cross-laser-level",
           "url": "https://www.shoppingey.com/review/levelline-green-beam-cross-laser-level",
-          "relevanceScore": 71.66,
+          "relevanceScore": 72.66,
           "sharedTopics": [
             "and",
             "calibration",
@@ -10427,7 +10947,7 @@
         {
           "slug": "studscan-pro-deep-wall-scanner-detector",
           "url": "https://www.shoppingey.com/review/studscan-pro-deep-wall-scanner-detector",
-          "relevanceScore": 71.72,
+          "relevanceScore": 70.72,
           "sharedTopics": [
             "and",
             "AC",
@@ -10438,12 +10958,12 @@
         {
           "slug": "lasersight-digital-laser-distance-measure",
           "url": "https://www.shoppingey.com/review/lasersight-digital-laser-distance-measure",
-          "relevanceScore": 71.56,
+          "relevanceScore": 67.56,
           "sharedTopics": [
             "and",
             "Measure",
             "Digital",
-            "Backlit"
+            "Meters"
           ]
         },
         {
@@ -10452,8 +10972,8 @@
           "relevanceScore": 67.56,
           "sharedTopics": [
             "and",
-            "Digital",
             "OLED",
+            "Digital",
             "Accuracy"
           ]
         }
@@ -10566,6 +11086,17 @@
           ]
         },
         {
+          "slug": "edgegrind-20v-brushless-angle-grinder",
+          "url": "https://www.shoppingey.com/review/edgegrind-20v-brushless-angle-grinder",
+          "relevanceScore": 163.72,
+          "sharedTopics": [
+            "Battery",
+            "Brushless",
+            "and",
+            "0Ah"
+          ]
+        },
+        {
           "slug": "oscilpro-20v-brushless-oscillating-multi-tool",
           "url": "https://www.shoppingey.com/review/oscilpro-20v-brushless-oscillating-multi-tool",
           "relevanceScore": 159.66,
@@ -10574,17 +11105,6 @@
             "and",
             "0Ah",
             "Brushless"
-          ]
-        },
-        {
-          "slug": "flexvac-20v-hepa-cordless-shop-vacuum",
-          "url": "https://www.shoppingey.com/review/flexvac-20v-hepa-cordless-shop-vacuum",
-          "relevanceScore": 130.5,
-          "sharedTopics": [
-            "and",
-            "20V",
-            "dust",
-            "0Ah"
           ]
         }
       ]
@@ -10687,18 +11207,18 @@
         {
           "slug": "torqpro-20v-brushless-cordless-drill-kit",
           "url": "https://www.shoppingey.com/review/torqpro-20v-brushless-cordless-drill-kit",
-          "relevanceScore": 173.5,
+          "relevanceScore": 172.5,
           "sharedTopics": [
             "Brushless",
             "Chuck",
-            "and",
-            "20V"
+            "20V",
+            "and"
           ]
         },
         {
           "slug": "snapcut-20v-brushless-reciprocating-saw",
           "url": "https://www.shoppingey.com/review/snapcut-20v-brushless-reciprocating-saw",
-          "relevanceScore": 137.66,
+          "relevanceScore": 139.66,
           "sharedTopics": [
             "Brushless",
             "20V",
@@ -10709,7 +11229,7 @@
         {
           "slug": "precisionbit-electric-screwdriver-repair-kit",
           "url": "https://www.shoppingey.com/review/precisionbit-electric-screwdriver-repair-kit",
-          "relevanceScore": 122.66,
+          "relevanceScore": 119.66,
           "sharedTopics": [
             "screws",
             "Torque",
@@ -11099,7 +11619,7 @@
         {
           "slug": "torqimpact-20v-brushless-impact-driver",
           "url": "https://www.shoppingey.com/review/torqimpact-20v-brushless-impact-driver",
-          "relevanceScore": 135.72,
+          "relevanceScore": 137.72,
           "sharedTopics": [
             "Brushless",
             "20V",
@@ -11335,6 +11855,17 @@
       ],
       "relatedSameCategory": [
         {
+          "slug": "edgegrind-20v-brushless-angle-grinder",
+          "url": "https://www.shoppingey.com/review/edgegrind-20v-brushless-angle-grinder",
+          "relevanceScore": 191.72,
+          "sharedTopics": [
+            "Brake",
+            "Brushless",
+            "and",
+            "the"
+          ]
+        },
+        {
           "slug": "orbitsmooth-20v-brushless-orbital-sander",
           "url": "https://www.shoppingey.com/review/orbitsmooth-20v-brushless-orbital-sander",
           "relevanceScore": 164.66,
@@ -11354,17 +11885,6 @@
             "Brushless",
             "20V",
             "Shoe"
-          ]
-        },
-        {
-          "slug": "drivepro-20v-brushless-brad-nailer",
-          "url": "https://www.shoppingey.com/review/drivepro-20v-brushless-brad-nailer",
-          "relevanceScore": 141.72,
-          "sharedTopics": [
-            "and",
-            "the",
-            "20V",
-            "Brushless"
           ]
         }
       ]
@@ -11606,25 +12126,25 @@
           ]
         },
         {
+          "slug": "edgegrind-20v-brushless-angle-grinder",
+          "url": "https://www.shoppingey.com/review/edgegrind-20v-brushless-angle-grinder",
+          "relevanceScore": 71.72,
+          "sharedTopics": [
+            "and",
+            "steel",
+            "Brake",
+            "the"
+          ]
+        },
+        {
           "slug": "oscilpro-20v-brushless-oscillating-multi-tool",
           "url": "https://www.shoppingey.com/review/oscilpro-20v-brushless-oscillating-multi-tool",
-          "relevanceScore": 68.66,
+          "relevanceScore": 64.66,
           "sharedTopics": [
             "and",
             "Blade",
             "Swing",
             "Arc"
-          ]
-        },
-        {
-          "slug": "drivepro-20v-brushless-brad-nailer",
-          "url": "https://www.shoppingey.com/review/drivepro-20v-brushless-brad-nailer",
-          "relevanceScore": 61.72,
-          "sharedTopics": [
-            "and",
-            "the",
-            "clear",
-            "finish"
           ]
         }
       ]
@@ -11747,14 +12267,14 @@
           ]
         },
         {
-          "slug": "cleancut-20v-brushless-circular-saw",
-          "url": "https://www.shoppingey.com/review/cleancut-20v-brushless-circular-saw",
-          "relevanceScore": 135.72,
+          "slug": "edgegrind-20v-brushless-angle-grinder",
+          "url": "https://www.shoppingey.com/review/edgegrind-20v-brushless-angle-grinder",
+          "relevanceScore": 145.72,
           "sharedTopics": [
-            "Blade",
+            "Brushless",
             "and",
-            "20V",
-            "Brushless"
+            "Battery",
+            "20V"
           ]
         }
       ]
@@ -11866,6 +12386,17 @@
           ]
         },
         {
+          "slug": "edgegrind-20v-brushless-angle-grinder",
+          "url": "https://www.shoppingey.com/review/edgegrind-20v-brushless-angle-grinder",
+          "relevanceScore": 123.72,
+          "sharedTopics": [
+            "and",
+            "Brushless",
+            "the",
+            "Tool-Free"
+          ]
+        },
+        {
           "slug": "orbitsmooth-20v-brushless-orbital-sander",
           "url": "https://www.shoppingey.com/review/orbitsmooth-20v-brushless-orbital-sander",
           "relevanceScore": 119.66,
@@ -11875,15 +12406,134 @@
             "20V",
             "Brushless"
           ]
+        }
+      ]
+    },
+    {
+      "slug": "edgegrind-20v-brushless-angle-grinder",
+      "url": "https://www.shoppingey.com/review/edgegrind-20v-brushless-angle-grinder",
+      "asin": "B0L5G4C7RW",
+      "categorySlug": "tools",
+      "productName": "EdgeGrind 20V Brushless 4.5-Inch Paddle-Switch Cordless Angle Grinder",
+      "reviewTitle": "EdgeGrind 20V 4.5-Inch Angle Grinder Review (2026): 9,000 RPM Torque & Anti-Kickback Brake",
+      "editorialBadge": "Shoppingey Top Pick",
+      "priceTier": "Mid-Range",
+      "rating": 4.9,
+      "scoreOutOf10": 9.6,
+      "criteriaScores": {
+        "buildQuality": 9.6,
+        "performance": 9.7,
+        "value": 9.6,
+        "easeOfUse": 9.6,
+        "durability": 9.6
+      },
+      "lastUpdated": "2026-12-10",
+      "author": {
+        "name": "David Kowalski",
+        "role": "Workshop & Power Tools Editor"
+      },
+      "quickVerdict": "Brings pro-grade electronic safety braking and brisk 9,000 RPM brushless cutting muscle cordless everywhere outdoors—stopping wheels cold in under two seconds the instant you release the paddle while powering swiftly through rusted bolts, steel pipe, and ceramic tile.",
+      "highlights": [
+        "Instant electronic safety brake halts fast-spinning cut-off wheels inside ~1.8 seconds instead of coasting 12 seconds",
+        "Anti-pinch kickback sensor shuts torque off immediately if thick masonry or steel pinches a bound disc",
+        "Dead-man paddle switch stops power automatically if you drop grip—safer than sticky locking slide switches",
+        "1-second spring lever rotates the solid steel spark guard cleanly away from hands without hunting screwdrivers",
+        "Slide-out stainless intake dust filters keep iron filings and masonry grit cleanly off sensitive internal windings"
+      ],
+      "pros": [
+        "Sliced six pieces of 1/2-inch cold-rolled steel rebar and four seized trailer hitch U-bolts cleanly on one 4.0Ah battery",
+        "1.8-second regenerative disc brake felt dramatically safer around tight automotive wheel wells than coasting grinders",
+        "Slim rubberized 1.9-inch waist barrel plus 2-position vibration-damped side handle offered pinpoint one- or two-hand control",
+        "Tool-free thumb latch spun the wheel guard 180 degrees smoothly in one second flat when switching spark direction"
+      ],
+      "cons": [
+        "Angle grinders devour battery capacity on heavy prolonged steel flap-disc weld flattening (pair with at least a 4.0Ah or 5.0Ah pack)",
+        "Always wear polycarbonate safety face shield + leather gloves—never run bare-eye cutting sparks or cracked cutoff wheels",
+        "Standard 4.5-inch Type 27 grinding wheel included; grab thin 1/16\" metal cut-off discs or diamond masonry blades per project"
+      ],
+      "specs": [
+        {
+          "label": "Wheel Diameter & Arbor",
+          "value": "4.5 in (115mm) · Standard 5/8\"-11 NC Thread Spindle"
         },
         {
-          "slug": "torqimpact-20v-brushless-impact-driver",
-          "url": "https://www.shoppingey.com/review/torqimpact-20v-brushless-impact-driver",
-          "relevanceScore": 115.72,
+          "label": "No-Load Speed",
+          "value": "9,000 RPM High-Torque Brushless Outrunner"
+        },
+        {
+          "label": "Safety Braking System",
+          "value": "Electronic Kickback Clutch + 1.8-Sec Active Wheel Brake"
+        },
+        {
+          "label": "Switch & Ergonomics",
+          "value": "Non-Locking Dead-Man Paddle Trigger + 2-Pos Side Handle"
+        },
+        {
+          "label": "Guard Adjustment",
+          "value": "1-Second Tool-Free Spring Lever Rotating Guard"
+        },
+        {
+          "label": "Motor Protection",
+          "value": "Removable Dual Fine Stainless Mesh Dust Screens"
+        },
+        {
+          "label": "Battery Compatibility",
+          "value": "20V High-Output Lithium (4.0Ah Pack & Charger Included)"
+        },
+        {
+          "label": "Length & Weight",
+          "value": "13.8 L x 3.1 Grip x 4.9 H in · 4.8 lbs w/ 4.0Ah Battery"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does the spinning wheel actually brake to a fast stop when letting go of the trigger?",
+          "answer": "Yes! Unlike older cheap grinders that spin loosely for 12+ seconds, active regenerative electric braking slows even a chunky grinding disc to a dead stop inside roughly 1.8 seconds."
+        },
+        {
+          "question": "Does EdgeGrind accept standard hardware-store 4.5-inch blades from DeWalt or Diablo?",
+          "answer": "Completely universal! It uses the standard North American 5/8\"-11 threaded arbor and accepts any 4.5-inch metal cut-off, flap sanding, wire cup brush, or diamond masonry disc with a 7/8\" center hole."
+        },
+        {
+          "question": "How long does one 4.0Ah battery last cutting metal or pavers?",
+          "answer": "Intermittent rebar slicing, rusted lock-bolt cutting, or tile notching easily nets ~20–25 minutes active cut time (~30+ rebar cuts)—if planning hours of solid weld grinding, grab an extra 5.0Ah pack."
+        },
+        {
+          "question": "Why are there removable screen grates near the battery foot?",
+          "answer": "Metal grinding spray and concrete powder shred unshielded motor coils quickly; these pull-out stainless filters catch dust early and blow clear cleanly in two seconds with air or a soft brush."
+        }
+      ],
+      "relatedSameCategory": [
+        {
+          "slug": "cleancut-20v-brushless-circular-saw",
+          "url": "https://www.shoppingey.com/review/cleancut-20v-brushless-circular-saw",
+          "relevanceScore": 191.72,
           "sharedTopics": [
-            "and",
+            "Brake",
             "Brushless",
-            "0Ah",
+            "and",
+            "the"
+          ]
+        },
+        {
+          "slug": "orbitsmooth-20v-brushless-orbital-sander",
+          "url": "https://www.shoppingey.com/review/orbitsmooth-20v-brushless-orbital-sander",
+          "relevanceScore": 163.66,
+          "sharedTopics": [
+            "Battery",
+            "Brushless",
+            "and",
+            "0Ah"
+          ]
+        },
+        {
+          "slug": "oscilpro-20v-brushless-oscillating-multi-tool",
+          "url": "https://www.shoppingey.com/review/oscilpro-20v-brushless-oscillating-multi-tool",
+          "relevanceScore": 143.66,
+          "sharedTopics": [
+            "Brushless",
+            "and",
+            "Battery",
             "20V"
           ]
         }
@@ -12115,6 +12765,17 @@
       ],
       "relatedSameCategory": [
         {
+          "slug": "timbercut-20v-mini-pruning-chainsaw",
+          "url": "https://www.shoppingey.com/review/timbercut-20v-mini-pruning-chainsaw",
+          "relevanceScore": 142.72,
+          "sharedTopics": [
+            "Brushless",
+            "and",
+            "Safety",
+            "Cuts"
+          ]
+        },
+        {
           "slug": "volttrim-20v-telescoping-pole-hedge-trimmer",
           "url": "https://www.shoppingey.com/review/volttrim-20v-telescoping-pole-hedge-trimmer",
           "relevanceScore": 122.5,
@@ -12134,17 +12795,6 @@
             "Brushless",
             "and",
             "0Ah"
-          ]
-        },
-        {
-          "slug": "galeforce-20v-cordless-leaf-blower",
-          "url": "https://www.shoppingey.com/review/galeforce-20v-cordless-leaf-blower",
-          "relevanceScore": 99.62,
-          "sharedTopics": [
-            "0Ah",
-            "and",
-            "Battery",
-            "Brushless"
           ]
         }
       ]
@@ -13556,6 +14206,17 @@
           ]
         },
         {
+          "slug": "timbercut-20v-mini-pruning-chainsaw",
+          "url": "https://www.shoppingey.com/review/timbercut-20v-mini-pruning-chainsaw",
+          "relevanceScore": 129.72,
+          "sharedTopics": [
+            "Brushless",
+            "20V",
+            "0Ah",
+            "and"
+          ]
+        },
+        {
           "slug": "volttrim-20v-telescoping-pole-hedge-trimmer",
           "url": "https://www.shoppingey.com/review/volttrim-20v-telescoping-pole-hedge-trimmer",
           "relevanceScore": 129.5,
@@ -13564,17 +14225,6 @@
             "and",
             "Telescoping",
             "Upright"
-          ]
-        },
-        {
-          "slug": "galeforce-20v-cordless-leaf-blower",
-          "url": "https://www.shoppingey.com/review/galeforce-20v-cordless-leaf-blower",
-          "relevanceScore": 126.62,
-          "sharedTopics": [
-            "0Ah",
-            "20V",
-            "Brushless",
-            "and"
           ]
         }
       ]
@@ -13946,6 +14596,17 @@
           ]
         },
         {
+          "slug": "timbercut-20v-mini-pruning-chainsaw",
+          "url": "https://www.shoppingey.com/review/timbercut-20v-mini-pruning-chainsaw",
+          "relevanceScore": 144.72,
+          "sharedTopics": [
+            "20V",
+            "0Ah",
+            "Brushless",
+            "and"
+          ]
+        },
+        {
           "slug": "galeforce-20v-cordless-leaf-blower",
           "url": "https://www.shoppingey.com/review/galeforce-20v-cordless-leaf-blower",
           "relevanceScore": 132.62,
@@ -13954,17 +14615,6 @@
             "20V",
             "Battery",
             "Brushless"
-          ]
-        },
-        {
-          "slug": "volttrim-20v-telescoping-pole-hedge-trimmer",
-          "url": "https://www.shoppingey.com/review/volttrim-20v-telescoping-pole-hedge-trimmer",
-          "relevanceScore": 129.5,
-          "sharedTopics": [
-            "20V",
-            "and",
-            "0Ah",
-            "Battery"
           ]
         }
       ]
@@ -14076,6 +14726,17 @@
           ]
         },
         {
+          "slug": "timbercut-20v-mini-pruning-chainsaw",
+          "url": "https://www.shoppingey.com/review/timbercut-20v-mini-pruning-chainsaw",
+          "relevanceScore": 128.72,
+          "sharedTopics": [
+            "20V",
+            "0Ah",
+            "Speed",
+            "Brushless"
+          ]
+        },
+        {
           "slug": "edgepro-20v-cordless-string-trimmer-edger",
           "url": "https://www.shoppingey.com/review/edgepro-20v-cordless-string-trimmer-edger",
           "relevanceScore": 128.66,
@@ -14085,16 +14746,135 @@
             "Brushless",
             "and"
           ]
+        }
+      ]
+    },
+    {
+      "slug": "timbercut-20v-mini-pruning-chainsaw",
+      "url": "https://www.shoppingey.com/review/timbercut-20v-mini-pruning-chainsaw",
+      "asin": "B0L6C8P3HN",
+      "categorySlug": "gardening-gadgets",
+      "productName": "TimberCut 20V 8-Inch Brushless Cordless Mini Pruning Chainsaw (Auto-Oiler)",
+      "reviewTitle": "TimberCut 20V 8-Inch Mini Chainsaw Review (2026): Fast Auto-Oiler Cuts & Tool-Free Tension",
+      "editorialBadge": "Best Value",
+      "priceTier": "Mid-Range",
+      "rating": 4.9,
+      "scoreOutOf10": 9.6,
+      "criteriaScores": {
+        "buildQuality": 9.6,
+        "performance": 9.7,
+        "value": 9.7,
+        "easeOfUse": 9.7,
+        "durability": 9.5
+      },
+      "lastUpdated": "2026-12-10",
+      "author": {
+        "name": "Hannah Alvarez",
+        "role": "Outdoor & Smart Gardening Editor"
+      },
+      "quickVerdict": "Leaves toy 4-inch bottle-oil mini pruners completely outclassed—packing a genuine automatic bar oil pump, tool-free chain tension dial, high-torque 8-inch brushless motor, and safe anti-splash guard that bucks six-inch firewood limbs effortlessly at only 4.6 pounds.",
+      "highlights": [
+        "Automatic gear-driven chain oil pump lubricates every bar link steadily—no stopping every five cuts to squeeze oil",
+        "Generous 8-inch hardened guide bar tackles thick 6-inch storm limbs, crepe myrtle stumps, and green fruit branches",
+        "True tool-free knurled side tension dial snaps sagging chains snug inside 4 seconds without scrench wrenches",
+        "Clear amber oil sight glass confirms reservoir fill at a glance + top quarter-turn leakproof filler cap",
+        "Includes 4.0Ah high-discharge lithium pack (70+ 4-inch cuts per charge), rapid charger, and 2 replacement chains"
+      ],
+      "pros": [
+        "Bucked twenty 5-inch dense seasoned oak branches smoothly in five minutes—zero stalling, zero pull-cords, zero gas mixing",
+        "Automatic internal oiler kept bar-groove temperature drastically cooler than manual squeeze-bottle mini saws",
+        "Featherweight 4.6-pound ergonomics let you clear tangled fallen winter brush effortlessly without sore lower backs",
+        "Large rotating upper chain shield blocked flying wet maple chips cleanly away from forearm sleeves"
+      ],
+      "cons": [
+        "Always drain or top bar oil conservatively over long summer shed storage (like any real auto-oiling saw, rest over a shop tray)",
+        "Designed specifically for light limb cleanup, orchard pruning, and 1–6\" firewood bucking—not felling full 20-inch oak tree trunks",
+        "Wear chainsaw safety glasses, ear protection, and sturdy leather work gloves—8-inch toothed chains bite fast"
+      ],
+      "specs": [
+        {
+          "label": "Bar Length & Pitch",
+          "value": "8.0-Inch Hardened Guide Bar · 1/4\" Low-Kickback Chain"
         },
+        {
+          "label": "Lubrication System",
+          "value": "Built-In Automatic Oil Pump w/ Clear Level Sight Glass"
+        },
+        {
+          "label": "Motor Speed",
+          "value": "20V Brushless High-Torque Drive · 22 ft/s Chain Speed"
+        },
+        {
+          "label": "Chain Adjustment",
+          "value": "Tool-Free Quick-Lock Side Tension Knob (Zero Wrenches)"
+        },
+        {
+          "label": "Safety Protection",
+          "value": "Pivoting Top Hand Guard + Two-Step Thumb Interlock"
+        },
+        {
+          "label": "Battery & Runtime",
+          "value": "20V 4.0Ah Li-Ion (~70+ 4\" Cuts Per Charge) + Charger"
+        },
+        {
+          "label": "Included Spares",
+          "value": "2 Spare Hardened 8\" Saw Chains + Bar Scabbard Cover"
+        },
+        {
+          "label": "Total Weight",
+          "value": "4.6 lbs Complete w/ 4.0Ah Pack Installed"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does TimberCut pump bar oil automatically, or do I keep dripping it manually out of a tiny bottle?",
+          "answer": "It includes a built-in automatic gear-driven pump reservoir with a clear amber window! Fill with standard Bar & Chain Oil, and the pump lubricates the chain continuously while sawing."
+        },
+        {
+          "question": "How thick of a backyard tree branch can an 8-inch cordless mini chainsaw cut safely?",
+          "answer": "Branches between 1 inch and 6.5 inches cut cleanly in a single pass with plenty of tip clearance—avoid burying the full 8-inch nose deeply inside giant trunks to prevent kickback pinching."
+        },
+        {
+          "question": "Do I need tools to tighten the chain when a new chain stretches slightly after its first 10 cuts?",
+          "answer": "Zero tools needed! Slightly loosen the center hand-turn lock wheel, twist the outer tension ring two clicks clockwise until chains hug cleanly with subtle slack, and tighten the center knob again."
+        },
+        {
+          "question": "Can I use vegetable oil or WD-40 inside the oil reservoir instead of real bar oil?",
+          "answer": "Always pour genuine sticky Bar & Chain oil (standard quart bottles cost very little at any hardware aisle)—thin oils fling right off fast spinning teeth and wear out aluminum bar rails prematurely."
+        }
+      ],
+      "relatedSameCategory": [
         {
           "slug": "shearpro-cordless-electric-pruning-shears",
           "url": "https://www.shoppingey.com/review/shearpro-cordless-electric-pruning-shears",
-          "relevanceScore": 99.62,
+          "relevanceScore": 142.62,
           "sharedTopics": [
-            "0Ah",
+            "Brushless",
             "and",
-            "Battery",
-            "Brushless"
+            "Safety",
+            "Cuts"
+          ]
+        },
+        {
+          "slug": "terratill-20v-cordless-garden-tiller-cultivator",
+          "url": "https://www.shoppingey.com/review/terratill-20v-cordless-garden-tiller-cultivator",
+          "relevanceScore": 142.56,
+          "sharedTopics": [
+            "20V",
+            "0Ah",
+            "Brushless",
+            "and"
+          ]
+        },
+        {
+          "slug": "edgepro-20v-cordless-string-trimmer-edger",
+          "url": "https://www.shoppingey.com/review/edgepro-20v-cordless-string-trimmer-edger",
+          "relevanceScore": 129.66,
+          "sharedTopics": [
+            "Brushless",
+            "20V",
+            "0Ah",
+            "and"
           ]
         }
       ]

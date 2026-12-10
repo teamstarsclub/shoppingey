@@ -15,6 +15,7 @@ import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
   buildProductReviewJsonLd,
+  buildReviewSeoTitle,
   buildReviewSocialMeta,
   formatDisplayDate,
   getCategoryBySlug,
@@ -177,7 +178,7 @@ export const ReviewPage: React.FC<ReviewPageProps> = ({ slug }) => {
   return (
     <>
       <SEOHead
-        title={`${review.productName} Review (2026): Worth Buying? | Shoppingey.com`}
+        title={buildReviewSeoTitle(review.productName, review.reviewTitle)}
         description={review.metaDescription}
         canonicalPath={`/review/${review.slug}`}
         ogType="article"
@@ -328,7 +329,9 @@ export const ReviewPage: React.FC<ReviewPageProps> = ({ slug }) => {
                 {review.author.role}
               </span>
               <span aria-hidden="true">·</span>
-              <span>Updated {formatDisplayDate(review.lastUpdated)}</span>
+              <span>
+                Updated <time dateTime={review.lastUpdated}>{formatDisplayDate(review.lastUpdated)}</time>
+              </span>
               <span aria-hidden="true">·</span>
               <span>
                 Price Tier: <strong className="font-semibold text-[#111827] dark:text-[#F3F4F6]">{review.priceTier}</strong>
