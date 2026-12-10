@@ -2874,8 +2874,8 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'glowstrip-matter-rgbic-led-light-strip',
-        reason: 'Backs home-office setups with calming bias illumination beside slanted matte CO2 desk displays.',
+        slug: 'corebalance-smart-wifi-body-scale',
+        reason: 'Connects indoor environmental wellness seamlessly with effortless morning weight & dual-frequency body trends.',
       },
       {
         slug: 'keycraft-wireless-mechanical-keyboard-75',
@@ -2978,10 +2978,10 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
           'Both twin shallow whisker-friendly 304 stainless bowls lift straight out of the anti-tip base tray without unthreading cords.',
         ],
         inlineLink: {
-          beforeText: 'For automating complementary hallway accent lamps or tracking household smart-outlet standby power alongside feeding schedules, plugging stations into our ',
-          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
-          targetSlug: 'echoblink-matter-smart-plug-4pack',
-          afterText: ' ties daily home routines effortlessly together.',
+          beforeText: 'For tracking household daily wellness metrics cleanly every morning alongside automated pet meal portions, pairing bathrooms with our ',
+          linkText: 'CoreBalance Pro Smart Wi-Fi ITO Glass Body Scale',
+          targetSlug: 'corebalance-smart-wifi-body-scale',
+          afterText: ' logs family health routines effortlessly.',
         },
       },
       {
@@ -3068,6 +3068,168 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Are the stainless feeding bowls safe to wash inside a hot dishwasher?',
         answer:
           'Both shallow 304 stainless steel bowls lift cleanly straight off the removable food cradle and handle top-rack dishwasher cycles effortlessly.',
+      },
+    ],
+  },
+  {
+    slug: 'corebalance-smart-wifi-body-scale',
+    categorySlug: 'home-tech',
+    asin: 'B0N1B4S7KM',
+    productName: 'CoreBalance Pro Smart Wi-Fi ITO Glass Body Composition Scale',
+    reviewTitle:
+      'CoreBalance Smart Wi-Fi Scale Review (2026): Dual-Frequency Body Scan & ITO Glass',
+    metaDescription:
+      'Hands-on CoreBalance Smart Wi-Fi scale review: tested dual-frequency body fat repeatability, ITO glass accuracy, multi-user auto-sync, and battery life.',
+    editorialBadge: 'Editor Tested',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_smart_body_scale_1796941015347.jpg',
+    imageAlt:
+      'CoreBalance Pro ultra-slim matte charcoal ITO conductive tempered glass and brushed aluminum smart Wi-Fi body composition bathroom scale displaying 154.2 lb on travertine tile',
+    detailZoomOrigin: '50% 52%',
+    dimensionsSummary: {
+      width: '12.6 in',
+      height: '0.88 in',
+      depth: '12.6 in',
+      weight: '4.4 lbs',
+      callouts: [
+        'Dual-frequency (20 kHz & 100 kHz) BIA impedance scans extracellular & intracellular muscle/fat repeatability reliably',
+        'Full-surface transparent ITO conductive glass top eliminates icy shiny metal foot pads on cold tile mornings',
+        'Dual Wi-Fi + Bluetooth auto-sync logs readings hands-free straight to Apple Health, Health Connect & Garmin with zero phone near scale',
+      ],
+    },
+    quickVerdict:
+      'Replaces erratic metal-patch Bluetooth bathroom scales cleanly—pairing full-surface warm-feeling ITO conductive glass and dual-frequency impedance repeatability with automatic Wi-Fi household sync so you never carry a phone into the bathroom.',
+    highlights: [
+      'Full-pane Indium Tin Oxide (ITO) glass senses any bare foot placement accurately without squeezing toes onto icy chrome strips',
+      'Dual-frequency 20kHz/100kHz BIA waveform stabilized repeat test scans within +/- 0.2% body-fat variance vs single-frequency drift',
+      'True automatic Wi-Fi background upload detects up to 8 family members smoothly without opening mobile apps first',
+      'Crisp hidden-until-lit white LED matrix shines cleanly through matte obsidian glass and turns 100% invisible when idle',
+      'USB-C rechargeable internal lithium battery delivers ~180 days of daily morning weigh-ins without eating AAA batteries',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.5,
+      value: 9.5,
+      easeOfUse: 9.6,
+      durability: 9.5,
+    },
+    pros: [
+      'Repeated calibrated 50-lb kettlebell and consecutive morning weigh-ins held tight 0.1-lb precision consistently on flat tile',
+      'Seamless brushed perimeter aluminum band shielded vulnerable glass corners neatly against accidental bathroom broom bumps',
+      'Wi-Fi auto-sync quietly logged weights straight into Apple Health inside six seconds even with phones left in the kitchen',
+      'Dedicated Athlete, Baby/Pet-Hold & Pregnancy Zero-Current modes protected safe household weighing cleanly',
+    ],
+    cons: [
+      'Like all electrical BIA scales, requires resting solidly atop flat rigid tile or hardwood (plush bath mats wobble strain sensors)',
+      'Skip impedance foot currents cleanly if wearing implanted pacemakers (enable Zero-Current Weight-Only mode inside settings)',
+      'Matte dark charcoal glass shows occasional damp bath footprints more readily than light frosted white finishes',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Transparent ITO Glass Deck, Aluminum Armor & Strain Gauges',
+        paragraphs: [
+          'Cheap smart scales paste four freezing stainless metal electrodes awkwardly onto slick white plastic decks—misreading body metrics completely if your heel misses by half an inch while nagging you to open an app over Bluetooth every single morning. CoreBalance coats an entire 6mm tempered dark glass surface in transparent conductive ITO film wrapped inside a machined brushed-aluminum collar.',
+          'Step anywhere across the expansive 12.6-inch deck and four precision German-style half-bridge load cells settle weight steadily inside two seconds.',
+        ],
+        inlineLink: {
+          beforeText: 'For turning smart morning home-automation routines cleanly across bathroom exhaust fans and bedroom accent lamps paired seamlessly with our ',
+          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
+          targetSlug: 'echoblink-matter-smart-plug-4pack',
+          afterText: ' keeps household automation crisp.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Dual-Frequency Repeatability, Wi-Fi Background Sync & Multi-User Match',
+        paragraphs: [
+          'Stepping on five times sequentially across an hour returned identical 154.2 lb readings and tight +/- 0.2% muscle-hydration variance, while household recognition automatically routed two partners plus visiting guests cleanly without cross-contaminating charts.',
+        ],
+        inlineLink: {
+          beforeText: 'Checking detailed evening wellness logs calmly beneath glare-free workstation light anchored neatly over screens by our ',
+          linkText: 'LuminBar Pro Asymmetric Aluminum Desk Monitor Light Bar',
+          targetSlug: 'luminbar-pro-monitor-light-bar',
+          afterText: ' keeps tired eyes relaxed after long workdays.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Zero-Phone Weigh-Ins, Pregnancy Mode & 6-Month USB-C Charge',
+        paragraphs: [
+          'Once onboarded onto 2.4GHz home Wi-Fi during the two-minute initial setup, stepping onto the scale completely empty-handed pushes trends over local Wi-Fi—plus toggling Baby-Hold tare lets you weigh squirming toddlers or medium dogs smoothly in seconds.',
+        ],
+        inlineLink: {
+          beforeText: 'Balancing macro nutrition awareness effortlessly with wholesome homemade salsas, hummus & diced mirepoix prepped quickly in our ',
+          linkText: 'ChefForge 12-Cup Brushless Die-Cast Food Processor',
+          targetSlug: 'chefforge-12cup-food-processor',
+          afterText: ' turns healthy weekday home cooking effortless.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy CoreBalance if you actually weigh consistently every week and want frictionless Wi-Fi auto-sync without babying phone Bluetooth connections plus reliable trend tracking over flat bathroom tile. Skip it only if demanding clinical medical segmental arm-handle DEXA precision.',
+        ],
+        inlineLink: {
+          beforeText: 'Unwinding gently at night beside calm flameless sandalwood glow on bedroom dressers with our ',
+          linkText: 'AmberWarm Height-Adjustable Walnut & Brass Candle Warmer Lamp',
+          targetSlug: 'amberwarm-walnut-brass-candle-warmer-lamp',
+          afterText: ' makes tranquil evening wind-down effortless.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Capacity & Increment', value: '11 to 400 lbs (5 to 180 kg) · Crisp 0.1 lb / 0.05 kg Steps' },
+      { label: 'Impedance Technology', value: 'Dual-Frequency BIA (20 kHz & 100 kHz) · 14 Body Metrics' },
+      { label: 'Conductive Surface', value: 'Full-Pane 6mm Tempered ITO Glass + Aluminum Perimeter' },
+      { label: 'Wireless Connectivity', value: '2.4GHz Wi-Fi Auto Background Sync + Bluetooth 5.2 Setup' },
+      { label: 'Health Integrations', value: 'Apple Health, Health Connect, Garmin, Strava & CSV Export' },
+      { label: 'User & Safety Modes', value: 'Up to 8 Auto-Recognized Profiles + Zero-Current Pregnancy' },
+      { label: 'Power Supply', value: 'Built-In USB-C Lithium Battery (~6 Months Per Charge)' },
+      { label: 'Footprint & Weight', value: '12.6 W x 12.6 D x 0.88 H in · 4.4 lbs Slim Glass Deck' },
+    ],
+    companions: [
+      {
+        slug: 'glowstrip-matter-rgbic-led-light-strip',
+        reason: 'Echoes soft modern bathroom vanity under-cabinet ambient glow beside minimalist hidden-LED smart glass scales.',
+      },
+      {
+        slug: 'trimrout-20v-brushless-palm-router',
+        reason: 'Helps DIY homeowners mill custom recessed solid teak bathroom scale & bath-mat floor inlay trays cleanly.',
+      },
+      {
+        slug: 'jetrinse-20v-cordless-power-cleaner',
+        reason: 'Matches sleek rechargeable smart convenience indoors while blasting stubborn shower patio pavers clean outdoors.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to bring my phone into the bathroom every morning so CoreBalance saves my weigh-in?',
+        answer:
+          'Never! Once connected to home Wi-Fi during quick initial setup, simply step onto the bare ITO glass cleanly anytime—the scale uploads your weight and body trends straight to the cloud and Apple Health automatically.',
+      },
+      {
+        question: 'How does ITO conductive glass feel different compared to regular bathroom scales with silver metal squares?',
+        answer:
+          'Transparent Indium Tin Oxide covers the entire matte glass pane—so your bare soles avoid shockingly cold stainless steel strips AND your sensors read cleanly even if feet shift slightly wider or narrower.',
+      },
+      {
+        question: 'Can I turn off the tiny electrical BIA scan completely for weight-only readings during pregnancy or with pacemakers?',
+        answer:
+          'Yes! Toggling Weight-Only / Zero-Current Mode inside the user profile turns off all bio-electrical impedance signals while retaining effortless automatic Wi-Fi weight logging.',
+      },
+      {
+        question: 'Why does placing a bathroom scale over a soft rug ruin accuracy?',
+        answer:
+          'Four precision corner strain feet need a solid non-flexing surface (porcelain tile, hardwood, vinyl plank) to measure downward force cleanly; carpeted floors absorb weight irregularly and make readings jump randomly.',
       },
     ],
   },

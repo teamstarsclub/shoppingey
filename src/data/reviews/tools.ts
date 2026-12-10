@@ -2874,8 +2874,8 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'griplock-ratcheting-combo-wrench-set',
-        reason: 'Matches chrome workshop tools smoothly—cutting away seized frozen rust nuts effortlessly before spinning new clean hardware.',
+        slug: 'trimrout-20v-brushless-palm-router',
+        reason: 'Follows rough welded metal fabrication neatly indoors—routing clean crisp 1/8-inch chamfers across hardwood table tops.',
       },
       {
         slug: 'timbercut-20v-mini-pruning-chainsaw',
@@ -2978,10 +2978,10 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
           'When switching between fine scroll teeth and aggressive framing blades, flipping the spring lever fires hot blades clean away from bare thumbs.',
         ],
         inlineLink: {
-          beforeText: 'For driving tough structural deck screws and kitchen cabinet mounting fasteners briskly after scribing flush end panels, teaming kits alongside our ',
-          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
-          targetSlug: 'torqimpact-20v-brushless-impact-driver',
-          afterText: ' rounds out complete cordless shop muscle.',
+          beforeText: 'For finishing delicate curved wood table profiles with razor-crisp decorative chamfers and flush laminate trims right after cutting shapes with our ',
+          linkText: 'TrimRout 20V Brushless Compact Cordless Palm Wood Router',
+          targetSlug: 'trimrout-20v-brushless-palm-router',
+          afterText: ' turns curved furniture blanks genuinely heirloom smooth.',
         },
       },
       {
@@ -3068,6 +3068,168 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Which orbital setting keeps melamine shelf veneer cleanest without ugly top tear-out?',
         answer:
           'Dial the side orbital lever cleanly down to Position 0 (straight vertical stroke) and pair it with a fine reverse-tooth T-shank blade plus painter’s tape over the pencil line.',
+      },
+    ],
+  },
+  {
+    slug: 'trimrout-20v-brushless-palm-router',
+    categorySlug: 'tools',
+    asin: 'B0N5R7T3KM',
+    productName: 'TrimRout 20V Brushless Compact Cordless Palm Wood Router Kit',
+    reviewTitle:
+      'TrimRout 20V Brushless Router Review (2026): Micro-Dial Depth & Crisp Chamfers',
+    metaDescription:
+      'Hands-on TrimRout 20V brushless palm router review: tested white oak flush-trim chatter, micro-rack depth lock, dual LED sightline, and battery runtime.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.7,
+    author: {
+      name: 'David Kowalski',
+      role: 'Workshop & Power Tools Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_cordless_palm_router_1796941016765.jpg',
+    imageAlt:
+      'TrimRout matte navy and brushed die-cast aluminum 20V brushless cordless palm wood router with transparent polycarbonate baseplate, micro-depth dial, chamfer bit, and 20V pack',
+    detailZoomOrigin: '48% 50%',
+    dimensionsSummary: {
+      width: '3.5 in',
+      height: '7.9 in',
+      depth: '4.6 in',
+      weight: '3.4 lbs (With 2.0Ah Pack)',
+      callouts: [
+        'True fine-thread rack-and-pinion micro depth dial trims exact 1/64-inch increments smoothly without dropping motors',
+        'Variable 10,000–30,000 RPM constant-speed brushless motor holds dead steady torque routing white oak mortises',
+        'Zero-wobble machined aluminum fixed body + crystal polycarbonate sub-base + quick-cam lock & dual shaft LEDs',
+      ],
+    },
+    quickVerdict:
+      'Makes dragging clumsy stiff power cords across fresh tabletops obsolete—locking precise 1/64-inch rack-and-pinion depth calibration inside a compact one-hand aluminum sleeve that carves glass-smooth white oak roundovers and hinge mortises cleanly.',
+    highlights: [
+      'Fine knurled micro-adjust rack dial eliminates jerky slips—letting you dial flush-trim bits down hairline-exact in one twist',
+      'Electronic soft-start & feedback governor prevents scary startup wrist-twist and refuses bogging down across dense maple grain',
+      'Variable 6-step speed selector drops gently from 30,000 RPM hardwood trim down to melt-free 10,000 RPM acrylic/plastic routing',
+      'Positive quick-release aluminum cam lever locks motor barrels dead rock-tight without shifting elevation mid-cut',
+      'Twin bright collar LEDs flood clear polycarbonate baseplates right around spinning 1/4-inch carbide bits',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.7,
+      value: 9.7,
+      easeOfUse: 9.8,
+      durability: 9.6,
+    },
+    pros: [
+      'Routed 140 linear feet of crisp 1/4-inch red oak roundover edge smoothly on a single 2.0Ah pack with zero chatter burns',
+      'Zero-play machined aluminum sleeve kept delicate cabinetry edge-banding trims dead flush without accidental stair-step gouges',
+      'Electronic fast shaft brake halted spinning sharp carbide cutters in ~1.2 seconds when releasing thumb toggle',
+      'Includes solid steel straight edge guide, clear chip deflector hood, wrench, and crisp dust-vac attachment in kit bag',
+    ],
+    cons: [
+      'Accepts universal 1/4-inch shank router bits only (heavy 1/2-inch raised panel cabinet door bits belong in full-size 2.25HP plunge tables)',
+      'Always unplug or lock out battery packs cleanly before pressing the brass spindle lock button to change carbide cutters',
+      'Keep clear polycarbonate base clean from pitch buildup with mineral spirits for razor-sharp cut visibility',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Rack-and-Pinion Depth Sleeve, Soft-Start & Fast Electronic Brake',
+        paragraphs: [
+          'Cheap budget palm routers skip real micro-depth gears entirely—forcing you to wiggle greasy aluminum barrels up and down while praying the flimsy clamp screw stays put as sawdust shakes it loose. TrimRout pairs smooth fine-gear rack-and-pinion adjustment with zero-slop aluminum housing tolerances and a soft-start constant-torque brushless core.',
+          'Crucially, releasing the guarded top rocker kills motor power and stops spinning carbide cutters inside barely a second flat.',
+        ],
+        inlineLink: {
+          beforeText: 'For fastening freshly routed solid hardwood face frames onto cabinet carcasses cleanly right after milling chamfers, picking up our ',
+          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
+          targetSlug: 'torqimpact-20v-brushless-impact-driver',
+          afterText: ' sinks structural pocket screws cleanly tight.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'White Oak Roundover Flow, Hinge Mortise Precision & Acrylic Speed',
+        paragraphs: [
+          'Running 1/4-inch chamfer and 3/8-inch cove bits along kilned white oak butcher-block islands and slotting crisp door-hinge mortises via the clear square base edge ran buttery smooth—leaving burn-free glass-like grain finishes needing zero aggressive sanding.',
+        ],
+        inlineLink: {
+          beforeText: 'After sawdust settles inside backyard workshops cleanly for afternoon stone deck washdowns using our ',
+          linkText: 'JetRinse 20V 600-PSI Brushless Portable Power Cleaner',
+          targetSlug: 'jetrinse-20v-cordless-power-cleaner',
+          afterText: ' blasts garden patio furniture tidy in ten minutes.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'One-Hand Ergonomics, Twin LED Collar & Clip-On Vac Adapter',
+        paragraphs: [
+          'Slotted palm indents drop low center weight smoothly down right over your thumb pad so trim cuts track dead steady—while snapping on the clear dust shroud funnels curly wood shavings neatly into shop-vac hoses.',
+        ],
+        inlineLink: {
+          beforeText: 'Routing tidy solid-wood bathroom vanity tray stands styled neatly beside modern wellness tech like our ',
+          linkText: 'CoreBalance Pro Smart Wi-Fi ITO Glass Body Scale',
+          targetSlug: 'corebalance-smart-wifi-body-scale',
+          afterText: ' pairs weekend woodcraft smoothly with tidy living spaces.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy TrimRout if you edge-band plywood, carve crisp furniture chamfers, flush-trim walnut inlays, or mortise door hinges cleanly without cords snagging edges mid-pass. Skip it only if hogs-hogging deep 1-inch stair stringer dados daily (use a heavy twin-handle 2.25HP plunge router).',
+        ],
+        inlineLink: {
+          beforeText: 'Lighting evening garage drafting & router jig design stations clearly overhead glare-free using our ',
+          linkText: 'LuminBar Pro Asymmetric Aluminum Desk Monitor Light Bar',
+          targetSlug: 'luminbar-pro-monitor-light-bar',
+          afterText: ' keeps shop CAD plans crystal sharp late at night.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Motor Speed Range', value: '20V Brushless Constant-Speed · 10,000–30,000 RPM' },
+      { label: 'Collet Capacity', value: 'Standard Precision 1/4-Inch Spring Collet' },
+      { label: 'Depth Calibration', value: 'Rack-and-Pinion Fine Knurled Micro-Dial (1.5 in Travel)' },
+      { label: 'Safety Features', value: 'Soft-Start Electronic Governor + 1.2-Sec Active Brake' },
+      { label: 'Sightline & Base', value: 'Crystal Clear Polycarbonate Base + Twin Shaft LEDs' },
+      { label: 'Dust & Guidance', value: 'Clip-On Clear Vac Shroud + All-Steel Straight Edge Guide' },
+      { label: 'Battery Kit', value: '20V 2.0Ah Li-Ion (~140 ft Edge Cuts) + Fast Charger' },
+      { label: 'Dimensions & Weight', value: '3.5 W x 4.6 D x 7.9 H in · 3.4 lbs Ultra-Balanced' },
+    ],
+    companions: [
+      {
+        slug: 'griplock-ratcheting-combo-wrench-set',
+        reason: 'Tunes router table fence locking hardware fast right beside precision 1/4-inch collet setup wrenches.',
+      },
+      {
+        slug: 'chefforge-12cup-food-processor',
+        reason: 'Lets home makers mill gorgeous beveled walnut butcher-block serving boards displayed next to stainless kitchen tools.',
+      },
+      {
+        slug: 'amberwarm-walnut-brass-candle-warmer-lamp',
+        reason: 'Inspires custom handmade black walnut entryway coasters and candle platforms routed cleanly on quiet Saturday mornings.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the depth ring vibrate loose or slip deeper when routing hardwood edges?',
+        answer:
+          'Never! Its positive rack-and-pinion worm gear holds elevation naturally even unlocked—then snapping the oversized steel side cam latch shuts barrel movement completely zero-flex.',
+      },
+      {
+        question: 'Can it take standard 1/4-inch shank router bits from Freud, Whiteside, or Bosch?',
+        answer:
+          '100% universal! Every standard 1/4-inch shank straight, spiral up-cut, flush-trim bearing, chamfer, and roundover carbide cutter seats cleanly right inside its hardened split collet.',
+      },
+      {
+        question: 'How much run time can I expect from the included compact 2.0Ah battery?',
+        answer:
+          'One compact 2.0Ah battery balances effortlessly for one-handed edge profiling and cuts roughly 130–150 linear feet of crisp 1/4-inch oak chamfers per charge (~45 min fast recharge).',
+      },
+      {
+        question: 'Can I turn speeds low enough for plastics or acrylic edge trimming without melting chips?',
+        answer:
+          'Yes! Rolling the top numbered speed dial down to Setting 1–2 drops RPM calmly around 10,000–13,000 RPM so acrylic Plexiglas slices cleanly instead of gumming melted beads onto cutters.',
       },
     ],
   },

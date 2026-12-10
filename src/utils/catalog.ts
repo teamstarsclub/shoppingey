@@ -143,6 +143,14 @@ const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0M4T2N8WR: '6ft Lifelike Faux Olive Tree Seagrass Basket Planter',
   B0M5W8R4LP: '20V Brushless Variable Speed Cordless Jigsaw Kit',
   B0M6P9D2KT: '20V Cordless Rotating Paver Deck Weed Sweeper Brush',
+
+  // New R21 Expansion Across All 6 Departments
+  B0N1B4S7KM: 'Smart Wi-Fi ITO Glass Body Composition Bathroom Scale',
+  B0N2M6L4WP: 'Asymmetric Aluminum Monitor Light Bar Wireless Dial',
+  B0N3F8P2KR: '12 Cup Brushless Die Cast Food Processor Dicing Kit',
+  B0N4C9M3PL: 'Height Adjustable Walnut Brass Jar Candle Warmer Lamp',
+  B0N5R7T3KM: '20V Brushless Compact Cordless Palm Wood Router Kit',
+  B0N6J4R9MP: '20V 600 PSI Brushless Cordless Portable Power Cleaner',
 };
 
 export function resolveAmazonSearchQuery(asin: string, productName?: string): string {

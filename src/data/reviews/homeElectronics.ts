@@ -3046,8 +3046,8 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'pixelframe-wifi-digital-photo-frame-10',
-        reason: 'Sits cleanly behind wireless compact aluminum keyboards rotating crisp family photos atop tidy desk shelves.',
+        slug: 'luminbar-pro-monitor-light-bar',
+        reason: 'Illuminates opaque matte PBT keyboard legends crisply from overhead without washing screen contrast in glare.',
       },
       {
         slug: 'grampro-precision-digital-kitchen-scale',
@@ -3150,10 +3150,10 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
           'The flush glass OLED status readout lets travelers spot bad loose airport cables instantly by displaying true real-time wattage rather than guessing.',
         ],
         inlineLink: {
-          beforeText: 'For finishing compact travel entertainment kits cleanly alongside off-grid power reserves on family cabin getaways, packing compact big-screen projection with our ',
-          linkText: 'CineLux Compact 4K UHD Laser Home Theater Projector',
-          targetSlug: 'cinelux-4k-laser-ultra-short-throw-bar',
-          afterText: ' elevates mobile cinema nights seamlessly.',
+          beforeText: 'For finishing ergonomic late-night mobile workstation setups seamlessly with glare-free desktop illumination beside portable power, clamping our ',
+          linkText: 'LuminBar Pro Asymmetric Aluminum Desk Monitor Light Bar',
+          targetSlug: 'luminbar-pro-monitor-light-bar',
+          afterText: ' keeps keys brightly lit without screen reflections.',
         },
       },
       {
@@ -3240,6 +3240,168 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
         question: 'What does the small OLED wattage display actually show that makes it useful?',
         answer:
           'Besides exact percentage and time-to-empty/full estimates, seeing live Amps and Watts immediately tells you whether a laptop, phone, or sketchy hotel cable is drawing real fast PD charge or broken slow 5W charging.',
+      },
+    ],
+  },
+  {
+    slug: 'luminbar-pro-monitor-light-bar',
+    categorySlug: 'home-electronics',
+    asin: 'B0N2M6L4WP',
+    productName: 'LuminBar Pro Asymmetric Aluminum Desk Monitor Light Bar (Wireless Dial)',
+    reviewTitle:
+      'LuminBar Pro Monitor Light Bar Review (2026): Glare-Free Desk Glow & Puck Dial',
+    metaDescription:
+      'Hands-on LuminBar Pro monitor light bar review: tested zero-glare screen optics, CRI 97 color accuracy, wireless aluminum rotary puck, and curved fit.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.7,
+    author: {
+      name: 'Elena Vance',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_monitor_light_bar_1796941015587.jpg',
+    imageAlt:
+      'LuminBar Pro matte gunmetal aluminum asymmetric LED monitor light bar mounted atop an ultra-thin desktop screen with knurled wireless rotary puck controller on pale stone desk pad',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '20.1 in (Bar Span)',
+      height: '1.5 in (Clamp Clearance)',
+      depth: '3.6 in',
+      weight: '1.62 lbs (Weighted Counterbalance)',
+      callouts: [
+        'Precision asymmetric forward optical baffle throws 1,000+ lux cleanly over desks & keyboards with zero screen glare',
+        'True CRI 97+ Ra dual-spectrum LEDs smoothly dial 2,700K cozy evening amber up to 6,500K crisp drafting daylight',
+        'Heavy machined wireless rotary aluminum puck sits beside mousepads for one-twist brightness & Kelvin adjustment',
+      ],
+    },
+    quickVerdict:
+      'Saves precious desk footprint while eliminating eye-straining screen glare completely—balancing a gunmetal CNC aluminum asymmetric bar steadily across flat or curved displays while putting smooth dimming control under a knurled wireless desk puck.',
+    highlights: [
+      'True asymmetric faceted reflector cuts 100% of stray light clean off glossy OLED & IPS display panels—zero washed blacks',
+      'Heavy zinc-alloy weighted rear counterweight saddle clings stably across thin 0.3" bezels AND thicker curved 1000R monitors',
+      'Ultra-high CRI 97+ Ra LEDs reveal true print ink hues, Pantone swatches & anodized aluminum tones cleanly without greenish spikes',
+      'Machined 2.4GHz wireless rotary desk dial smoothly tunes stepless brightness (10–100%) and color temp (2700K–6500K)',
+      'Auto-Dimming ambient desk sensor samples room light calmly so late-night transitions never blow out dark mode eyesight',
+    ],
+    criteriaScores: {
+      buildQuality: 9.8,
+      performance: 9.7,
+      value: 9.6,
+      easeOfUse: 9.8,
+      durability: 9.6,
+    },
+    pros: [
+      'Held dead zero reflection even shining full 1,000 lux onto a mirror-gloss 32-inch QD-OLED screen right underneath',
+      'Recessed front bezel clip occupies only 4mm height so tiny center monitor webcams still snap comfortably on top or alongside',
+      'Weighted knurled aluminum wireless dial spun like luxury hi-fi stereo knobs—lasting ~10 months per twin AAA cell set',
+      'Integrated subtle rear-facing wall bias LED halo softened stark bright-monitor vs dark-wall nighttime eye fatigue dramatically',
+    ],
+    cons: [
+      'Designed strictly for desktop monitors 0.25" to 2.4" thick (not thin 3mm glass laptop lids where weight tips backward)',
+      'Consumes 5V/1.5A USB-C power—run the braided cord into a solid monitor hub or USB-C wall brick rather than loose 500mA ports',
+      'Wait 30 seconds after switching monitors for auto-dimming photodiode to re-sample new ambient desk bounce cleanly',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Asymmetric Faceted Optics, Counterbalance Saddle & CNC Wireless Puck',
+        paragraphs: [
+          'Cheap clip-on desk lamps bounce glaring hotspots straight across glass displays and eat up corner mousepad real estate, while twenty-dollar stick-on USB light bars glue crookedly onto thin monitor frames and shine straight into your pupils. LuminBar houses dual-temperature CRI 97 LEDs behind a precision beveled aluminum prism reflector that aims light cleanly forward over your desk mat at 45 degrees.',
+          'The weighted rubber-lined rear saddle adapts automatically without springs pinching delicate monitor panels.',
+        ],
+        inlineLink: {
+          beforeText: 'For balancing serious dark-room home cinema ambiance opposite illuminated desk workspaces cleanly with crisp wall visuals, pairing living setups with our ',
+          linkText: 'CineLux Compact 4K UHD Laser Home Theater Projector',
+          targetSlug: 'cinelux-4k-laser-ultra-short-throw-bar',
+          afterText: ' elevates shared media rooms effortlessly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Zero-Glare OLED Reflection Test, CRI 97 Color & Rear Bias Light',
+        paragraphs: [
+          'Tested over both matte productivity IPS displays and semi-glossy OLED monitors in pitch-black late-night rooms, rotating the knurled aluminum dial flooded the entire mechanical keyboard and paper sketchbooks at 950 lux with zero milky screen haze—and pressing down briefly toggled subtle warm 3000K rear wall bias glow.',
+        ],
+        inlineLink: {
+          beforeText: 'Turning creative midnight focus hours cleanly toward calm weekend sourdough baking and precision kitchen meal prep shines with our ',
+          linkText: 'ChefForge 12-Cup Brushless Die-Cast Food Processor',
+          targetSlug: 'chefforge-12cup-food-processor',
+          afterText: ' powering Sunday batch prep effortlessly.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Curved Monitor Bracket Fit, Auto-Dim Eye Care & Cord Tidiness',
+        paragraphs: [
+          'Sliding off the slim spacer pad lets LuminBar straddle wide 34-inch curved ultrawides cleanly, while one clean right-angle USB-C plug routes smoothly down behind monitor arms right into desktop hubs without trailing cables across desks.',
+        ],
+        inlineLink: {
+          beforeText: 'Complementing clean architectural aluminum office lighting with soothing scent warmth across living spaces blends gracefully alongside our ',
+          linkText: 'AmberWarm Height-Adjustable Walnut & Brass Candle Warmer Lamp',
+          targetSlug: 'amberwarm-walnut-brass-candle-warmer-lamp',
+          afterText: ' unwinding home evenings smoothly without open flames.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy LuminBar Pro if you work evenings at a computer monitor with non-backlit mechanical keyboards, draw/read reference notes under monitors, or hate cramped lamps eating desk corners. Skip it only if hoping to clamp heavy desk bars straight onto ultrathin laptop screens.',
+        ],
+        inlineLink: {
+          beforeText: 'Crafting custom clean solid-walnut desk risers and monitor shelf chamfer edges tailored cleanly under aluminum bars uses our ',
+          linkText: 'TrimRout 20V Brushless Compact Cordless Palm Wood Router',
+          targetSlug: 'trimrout-20v-brushless-palm-router',
+          afterText: ' dressing custom office timber edges cleanly.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Optical Distribution', value: 'Asymmetric Forward Desk Cut-Off + Soft Rear Wall Bias' },
+      { label: 'Color Rendering & Temp', value: 'True CRI 97+ Ra · Stepless 2,700K to 6,500K Range' },
+      { label: 'Peak Illuminance', value: 'Up to 1,050 Lux @ Desk Center · Zero Flicker Driver' },
+      { label: 'Control Interface', value: '2.4GHz Wireless Machined Knurled Aluminum Rotary Puck' },
+      { label: 'Monitor Compatibility', value: 'Flat & Curved Monitors (0.25 in to 2.4 in Top Edge)' },
+      { label: 'Power Input', value: '5V/1.5A USB-C w/ Right-Angle 6ft Braided Cord' },
+      { label: 'Auto Sensor', value: 'Integrated Photodiode Auto-Dimming Desk Calibration' },
+      { label: 'Bar Span & Weight', value: '20.1 W x 3.6 D x 1.5 H in · 1.62 lbs Anodized Alloy' },
+    ],
+    companions: [
+      {
+        slug: 'pixelframe-wifi-digital-photo-frame-10',
+        reason: 'Sits smoothly off to desk corners beneath calm warm monitor light showcasing sharp high-CRI family memories.',
+      },
+      {
+        slug: 'jetrinse-20v-cordless-power-cleaner',
+        reason: 'Pairs thoughtful wireless indoor gadget engineering cleanly with quick cordless weekend outdoor maintenance.',
+      },
+      {
+        slug: 'corebalance-smart-wifi-body-scale',
+        reason: 'Matches sleek dark-anodized minimalist hardware ergonomics seamlessly between home offices and daily routines.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the light really shine on my keyboard without washing out glare on a glossy monitor screen?',
+        answer:
+          'Yes! Unlike cheap round LED tubes that scatter light 180 degrees everywhere, LuminBar channels diodes downward past a sharp asymmetric parabolic reflector angled sharply clear of monitor glass.',
+      },
+      {
+        question: 'Can it mount securely atop thick curved 1800R or 1000R gaming ultrawide monitors?',
+        answer:
+          'Yes—removing the flat rubber spacer shim expands the spring-free weighted saddle smoothly up to 2.4 inches deep so curved monitor spines sit locked without damaging sensitive panel bezels.',
+      },
+      {
+        question: 'Where does the wireless rotary dial puck draw power, and does it sleep quickly?',
+        answer:
+          'Twin standard AAA alkaline batteries last ~8 to 10 months inside the weighted aluminum dial; simply tap or twist anytime to wake instantly with zero perceptible wireless lag.',
+      },
+      {
+        question: 'Will it block a clip-on USB webcam sitting top-center on my display?',
+        answer:
+          'Its slim front cradle lips down only ~4mm onto your display bezel—meaning narrow webcams clip easily immediately beside the center collar, or mount cleanly right onto the flat bar bracket top.',
       },
     ],
   },

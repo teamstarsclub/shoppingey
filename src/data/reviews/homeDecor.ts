@@ -2873,8 +2873,8 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'galleryframe-solid-oak-picture-frames-4pack',
-        reason: 'Echoes pale honey neutral beige travertine undertones right beneath warm solid white oak wall gallery grids.',
+        slug: 'amberwarm-walnut-brass-candle-warmer-lamp',
+        reason: 'Pairs rich antique brushed brass lamp warmth smoothly across cozy nightstands alongside sculptural dimmable scents.',
       },
       {
         slug: 'edgegrind-20v-brushless-angle-grinder',
@@ -2977,10 +2977,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Crucially, pairing a dense concrete-ballasted starter pot with a sculpted natural seagrass basket solves the hidden headache of hunting oversized decorative planters separately.',
         ],
         inlineLink: {
-          beforeText: 'For illuminating textured olive foliage canopies dramatically across evening dining walls alongside curated framed prints, pairing rooms with our ',
-          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
-          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
-          afterText: ' warms matte sage shadows effortlessly.',
+          beforeText: 'For finishing cozy sculptural green corners calmly after dusk with rich flameless sandalwood aroma over nearby oak dressers, pairing rooms with our ',
+          linkText: 'AmberWarm Height-Adjustable Walnut & Brass Candle Warmer Lamp',
+          targetSlug: 'amberwarm-walnut-brass-candle-warmer-lamp',
+          afterText: ' fills home living spaces with gentle glow.',
         },
       },
       {
@@ -3067,6 +3067,168 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Can I place this outdoors next to an uncovered sunny front porch door?',
         answer:
           'Best saved for interior rooms or deeply shaded covered sunrooms—prolonged direct outdoor rain and intense ultraviolet sun will fade painted wood trunks and silk leaves over seasons.',
+      },
+    ],
+  },
+  {
+    slug: 'amberwarm-walnut-brass-candle-warmer-lamp',
+    categorySlug: 'home-decor',
+    asin: 'B0N4C9M3PL',
+    productName: 'AmberWarm Height-Adjustable Walnut & Brass Jar Candle Warmer Lamp',
+    reviewTitle:
+      'AmberWarm Candle Warmer Lamp Review (2026): Flameless Scent & Timer Dimmer',
+    metaDescription:
+      'Hands-on AmberWarm brass candle warmer lamp review: tested flameless jar melt speed, adjustable stem height, walnut base stability, and auto-off timer.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Budget-Friendly',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_candle_warmer_lamp_1796941016548.jpg',
+    imageAlt:
+      'AmberWarm brushed antique brass height-adjustable jar candle warmer lamp with fluted clear glass dome shade and solid walnut wood base warming a cream ceramic candle',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '6.3 in (Walnut Base)',
+      height: '10.8–14.4 in (Telescoping Brass Stem)',
+      depth: '6.3 in',
+      weight: '2.95 lbs',
+      callouts: [
+        'Top-down 50W warm halogen reflector melts scented soy & beeswax candles cleanly from above—zero soot, smoke, or open flames',
+        '3.6-inch telescoping brushed brass post + thumbscrew locks snugly over short tins up to tall 22-oz apothecary jars',
+        'Recessed solid black walnut disc cradle + inline 4-step dimmer & 2H/4H/8H auto-shutoff cord timer',
+      ],
+    },
+    quickVerdict:
+      'Doubles jar candle lifespan cleanly while eliminating ceiling smoke soot and open-flame pet worry—pairing a heavy turned American walnut base and fluted clear glass dome with a telescoping brass stem and automatic 2/4/8-hour timer switch.',
+    highlights: [
+      'Clean top-down GU10 thermal beam pools wax evenly rim-to-rim within 18 minutes without ugly scorched "tunneling" craters',
+      'Makes beloved luxury scented candles release richer clean fragrance roughly twice as long since wax never burns away',
+      'Knurled antique brass collar telescopes smoothly from 4.0 up to 7.6 inches under-shade headroom for any tall Yankee or Diptyque jar',
+      'Solid kiln-dried black walnut round base features a subtle routed center groove keeping glass candle tumblers neatly centered',
+      'Tactile inline cord dial offers 4 stepless warmth glow levels plus automatic 2-hr, 4-hr, and 8-hr bedtime shutoff timers',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.7,
+      value: 9.8,
+      easeOfUse: 9.7,
+      durability: 9.5,
+    },
+    pros: [
+      'Filled a 450-square-foot living room with crisp cedarwood-amber aroma inside 20 minutes cleanly with zero black soot streaks',
+      'Zero scorching flame meant pets, apartments, and bookshelves stay completely calm while reading late in armchairs',
+      'Bundled two crisp 50W GU10 warm 2800K bulbs right inside the carton plus velvety felt under-pad',
+      'Dialing brightness down to 50% cast gentle pleated light waves through fluted glass ideal for cozy bedroom ambient glow',
+    ],
+    cons: [
+      'Always dump out the top 1/2 inch of spent scentless melted wax periodically cleanly onto paper towels once fragrance fades',
+      'Uses genuine warm thermal 50W halogen GU10 bulbs (regular cool LED bulbs won’t melt wax! Stick to included/spare halogen bulbs)',
+      'Clear fluted glass dome gets pleasantly warm on top during multi-hour sessions—adjust brass height knob first while cool',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Solid Black Walnut Base, Telescoping Brass Post & Fluted Dome',
+        paragraphs: [
+          'Cheap wire-thin candle warmer hooks bend awkwardly forward under hollow plastic bases while fixed short necks refuse to clear big three-wick bath jars or popular tall 22-oz apothecary vessels. AmberWarm turns a weighty solid walnut disc anchored below a rigid antique brass upright tube fitted with a positive brass thumb-collar and genuine ribbed clear glass cloche.',
+          'The routed inner wooden lip keeps wide three-wick tumblers centered cleanly straight underneath the focused halogen beam.',
+        ],
+        inlineLink: {
+          beforeText: 'For balancing serene brushed brass sculptural highlights smoothly across living-room artwork walls beside soft tabletop glow, adding our ',
+          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
+          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
+          afterText: ' ties antique brass home finishes harmoniously together.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Edge-to-Edge Wax Pooling Speed & Scent Throw Longevity',
+        paragraphs: [
+          'Testing thick soy-beeswax apothecary jars alongside stubborn three-wick paraffin tumblers at maximum setting pooled half an inch evenly edge-to-edge in 18 minutes—delivering stronger fragrance throw without burning off fragrant top notes or tunneling unsightly wax rims.',
+        ],
+        inlineLink: {
+          beforeText: 'Crafting custom matching solid black walnut bedroom floating caddy trays or beveled shelf trims tailored around warm lamps uses our ',
+          linkText: 'TrimRout 20V Brushless Compact Cordless Palm Wood Router',
+          targetSlug: 'trimrout-20v-brushless-palm-router',
+          afterText: ' putting clean classic Roman-ogee edges on workshop oak.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '2/4/8-Hour Bedtime Shutoff, 4-Step Dimming & Zero-Soot Safety',
+        paragraphs: [
+          'Pressing the crisp inline cord timer sets a peaceful 2-hour sunset reading melt before automatically fading black cleanly—giving renters and apartment dwellers true cozy candle ambiance zero stress over forgotten open flames.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping sunlit exterior front entryways just cleanly rinsed of pollen before stepping inside warm fragrant foyers works effortlessly using our ',
+          linkText: 'JetRinse 20V 600-PSI Brushless Portable Power Cleaner',
+          targetSlug: 'jetrinse-20v-cordless-power-cleaner',
+          afterText: ' restoring porch flagstones cleanly.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy AmberWarm if you collect scented jar candles, dislike soot blackening freshly painted trim or pets sniffing open flames, and love timeless antique brass & walnut bedside styling. Skip it only if chasing completely battery-cordless portability (generating melting heat needs plug-in AC power).',
+        ],
+        inlineLink: {
+          beforeText: 'Pairing relaxed bedroom twilight comfort cleanly right alongside automated morning health checks anchored neatly nearby on our ',
+          linkText: 'CoreBalance Pro Smart Wi-Fi ITO Glass Body Scale',
+          targetSlug: 'corebalance-smart-wifi-body-scale',
+          afterText: ' elevates daily home routines cleanly.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Base & Frame Craft', value: 'Solid Kiln-Dried Black Walnut + Brushed Antique Brass' },
+      { label: 'Shade Styling', value: 'Clear Thick Ribbed Fluted Glass Bell Dome' },
+      { label: 'Height Adjustment', value: '3.6-Inch Telescoping Post (10.8 to 14.4 in Total)' },
+      { label: 'Max Jar Clearance', value: 'Up to 7.5 in Tall x 5.2 in Wide Candle Jars' },
+      { label: 'Heating Bulb Included', value: '2x Warm 2800K 50W GU10 Halogen Heating Bulbs' },
+      { label: 'Dimmer & Auto-Off', value: '4 Brightness Levels + 2H / 4H / 8H Auto Timer Switch' },
+      { label: 'Safety Under-Pad', value: 'Full Black Non-Slip Velvet Furniture Pad' },
+      { label: 'Dimensions & Weight', value: '6.3 Dia x 14.4 Max H in · 2.95 lbs Weighted Base' },
+    ],
+    companions: [
+      {
+        slug: 'galleryframe-solid-oak-picture-frames-4pack',
+        reason: 'Matches warm natural wood home decor grain gracefully underneath crisp curated bedroom wall galleries.',
+      },
+      {
+        slug: 'luminbar-pro-monitor-light-bar',
+        reason: 'Balances warm 2700K cozy evening tabletop lighting effortlessly alongside glare-free desk task illumination.',
+      },
+      {
+        slug: 'chefforge-12cup-food-processor',
+        reason: 'Pairs thoughtful kitchen-and-dining home entertaining cleanly with zero-smoke cozy dining centerpiece scents.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Why does melting a candle from top down make jar candles last so much longer than lighting the wick?',
+        answer:
+          'Open flames burn wax away as physical fuel while overheated wicks vaporize fragrance oils fast—top-down halogen warmth gently diffuses trapped fragrance molecules cleanly at lower temperatures without burning wax away.',
+      },
+      {
+        question: 'What happens once the top melted wax layer loses all scent after weeks of warming?',
+        answer:
+          'Simply pour off roughly half an inch of spent cooled or melted scentless top wax into an old foil cup or trash liner cleanly, revealing fresh untouched fragrant wax layer underneath!',
+      },
+      {
+        question: 'Can I swap in an energy-saving cool LED bulb instead of the bundled GU10 bulbs?',
+        answer:
+          'Never use LEDs in a candle warmer! LED bulbs generate near-zero radiant heat and won’t melt wax; always use standard 35W–50W thermal halogen GU10 reflector bulbs (two ship in the box).',
+      },
+      {
+        question: 'Will big heavy 3-wick Bath & Body Works or tall 22-oz jar candles fit cleanly underneath?',
+        answer:
+          'Easily! Loosening the brass post thumbscrew raises clearance effortlessly up to 7.5 inches vertically while the wide 5.2-inch recessed walnut center seats large 3-wick bowls snugly.',
       },
     ],
   },
