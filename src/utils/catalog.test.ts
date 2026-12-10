@@ -1156,6 +1156,8 @@ test('AdContainer renders div.ad-slot-shell and handles empty and fallback state
   assert.ok(activeHtml.includes('data-ad-configured="true"'));
   assert.ok(activeHtml.includes('data-ad-slot="7534528283"'));
   assert.ok(activeHtml.includes('class="adsbygoogle block w-full"'));
+  assert.ok(!activeHtml.includes('>Advertisement<'), 'Loading AdContainer must not show an empty Advertisement label');
+  assert.ok(!activeHtml.includes('min-h-[96px]'), 'Loading AdContainer must not reserve blank box height before filling');
   assert.ok(!activeHtml.includes(' hidden=""'));
 
   const placeholderEmptyHtml = renderToStaticMarkup(

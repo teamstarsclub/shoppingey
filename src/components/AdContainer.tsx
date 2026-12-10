@@ -167,7 +167,7 @@ export const AdContainer: React.FC<AdContainerProps> = ({
   placement,
   routeKey = '',
   isConfigured,
-  collapseTimeoutMs = 0,
+  collapseTimeoutMs = 3000,
   fallback,
   className = '',
 }) => {
@@ -201,17 +201,20 @@ export const AdContainer: React.FC<AdContainerProps> = ({
     const inspectInsState = (): AdLoadState => {
       const status = insEl.getAttribute('data-ad-status');
       if (status === 'unfilled') return 'empty';
-      if (status === 'filled') return 'filled';
+
       const iframe = insEl.querySelector('iframe');
-      if (iframe && iframe.getBoundingClientRect().height > 0) {
+      const hasVisibleIframe = Boolean(iframe && iframe.getBoundingClientRect().height > 10);
+      const hasVisibleContent =
+        insEl.children.length > 0 && insEl.getBoundingClientRect().height > 10;
+
+      if (status === 'filled') {
+        return hasVisibleIframe || hasVisibleContent ? 'filled' : 'loading';
+      }
+      if (hasVisibleIframe) {
         return 'filled';
       }
       // Google's "unfill-optimized" (Related Search / Ad Intents fallback) renders a non-iframe <div> inside <ins>
-      if (
-        status === 'unfill-optimized' &&
-        insEl.children.length > 0 &&
-        insEl.getBoundingClientRect().height > 0
-      ) {
+      if (status === 'unfill-optimized' && hasVisibleContent) {
         return 'filled';
       }
       return 'loading';
@@ -232,24 +235,24 @@ export const AdContainer: React.FC<AdContainerProps> = ({
       if (collapseTimeoutMs > 0 && collapseTimer === undefined) {
         collapseTimer = window.setTimeout(() => {
           if (cancelled) return;
-          if (inspectInsState() === 'loading') {
+          if (inspectInsState() !== 'filled') {
             setAdState('empty');
           }
         }, collapseTimeoutMs);
       }
 
-      // Collapse only if AdSense script itself was silently blocked and never upgraded window.adsbygoogle
+      // Collapse if AdSense script itself was silently blocked and never upgraded window.adsbygoogle
       if (blockerCheckTimer === undefined) {
         blockerCheckTimer = window.setTimeout(() => {
           if (cancelled) return;
           if (
-            inspectInsState() === 'loading' &&
+            inspectInsState() !== 'filled' &&
             !insEl.getAttribute('data-adsbygoogle-status') &&
             !isAdSenseScriptReady()
           ) {
             setAdState('empty');
           }
-        }, 15000);
+        }, 5000);
       }
     };
 
@@ -351,8 +354,10 @@ export const AdContainer: React.FC<AdContainerProps> = ({
   }, [effectiveConfigured, adClient, adSlot, routeKey, collapseTimeoutMs]);
 
   const isEmpty = !effectiveConfigured || adState === 'empty';
+  const isFilled = effectiveConfigured && adState === 'filled';
   const showFallback = isEmpty && Boolean(fallback);
   const shouldHideShell = isEmpty && !showFallback;
+  const showCardChrome = isFilled || showFallback;
   const isInArticle = adLayout === 'in-article';
   const resolvedFormat = adFormat ?? (insStyle ? undefined : 'auto');
   const insClassName = effectiveConfigured
@@ -373,18 +378,22 @@ export const AdContainer: React.FC<AdContainerProps> = ({
       {...(placement ? { 'data-ad-placement': placement } : {})}
       {...(fallback ? { 'data-ad-has-fallback': 'true' } : {})}
       hidden={shouldHideShell}
-      className={`ad-slot-shell bg-[#FAFAFA] dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg px-3 py-2.5 sm:px-4 sm:py-3 ${
-        shouldHideShell ? 'hidden' : ''
-      } ${className}`}
+      className={`ad-slot-shell ${
+        showCardChrome
+          ? 'bg-[#FAFAFA] dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg px-3 py-2.5 sm:px-4 sm:py-3'
+          : ''
+      } ${shouldHideShell ? 'hidden' : ''} ${className}`}
     >
       {showFallback ? (
         <div className="w-full text-center">{fallback}</div>
       ) : (
         <>
-          <p className="text-[10px] font-semibold uppercase tracking-wider text-[#9CA3AF] dark:text-[#6B7280] text-center mb-1.5 select-none">
-            {label}
-          </p>
-          <div className={`w-full overflow-x-auto overflow-y-visible text-center ${isEmpty ? '' : minHeightClass}`}>
+          {isFilled && (
+            <p className="text-[10px] font-semibold uppercase tracking-wider text-[#9CA3AF] dark:text-[#6B7280] text-center mb-1.5 select-none">
+              {label}
+            </p>
+          )}
+          <div className={`w-full overflow-x-auto overflow-y-visible text-center ${isFilled ? minHeightClass : ''}`}>
             <ins
               key={instanceKey}
               ref={insRef}

@@ -117,7 +117,7 @@ details[open] .faq-chevron {
   }
 }
 
-/* Gracefully collapse ad shell when AdSense explicitly marks slot unfilled (unless fallback is present) */
-.ad-slot-shell:not([data-ad-has-fallback="true"]):has(ins.adsbygoogle[data-ad-status="unfilled"]) {
+/* Gracefully collapse ad shell when AdSense marks slot unfilled or timed out empty (unless fallback is present) */
+.ad-slot-shell:not([data-ad-has-fallback="true"]):is([data-ad-state="empty"], :has(ins.adsbygoogle[data-ad-status="unfilled"])) {
   display: none;
 }
