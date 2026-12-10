@@ -2712,8 +2712,8 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'pulseswitch-smart-motion-wall-switch',
-        reason: 'Matches hands-free smart bedroom comfort—dimming hallway paths effortlessly while auto-humidity runs silent overnight.',
+        slug: 'pawserve-smart-wifi-automatic-pet-feeder',
+        reason: 'Matches app-controlled home pet automation seamlessly alongside whisper-quiet bedroom climate humidification.',
       },
       {
         slug: 'pulseboom-waterproof-bluetooth-speaker',
@@ -2816,10 +2816,10 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
           'Deep machined side louver vents draw steady room convection across isolated Swiss temp/RH chips away from internal circuit heat.',
         ],
         inlineLink: {
-          beforeText: 'For turning live air-quality threshold triggers into instant automatic HEPA purifier or smart exhaust plug activation, pairing outlets with our ',
-          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
-          targetSlug: 'echoblink-matter-smart-plug-4pack',
-          afterText: ' automates clean indoor ventilation seamlessly.',
+          beforeText: 'For rounding out remote whole-home peace of mind alongside automated indoor air tracking while traveling out of town, pairing smart feeding with our ',
+          linkText: 'PawServe 6L Smart Wi-Fi Dual-Bowl Automatic Pet Feeder',
+          targetSlug: 'pawserve-smart-wifi-automatic-pet-feeder',
+          afterText: ' keeps cats and dogs fed cleanly on schedule.',
         },
       },
       {
@@ -2906,6 +2906,168 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Is a paid monthly app subscription needed to view 7-day or annual charts?',
         answer:
           'Zero subscription fees—full multi-month trend lines and raw CSV data exports inside the companion iOS/Android app remain 100% free.',
+      },
+    ],
+  },
+  {
+    slug: 'pawserve-smart-wifi-automatic-pet-feeder',
+    categorySlug: 'home-tech',
+    asin: 'B0M1P4K7NW',
+    productName: 'PawServe 6L Smart Wi-Fi Dual-Bowl Automatic Pet Feeder',
+    reviewTitle:
+      'PawServe 6L Smart Pet Feeder Review (2026): Accurate Scheduling & Stainless Dual Bowls',
+    metaDescription:
+      'Hands-on PawServe 6L Smart Pet Feeder review: tested anti-jam auger portions, 1080p night cam, stainless dual bowls, and backup battery runtime.',
+    editorialBadge: 'Editor Tested',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_smart_pet_feeder_1796903705622.jpg',
+    imageAlt:
+      'PawServe matte white 6-liter smart Wi-Fi automatic pet feeder with dual brushed stainless steel food bowls, twist-lock lid, and integrated front 1080p camera',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '13.4 in (With Dual Bowls)',
+      height: '13.2 in',
+      depth: '11.8 in',
+      weight: '4.6 lbs',
+      callouts: [
+        'Generous 6-liter (25-cup) sealed desiccant hopper feeds two cats or medium dogs neatly across equal dual stainless bowls',
+        'Anti-jam soft silicone rotor & reverse-clearing auger handles 2mm–15mm dry kibble + freeze-dried topper chunks cleanly',
+        '1080p wide-angle IR night-vision pet camera + braided chew-guard USB-C cord + 3x D-cell power outage backup',
+      ],
+    },
+    quickVerdict:
+      'Solves early-morning hungry pawing and multi-pet bowl bullying effortlessly—pairing rock-steady anti-jam dual stainless steel portioning and clean 1080p night check-ins with twist-lock kibble freshness and reliable battery outage backup.',
+    highlights: [
+      'Equal Y-splitter stainless steel chute drops symmetric 10-gram increments straight into twin food-grade 304 steel bowls',
+      'Smart reverse-torque silicone impeller clears oversized triangle kibble nuggets automatically without stalling feed schedules',
+      'Dual-band Wi-Fi (2.4GHz & 5GHz) stays locked online reliably without dropping notifications when traveling away',
+      '140-degree downward-angled 1080p camera frames bowls cleanly so you confirm pets actually ate breakfast live',
+      'Braided stainless nylon-wrapped USB-C cable plus 3x D-cell bottom tray keeps scheduled mealtimes running through storms',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.5,
+      durability: 9.4,
+    },
+    pros: [
+      'Thirty straight scheduled test meals metered +/- 2 grams accurately across mixed round and star-shaped dry kibble',
+      'Weighted twist-lock desiccant top lid foiled aggressive smart tabby paw-prying completely over two full test weeks',
+      'Removable SUS 304 stainless steel bowls and smooth plastic feed tray popped cleanly into top dishwasher racks',
+      'Custom 10-second gentle voice call played clearly right ahead of drops without startling skittish rescue cats',
+    ],
+    cons: [
+      'Built strictly for dry kibble or freeze-dried bites under 15mm (wet canned food spoils inside sealed hoppers)',
+      'D-cell backup batteries power scheduled onboard drops and local timekeeping cleanly during blackouts while Wi-Fi video pauses to save charge',
+      'Requires 13.4 inches horizontal floor clearance cleanly against flat baseboards for balanced twin bowls',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Twist-Lock Hopper, Anti-Jam Rotor & Dishwasher-Safe Stainless Bowls',
+        paragraphs: [
+          'Cheap automatic pet feeders suffer two infamous failures: clever cats pop flimsy snap-tab lids inside two days for an all-you-can-eat binge, or stiff plastic gears jam solid when chunky kibble wedges in the chute. PawServe locks its translucent 6L smoke-tinted hopper beneath a positive twist-cam lid with an internal silica desiccant cartridge to keep food crisp, while soft silicone impeller fins flex past odd kibble shapes.',
+          'Both twin shallow whisker-friendly 304 stainless bowls lift straight out of the anti-tip base tray without unthreading cords.',
+        ],
+        inlineLink: {
+          beforeText: 'For automating complementary hallway accent lamps or tracking household smart-outlet standby power alongside feeding schedules, plugging stations into our ',
+          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
+          targetSlug: 'echoblink-matter-smart-plug-4pack',
+          afterText: ' ties daily home routines effortlessly together.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Dual-Bowl Portion Consistency, 1080p Night View & Blackout Failover',
+        paragraphs: [
+          'Tested across 30 consecutive timed drops using both 7mm indoor cat kibble and chunky 12mm dog kibble, the internal metal divider split rations evenly within a single kibble piece per bowl—while pulling the wall plug midway verified onboard memory stayed perfectly on schedule via D-cell backup.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping travel bags topped off cleanly alongside pet-cam monitoring tablets during weekend road trips packs reliably with our ',
+          linkText: 'JuiceVault 140W USB-C Laptop & Tablet Power Bank',
+          targetSlug: 'juicevault-140w-usbc-laptop-power-bank',
+          afterText: ' carrying fast portable PD 3.1 reserve power everywhere.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Dual-Band Wi-Fi Setup, Voice Calls & Quick-Clean Chute',
+        paragraphs: [
+          'Zero-fuss QR pairing connected cleanly to modern 5GHz mesh Wi-Fi in thirty seconds, letting households set up to 10 timed meals daily, check feed logs, or dispense instant snack rewards cleanly from work.',
+        ],
+        inlineLink: {
+          beforeText: 'While dry kibble automation handles furry roommates at home, preparing wholesome shredded chicken broth toppers cleanly for dinner pairs seamlessly with our ',
+          linkText: 'SimmerPro 8-Quart Stainless Electric Pressure Cooker',
+          targetSlug: 'simmerpro-8qt-electric-pressure-cooker',
+          afterText: ' handling weeknight home-cooked meals effortlessly.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy PawServe if you feed dry kibble to one or two pets, crave visual 1080p mealtime confirmation from work or travel, and refuse wiping greasy plastic chin-acne bowls. Skip it only if your veterinarian prescribes strictly wet canned diets.',
+        ],
+        inlineLink: {
+          beforeText: 'Blending sleek matte white kitchen pet stations gracefully into sunlit breakfast nooks framed beside our ',
+          linkText: 'VerdantHome 6-Foot Lifelike Faux Olive Tree Planter',
+          targetSlug: 'verdant-6ft-faux-olive-tree-planter',
+          afterText: ' keeps pet-friendly corners serene and non-toxic.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Hopper Capacity', value: '6.0 Liters (~25 Cups Sealed w/ Desiccant Pack)' },
+      { label: 'Serving Format', value: 'Equal Dual 304 Stainless Steel Bowls + Single Chute Mode' },
+      { label: 'Portion Granularity', value: '1 to 20 Portions Per Meal (~10g Each) · Up to 10 Meals/Day' },
+      { label: 'Integrated Camera', value: '1080p HD 140° Wide-Angle w/ Infrared Night Vision & Audio' },
+      { label: 'Kibble Tolerance', value: '2mm to 15mm Dry, Air-Dried & Freeze-Dried Kibble' },
+      { label: 'Wireless Support', value: 'Dual-Band 2.4GHz / 5GHz Wi-Fi iOS & Android App Alerts' },
+      { label: 'Power & Outage Backup', value: 'Braided Chew-Proof USB-C Adapter + 3x D-Cell Backup Bay' },
+      { label: 'Footprint & Weight', value: '13.4 W x 11.8 D x 13.2 H in · 4.6 lbs Solid Matte Chassis' },
+    ],
+    companions: [
+      {
+        slug: 'pulseswitch-smart-motion-wall-switch',
+        reason: 'Lights up dim kitchen pantries hands-free automatically whenever pets stroll over for evening dinner drops.',
+      },
+      {
+        slug: 'curvecut-20v-brushless-cordless-jigsaw',
+        reason: 'Helps woodworkers notch clean raised custom Baltic birch pet-feeder stands matched straight to baseboards.',
+      },
+      {
+        slug: 'patioscrub-20v-cordless-deck-paver-brush',
+        reason: 'Keeps muddy backyard stone dog-run pavers moss-free and tidy outside pet-friendly homes.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can a determined hungry cat tip the feeder over or pry open the top food lid?',
+        answer:
+          'Its broad twin-bowl apron footprint resists side tipping firmly, while the positive quarter-turn locking collar secures the top cover far tighter than cheap push-tab plastic clips.',
+      },
+      {
+        question: 'Does it keep dispensing scheduled meals if my Wi-Fi router drops or home power goes out?',
+        answer:
+          'Yes! Feed schedules store directly onto internal flash memory—so with three D-cell backup batteries loaded beneath the base, exact meal portions still drop automatically on time even offline.',
+      },
+      {
+        question: 'What if I only have one pet instead of two—can I use a single bowl?',
+        answer:
+          'Yes! An included slide-in blocker baffle caps off one side of the internal Y-chute cleanly so you can run single-bowl mode or swap sides without dismantling the hopper.',
+      },
+      {
+        question: 'Are the stainless feeding bowls safe to wash inside a hot dishwasher?',
+        answer:
+          'Both shallow 304 stainless steel bowls lift cleanly straight off the removable food cradle and handle top-rack dishwasher cycles effortlessly.',
       },
     ],
   },

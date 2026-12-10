@@ -2884,8 +2884,8 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'spincraft-bluetooth-vinyl-record-player',
-        reason: 'Streams nostalgic warm vinyl warmth wirelessly out onto sunny balconies without dragging speaker wire outdoors.',
+        slug: 'juicevault-140w-usbc-laptop-power-bank',
+        reason: 'Extends outdoor Bluetooth weekend speaker playback effortlessly off-grid via high-output USB-C reverse charging.',
       },
       {
         slug: 'frostcube-countertop-nugget-ice-maker',
@@ -2988,10 +2988,10 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
           'South-facing pre-lubed stabilizers completely erase metallic wire rattle on Shift, Enter, and Space right out of the foam carry sleeve.',
         ],
         inlineLink: {
-          beforeText: 'For finishing out full-room big-screen home workspace and lounge setups cleanly away from compact desk gear, pairing living areas with our ',
-          linkText: 'CineLux Compact 4K UHD Laser Home Theater Projector',
-          targetSlug: 'cinelux-4k-laser-ultra-short-throw-bar',
-          afterText: ' elevates downtime movies effortlessly.',
+          beforeText: 'For fueling full-power mobile creative workstations smoothly alongside wireless aluminum keyboards away from wall outlets, pairing laptop bags with our ',
+          linkText: 'JuiceVault 140W PD 3.1 27,000mAh USB-C Power Bank',
+          targetSlug: 'juicevault-140w-usbc-laptop-power-bank',
+          afterText: ' sustains pro-grade output anywhere.',
         },
       },
       {
@@ -3078,6 +3078,168 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
         question: 'What is hot-swappable and why does it matter years later?',
         answer:
           'If a single key switch wears out five years from now—or you want lighter silent keys—just pull that single key switch straight out with the included extractor tool and press a replacement switch in without soldering.',
+      },
+    ],
+  },
+  {
+    slug: 'juicevault-140w-usbc-laptop-power-bank',
+    categorySlug: 'home-electronics',
+    asin: 'B0M2J8V4PR',
+    productName: 'JuiceVault 27,000mAh 140W PD 3.1 USB-C Laptop Power Bank',
+    reviewTitle:
+      'JuiceVault 140W USB-C Power Bank Review (2026): Real 140W Laptop Charge & OLED Stats',
+    metaDescription:
+      'Hands-on JuiceVault 140W USB-C power bank review: tested MacBook Pro recharge speed, 99.9Wh airline-safe capacity, OLED wattage telemetry, and pass-through.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.7,
+    author: {
+      name: 'Elena Vance',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_laptop_power_bank_1796903705875.jpg',
+    imageAlt:
+      'JuiceVault matte graphite anodized aluminum 27,000mAh 140W PD 3.1 USB-C power bank with recessed crisp color OLED display showing real-time wattage output and charge percentage',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '2.1 in',
+      height: '6.1 in',
+      depth: '1.9 in',
+      weight: '1.38 lbs',
+      callouts: [
+        'True USB-C PD 3.1 (28V / 5A) delivers sustained 140W single-port charging for 16" MacBook Pro & mobile workstations',
+        'TSA/FAA carry-on legal 99.9Wh (27,000mAh) capacity packed into extruded graphite thermal-dissipating aluminum',
+        'Crisp color OLED dashboard displays exact live per-port Volts/Amps/Watts, cell temp & countdown minutes',
+      ],
+    },
+    quickVerdict:
+      'Brings true 140-watt PD 3.1 workstation charging cleanly through airport TSA checkpoints—pushing a dead 16-inch laptop past 55% inside thirty minutes while displaying real-time per-port watts and runtime countdowns on a razor-sharp aluminum OLED screen.',
+    highlights: [
+      'Sustained 140W PD 3.1 bidirectional USB-C1 charges flagship laptops briskly AND recharges the full bank empty-to-100% in ~62 minutes',
+      'Exact 99.9Wh cell capacity slips cleanly right under strict 100Wh FAA/airline cabin baggage limits without special clearance',
+      '200W combined tri-port sharing (140W + 60W dual USB-C plus 22.5W USB-A) powers laptop, iPad & phone simultaneously',
+      'Live OLED telemetry screen shows exact directional watts, battery temperature in Celsius/Fahrenheit, and remaining time',
+      'Dedicated Low-Current trickle toggle safely tops off tiny wireless earbuds and smartwatches without auto-shutoff',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.8,
+      value: 9.6,
+      easeOfUse: 9.7,
+      durability: 9.6,
+    },
+    pros: [
+      'Maintained rock-steady 138W continuous draw down from 100% to 15% charge without annoying early thermal throttling drops',
+      'Refilled an entire 16-inch MacBook Pro cleanly from 10% up to 94% plus topped off an iPhone twice on a single transatlantic flight',
+      'Sturdy column form factor fits cleanly into side backpack bottle sleeves rather than wide bulky flat brick footprints',
+      'Included thick braided 240W E-Marker USB-C cord saved buying extra pricey high-wattage charging cables separately',
+    ],
+    cons: [
+      'Dense 27,000mAh industrial lithium cells weigh 1.38 pounds—designed for flight backpacks and desk kits rather than jeans pockets',
+      'Full 62-minute super-fast input refill requires plugging into a 100W or 140W GaN wall brick (sold separately)',
+      'OLED screen shines brightest indoors; shield slightly under harsh direct summer noon sun',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Extruded Graphite Aluminum Column, OLED Screen & PD 3.1 Controller',
+        paragraphs: [
+          'Cheap glossy plastic power banks overheat, crack swollen seams, and lie blindly with four vague blinking blue dots—stalling laptops at a measly 30W trickle while pretending to charge fast. JuiceVault wraps high-discharge automotive-grade 21700 lithium cells inside a fluted charcoal aluminum chassis engineered to radiate 140W converter heat evenly without scorching lap bags.',
+          'The flush glass OLED status readout lets travelers spot bad loose airport cables instantly by displaying true real-time wattage rather than guessing.',
+        ],
+        inlineLink: {
+          beforeText: 'For finishing compact travel entertainment kits cleanly alongside off-grid power reserves on family cabin getaways, packing compact big-screen projection with our ',
+          linkText: 'CineLux Compact 4K UHD Laser Home Theater Projector',
+          targetSlug: 'cinelux-4k-laser-ultra-short-throw-bar',
+          afterText: ' elevates mobile cinema nights seamlessly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Sustained 140W Speed, 62-Minute Recharge & Thermal Stability',
+        paragraphs: [
+          'Hooked up via an inline USB-C power analyzer, Port C1 held a rock-solid 28V/5A (138–140W) curve charging a heavily loaded laptop from zero through 85% before tapering normally—and paired with a 140W GaN brick, the entire 99.9Wh vault refilled zero-to-full in 62 minutes flat.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping off-grid portable RV coffee mornings & fast pressure-cooked camp stews timed cleanly beside dependable battery backups relies smoothly on our ',
+          linkText: 'SimmerPro 8-Quart Stainless Electric Pressure Cooker',
+          targetSlug: 'simmerpro-8qt-electric-pressure-cooker',
+          afterText: ' anchoring tidy modern travel kitchens indoors.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'TSA 99.9Wh Cabin Compliance, Low-Power Watch Mode & Pass-Through',
+        paragraphs: [
+          'Printed crisp along its lower matte endplate, "99.9Wh / 27,000mAh" breezes straight past airport security checks cleanly, while a quick double-press toggles trickle charging for delicate wireless earbuds.',
+        ],
+        inlineLink: {
+          beforeText: 'Creating calm, serene reading nooks to unwind at home once travel laptops recharge smoothly pairs nicely alongside our ',
+          linkText: 'VerdantHome 6-Foot Lifelike Faux Olive Tree Planter',
+          targetSlug: 'verdant-6ft-faux-olive-tree-planter',
+          afterText: ' softening clean tech corners gracefully.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy JuiceVault if you fly or work remotely with power-hungry USB-C laptops, handheld gaming PCs, or mirrorless camera kits and want genuine 140W output, fast 1-hour recharge, and transparent OLED power data. Skip it only if seeking a featherweight pocket slim bank strictly for emergency phone top-ups.',
+        ],
+        inlineLink: {
+          beforeText: 'Powering cordless shop electronics benches cleanly right alongside woodworkers building mobile charging stations using our ',
+          linkText: 'CurveCut 20V Brushless Variable-Speed Cordless Jigsaw',
+          targetSlug: 'curvecut-20v-brushless-cordless-jigsaw',
+          afterText: ' turns home maker spaces remarkably self-sufficient.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Total Cell Capacity', value: '27,000 mAh / 99.9Wh (TSA & FAA Airline Carry-On Legal)' },
+      { label: 'Peak Single-Port Output', value: 'USB-C1: 140W PD 3.1 (28V/5A EPR Bidirectional)' },
+      { label: 'Total Combined Output', value: '200W Simultaneous (C1 140W + C2 60W + USB-A 22.5W)' },
+      { label: 'Input Recharge Speed', value: 'Up to 140W Fast Input (~62 Min Empty-to-Full Charge)' },
+      { label: 'Display Telemetry', value: 'Full-Color OLED: Live Watts, Volts, Temp & Min Remaining' },
+      { label: 'Special Charging Modes', value: 'Pass-Through Charging + Low-Current Watch/Earbud Mode' },
+      { label: 'Included Accessories', value: '3.3 ft Braided 240W PD 3.1 USB-C Cable + Velvet Pouch' },
+      { label: 'Chassis & Weight', value: '6.1 H x 2.1 W x 1.9 D in · 1.38 lbs Graphite Aluminum' },
+    ],
+    companions: [
+      {
+        slug: 'spincraft-bluetooth-vinyl-record-player',
+        reason: 'Matches sleek matte-black audio craftsmanship at home—keeping wireless listening consoles cleanly powered nearby.',
+      },
+      {
+        slug: 'patioscrub-20v-cordless-deck-paver-brush',
+        reason: 'Balances tidy portable indoor battery convenience with crisp cordless outdoor lithium lawn maintenance.',
+      },
+      {
+        slug: 'pawserve-smart-wifi-automatic-pet-feeder',
+        reason: 'Keeps smart home pet cams and emergency travel tablet devices charged uninterrupted away from power outlets.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I bring JuiceVault onto commercial domestic and international flights in my backpack?',
+        answer:
+          'Yes! At exactly 99.9Wh printed clearly on the chassis, it sits neatly right under the strict 100Wh TSA/FAA/IATA carry-on lithium limit (remember: always pack power banks in carry-on bags, never checked luggage!).',
+      },
+      {
+        question: 'Can it actually charge two laptops simultaneously?',
+        answer:
+          'Yes—plugging two laptops into USB-C1 and USB-C2 smartly splits power into 100W + 65W or 140W + 60W effortlessly, keeping both thin-and-light ultrabooks running full steam.',
+      },
+      {
+        question: 'How fast does the power bank itself recharge once it hits 0%?',
+        answer:
+          'Connected to a 100W or 140W USB-C GaN wall charger via the bundled 240W cable, JuiceVault refills completely from empty to 100% in just ~62 to 75 minutes.',
+      },
+      {
+        question: 'What does the small OLED wattage display actually show that makes it useful?',
+        answer:
+          'Besides exact percentage and time-to-empty/full estimates, seeing live Amps and Watts immediately tells you whether a laptop, phone, or sketchy hotel cable is drawing real fast PD charge or broken slow 5W charging.',
       },
     ],
   },

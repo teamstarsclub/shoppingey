@@ -2712,8 +2712,8 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'cleancut-20v-brushless-circular-saw',
-        reason: 'Teams straight clean miter & board rips cleanly right before shooting custom 18-gauge finish trim.',
+        slug: 'curvecut-20v-brushless-cordless-jigsaw',
+        reason: 'Teams smooth curved woodworking profile cuts effortlessly straight ahead of shooting crisp 18-gauge finish nails.',
       },
       {
         slug: 'galeforce-20v-cordless-leaf-blower',
@@ -2816,10 +2816,10 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
           'Removable stainless intake dust filters along the bottom battery neck trap steel filings cleanly before rusting copper windings.',
         ],
         inlineLink: {
-          beforeText: 'For driving tough rusted structural concrete lag bolts cleanly tight right after cutting smooth custom metal mounting tabs, pairing kits with our ',
-          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
-          targetSlug: 'torqimpact-20v-brushless-impact-driver',
-          afterText: ' powers structural anchor installs smoothly.',
+          beforeText: 'For finishing fine curved wood inlays, sink-cutout scribing, and decorative cabinet arches smoothly right alongside metal grinding tasks, pairing kits with our ',
+          linkText: 'CurveCut 20V Brushless Variable-Speed Cordless Jigsaw',
+          targetSlug: 'curvecut-20v-brushless-cordless-jigsaw',
+          afterText: ' handles clean shop curve carpentry effortlessly.',
         },
       },
       {
@@ -2906,6 +2906,168 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Why are there removable screen grates near the battery foot?',
         answer:
           'Metal grinding spray and concrete powder shred unshielded motor coils quickly; these pull-out stainless filters catch dust early and blow clear cleanly in two seconds with air or a soft brush.',
+      },
+    ],
+  },
+  {
+    slug: 'curvecut-20v-brushless-cordless-jigsaw',
+    categorySlug: 'tools',
+    asin: 'B0M5W8R4LP',
+    productName: 'CurveCut 20V Brushless Variable-Speed Cordless Jigsaw Kit',
+    reviewTitle:
+      'CurveCut 20V Brushless Jigsaw Review (2026): Zero-Wander Blade Control & Orbital Cut',
+    metaDescription:
+      'Hands-on CurveCut 20V brushless cordless jigsaw review: tested 3/4-inch oak scroll accuracy, 4-stage orbital speed, dust blower clarity, and tool-free clamp.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'David Kowalski',
+      role: 'Workshop & Power Tools Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_cordless_jigsaw_1796903707340.jpg',
+    imageAlt:
+      'CurveCut matte navy and dark slate 20V brushless cordless D-handle jigsaw with die-cast aluminum bevel shoe, LED work light, dust port, and 2.0Ah battery',
+    detailZoomOrigin: '48% 48%',
+    dimensionsSummary: {
+      width: '3.2 in',
+      height: '8.4 in',
+      depth: '9.8 in',
+      weight: '4.7 lbs (With 2.0Ah Pack)',
+      callouts: [
+        'Twin hardened guide rollers eliminate sloppy blade deflection cutting tight 1-inch curves in 3/4" red oak',
+        '4-position orbital pendulum dial + 6-speed variable dial (800–3,200 SPM) + crisp sawdust line blower',
+        '100% tool-free lever T-shank blade eject + detented 0°–45° cast-aluminum bevel shoe w/ snap-on mar-guard',
+      ],
+    },
+    quickVerdict:
+      'Solves frustrating jigsaw blade wander cleanly—backing tight roller guidance and a rigid cast-aluminum shoe with smooth 3,200 SPM brushless muscle, an effective sawdust line blower, and spring-loaded zero-burn T-shank blade ejection.',
+    highlights: [
+      'Deep twin-bearing hardened guide roller keeps thin scroll blades dead vertical through dense 3/4-inch maple and oak',
+      'Four orbital settings jump smoothly from crisp delicate melamine veneer cuts (0) up to rapid dimensional lumber rips (3)',
+      'Tool-free cam lever unlocks and ejects blazing-hot dull blades cleanly into trash cans without touching blistered steel',
+      'Integrated front air blower clears thick MDF & walnut kerf sawdust sharply off pencil cut marks alongside twin bright LEDs',
+      'Includes die-cast aluminum baseplate with smooth zero-scratch polymer no-mar cover, 2.0Ah battery, charger & wood/metal blades',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.7,
+      value: 9.6,
+      easeOfUse: 9.7,
+      durability: 9.5,
+    },
+    pros: [
+      'Sliced 4-inch tight radius curves cleanly through 3/4-inch Baltic birch plywood with < 0.5-degree top-to-bottom blade squareness drift',
+      'Brushless counterbalanced plunger shaft damped nasty palm vibration noticeably even plowing full orbital strokes through pine 2x6s',
+      'Clear polymer shoe boot prevented black aluminum smudges scratching pre-finished white maple cabinet doors',
+      'Detented 45-degree tool-free bevel lever locked rock-solid square at 0 degrees with zero Allen-key slippage',
+    ],
+    cons: [
+      'Uses universal T-shank jigsaw blades only (drops older obsolete U-shank screw-clamp blades)',
+      'Included 2.0Ah slim pack keeps weight ultra-nimble for scrolling; grab a spare 4.0Ah pack if plunging continuous butcher-block countertops',
+      'Keep air-blower toggle switched off when hooking up vacuum hoses to keep vacuum suction tight',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Twin-Roller Blade Guidance, Cast Aluminum Shoe & Tool-Free Eject',
+        paragraphs: [
+          'Cheap jigsaws earn terrible reputations because stamped sheet-metal baseplates wobble flexy while loose blade guides let thin blades twist sideways halfway through hard lumber—ruining costly walnut countertops with slanted beveled bottom edges. CurveCut machines a rigid die-cast aluminum baseplate anchored by twin hardened blade support rollers right above the work surface.',
+          'When switching between fine scroll teeth and aggressive framing blades, flipping the spring lever fires hot blades clean away from bare thumbs.',
+        ],
+        inlineLink: {
+          beforeText: 'For driving tough structural deck screws and kitchen cabinet mounting fasteners briskly after scribing flush end panels, teaming kits alongside our ',
+          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
+          targetSlug: 'torqimpact-20v-brushless-impact-driver',
+          afterText: ' rounds out complete cordless shop muscle.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Square Oak Curves, Countertop Sink Plunges & Line Visibility',
+        paragraphs: [
+          'Testing tight curved cabinet toe-kick scribes in red oak and full-depth oval sink cutouts across laminated birch tops, orbital Setting 1 tracked true square edges at 90.0 degrees bottom-to-top while bright twin front LEDs and directional air jets kept thin pencil arcs razor legible.',
+        ],
+        inlineLink: {
+          beforeText: 'Once wood projects wrap indoors cleanly for afternoon lawn edge maintenance, scrubbing moss cleanly from brick walkways outdoors with our ',
+          linkText: 'PatioScrub 20V Cordless Rotating Paver & Deck Weed Brush',
+          targetSlug: 'patioscrub-20v-cordless-deck-paver-brush',
+          afterText: ' restores crisp stone curb lines cleanly.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Low-Vibration Counterbalance, Bevel Detents & Vacuum Shroud',
+        paragraphs: [
+          'Soft rubberized D-handle geometry plus internal mass counterbalancing let us guide gentle inside curves one-handed effortlessly, while snapping on the included 1-1/4 inch rear shop-vac adapter pulls fine MDF dust cleanly away from indoor basement renovations.',
+        ],
+        inlineLink: {
+          beforeText: 'Building clean custom raised indoor wooden stands to cradle smart kitchen pet stations constructed beside our ',
+          linkText: 'PawServe 6L Smart Wi-Fi Dual-Bowl Automatic Pet Feeder',
+          targetSlug: 'pawserve-smart-wifi-automatic-pet-feeder',
+          afterText: ' makes practical weekend DIY woodworking gratifying.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy CurveCut if you cut countertop sink openings, notch irregular baseboard scribes, sculpt curved furniture aprons, or build neat shop jigs and refuse slanted cheap-jigsaw blade wander. Skip it only if making rapid rough outdoor deck demolition cuts (use a heavy reciprocating saw).',
+        ],
+        inlineLink: {
+          beforeText: 'Carrying steady fast USB-C bench power beside cordless tool chargers anywhere remote job sites run smoothly on our ',
+          linkText: 'JuiceVault 140W USB-C Laptop & Tablet Power Bank',
+          targetSlug: 'juicevault-140w-usbc-laptop-power-bank',
+          afterText: ' keeps tablets, lasers, and CAD specs fueled uninterrupted.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Motor & Stroke', value: '20V Brushless · 1.0-Inch Full Stroke · 800–3,200 SPM' },
+      { label: 'Orbital Modes', value: '4 Settings (0 Clean Veneer to 3 Rapid Framing)' },
+      { label: 'Blade Shank System', value: '100% Tool-Free Spring-Eject T-Shank Clamp' },
+      { label: 'Base Shoe Plate', value: 'Die-Cast Aluminum w/ 0°/15°/30°/45° Detents + No-Mar Boot' },
+      { label: 'Max Cut Depth', value: '5.3 Inches Hardwood · 0.4 Inches Mild Steel Plate' },
+      { label: 'Sightline & Dust', value: 'Switched Air Blower + Twin LEDs + Rear Vac Port' },
+      { label: 'Battery Kit', value: '20V 2.0Ah High-Output Lithium + Charger + 4 Blades' },
+      { label: 'Dimensions & Weight', value: '9.8 L x 3.2 W x 8.4 H in · 4.7 lbs Complete' },
+    ],
+    companions: [
+      {
+        slug: 'cleancut-20v-brushless-circular-saw',
+        reason: 'Teams dead-straight plywood sheet rips with crisp curved scroll notches effortlessly on shared 20V packs.',
+      },
+      {
+        slug: 'simmerpro-8qt-electric-pressure-cooker',
+        reason: 'Fits tidy pull-out pantry garage cabinetry built cleanly with precision curve cutouts for snug appliance bays.',
+      },
+      {
+        slug: 'verdant-6ft-faux-olive-tree-planter',
+        reason: 'Helps woodworkers shape custom stepped solid white-oak corner stands displaying decorative indoor botanical pots.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does CurveCut prevent the bottom edge of thick oak boards from beveling outward crooked around curves?',
+        answer:
+          'Its rigid twin-bearing guide roller locks deep behind the back spine of T-shank blades—drastically minimizing side blade flex when steered gently through thick 3/4-inch oak and maple turns.',
+      },
+      {
+        question: 'Are standard Bosch and Diablo T-shank jigsaw blades compatible?',
+        answer:
+          'Yes! Every standard T-shank wood, reverse-tooth laminate, scroll, and bi-metal steel blade from Bosch, Diablo, or DeWalt snaps securely right inside the spring-loaded chuck.',
+      },
+      {
+        question: 'Do I need a hex wrench stored underneath the handle to tilt the base shoe 45 degrees?',
+        answer:
+          'Zero wrenches needed—flip the cam lock lever straight under the heel to tilt smooth bevel angles smoothly up to 45 degrees left or right with positive click detents.',
+      },
+      {
+        question: 'Which orbital setting keeps melamine shelf veneer cleanest without ugly top tear-out?',
+        answer:
+          'Dial the side orbital lever cleanly down to Position 0 (straight vertical stroke) and pair it with a fine reverse-tooth T-shank blade plus painter’s tape over the pencil line.',
       },
     ],
   },

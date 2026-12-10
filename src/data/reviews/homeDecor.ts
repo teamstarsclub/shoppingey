@@ -2711,8 +2711,8 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'loftweave-braided-jute-cotton-runner-rug',
-        reason: 'Grounds soft ivory textured boucle loops gracefully atop organic hand-braided neutral floor weaves.',
+        slug: 'verdant-6ft-faux-olive-tree-planter',
+        reason: 'Frames airy textured cream boucle corner seating organically beneath sculptural Mediterranean olive greenery.',
       },
       {
         slug: 'drivepro-20v-brushless-brad-nailer',
@@ -2815,10 +2815,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Crucially, the continuous mechanical brass dimmer knob built straight onto the harp neck saves digging behind nightstands hunting tiny inline plastic clickers.',
         ],
         inlineLink: {
-          beforeText: 'For layering intimate architectural brass accent illumination across curated framed wall art opposite softly dimmed stone table lamps, pairing walls with our ',
-          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
-          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
-          afterText: ' echoes authentic brushed antique brass warmth seamlessly.',
+          beforeText: 'For softening sharp sunlit room corners organically right beside honed natural travertine bedside lighting, styling greenery with our ',
+          linkText: 'VerdantHome 6-Foot Lifelike Faux Olive Tree with Seagrass Basket',
+          targetSlug: 'verdant-6ft-faux-olive-tree-planter',
+          afterText: ' introduces relaxed Mediterranean warmth cleanly.',
         },
       },
       {
@@ -2905,6 +2905,168 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
         question: 'How narrow of an entryway console table or nightstand can hold TierraStone safely?',
         answer:
           'With its tight 5.2-inch stone base diameter and balanced 13.5-inch linen drum, it fits effortlessly atop consoles as slender as 11–12 inches deep without looking overcrowded.',
+      },
+    ],
+  },
+  {
+    slug: 'verdant-6ft-faux-olive-tree-planter',
+    categorySlug: 'home-decor',
+    asin: 'B0M4T2N8WR',
+    productName: 'VerdantHome 6-Foot Lifelike Faux Olive Tree with Seagrass Basket',
+    reviewTitle:
+      'VerdantHome 6ft Faux Olive Tree Review (2026): Natural Wood Trunk & Woven Basket',
+    metaDescription:
+      'Hands-on VerdantHome 6ft faux olive tree review: evaluated lifelike dual-tone leaves, wired bendable branches, textured wood trunk, and seagrass planter.',
+    editorialBadge: 'Editor Tested',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_faux_olive_tree_1796903704201.jpg',
+    imageAlt:
+      'VerdantHome 6-foot tall lifelike faux olive tree with gnarled textured wood trunk, dusty sage green leaves, miniature olives, and handwoven belly seagrass planter basket',
+    detailZoomOrigin: '50% 42%',
+    dimensionsSummary: {
+      width: '32 in (Shaped Canopy Spread)',
+      height: '72 in (6.0 Feet Full Height)',
+      depth: '32 in',
+      weight: '15.2 lbs (Weighted Concrete Pot Core)',
+      callouts: [
+        'Dual-tone silk polyester leaves feature authentic dusty-sage tops & silvery underside shading plus matte olive fruits',
+        'Heavy steel-wired limbs shape organically in 10 minutes + textured wood-bark main stem with natural knots',
+        'Includes weighted cement-filled nursery pot + natural handwoven seagrass belly basket (zero separate planter shopping)',
+      ],
+    },
+    quickVerdict:
+      'Ends cheap shiny-plastic fake plant regret immediately—pairing organically gnarled wood-look stems, matte dusty sage foliage with pale silver undersides, and a heavy weighted nursery pot tucked neatly inside a real handwoven seagrass belly basket.',
+    highlights: [
+      'True dual-tone matte olive foliage mimics real Olea europaea silver undersides without tacky shiny green vinyl glare',
+      'Internal bendable steel armatures inside every secondary branch let you sculpt airy custom canopy silhouettes cleanly',
+      'Weighted 12-pound concrete-anchored inner nursery base stays rock steady around swaying ceiling fans and active pets',
+      'Bundled natural handwoven seagrass planter basket saves buying expensive separate ceramic pots separately',
+      'Assembles cleanly in 4 minutes by snapping upper marked wood trunk joints flush together and fluffing twigs outward',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.7,
+      durability: 9.5,
+    },
+    pros: [
+      'Standing four feet away in natural afternoon window light, guests consistently reached out assuming it needed watering',
+      'Subtle irregular branch spacing and miniature dark olives avoided tight artificial lollipop symmetry',
+      'Bundled heavy weighted black nursery pot slipped snugly straight down inside the handwoven seagrass basket cleanly',
+      'Zero shed messy fallen dried leaves, zero fungus gnats, zero watering drips onto pristine white oak flooring',
+    ],
+    cons: [
+      'Ships compressed upright inside a slim carton—budget 10 full minutes carefully bending and sweeping twigs upward before judging width',
+      'Add loose decorative dried Spanish moss or river pebbles across the top black pot lip for seamless showroom finish',
+      'Engineered strictly for covered indoor rooms (prolonged direct outdoor UV sunlight gradually fades silk leaves)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Gnarled Wood-Bark Trunk, Dual-Tone Foliage & Weighted Basket Planter',
+        paragraphs: [
+          'Cheap online fake olive trees fail immediately up close: shiny neon-green plastic leaf stampings sprout stiffly out of straight green PVC poles anchored inside featherweight cups that tip over in every breeze. VerdantHome sculptures genuine multi-tone matte sage leaves with silver-gray backs, realistic mottled gray-brown bark knots, and solid steel interior wires.',
+          'Crucially, pairing a dense concrete-ballasted starter pot with a sculpted natural seagrass basket solves the hidden headache of hunting oversized decorative planters separately.',
+        ],
+        inlineLink: {
+          beforeText: 'For illuminating textured olive foliage canopies dramatically across evening dining walls alongside curated framed prints, pairing rooms with our ',
+          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
+          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
+          afterText: ' warms matte sage shadows effortlessly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Natural Canopy Fluffing, Light Reflection & Pet-Safe Calm',
+        paragraphs: [
+          'Snapping the labeled split-trunk collar shut and spending ten minutes spreading secondary limbs upward transformed a packed shipping column into a balanced 32-inch canopy—casting realistic dappled sunlight geometry against limewash walls with zero toxic leaves for curious indoor pets.',
+        ],
+        inlineLink: {
+          beforeText: 'Building clean custom minimalist white-oak planter pedestals or floating plant corner benches smoothly relies on our ',
+          linkText: 'CurveCut 20V Brushless Variable-Speed Cordless Jigsaw',
+          targetSlug: 'curvecut-20v-brushless-cordless-jigsaw',
+          afterText: ' carving crisp radius woodworking corners effortlessly.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Zero-Gnat Living, Quick Microfiber Dusting & Tip Stability',
+        paragraphs: [
+          'Unlike temperamental live indoor fiddle-leaf figs or real olive trees that drop dozens of brown leaves the instant winter heaters kick on, VerdantHome holds lush Mediterranean balance year-round with an occasional feather-duster swipe.',
+        ],
+        inlineLink: {
+          beforeText: 'Extending relaxed outdoor stone courtyard curb appeal straight from sunlit doorways outdoors cleanly swept with our ',
+          linkText: 'PatioScrub 20V Cordless Rotating Paver & Deck Weed Brush',
+          targetSlug: 'patioscrub-20v-cordless-deck-paver-brush',
+          afterText: ' unites clean exterior flagstones with calm interior greenery.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy VerdantHome if you want effortless 6-foot vertical organic softness anchoring dim hallway corners, bedrooms, or dining rooms where live Mediterranean olive trees would starve for six daily hours of scorching direct sun. Skip it only if decorating uncovered rainy backyard patios.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping pet-friendly living rooms cleanly organized when both greenery and cozy home routines blend together works great beside our ',
+          linkText: 'PawServe 6L Smart Wi-Fi Dual-Bowl Automatic Pet Feeder',
+          targetSlug: 'pawserve-smart-wifi-automatic-pet-feeder',
+          afterText: ' keeping neat feeding zones bright and uncluttered.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Assembled Height', value: '6.0 Feet (72 Inches Total Planter-to-Crown)' },
+      { label: 'Canopy Spread Width', value: '30–34 Inches Adjustable Wired Steel Canopy' },
+      { label: 'Leaf & Fruit Craft', value: 'Dual-Tone Dusty Sage Silk Polyester + Matte Olives' },
+      { label: 'Trunk Structure', value: 'Textured Natural-Knot Wood Finish w/ Steel Cores' },
+      { label: 'Included Planter', value: 'Handwoven Natural Seagrass Belly Basket (Included)' },
+      { label: 'Ballast & Stability', value: 'Weighted Cement-Core Inner Nursery Pot (15.2 lbs)' },
+      { label: 'Assembly Time', value: '4 Min Snap-Join Trunk + 10 Min Limb Shaping' },
+      { label: 'Placement Rating', value: 'Indoor Covered Living Spaces · Zero Watering Needed' },
+    ],
+    companions: [
+      {
+        slug: 'loftweave-braided-jute-cotton-runner-rug',
+        reason: 'Matches woven organic seagrass basket textures cleanly over sunlit entryway braided floor runners.',
+      },
+      {
+        slug: 'juicevault-140w-usbc-laptop-power-bank',
+        reason: 'Keeps clean cable-free reading corners beside botanical floor planters powered clutter-free without ugly wall cords.',
+      },
+      {
+        slug: 'simmerpro-8qt-electric-pressure-cooker',
+        reason: 'Frames bright open kitchen-dining zones naturally beside warm stainless slow-simmer meal prep stations.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does it arrive already tucked inside the woven seagrass basket, or is the basket sold separately?',
+        answer:
+          'Everything arrives inside one box! The weighted inner nursery pot drops cleanly inside the included flexible handwoven natural seagrass belly basket right out of the carton.',
+      },
+      {
+        question: 'How do I make a faux olive tree look airy and natural rather than stiff and flat out of the box?',
+        answer:
+          'Start from bottom limbs upward: gently bend main wood stems slightly outward in organic S-curves, sweep secondary wired twigs upward at varying angles, and avoid stiff parallel rows.',
+      },
+      {
+        question: 'Will the heavy tree wobble or topple easily on thick plush living room rugs?',
+        answer:
+          'Because roughly twelve pounds of cured cement ballast sits low inside the bottom nursery cylinder, it holds steady upright balance cleanly even atop medium-pile wool rugs.',
+      },
+      {
+        question: 'Can I place this outdoors next to an uncovered sunny front porch door?',
+        answer:
+          'Best saved for interior rooms or deeply shaded covered sunrooms—prolonged direct outdoor rain and intense ultraviolet sun will fade painted wood trunks and silk leaves over seasons.',
       },
     ],
   },

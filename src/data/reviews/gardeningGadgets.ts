@@ -2712,8 +2712,8 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'edgepro-20v-cordless-string-trimmer-edger',
-        reason: 'Follows crisp concrete lawn edging effortlessly to blow cleanly cut grass blades straight back onto turf.',
+        slug: 'patioscrub-20v-cordless-deck-paver-brush',
+        reason: 'Clears embedded mossy stone patio joints upright first before swiftly sweeping loose dry grime clear off pavers.',
       },
       {
         slug: 'mistopure-smart-wifi-humidifier-6l',
@@ -2816,10 +2816,10 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
           'Its matte dark-green chassis balances neatly atop the 4.0Ah battery heel with both an upper pivoting chip guard and a two-step thumb trigger safety lock.',
         ],
         inlineLink: {
-          beforeText: 'For turning sunlit backyard orchard rows effortlessly into self-watering high-yield stone-fruit beds once annual winter pruning finishes cleanly, pairing plots with our ',
-          linkText: 'SunHarvester Solar-Powered Patio Drip Irrigation Kit',
-          targetSlug: 'sunharvester-solar-drip-irrigation-kit',
-          afterText: ' hydrates newly pruned root balls cleanly.',
+          beforeText: 'For finishing pristine stone courtyard pathways upright cleanly without back-breaking weeding knives once dead branches clear out, pairing sheds with our ',
+          linkText: 'PatioScrub 20V Cordless Rotating Paver & Deck Weed Brush',
+          targetSlug: 'patioscrub-20v-cordless-deck-paver-brush',
+          afterText: ' clears stubborn brick seams effortlessly.',
         },
       },
       {
@@ -2906,6 +2906,168 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Can I use vegetable oil or WD-40 inside the oil reservoir instead of real bar oil?',
         answer:
           'Always pour genuine sticky Bar & Chain oil (standard quart bottles cost very little at any hardware aisle)—thin oils fling right off fast spinning teeth and wear out aluminum bar rails prematurely.',
+      },
+    ],
+  },
+  {
+    slug: 'patioscrub-20v-cordless-deck-paver-brush',
+    categorySlug: 'gardening-gadgets',
+    asin: 'B0M6P9D2KT',
+    productName: 'PatioScrub 20V Cordless Rotating Paver & Deck Weed Brush',
+    reviewTitle:
+      'PatioScrub 20V Paver Weed Brush Review (2026): Upright Steel-Bristle Moss Removal',
+    metaDescription:
+      'Hands-on PatioScrub 20V cordless weed brush review: tested steel-bristle brick joint clearing, nylon stone scrubber, telescoping pole, and battery runtime.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Mid-Range',
+    rating: 4.8,
+    scoreOutOf10: 9.4,
+    author: {
+      name: 'Hannah Alvarez',
+      role: 'Outdoor & Smart Gardening Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_cordless_weed_brush_1796903707842.jpg',
+    imageAlt:
+      'PatioScrub sage green and charcoal 20V cordless telescoping upright rotary paver weed brush with brass-plated steel wire disc wheel and protective splash hood',
+    detailZoomOrigin: '48% 55%',
+    dimensionsSummary: {
+      width: '5.5 in (Wheel Guard)',
+      height: '38–52 in (Telescoping Pole)',
+      depth: '9.5 in',
+      weight: '4.9 lbs (With 2.0Ah Pack)',
+      callouts: [
+        'Upright 1,250 RPM steel-wire wheel strips stubborn moss, lichen & taproot weeds deep out of brick & paver cracks',
+        'Included gentle soft-nylon brush disc safely scrubs weathered cedar wood decks & porous limestone tiles scratch-free',
+        'Rolling stabilizing guide wheel + 180-degree splash hood prevents flying sand and back strain over big driveways',
+      ],
+    },
+    quickVerdict:
+      'Retires bruised knees, dull hand-hooks, and toxic glyphosate patio sprays cleanly—rolling smoothly upright along a telescoping aluminum shaft that rips deep moss and dandelions straight from tight paver seams in twenty effortless minutes.',
+    highlights: [
+      'Crimped brass-coated steel brush disc chews through packed crabgrass, stubborn clover roots & green winter moss cleanly',
+      'Snap-on soft nylon brush disc lets you refresh composite wood decks & delicate travertine pavers without gouging surface grain',
+      'Integrated lower guide caster wheel supports head weight evenly along brick cracks so arms never fight torque wobble',
+      '14-inch telescoping anodized aluminum pole adapts cleanly from 38 to 52 inches for any height without slouching backs',
+      '180-degree wide wrap hood blocks gritty joint sand and torn dandelion stems safely away from clean shin pants',
+    ],
+    criteriaScores: {
+      buildQuality: 9.4,
+      performance: 9.5,
+      value: 9.5,
+      easeOfUse: 9.6,
+      durability: 9.4,
+    },
+    pros: [
+      'Cleared a neglected 350-square-foot brick herringbone courtyard of deep moss and grass tufts in just 18 standing minutes',
+      'Built-in side guide caster kept rotating steel teeth tracked straight down thin 1/4-inch mortar seams without jumping wildly',
+      'Featherweight 4.9-pound balance steered cleanly one-handed down long front garden flagstones with zero smelly gas cord pull',
+      'Swap between steel wire and soft nylon brush takes 10 seconds using the spindle lock button and included flat hex key',
+    ],
+    cons: [
+      'Always stick to the included Nylon Brush wheel for sealed stamped concrete, painted wood decks, or soft limestone (steel wire scratches soft faces)',
+      'Designed specifically for thin hardscape joints rather than slashing tall lawn weeds across bare flowerbeds',
+      'Resweep fresh polymeric paver sand cleanly back into cleared joints afterward to prevent fast weed regrowth',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Steel & Nylon Interchangeable Wheels, Guide Caster & Splash Shield',
+        paragraphs: [
+          'Pulling dandelions by hand snaps shallow tops off inside brick crevices so roots sprout straight back inside four days, while lugging heavy gas pressure washers blasts messy mud across windows and washes out deep bedding sand beneath pavers. PatioScrub glides gently atop an integrated rubber guide wheel, dropping narrow spinning crimped-steel bristles neatly into quarter-inch seams.',
+          'Its full 180-degree green shield contains flying grit cleanly while keeping clear sightlines over each joint.',
+        ],
+        inlineLink: {
+          beforeText: 'For nourishing freshly weeded stone courtyard flowerbeds effortlessly all summer on zero faucet fuss, pairing backyard corners with our ',
+          linkText: 'SunHarvester Solar-Powered Patio Drip Irrigation Kit',
+          targetSlug: 'sunharvester-solar-drip-irrigation-kit',
+          afterText: ' automates gentle root hydration cleanly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Brick Seam Speed, Moss Stripping & Nylon Deck Care',
+        paragraphs: [
+          'Running across 120 linear feet of moss-clogged driveway interlocking bricks on a single 2.0Ah charge shredded packed moss and shallow clover crowns down 3/8 inch cleanly—then swapping onto the soft white nylon disc lifted algae slime calmly off cedar deck steps.',
+        ],
+        inlineLink: {
+          beforeText: 'Returning indoors after refreshing sunlit backyard stone patios cleanly to tidy timed pet stations anchors smoothly with our ',
+          linkText: 'PawServe 6L Smart Wi-Fi Dual-Bowl Automatic Pet Feeder',
+          targetSlug: 'pawserve-smart-wifi-automatic-pet-feeder',
+          afterText: ' keeping outdoor/indoor pet routines seamless.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Upright 52-Inch Reach, Zero Knee Strain & 10-Sec Disc Swaps',
+        paragraphs: [
+          'Unlocking the red twist collar extends the aluminum pole up to a full 52 inches—fitting tall 6-foot-2 gardeners cleanly upright—while dual ergonomic safety interlock triggers and a 90-degree rotating D-grip eliminate awkward wrist twisting.',
+        ],
+        inlineLink: {
+          beforeText: 'Recharging outdoor tool packs alongside portable backup laptop bricks during weekend garden shack prep teams up seamlessly with our ',
+          linkText: 'JuiceVault 140W USB-C Laptop & Tablet Power Bank',
+          targetSlug: 'juicevault-140w-usbc-laptop-power-bank',
+          afterText: ' fueling mobile outdoor devices everywhere.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy PatioScrub if you maintain brick driveways, cobblestone paths, concrete sidewalk cracks, or weathered wood decks and hate squatting painfully for hours scraping moss with butter knives or spraying harsh lawn chemicals. Skip it only if clearing tall meadow weeds (stick to a string trimmer).',
+        ],
+        inlineLink: {
+          beforeText: 'Serving crisp garden-herbed slow-simmered family dinners onto cleanly swept outdoor patio tables relies smoothly indoors on our ',
+          linkText: 'SimmerPro 8-Quart Stainless Electric Pressure Cooker',
+          targetSlug: 'simmerpro-8qt-electric-pressure-cooker',
+          afterText: ' preparing cozy Sunday backyard suppers effortlessly.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Motor Speed', value: '20V High-Torque Brushed Drive · 1,250 RPM Wheel Spin' },
+      { label: 'Included Wheels', value: '1x Brass-Coated Steel Wire Disc + 1x Nylon Stone/Wood Disc' },
+      { label: 'Wheel Size', value: '4.3-Inch Narrow Crevice Profile (1/4" Joint Clearance)' },
+      { label: 'Telescoping Pole', value: '38 to 52 Inches Tool-Free Twist-Lock Aluminum Shaft' },
+      { label: 'Tracking & Guard', value: 'Rolling Seam Guide Caster + 180° Grit Deflector Hood' },
+      { label: 'Battery Kit', value: '20V 2.0Ah Li-Ion (~35 Min Sweeping) + Charger' },
+      { label: 'Safety Lock', value: 'Two-Stage Thumb Safety Interlock + Soft Assist D-Grip' },
+      { label: 'Total Weight', value: '4.9 lbs Complete w/ Battery & Steel Disc Installed' },
+    ],
+    companions: [
+      {
+        slug: 'edgepro-20v-cordless-string-trimmer-edger',
+        reason: 'Matches upright yard grooming ergonomics—carving vertical turf borders cleanly right beside freshly scrubbed stone paths.',
+      },
+      {
+        slug: 'verdant-6ft-faux-olive-tree-planter',
+        reason: 'Unites neat moss-free exterior Mediterranean cobblestone entries smoothly with lush interior foyer greenery.',
+      },
+      {
+        slug: 'curvecut-20v-brushless-cordless-jigsaw',
+        reason: 'Helps DIY homeowners replace rotted patio step treads cleanly straight after scrubbing mossy cedar deck boards.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Will the steel wire wheel scratch expensive limestone, bluestone, or composite Trex decking?',
+        answer:
+          'Save the brass-coated steel brush strictly for tough clay brick cracks, raw concrete seams, and interlocking granite pavers! Switch onto the included soft Nylon Brush disc whenever scrubbing composite wood decking, slate, or soft limestone tiles.',
+      },
+      {
+        question: 'How long do replacement wire wheels last before bristles wear flat?',
+        answer:
+          'Expect one brass-coated steel disc to cover roughly 800–1,200 linear feet of gritty concrete/brick joint cleaning depending on how hard you lean down—replacement 3-packs swap on in 10 seconds with one center bolt.',
+      },
+      {
+        question: 'Does it shoot gravel and pebbles wildly at windows or ankles like fast string trimmers?',
+        answer:
+          'Far cleaner! Running at a controlled 1,250 RPM (compared to 8,000+ RPM whip trimmers) underneath a full wrap-around hood lets torn moss drop neatly right beside the seam rather than flinging window-chipping rocks.',
+      },
+      {
+        question: 'Can I reach the corners flush along stucco house walls?',
+        answer:
+          'Its open offset wheel shroud allows you to brush cleanly within roughly 1.5 inches of solid vertical brick foundations and timber planters without scuffing paint.',
       },
     ],
   },

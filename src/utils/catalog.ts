@@ -135,6 +135,14 @@ const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0H6Q2W7YP: '20V Cordless String Trimmer Lawn Edger Auto Feed',
   B0H7S4Y8ZN: 'Seedling Heat Mat with Digital Thermostat Controller',
   B0H8U6Z1RX: 'Rechargeable Solar Outdoor Mosquito Zapper Lantern',
+
+  // New R20 Expansion Across All 6 Departments
+  B0M1P4K7NW: '6L Smart Wi-Fi Dual Bowl Automatic Pet Feeder Camera',
+  B0M2J8V4PR: '27000mAh 140W PD 3.1 USB-C Laptop Power Bank',
+  B0M3C6P9KT: '8 Quart 10 in 1 Stainless Electric Pressure Cooker',
+  B0M4T2N8WR: '6ft Lifelike Faux Olive Tree Seagrass Basket Planter',
+  B0M5W8R4LP: '20V Brushless Variable Speed Cordless Jigsaw Kit',
+  B0M6P9D2KT: '20V Cordless Rotating Paver Deck Weed Sweeper Brush',
 };
 
 export function resolveAmazonSearchQuery(asin: string, productName?: string): string {
