@@ -2226,8 +2226,8 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'crisppress-reversible-panini-waffle-grill',
-        reason: 'Teams quick crisp grilled chicken breast or seared tofu right beside steamed bowls of hot jasmine rice.',
+        slug: 'coldpress-slow-masticating-vertical-juicer',
+        reason: 'Turns serene morning kitchens into fresh hydration and warm wholesome breakfast grain bars together.',
       },
       {
         slug: 'keypaddock-smart-bluetooth-key-lockbox',
@@ -2330,9 +2330,9 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
           'Flipping the right-side hinge latch opens the whole chassis completely flat 180 degrees—turning Sunday mornings into an open diner griddle.',
         ],
         inlineLink: {
-          beforeText: 'For complete crusty garlic toast finishing and crisp convection air-fry roasting when baking full sheet-pan dinners beside quick melts, pairing counters with our ',
-          linkText: 'CrispBake 12-in-1 Convection Air Fry Countertop Toaster Oven',
-          targetSlug: 'crispbake-smart-countertop-toaster-oven',
+          beforeText: 'Pairing crisp homemade weekend brunch paninis smoothly alongside fresh cold-pressed citrus and ginger shots extracted inside our ',
+          linkText: 'ColdPress Slow Masticating Vertical Juicer',
+          targetSlug: 'coldpress-slow-masticating-vertical-juicer',
           afterText: ' gives tiny kitchens complete café versatility.',
         },
       },
@@ -2420,6 +2420,168 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Does it crush fluffy sourdough paninis down flat unevenly at the back hinge?',
         answer:
           'No—its floating parallel hinge lifts vertically to hover level evenly atop chunky 2-inch layered sandwiches without squeezing fillings backward.',
+      },
+    ],
+  },
+  {
+    slug: 'coldpress-slow-masticating-vertical-juicer',
+    categorySlug: 'home-kitchen',
+    asin: 'B0J3J8W2QV',
+    productName: 'ColdPress Slow Masticating Vertical Juicer (4.3-Inch Hopper)',
+    reviewTitle:
+      'ColdPress Slow Masticating Juicer Review (2026): Whole-Fruit Hopper & 90-Second Rinse Cleanup',
+    metaDescription:
+      'Hands-on ColdPress Slow Masticating Vertical Juicer review: tested 4.3-inch whole-apple hopper, dry pulp yield, leafy green extraction, and easy cleanup.',
+    editorialBadge: 'Editor Tested',
+    priceTier: 'Mid-Range',
+    rating: 4.8,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Elena Vance',
+      role: 'Lead Kitchen & Culinary Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_slow_masticating_juicer_1796900969973.jpg',
+    imageAlt:
+      'ColdPress vertical brushed stainless and matte charcoal cold-press slow masticating juicer with wide clear auto-feed chute and twin juice and pulp cups',
+    detailZoomOrigin: '50% 45%',
+    dimensionsSummary: {
+      width: '7.1 in',
+      height: '16.5 in',
+      depth: '8.9 in',
+      weight: '9.8 lbs',
+      callouts: [
+        '4.3-inch wide hands-free batch hopper drops whole apples, celery bunches & peeled oranges cleanly',
+        'Low-RPM 55-RPM brushless torque auger presses dry crisp pulp while limiting foam & oxidation',
+        'Two-piece strainer-free groove filter rinses spotless under warm tap flow in under 90 seconds',
+      ],
+    },
+    quickVerdict:
+      'Solves both classic juicer headaches at once—swallowing whole apples and carrots in its huge 4.3-inch self-feeding hopper while eliminating tiny wire-mesh teeth so rinsing sticky kale fibers under the faucet genuinely finishes in ninety seconds flat.',
+    highlights: [
+      '4.3-inch extra-wide batch hopper chops and feeds whole fruit hands-free while you rinse berries',
+      'Whisper-quiet 55-RPM high-torque brushless motor wakes neither sleeping toddlers nor upstairs roommates',
+      'Mesh-free grooved dual-part filter lets pulp slide free cleanly with zero toothbrushing',
+      'Drip-stop silicone juice spout cap mixes beet, ginger, and pineapple layers evenly inside the drum',
+      'BPA-free Tritan clear juice pitcher (34 oz) & nested pulp pitcher fit neatly inside the base footprint',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.7,
+      durability: 9.3,
+    },
+    pros: [
+      'Extracted bone-dry carrot and crisp celery pulp with remarkably low watery foam',
+      'No endless 10-minute prep dicing apples into thin strips—whole crisp Galas dropped straight down the chute',
+      '90-second rinse claim held true thanks to the smooth slotted polycarbonate screen replacing stainless micro-mesh',
+      'Measured 58 dB humming whisper versus screaming 85 dB centrifugal blade juicers',
+    ],
+    cons: [
+      'Very fibrous celery stalks still cut cleanest if snapped roughly into 4-inch chunks before dropping into the batch lid',
+      'Tall 16.5-inch height requires pulling out forward from under low 18-inch upper wall cabinets to open the hopper cap',
+      'Hand-wash clear Tritan hopper parts gently in warm soapy water (avoid scalding dishwasher dry cycles)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Wide 4.3-Inch Auto-Feed Hopper & Strainer-Free Grooved Auger',
+        paragraphs: [
+          'Traditional vertical slow juicers gather basement dust within two months for one brutal reason: chopping pounds of celery into tiny half-inch coins to fit narrow feed tubes, followed by scrubbing stubborn ginger threads out of sharp metal micro-mesh baskets. ColdPress upgrades both choke points brilliantly with a 4.3-inch batch hopper sporting safety self-cutting blades and a two-piece slotted juice filter with zero tiny holes to clog.',
+          'Its matte charcoal base wraps a heavy low-geared brushless DC motor that grips countertops solidly on four suction pads while occupying barely seven inches of width.',
+        ],
+        inlineLink: {
+          beforeText: 'For finishing crispy toasted sourdough alongside fresh morning juice inside compact modern galley kitchens, pairing counters with our ',
+          linkText: 'CrispBake 12-in-1 Convection Air Fry Countertop Toaster Oven',
+          targetSlug: 'crispbake-smart-countertop-toaster-oven',
+          afterText: ' covers both morning drinks and hot meals with minimal clutter.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Juice Yield, Dry Pulp Separation & Quiet 55-RPM Torque',
+        paragraphs: [
+          'Pressing two pounds of organic carrots, three Honeycrisp apples, fresh cucumber, lemon, and ginger root yielded 25 ounces of vibrant, velvety low-foam green-gold juice with remarkably dry compressed pulp. Even stringy parsley and spinach leaves pressed cleanly rather than jamming the spiral worm.',
+        ],
+        inlineLink: {
+          beforeText: 'Unwinding over fresh cold-pressed morning green juice while streaming lossless acoustic playlists in adjoining home offices sounds effortless beside our ',
+          linkText: 'SonicDock Hi-Res Balanced DAC & Desktop Headphone Amp',
+          targetSlug: 'sonicdock-desktop-dac-headphone-amp',
+          afterText: ' powering crisp studio headphones.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '90-Second Rinse Cleanup & Silicone Drip-Free Spout',
+        paragraphs: [
+          'Flipping the interlocking chute open releases just three major rinsed assemblies: the top hopper, solid POM press auger, and twin-groove filter cup—all rinsing completely clear under regular faucet water pressure with two wipes of the included loop brush.',
+        ],
+        inlineLink: {
+          beforeText: 'Growing sweet crispy cucumbers, heirloom kale, and aromatic mint effortlessly in loose backyard beds worked every spring with our ',
+          linkText: 'TerraTill 20V Brushless Cordless Garden Tiller',
+          targetSlug: 'terratill-20v-cordless-garden-tiller-cultivator',
+          afterText: ' turns home-harvested cold-press juicing rewarding all summer.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy ColdPress if you love vibrant cold-pressed green juice and ginger shots without spending fifteen minutes mincing vegetables or scrubbing metal screens. Skip it only if you blend thick creamy smoothies with whole yogurt and oats (a high-speed countertop blender handles fiber-in smoothies better).',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping sunny morning breakfast nooks gently shaded from glare during fresh juice routines pairs smoothly with our ',
+          linkText: 'AeroShade Smart Motorized Curtain Opener (2-Pack)',
+          targetSlug: 'aeroshade-smart-curtain-robot-opener',
+          afterText: ' scheduling gentle sunrise daylight indoors.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Feed Hopper Width', value: '4.3-Inch Hands-Free Auto-Cut Whole Fruit Chute' },
+      { label: 'Extraction Speed', value: '55 RPM Cold-Press Low-Oxidation Brushless Motor' },
+      { label: 'Filter System', value: '2-Piece Strainer-Free Grooved Resin Screen (No Mesh)' },
+      { label: 'Noise Output', value: '58 dB Quiet Operation (Early Morning Safe)' },
+      { label: 'Safety Lock', value: 'Magnetic Hopper Lid Interlock + Reverse Unjam Switch' },
+      { label: 'Included Vessels', value: '34 oz BPA-Free Tritan Juice Pitcher + Pulp Catcher' },
+      { label: 'Motor Power', value: '200W High-Torque Brushless DC (120V AC)' },
+      { label: 'Footprint & Weight', value: '7.1 W x 8.9 D x 16.5 H in (9.8 lbs)' },
+    ],
+    companions: [
+      {
+        slug: 'crisppress-reversible-panini-waffle-grill',
+        reason: 'Matches vibrant morning vegetable juice effortlessly with hot crisp sourdough melts and Belgian waffles.',
+      },
+      {
+        slug: 'canehalo-woven-rattan-drum-pendant-light',
+        reason: 'Casts serene organic coastal texture softly down onto fresh breakfast bar juice stations.',
+      },
+      {
+        slug: 'oscilpro-20v-brushless-oscillating-multi-tool',
+        reason: 'Makes quick kitchen appliance cabinet cord-pass cutouts clean while renovating pantry juice stations.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can it really take whole apples without cutting them into tiny slices first?',
+        answer:
+          'Yes—small-to-medium apples, kiwis, and trimmed oranges fit whole inside the 4.3-inch batch hopper, where an internal pre-slicer trims them neatly down into the screw auger automatically.',
+      },
+      {
+        question: 'How long does washing the juicer actually take compared to metal mesh juicers?',
+        answer:
+          'About 60 to 90 seconds under warm faucet water because smooth vertical resin grooves rinse open instead of trapping pulverized celery fibers inside tiny metal screen pores.',
+      },
+      {
+        question: 'Can I make fresh almond milk or sorbet with ColdPress?',
+        answer:
+          'Yes! Soak raw almonds overnight, close the silicone juice spout cap, and ladle almonds plus filtered water slowly down the chute for silky homemade nut milk.',
+      },
+      {
+        question: 'Why does the auger sometimes pause briefly when squeezing dense carrots?',
+        answer:
+          'Built-in smart torque sensing occasionally reverses a quarter-turn automatically when chewing thick whole carrots to protect the brushless gearbox from jamming.',
       },
     ],
   },

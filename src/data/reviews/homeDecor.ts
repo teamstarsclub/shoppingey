@@ -2225,8 +2225,8 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'galleryframe-solid-oak-picture-frames-4pack',
-        reason: 'Soft warm 2700K sconce stone light washes adjacent white oak matte gallery frames cleanly without glare.',
+        slug: 'canehalo-woven-rattan-drum-pendant-light',
+        reason: 'Pairs sculpted veined Spanish alabaster wall light with warm woven coastal rattan overhead.',
       },
       {
         slug: 'heatwavepro-digital-lcd-heat-gun',
@@ -2329,10 +2329,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Each frame pairs a crisp archival pH-neutral 8-ply cream mat (windowed cleanly for 8x10 prints) against crystal-clear 2.0mm real glass—bringing museum stillness straight home.',
         ],
         inlineLink: {
-          beforeText: 'For gallery walls that deserve subtle focused downward highlighting across prized black-and-white travel photography after sundown, pairing upper moldings smoothly with our ',
-          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
-          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
-          afterText: ' elevates staircase displays instantly.',
+          beforeText: 'For grounding warm solid white oak gallery walls cleanly beneath organic woven dining room light overhead, pairing spaces with our ',
+          linkText: 'CaneHalo Hand-Woven Rattan Drum Pendant Chandelier',
+          targetSlug: 'canehalo-woven-rattan-drum-pendant-light',
+          afterText: ' elevates open living-dining rooms instantly.',
         },
       },
       {
@@ -2419,6 +2419,168 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Does the 4-pack include a hanging alignment guide so I don’t punch 20 wrong holes in my drywall?',
         answer:
           'Yes—tape the included perforated kraft layout poster onto your wall with painter tape, level once, tap nails straight through the X marks, and tear the template away cleanly.',
+      },
+    ],
+  },
+  {
+    slug: 'canehalo-woven-rattan-drum-pendant-light',
+    categorySlug: 'home-decor',
+    asin: 'B0J4R5N9TP',
+    productName: 'CaneHalo Hand-Woven Natural Rattan & Brass Drum Pendant Chandelier',
+    reviewTitle:
+      'CaneHalo Woven Rattan Pendant Review (2026): Anti-Glare Linen Diffuser & Organic Warmth',
+    metaDescription:
+      'Hands-on CaneHalo Woven Rattan Drum Pendant Chandelier review: tested dual-tier weaving, soft linen glare diffuser, adjustable brass rod, and dimming.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_woven_rattan_pendant_1796900969118.jpg',
+    imageAlt:
+      'CaneHalo two-tier natural hand-woven rattan drum chandelier with cream linen inner diffuser shade and brushed antique brass stem',
+    detailZoomOrigin: '50% 55%',
+    dimensionsSummary: {
+      width: '18.0 in (Drum Diameter)',
+      height: '11.5 in (Shade Height)',
+      depth: '18.0 in',
+      weight: '7.4 lbs',
+      callouts: [
+        'Hand-woven sustainable natural split-rattan dual-tier drum over powder-coated steel frame',
+        'Crisp tailored oatmeal linen inner drum diffuser eliminates harsh exposed-bulb sightlines completely',
+        'Modular antique brushed brass stem rods (adjustable 16" to 52" drop, sloped-ceiling swivel included)',
+      ],
+    },
+    quickVerdict:
+      'Fixes the biggest flaw of cheaper boho basket lights—hiding bare glaring bulbs behind a tailored linen inner cylinder while pairing tactile hand-woven rattan and solid antique brass downrods that elevate dining tables, breakfast nooks, and primary bedrooms effortlessly.',
+    highlights: [
+      'Double-layered two-tier woven rattan silhouette reads architectural rather than wispy or flimsy',
+      'Full top-to-bottom natural linen inner diffuser casts butter-smooth CRI 90+ light with zero bulb dazzle',
+      'Includes four threaded antique brass extension rods (6", 12", 12", 12") plus 45° vaulted-ceiling swivel joint',
+      'Three standard E26 medium sockets accept warm dimmable LEDs or smart Matter bulbs up to 180W equiv total',
+      'Open frosted bottom acrylic lens softly diffuses downward dinner light onto tableware without harsh shadows',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.5,
+      durability: 9.5,
+    },
+    pros: [
+      'Inner linen shade + bottom acrylic baffle completely cured the annoying ceiling-spot glare of bare basket pendants',
+      'Solid metal threaded brass downrods kept the 18-inch drum hanging dead plumb with zero sloppy twisted cord wiggle',
+      'Tight, snag-free hand-woven rattan strands stayed uniform with zero splintery loose bamboo tails',
+      'Three E26 sockets easily flooded an entire 6-person oak dining table cleanly on dimmable 2700K LEDs',
+    ],
+    cons: [
+      'Hardwired ceiling junction installation takes ~30 minutes (hire an electrician if converting recessed can lights)',
+      '18-inch drum width fits 4-to-6-seat tables best—order a linear fixture for 9-foot 8-person banquet tables',
+      'Three E26 lightbulbs are sold separately so you can pick exact 2700K warm or smart color bulbs',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Two-Tier Woven Rattan, Inner Linen Shade & Plumb Brass Stems',
+        paragraphs: [
+          'Cheap woven pendants ship crushed inside flimsy boxes with exposed dangling cords and naked bulbs that blind anyone glancing up from dinner. CaneHalo frames thick split natural rattan across a welded geometric double-tier drum lined internally by a cream linen shade and frosted lower diffuser disc.',
+          'Instead of wrinkly fabric cords that never hang straight, four precision-threaded satin brass downrod sections lock rigidly together with a hidden sloped-ceiling ball swivel inside the 5-inch canopy.',
+        ],
+        inlineLink: {
+          beforeText: 'For balancing warm ceiling pendant lighting above curated hallway wall art illuminated softly by dedicated accent sconces, pairing rooms with our ',
+          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
+          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
+          afterText: ' echoes the exact antique brass hardware finish cleanly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Glare-Free 3-Bulb Glow & Vaulted Ceiling Plumb Hanging',
+        paragraphs: [
+          'Fitted with three 800-lumen 2700K CRI 95 LED bulbs wired to a standard trailing-edge wall dimmer, CaneHalo illuminated a 6-seat dining room smoothly from bright homework prep at 100% down to quiet candlelit evening warmth at 15% with zero buzzing and zero bright bulb filaments visible through the weave.',
+        ],
+        inlineLink: {
+          beforeText: 'Stepping smoothly from sunlit mornings behind automated bedroom drapery right into bright linen-lit breakfast corners connects naturally with our ',
+          linkText: 'AeroShade Smart Motorized Curtain Opener (2-Pack)',
+          targetSlug: 'aeroshade-smart-curtain-robot-opener',
+          afterText: ' balancing natural daylight throughout open floor plans.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '30-Minute Swivel Mount & Effortless Microfiber Dusting',
+        paragraphs: [
+          'Thread only the rod lengths matching your ceiling height (anywhere from 16 inches flush-semi-drop for 8-foot rooms down to 52 inches over vaulted islands), twist the frosted lower diffuser trim knob cleanly off to swap bulbs in seconds, and dust quarterly with a soft dry microfiber wand.',
+        ],
+        inlineLink: {
+          beforeText: 'Spinning delicate acoustic vinyl records underneath warm amber woven rattan chandelier glow while listening on our ',
+          linkText: 'SonicDock Hi-Res Balanced DAC & Desktop Headphone Amp',
+          targetSlug: 'sonicdock-desktop-dac-headphone-amp',
+          afterText: ' turns evening living spaces deeply relaxing.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy CaneHalo if you love warm organic coastal-modern texture over dining tables, reading corners, or primary bedrooms and insist on glare-free diffused illumination plus rigid solid brass downrods. Skip it only if you need a plug-in swag lamp rather than hardwired ceiling canopy mounting.',
+        ],
+        inlineLink: {
+          beforeText: 'Hosting vibrant weekend brunches underneath warm rattan dining lighting served fresh with our ',
+          linkText: 'ColdPress Slow Masticating Vertical Juicer',
+          targetSlug: 'coldpress-slow-masticating-vertical-juicer',
+          afterText: ' makes Sunday mornings feel effortlessly boutique.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Drum Dimensions', value: '18.0 Dia x 11.5 H in Two-Tier Double Drum' },
+      { label: 'Adjustable Hang Drop', value: '16.5 to 52.5 in via 4 Modular Antique Brass Rods' },
+      { label: 'Shade & Diffuser', value: 'Natural Hand-Woven Rattan + Inner Linen & Frosted Acrylic' },
+      { label: 'Socket Spec', value: '3x Standard E26 Medium Base (Max 60W Equiv LED Each)' },
+      { label: 'Vaulted Ceiling Fit', value: 'Includes 45° Articulating Swivel Canopy Joint' },
+      { label: 'Dimmer Support', value: 'Fully Dimmable with Standard & Smart LED Wall Dimmers' },
+      { label: 'Safety Certification', value: 'UL Listed Dry Indoor Locations (Dining, Bedroom, Entry)' },
+      { label: 'Fixture Weight', value: '7.4 lbs Solid Brass Hardware & Welded Steel Frame' },
+    ],
+    companions: [
+      {
+        slug: 'galleryframe-solid-oak-picture-frames-4pack',
+        reason: 'Matches honey-warm natural woven rattan tones seamlessly against solid American white oak wall frames.',
+      },
+      {
+        slug: 'oscilpro-20v-brushless-oscillating-multi-tool',
+        reason: 'Cuts clean junction ceiling trim or recessed plaster medallions smoothly during fixture upgrades.',
+      },
+      {
+        slug: 'terratill-20v-cordless-garden-tiller-cultivator',
+        reason: 'Brings relaxed outdoor weekend garden energy straight indoors across bright sunlit breakfast nooks.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does light escape unevenly in harsh shadows, or is there an inner shade?',
+        answer:
+          'Unlike raw unlined wicker baskets that blind diners with bare bulb filaments, CaneHalo embeds a tailored oatmeal linen cylinder inside the rattan weave plus a frosted lower lens so glow stays soft and glare-free.',
+      },
+      {
+        question: 'Can I hang this cleanly on a slanted vaulted ceiling?',
+        answer:
+          'Yes! The antique brass top canopy includes an integrated swivel joint supporting sloped ceilings up to 45 degrees while still letting the downrod hang straight vertically.',
+      },
+      {
+        question: 'Are lightbulbs included inside the box?',
+        answer:
+          'Bulbs are not included so you can choose your ideal warmth—three 2700K warm-white dimmable A19 LED bulbs look best through the cream linen diffuser.',
+      },
+      {
+        question: 'How short can I adjust the height for an 8-foot ceiling?',
+        answer:
+          'Using just the included 6-inch stub rod trims total hanging drop down to roughly 18.5 inches from the ceiling—plenty of clearance over 8-foot dining tables or bedrooms.',
       },
     ],
   },

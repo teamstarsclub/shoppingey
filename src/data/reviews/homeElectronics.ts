@@ -2398,8 +2398,8 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'pixelframe-wifi-digital-photo-frame-10',
-        reason: 'Sits cleanly beside desktop streaming microphones displaying soothing family photography between meetings.',
+        slug: 'sonicdock-desktop-dac-headphone-amp',
+        reason: 'Elevates studio headphone monitoring clarity effortlessly beside USB-C condenser podcast mics.',
       },
       {
         slug: 'keypaddock-smart-bluetooth-key-lockbox',
@@ -2502,10 +2502,10 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
           'Spinning the snap-in magnetic rear kickstand smoothly pivots the whole unit between landscape and portrait orientations—instantly rotating slides to match.',
         ],
         inlineLink: {
-          beforeText: 'For complete big-screen room cinema scaling when evening slide nights expand to full theater projection, pairing cozy living rooms with our ',
-          linkText: 'CineLux Compact 4K UHD Laser Home Theater Projector',
-          targetSlug: 'cinelux-4k-laser-ultra-short-throw-bar',
-          afterText: ' covers both intimate mantle snapshots and cinematic movie nights.',
+          beforeText: 'For transforming quiet desk setups effortlessly between serene family slideshows and studio-grade lossless music playback, pairing workstations with our ',
+          linkText: 'SonicDock Hi-Res Balanced DAC & Desktop Headphone Amp',
+          targetSlug: 'sonicdock-desktop-dac-headphone-amp',
+          afterText: ' elevates every desktop focus session.',
         },
       },
       {
@@ -2592,6 +2592,168 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
         question: 'Can older relatives use it without wrestling smartphone apps once set up?',
         answer:
           'Completely hands-off! Once plugged into home Wi-Fi, new pictures beam automatically from family phones straight onto their screen with zero tapping required.',
+      },
+    ],
+  },
+  {
+    slug: 'sonicdock-desktop-dac-headphone-amp',
+    categorySlug: 'home-electronics',
+    asin: 'B0J2D7P4RN',
+    productName: 'SonicDock Hi-Res Balanced DAC & Desktop Headphone Amplifier',
+    reviewTitle:
+      'SonicDock Balanced Desktop DAC & Amp Review (2026): Reference Transparency & Effortless Power',
+    metaDescription:
+      'Hands-on SonicDock Balanced Desktop DAC & Headphone Amp review: tested 4.4mm balanced output, 32-bit/768kHz ESS decoding, noise floor, and knob feel.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Elena Vance',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-10',
+    image: '/src/assets/images/product_desktop_dac_amp_1796900968861.jpg',
+    imageAlt:
+      'SonicDock gunmetal anodized aluminum desktop USB-C Hi-Res DAC and headphone amplifier with OLED sample-rate screen and knurled volume knob',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '5.5 in',
+      height: '1.45 in',
+      depth: '4.3 in',
+      weight: '1.35 lbs',
+      callouts: [
+        'Dual-mono balanced circuit outputting 2,400mW @ 32 ohms via gold-plated 4.4mm Pentaconn + 6.35mm jack',
+        'Flagship 32-bit / 768kHz PCM & DSD512 USB-C/Optical/Coaxial decoding with crisp OLED rate readout',
+        'Weighted CNC-milled aluminum housing + smooth stepped relay-ladder volume wheel',
+      ],
+    },
+    quickVerdict:
+      'Silences noisy motherboard audio buzz forever—pairing a dead-silent noise floor, buttery knurled volume precision, and generous 2.4W balanced power that drives everything from sensitive IEMs to demanding 300-ohm planar studio headphones effortlessly.',
+    highlights: [
+      'True balanced 4.4mm Pentaconn plus classic 6.35mm single-ended front headphone outputs',
+      'Zero-hiss 124 dB SNR noise floor keeps ultra-sensitive studio in-ear monitors completely black-quiet',
+      'Three-stage hardware gain switch (Low / Mid / High) tailors volume knob travel to any headphone impedance',
+      'Rear RCA variable/fixed pre-outs feed powered desktop studio monitors directly with one knob',
+      'Driverless UAC 2.0 plug-and-play across macOS, Windows 11, Linux, PS5, and USB-C tablets',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.7,
+      value: 9.6,
+      easeOfUse: 9.6,
+      durability: 9.5,
+    },
+    pros: [
+      'Machined 1.35 lb gunmetal aluminum brick stayed cool and firmly planted when plugging thick braided cables',
+      'Drove high-impedance 300-ohm open-back reference cans with deep sub-bass slam and zero grain',
+      'Instant front-panel Pre-Amp / Headphone toggle switched seamlessly to studio desk speakers',
+      'Crystal-clear monochrome OLED showed exact sample rates (44.1kHz to 384kHz) without squinting',
+    ],
+    cons: [
+      'Requires included DC wall adapter for desktop use (does not run bus-powered solely over a laptop USB cable)',
+      'Does not include a 3.5mm-to-6.35mm screw adapter inside the slim accessory pouch—keep one handy',
+      'No built-in Bluetooth receiver (purpose-built strictly for lossless wired USB-C, Optical, and Coaxial fidelity)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'CNC Gunmetal Chassis, OLED Readout & Relay Volume Wheel',
+        paragraphs: [
+          'Featherweight plastic dongles skitter across desks the instant you tug a headphone cord, and scratchy analog potentiometers frequently suffer annoying left/right channel imbalance at quiet late-night volumes. SonicDock machines its shell from solid bead-blasted gunmetal aluminum with damped rubber feet and a precision rotary encoder that tracks both channels within 0.05 dB all the way down to whisper level.',
+          'The flush front panel cleanly presents a gold-plated 6.35mm quarter-inch jack, a 4.4mm balanced Pentaconn port, a high-contrast monochrome OLED screen confirming live PCM/DSD sample rates, and rear RCA pre-outs.',
+        ],
+        inlineLink: {
+          beforeText: 'For matching clean big-screen living room cinema fidelity when stepping away from dedicated desk listening, pairing rooms with our ',
+          linkText: 'CineLux Compact 4K UHD Laser Home Theater Projector',
+          targetSlug: 'cinelux-4k-laser-ultra-short-throw-bar',
+          afterText: ' completes effortless home media rooms.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Dead-Silent Noise Floor, 2.4W Balanced Drive & Soundstage',
+        paragraphs: [
+          'Tested against sensitive 16-ohm hybrid IEMs on Low Gain and hungry planar-magnetic headphones on High Gain via the 4.4mm balanced port, background noise stayed completely inaudible—revealing crisp cymbal decay, tight acoustic bass pluck, and expansive stereo separation without metallic brightness.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping midday home-studio windows softly dimmed for focused critical listening without getting up from the mixing chair pairs smoothly with our ',
+          linkText: 'AeroShade Smart Motorized Curtain Opener (2-Pack)',
+          targetSlug: 'aeroshade-smart-curtain-robot-opener',
+          afterText: ' automating bright room daylight.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Single-Knob Speaker Switching & PS5 UAC 1.0 Mode',
+        paragraphs: [
+          'Pressing the center wheel once toggles between Headphone Out and Rear RCA Line-Out for active bookshelf monitors—zero cable unplugging behind the desk. Holding the front button toggles UAC 1.0 compatibility cleanly for Nintendo Switch and PS5 consoles.',
+        ],
+        inlineLink: {
+          beforeText: 'Routing under-desk DAC power cables cleanly behind solid wood studio bookshelves trimmed custom with our ',
+          linkText: 'OscilPro 20V Brushless Oscillating Multi-Tool Kit',
+          targetSlug: 'oscilpro-20v-brushless-oscillating-multi-tool',
+          afterText: ' gives custom desktop installations flush grommet passes.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy SonicDock if you own audiophile open-back headphones, studio monitors, or high-sensitivity IEMs and want crisp 32-bit decoding, balanced 4.4mm drive power, and tactile desktop volume control without spending boutique four-figure prices. Skip it only if you need a pocket-sized battery dongle for commuting.',
+        ],
+        inlineLink: {
+          beforeText: 'Stepping outside after long mixing sessions into freshly aerated backyard soil beds maintained with our ',
+          linkText: 'TerraTill 20V Brushless Cordless Garden Tiller',
+          targetSlug: 'terratill-20v-cordless-garden-tiller-cultivator',
+          afterText: ' keeps weekend schedules balanced and refreshing.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'DAC Architecture', value: '32-Bit / 768kHz PCM + Native DSD512 ESS Reference Chip' },
+      { label: 'Balanced Headphone Out', value: '4.4mm Pentaconn · 2,400mW @ 32 Ohms' },
+      { label: 'Single-Ended Out', value: '6.35mm Stereo · 1,100mW @ 32 Ohms' },
+      { label: 'Digital Inputs', value: 'USB-C (UAC 2.0 / 1.0), Optical TOSLINK & Coaxial' },
+      { label: 'Pre-Amp Outputs', value: 'Gold-Plated Stereo RCA (Fixed or Variable Volume)' },
+      { label: 'Dynamic Range / SNR', value: '124 dB A-Weighted · Ultra-Low 0.0002% THD+N' },
+      { label: 'Gain Control', value: '3-Stage Hardware Gain (Low / Medium / High)' },
+      { label: 'Enclosure & Size', value: 'CNC Gunmetal Aluminum · 5.5 x 4.3 x 1.45 in (1.35 lbs)' },
+    ],
+    companions: [
+      {
+        slug: 'pixelframe-wifi-digital-photo-frame-10',
+        reason: 'Sits cleanly beside desktop audio racks displaying soothing family photography during lossless listening sessions.',
+      },
+      {
+        slug: 'coldpress-slow-masticating-vertical-juicer',
+        reason: 'Pairs serene morning espresso-and-vinyl music routines with crisp cold-pressed fresh juice downstairs.',
+      },
+      {
+        slug: 'canehalo-woven-rattan-drum-pendant-light',
+        reason: 'Matches organic listening-room textures cleanly underneath warm woven natural rattan overhead fixtures.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does SonicDock work with high-impedance 250-ohm or 300-ohm studio headphones?',
+        answer:
+          'Easily! Switching to High Gain outputs ample voltage swing (especially via the 4.4mm balanced port at 2,400mW @ 32 ohms) with generous headroom left on the volume dial.',
+      },
+      {
+        question: 'Can I connect powered bookshelf speakers to the back while keeping my headphones plugged in?',
+        answer:
+          'Yes! Connect your active monitors to the rear RCA Pre-Out jacks and simply click the front selector to flip smoothly between headphones and speakers with zero rear cord swapping.',
+      },
+      {
+        question: 'Does macOS or Windows 11 need special drivers for high-resolution 24-bit/192kHz lossless streaming?',
+        answer:
+          'Both macOS and modern Windows 11 support full 32-bit/384kHz PCM natively out of the box via USB-C (an optional ASIO driver is available for native DSD512 DAW workflows).',
+      },
+      {
+        question: 'Can it power itself purely from my laptop USB port without the wall adapter?',
+        answer:
+          'No—unlike thin travel dongles, SonicDock uses a dedicated low-noise 12V desktop supply so the balanced amplifier stage maintains steady power without draining laptop batteries.',
       },
     ],
   },

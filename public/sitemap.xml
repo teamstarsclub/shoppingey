@@ -3,11 +3,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
   <url>
     <loc>https://www.shoppingey.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/gardening-gadgets</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_smart_hose_timer_1795196018612.jpg</image:loc>
       <image:title>Top tested Gardening Gadgets Amazon picks on Shoppingey.com</image:title>
@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-decor</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_cordless_brass_lamp_1795195740235.jpg</image:loc>
       <image:title>Top tested Home Decor Amazon picks on Shoppingey.com</image:title>
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-electronics</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_dolby_atmos_soundbar_1795675239867.jpg</image:loc>
       <image:title>Top tested Home Electronics Amazon picks on Shoppingey.com</image:title>
@@ -31,7 +31,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-kitchen</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_dual_basket_air_fryer_1795195713278.jpg</image:loc>
       <image:title>Top tested Home &amp; Kitchen Amazon picks on Shoppingey.com</image:title>
@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-tech</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_smart_video_doorbell_1795195714291.jpg</image:loc>
       <image:title>Top tested Home &amp; Tech Amazon picks on Shoppingey.com</image:title>
@@ -47,10 +47,58 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/tools</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_brushless_cordless_drill_1795195759490.jpg</image:loc>
       <image:title>Top tested Tools Amazon picks on Shoppingey.com</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/aeroshade-smart-curtain-robot-opener</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_smart_curtain_opener_1796900968476.jpg</image:loc>
+      <image:title>AeroShade matte-white twin motorized smart curtain robot openers clipped onto a brushed steel curtain rod rail</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/canehalo-woven-rattan-drum-pendant-light</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_woven_rattan_pendant_1796900969118.jpg</image:loc>
+      <image:title>CaneHalo two-tier natural hand-woven rattan drum chandelier with cream linen inner diffuser shade and brushed antique brass stem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/coldpress-slow-masticating-vertical-juicer</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_slow_masticating_juicer_1796900969973.jpg</image:loc>
+      <image:title>ColdPress vertical brushed stainless and matte charcoal cold-press slow masticating juicer with wide clear auto-feed chute and twin juice and pulp cups</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/oscilpro-20v-brushless-oscillating-multi-tool</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_oscillating_multi_tool_1796900971769.jpg</image:loc>
+      <image:title>OscilPro slate-gray and amber 20V brushless cordless oscillating multi-tool with tool-free quick blade lever, 2.0Ah battery, and extra wood/metal plunge blades</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/sonicdock-desktop-dac-headphone-amp</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_desktop_dac_amp_1796900968861.jpg</image:loc>
+      <image:title>SonicDock gunmetal anodized aluminum desktop USB-C Hi-Res DAC and headphone amplifier with OLED sample-rate screen and knurled volume knob</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/terratill-20v-cordless-garden-tiller-cultivator</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/product_cordless_garden_tiller_1796900971444.jpg</image:loc>
+      <image:title>TerraTill forest-green and matte-charcoal 20V brushless cordless garden tiller and cultivator with four curved steel tines and loop grip</image:title>
     </image:image>
   </url>
   <url>
