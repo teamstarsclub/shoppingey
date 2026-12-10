@@ -1282,3 +1282,30 @@ test('HomePage renders initial 9 reviews with scroll-to-load indicator instead o
   );
 });
 
+test('ComparisonTable renders top 5 picks on CategoryPage and 4-model head-to-head table on ReviewPage', async () => {
+  const { CategoryPage } = await import('../pages/CategoryPage');
+  const { ReviewPage } = await import('../pages/ReviewPage');
+
+  const catHtml = renderToStaticMarkup(React.createElement(CategoryPage, { slug: 'home-tech' }));
+  const catTableStart = catHtml.indexOf('id="category-comparison"');
+  const catTableEnd = catHtml.indexOf('</table>', catTableStart);
+  assert.ok(catTableStart > 0 && catTableEnd > catTableStart, 'CategoryPage must render #category-comparison');
+  const catTableSection = catHtml.slice(catTableStart, catTableEnd);
+  assert.ok(catTableSection.includes('5 Models Compared'));
+  assert.ok(catTableSection.includes('class="amazon-affiliate-button"'));
+  assert.equal(containsStaticDollarPrice(catTableSection), false);
+
+  const reviewHtml = renderToStaticMarkup(
+    React.createElement(ReviewPage, { slug: REVIEWS[0].slug })
+  );
+  const revTableStart = reviewHtml.indexOf('id="head-to-head-comparison"');
+  const revTableEnd = reviewHtml.indexOf('</table>', revTableStart);
+  assert.ok(revTableStart > 0 && revTableEnd > revTableStart, 'ReviewPage must render #head-to-head-comparison');
+  const revTableSection = reviewHtml.slice(revTableStart, revTableEnd);
+  assert.ok(revTableSection.includes('4 Models Compared'));
+  assert.ok(revTableSection.includes('Currently Viewing'));
+  assert.ok(revTableSection.includes('class="amazon-affiliate-button"'));
+  assert.equal(containsStaticDollarPrice(revTableSection), false);
+});
+
+

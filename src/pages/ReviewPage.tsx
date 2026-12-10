@@ -26,6 +26,7 @@ import {
 import { AdSlot } from '../components/AdSlot';
 import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
 import { Breadcrumbs } from '../components/Breadcrumbs';
+import { ComparisonTable } from '../components/ComparisonTable';
 import { Link } from '../components/Link';
 import { resolveAssetUrl } from '../utils/router';
 import { ProductImage } from '../components/ProductImage';
@@ -45,6 +46,7 @@ const TOC_ITEMS = [
   { id: 'pros-cons', label: 'Pros & Cons' },
   { id: 'review-body', label: 'Key Features & Performance' },
   { id: 'specifications', label: 'Technical Specifications' },
+  { id: 'head-to-head-comparison', label: 'Head-to-Head Comparison' },
   { id: 'companions', label: 'Companion Products' },
   { id: 'final-verdict', label: 'Final Verdict' },
   { id: 'faqs', label: 'Buyer FAQs' },
@@ -634,6 +636,19 @@ export const ReviewPage: React.FC<ReviewPageProps> = ({ slug }) => {
                 </table>
               </div>
             </section>
+
+            {/* 4b. Head-to-Head Comparison Against Top Department Alternatives */}
+            {category && sameCategoryCrossLinks.length > 0 && (
+              <ComparisonTable
+                sectionId="head-to-head-comparison"
+                title={`How the ${review.productName} Compares`}
+                subtitle={`Side-by-side comparison against the closest tested alternatives in ${category.name}.`}
+                items={[review, ...sameCategoryCrossLinks.slice(0, 3).map((item) => item.review)]}
+                currentSlug={review.slug}
+                maxItems={4}
+                className="scroll-mt-32"
+              />
+            )}
 
             {/* 5. Mandatory "Companion & Similar Products We Reviewed" Module */}
             {companions.length > 0 && (

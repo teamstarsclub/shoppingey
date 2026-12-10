@@ -15,6 +15,7 @@ import {
 import { AdSlot } from '../components/AdSlot';
 import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
 import { Breadcrumbs } from '../components/Breadcrumbs';
+import { ComparisonTable } from '../components/ComparisonTable';
 import { Link } from '../components/Link';
 import { resolveAssetUrl } from '../utils/router';
 import { ProductImage } from '../components/ProductImage';
@@ -150,6 +151,18 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
           routeKey={`${category.slug}-${tierFilter}`}
           className="mb-6"
         />
+
+        {/* Quick Side-by-Side Comparison Table (Top 5) */}
+        {displayedReviews.length >= 2 && (
+          <ComparisonTable
+            sectionId="category-comparison"
+            title={`Quick Comparison: Top ${Math.min(5, displayedReviews.length)} ${category.name} Picks`}
+            subtitle={`Compare Shoppingey lab scores, awards, price tiers, and top specs side-by-side before diving into full reviews.`}
+            items={displayedReviews}
+            maxItems={5}
+            className="mb-6"
+          />
+        )}
 
         {/* Product Review Listing Cards */}
         {displayedReviews.length === 0 ? (
