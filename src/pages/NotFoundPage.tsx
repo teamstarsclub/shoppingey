@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
-import { CATEGORIES } from '../data/reviews';
+import { CATEGORIES } from '../data/catalogMeta';
 import { Link } from '../components/Link';
 import { SEOHead } from '../components/SEOHead';
 

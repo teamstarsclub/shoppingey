@@ -14,22 +14,22 @@ import {
 } from 'lucide-react';
 import {
   CATEGORIES,
-  REVIEWS,
   SITE_CONFIG,
   type Category,
   type CategorySlug,
-} from '../data/reviews';
+} from '../data/catalogMeta';
+import { REVIEW_SUMMARIES } from '../data/reviewsSummary.generated';
 import {
-  buildHomePageJsonLd,
+  buildHomePageJsonLdFrom,
   formatMonthYear,
-  getCategoryReviewCount,
-  getLatestReviewIsoDate,
-  getReviewsByCategory,
+  getCategoryReviewCountFrom,
+  getLatestReviewIsoDateFrom,
+  getReviewsByCategoryFrom,
   HOME_META_DESCRIPTION,
   HOME_SEO_TITLE,
   searchReviews,
   sortReviews,
-} from '../utils/catalog';
+} from '../utils/catalogCore';
 import { AdSlot } from '../components/AdSlot';
 import { Link } from '../components/Link';
 import { resolveAssetUrl } from '../utils/router';
@@ -68,10 +68,10 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
   const loadMoreSentinelRef = useRef<HTMLDivElement | null>(null);
 
   const filteredByContext = initialQuery
-    ? searchReviews(REVIEWS, initialQuery, 'all')
+    ? searchReviews(REVIEW_SUMMARIES, initialQuery, 'all')
     : selectedDepartment === 'all'
-      ? REVIEWS
-      : getReviewsByCategory(selectedDepartment, REVIEWS);
+      ? REVIEW_SUMMARIES
+      : getReviewsByCategoryFrom(selectedDepartment, REVIEW_SUMMARIES);
 
   const orderedReviews = sortReviews(filteredByContext, 'rating');
   const totalReviewsCount = orderedReviews.length;
@@ -156,7 +156,7 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
         description={HOME_META_DESCRIPTION}
         canonicalPath="/"
         ogType="website"
-        image={REVIEWS[1]?.image ?? REVIEWS[0].image}
+        image={REVIEW_SUMMARIES[1]?.image ?? REVIEW_SUMMARIES[0].image}
         imageAlt="Shoppingey.com independent Amazon product reviews and buying guides"
         robots={
           initialQuery
@@ -166,7 +166,7 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
       />
       <SchemaMarkup
         id={initialQuery ? 'home-search' : 'home'}
-        schemas={initialQuery ? [] : buildHomePageJsonLd()}
+        schemas={initialQuery ? [] : buildHomePageJsonLdFrom(REVIEW_SUMMARIES)}
       />
 
       {/* Compact Trust Hero Strip */}
@@ -175,8 +175,8 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
           <div className="max-w-2xl">
             <p className="text-xs font-semibold tracking-wide text-[#B45309] dark:text-[#F59E0B]">
               Independent Product Testing · Updated{' '}
-              <time dateTime={getLatestReviewIsoDate(REVIEWS)}>
-                {formatMonthYear(getLatestReviewIsoDate(REVIEWS))}
+              <time dateTime={getLatestReviewIsoDateFrom(REVIEW_SUMMARIES)}>
+                {formatMonthYear(getLatestReviewIsoDateFrom(REVIEW_SUMMARIES))}
               </time>
             </p>
             <h1 className="mt-2 text-2xl sm:text-3xl lg:text-[34px] font-extrabold tracking-tight text-[#111827] dark:text-[#F3F4F6] leading-[1.18]">
@@ -191,7 +191,7 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
           <div className="flex flex-wrap sm:flex-nowrap items-center gap-6 lg:gap-8 pt-2 lg:pt-0 border-t lg:border-t-0 border-[#F3F4F6] dark:border-[#283442] text-sm">
             <div>
               <p className="text-xl font-extrabold text-[#111827] dark:text-[#F3F4F6] tabular-nums">
-                {REVIEWS.length}
+                {REVIEW_SUMMARIES.length}
               </p>
               <p className="text-xs text-[#4B5563] dark:text-[#9CA3AF]">Tested Reviews</p>
             </div>
@@ -236,7 +236,7 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {CATEGORIES.map((category, idx) => {
-              const count = getCategoryReviewCount(category.slug, REVIEWS);
+              const count = getCategoryReviewCountFrom(category.slug, REVIEW_SUMMARIES);
               const isAboveFold = idx < 3;
               return (
                 <Link
@@ -308,7 +308,7 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
                   ? `Showing ${orderedReviews.length} matching tested review${orderedReviews.length === 1 ? '' : 's'}.`
                   : selectedCategoryObj
                     ? `All ${orderedReviews.length} lab-tested ${selectedCategoryObj.name} picks, ranked by Shoppingey score.`
-                    : `Our highest-rated Amazon picks across all ${CATEGORIES.length} departments (${REVIEWS.length} full reviews).`}
+                    : `Our highest-rated Amazon picks across all ${CATEGORIES.length} departments (${REVIEW_SUMMARIES.length} full reviews).`}
               </p>
             </div>
             {initialQuery ? (
@@ -347,10 +347,10 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
                     : 'bg-white text-[#374151] border-[#E5E7EB] hover:border-[#D1D5DB] hover:text-[#111827] dark:bg-[#131B24] dark:text-[#D1D5DB] dark:border-[#283442] dark:hover:border-[#3A4A5C] dark:hover:text-[#F3F4F6]'
                 }`}
               >
-                All Departments ({REVIEWS.length})
+                All Departments ({REVIEW_SUMMARIES.length})
               </button>
               {CATEGORIES.map((category) => {
-                const count = getCategoryReviewCount(category.slug, REVIEWS);
+                const count = getCategoryReviewCountFrom(category.slug, REVIEW_SUMMARIES);
                 const isSelected = selectedDepartment === category.slug;
                 return (
                   <button

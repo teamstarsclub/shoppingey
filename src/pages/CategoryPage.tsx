@@ -1,17 +1,18 @@
 import React, { useState, useEffect } from 'react';
 import { ArrowRight, Check, SlidersHorizontal, X } from 'lucide-react';
-import { CATEGORIES, REVIEWS, type PriceTier } from '../data/reviews';
+import { CATEGORIES, type PriceTier } from '../data/catalogMeta';
+import { REVIEW_SUMMARIES } from '../data/reviewsSummary.generated';
 import {
   buildBreadcrumbJsonLd,
   buildCategoryCollectionJsonLd,
   buildCategorySeoTitle,
   formatDisplayDate,
   getCategoryBySlug,
-  getCategoryReviewCount,
-  getReviewsByCategory,
+  getCategoryReviewCountFrom,
+  getReviewsByCategoryFrom,
   sortReviews,
   type SortOption,
-} from '../utils/catalog';
+} from '../utils/catalogCore';
 import { AdSlot } from '../components/AdSlot';
 import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
 import { Breadcrumbs } from '../components/Breadcrumbs';
@@ -44,7 +45,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
     return <NotFoundPage path={`/category/${slug}`} />;
   }
 
-  const allCategoryReviews = getReviewsByCategory(category.slug, REVIEWS);
+  const allCategoryReviews = getReviewsByCategoryFrom(category.slug, REVIEW_SUMMARIES);
   const filteredReviews = allCategoryReviews.filter(
     (rev) => tierFilter === 'all' || rev.priceTier === tierFilter
   );
@@ -336,7 +337,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
             {otherCategories.map((other) => {
-              const count = getCategoryReviewCount(other.slug, REVIEWS);
+              const count = getCategoryReviewCountFrom(other.slug, REVIEW_SUMMARIES);
               return (
                 <Link
                   key={other.slug}

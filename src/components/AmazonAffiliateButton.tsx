@@ -1,5 +1,5 @@
 import React from 'react';
-import { getAmazonAffiliateUrl } from '../utils/catalog';
+import { getAmazonAffiliateUrlCore as getAmazonAffiliateUrl } from '../utils/catalogCore';
 import { resolveAssetUrl } from '../utils/router';
 
 export interface AmazonAffiliateButtonProps {

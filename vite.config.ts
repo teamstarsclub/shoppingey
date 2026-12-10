@@ -157,6 +157,26 @@ export default defineConfig(() => {
         },
       },
     ],
+    build: {
+      rolldownOptions: {
+        output: {
+          codeSplitting: {
+            groups: [
+              {
+                name: 'react-vendor',
+                test: /node_modules[\\/](react|react-dom|scheduler)/,
+                priority: 20,
+              },
+              {
+                name: 'lucide-icons',
+                test: /node_modules[\\/]lucide-react/,
+                priority: 15,
+              },
+            ],
+          },
+        },
+      },
+    },
     resolve: {
       alias: {
         '@': path.resolve(ROOT_DIR, '.'),

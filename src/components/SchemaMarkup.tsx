@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { buildSchemaGraphJsonLd, serializeJsonLd } from '../utils/catalog';
+import { buildSchemaGraphJsonLd, serializeJsonLd } from '../utils/catalogCore';
 
 export interface SchemaMarkupProps {
   id: string;

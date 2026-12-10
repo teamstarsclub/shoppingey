@@ -1,14 +1,14 @@
 import React from 'react';
 import { ArrowRight, Check } from 'lucide-react';
-import type { ProductReview } from '../data/reviews';
-import { getCategoryBySlug } from '../utils/catalog';
+import type { ProductReview, ReviewSummary } from '../data/catalogMeta';
+import { getCategoryBySlug } from '../utils/catalogCore';
 import { AmazonAffiliateButton } from './AmazonAffiliateButton';
 import { Link } from './Link';
 import { ProductImage } from './ProductImage';
 import { StarRating } from './StarRating';
 
 export interface ReviewCardProps {
-  review: ProductReview;
+  review: ProductReview | ReviewSummary;
 }
 
 /**

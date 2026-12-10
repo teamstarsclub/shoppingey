@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowRight, Scale } from 'lucide-react';
-import type { ProductReview } from '../data/reviews';
+import type { ProductReview, ReviewSummary } from '../data/catalogMeta';
 import { resolveAssetUrl } from '../utils/router';
 import { AmazonAffiliateButton } from './AmazonAffiliateButton';
 import { Link } from './Link';
@@ -9,7 +9,7 @@ import { StarRating } from './StarRating';
 export interface ComparisonTableProps {
   title: string;
   subtitle?: string;
-  items: ProductReview[];
+  items: Array<ProductReview | ReviewSummary>;
   currentSlug?: string;
   maxItems?: number;
   sectionId?: string;

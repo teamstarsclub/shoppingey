@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { SITE_CONFIG } from '../data/reviews';
+import { SITE_CONFIG } from '../data/catalogMeta';
 
 export interface SEOHeadProps {
   title: string;

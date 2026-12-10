@@ -1,7 +1,8 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { ArrowRight, Moon, Search, ShieldCheck, Sun, X } from 'lucide-react';
-import { CATEGORIES, REVIEWS, type CategorySlug } from '../data/reviews';
-import { getCategoryBySlug, searchReviews } from '../utils/catalog';
+import { CATEGORIES, type CategorySlug } from '../data/catalogMeta';
+import { REVIEW_SUMMARIES } from '../data/reviewsSummary.generated';
+import { getCategoryBySlug, searchReviews } from '../utils/catalogCore';
 import { navigateTo, resolveAssetUrl } from '../utils/router';
 import { useTheme } from '../utils/theme';
 import { Link } from './Link';
@@ -21,8 +22,8 @@ export const Header: React.FC<HeaderProps> = ({ activePath }) => {
   const trimmedQuery = query.trim();
   const instantResults =
     trimmedQuery.length > 0 || selectedCategory !== 'all'
-      ? searchReviews(REVIEWS, query, selectedCategory)
-      : REVIEWS;
+      ? searchReviews(REVIEW_SUMMARIES, query, selectedCategory)
+      : REVIEW_SUMMARIES;
 
   useEffect(() => {
     const handleOutsideClick = (event: MouseEvent) => {

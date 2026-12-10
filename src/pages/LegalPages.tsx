@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { CheckCircle2, Mail, ShieldCheck } from 'lucide-react';
-import { SITE_CONFIG } from '../data/reviews';
-import { buildBreadcrumbJsonLd, buildWebPageJsonLd } from '../utils/catalog';
+import { SITE_CONFIG } from '../data/catalogMeta';
+import { buildBreadcrumbJsonLd, buildWebPageJsonLd } from '../utils/catalogCore';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { Link } from '../components/Link';
 import { SchemaMarkup } from '../components/SchemaMarkup';

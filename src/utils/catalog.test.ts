@@ -1308,4 +1308,47 @@ test('ComparisonTable renders top 5 picks on CategoryPage and 4-model head-to-he
   assert.equal(containsStaticDollarPrice(revTableSection), false);
 });
 
+test('Code-split REVIEW_SUMMARIES and dynamic categoryChunkLoaders match full REVIEWS catalog', async () => {
+  const { REVIEW_SUMMARIES } = await import('../data/reviewsSummary.generated');
+  const { loadCategoryReviews, getCachedCategoryReviews } = await import(
+    '../data/categoryChunkLoaders'
+  );
+  const { resolveAmazonSearchQueryCore, searchReviews: searchCore } = await import('./catalogCore');
 
+  assert.equal(REVIEW_SUMMARIES.length, REVIEWS.length);
+  for (let i = 0; i < REVIEWS.length; i += 1) {
+    assert.equal(REVIEW_SUMMARIES[i].slug, REVIEWS[i].slug);
+    assert.equal(REVIEW_SUMMARIES[i].asin, REVIEWS[i].asin);
+    assert.equal(REVIEW_SUMMARIES[i].categorySlug, REVIEWS[i].categorySlug);
+    assert.equal(REVIEW_SUMMARIES[i].scoreOutOf10, REVIEWS[i].scoreOutOf10);
+    assert.equal(
+      resolveAmazonSearchQueryCore(REVIEWS[i].asin),
+      resolveAmazonSearchQueryCore(REVIEWS[i].asin, REVIEWS[i].productName, REVIEWS),
+      `AMAZON_SEARCH_QUERIES must resolve ${REVIEWS[i].asin} without loading full REVIEWS`
+    );
+  }
+
+  // Search parity between lightweight summary index and full catalog
+  for (const q of ['brushless drill', 'air fryer', 'brass', 'doorbell', 'body fat', 'wifi']) {
+    const fullSlugs = searchReviews(REVIEWS, q, 'all').map((r) => r.slug);
+    const summarySlugs = searchCore(REVIEW_SUMMARIES, q, 'all').map((r) => r.slug);
+    assert.deepEqual(
+      summarySlugs,
+      fullSlugs,
+      `Summary search results diverged from full REVIEWS for query "${q}"`
+    );
+  }
+
+  // Dynamic category chunk loaders return all 21 reviews per category and populate sync cache
+  for (const cat of CATEGORIES) {
+    const loaded = await loadCategoryReviews(cat.slug);
+    const expected = getReviewsByCategory(cat.slug, REVIEWS);
+    assert.equal(loaded.length, 21, `Expected 21 loaded reviews in ${cat.slug}`);
+    assert.deepEqual(
+      loaded.map((r) => r.slug),
+      expected.map((r) => r.slug),
+      `Chunk loader slugs mismatch for ${cat.slug}`
+    );
+    assert.equal(getCachedCategoryReviews(cat.slug)?.length, 21);
+  }
+});

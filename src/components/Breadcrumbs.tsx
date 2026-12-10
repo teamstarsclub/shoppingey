@@ -1,6 +1,6 @@
 import React from 'react';
 import { ChevronRight, Home } from 'lucide-react';
-import type { BreadcrumbItem } from '../utils/catalog';
+import type { BreadcrumbItem } from '../utils/catalogCore';
 import { Link } from './Link';
 
 export interface BreadcrumbsProps {

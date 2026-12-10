@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowUp } from 'lucide-react';
-import { CATEGORIES, REVIEWS, SITE_CONFIG } from '../data/reviews';
+import { CATEGORIES, SITE_CONFIG } from '../data/catalogMeta';
+import { REVIEW_SUMMARIES } from '../data/reviewsSummary.generated';
 import { Link } from './Link';
 import { resolveAssetUrl } from '../utils/router';
 
@@ -80,7 +81,7 @@ export const Footer: React.FC = () => {
             </h2>
             <ul className="space-y-2 text-[13px]">
               {CATEGORIES.map((category) => {
-                const topPick = REVIEWS.filter((r) => r.categorySlug === category.slug).sort(
+                const topPick = REVIEW_SUMMARIES.filter((r) => r.categorySlug === category.slug).sort(
                   (a, b) => b.scoreOutOf10 - a.scoreOutOf10
                 )[0];
                 if (!topPick) return null;
@@ -100,7 +101,7 @@ export const Footer: React.FC = () => {
                   to="/#featured-reviews"
                   className="text-[#F59E0B] font-semibold hover:underline transition-colors"
                 >
-                  Browse all {REVIEWS.length} reviews &rarr;
+                  Browse all {REVIEW_SUMMARIES.length} reviews &rarr;
                 </Link>
               </li>
             </ul>

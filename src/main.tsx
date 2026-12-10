@@ -1,6 +1,6 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import App from './App.tsx';
+import App, { preloadClientRoute } from './App.tsx';
 import './index.css';
 
 interface ErrorBoundaryState {
@@ -49,8 +49,18 @@ class AppErrorBoundary extends React.Component<
   }
 }
 
-createRoot(document.getElementById('root')!).render(
-  <AppErrorBoundary>
-    <App />
-  </AppErrorBoundary>
-);
+async function mountApp() {
+  try {
+    await preloadClientRoute(window.location.pathname, window.location.search);
+  } catch {
+    // Allow React lazy boundary to retry cleanly if preloading encounters a transient error
+  }
+
+  createRoot(document.getElementById('root')!).render(
+    <AppErrorBoundary>
+      <App />
+    </AppErrorBoundary>
+  );
+}
+
+void mountApp();
