@@ -13,6 +13,7 @@ import {
   buildBreadcrumbJsonLd,
   buildBuyerFitSummary,
   buildCategoryCollectionJsonLd,
+  buildCategoryFaqJsonLd,
   buildFaqJsonLd,
   buildHomePageJsonLd,
   buildProductReviewJsonLd,
@@ -24,6 +25,7 @@ import {
   containsStaticDollarPrice,
   getAmazonAffiliateUrl,
   getAuthorFragmentId,
+  getCategoryBuyingGuide,
   getCategoryBySlug,
   getCategoryReviewCount,
   getCategoryTierCounts,
@@ -1689,6 +1691,97 @@ test('E-E-A-T editorial author profiles, Person JSON-LD @id graph, scoring scale
   const routePersonCount = aboutRoute.schemas.filter((s) => s['@type'] === 'Person').length;
   assert.equal(routePersonCount, profiles.length);
 });
+
+test('Interactive product shortlist comparison helpers and card/page CompareToggleButton work cleanly', async () => {
+  const { MAX_COMPARE_ITEMS, resolveCompareWinnerSlug, sanitizeCompareSlugs } = await import('./compare');
+  const { ReviewCard } = await import('../components/ReviewCard');
+  const { CompareTray } = await import('../components/CompareTray');
+  const { CategoryPage } = await import('../pages/CategoryPage');
+  const { ReviewPage } = await import('../pages/ReviewPage');
+  const { REVIEW_SUMMARIES } = await import('../data/reviewsSummary.generated');
+
+  assert.equal(MAX_COMPARE_ITEMS, 4);
+  const sanitized = sanitizeCompareSlugs([
+    REVIEWS[0].slug,
+    REVIEWS[0].slug,
+    'invalid-slug',
+    42,
+    REVIEWS[1].slug,
+    REVIEWS[2].slug,
+    REVIEWS[3].slug,
+    REVIEWS[4].slug,
+  ]);
+  assert.deepEqual(sanitized, [REVIEWS[0].slug, REVIEWS[1].slug, REVIEWS[2].slug, REVIEWS[3].slug]);
+
+  assert.equal(resolveCompareWinnerSlug([REVIEW_SUMMARIES[0]]), null);
+  const pair = REVIEW_SUMMARIES.slice(0, 3);
+  const expectedWinner = [...pair].sort(
+    (a, b) => b.scoreOutOf10 - a.scoreOutOf10 || b.rating - a.rating
+  )[0].slug;
+  assert.equal(resolveCompareWinnerSlug(pair), expectedWinner);
+
+  const cardHtml = renderToStaticMarkup(React.createElement(ReviewCard, { review: REVIEW_SUMMARIES[0] }));
+  assert.ok(cardHtml.includes(`data-compare-toggle="${REVIEW_SUMMARIES[0].slug}"`));
+  assert.ok(cardHtml.includes('aria-pressed="false"'));
+
+  const catHtml = renderToStaticMarkup(React.createElement(CategoryPage, { slug: 'home-tech' }));
+  assert.ok(catHtml.includes('data-compare-toggle="'));
+
+  const revHtml = renderToStaticMarkup(React.createElement(ReviewPage, { slug: REVIEWS[0].slug }));
+  assert.ok(revHtml.includes(`data-compare-toggle="${REVIEWS[0].slug}"`));
+
+  // Tray renders nothing when 0 products are pinned
+  assert.equal(renderToStaticMarkup(React.createElement(CompareTray, { activePath: '/' })), '');
+});
+
+test('CategoryPage buying guides, FAQPage JSON-LD, pre-rendered schemas, and winner compare toggles render cleanly', async () => {
+  const { CategoryPage } = await import('../pages/CategoryPage');
+  const { buildAllSeoRoutes } = await import('../../scripts/generate-seo');
+
+  const allRoutes = buildAllSeoRoutes();
+
+  for (const cat of CATEGORIES) {
+    const guide = getCategoryBuyingGuide(cat.slug);
+    assert.ok(guide, `Expected buying guide for category ${cat.slug}`);
+    assert.equal(guide.tips.length, 3, `Expected 3 buying tips for ${cat.slug}`);
+    assert.equal(guide.faqs.length, 4, `Expected 4 buyer FAQs for ${cat.slug}`);
+    assert.equal(
+      containsStaticDollarPrice(
+        `${guide.heading} ${guide.intro} ${guide.tips.map((t) => `${t.title} ${t.detail}`).join(' ')} ${guide.faqs.map((f) => `${f.question} ${f.answer}`).join(' ')}`
+      ),
+      false,
+      `Category buying guide for ${cat.slug} must not contain static dollar prices`
+    );
+
+    const faqSchema = buildCategoryFaqJsonLd(cat) as Record<string, any>;
+    assert.equal(faqSchema['@type'], 'FAQPage');
+    assert.equal(faqSchema['@id'], `https://www.shoppingey.com/category/${cat.slug}#faq`);
+    assert.equal(faqSchema.mainEntityOfPage['@id'], `https://www.shoppingey.com/category/${cat.slug}#webpage`);
+    assert.equal(faqSchema.mainEntity.length, 4);
+
+    const catHtml = renderToStaticMarkup(React.createElement(CategoryPage, { slug: cat.slug }));
+    const decodedCatHtml = catHtml.replace(/&amp;/g, '&').replace(/&#x27;/g, "'");
+    assert.ok(decodedCatHtml.includes('id="category-buying-guide"'));
+    assert.ok(decodedCatHtml.includes('id="category-faqs"'));
+    assert.ok(decodedCatHtml.includes(guide.heading));
+    assert.ok(decodedCatHtml.includes(guide.faqs[0].question));
+
+    const winnersStart = catHtml.indexOf('id="category-winners"');
+    const toolbarStart = catHtml.indexOf('id="all-department-reviews"');
+    const winnersHtml = catHtml.slice(winnersStart, toolbarStart);
+    const compareToggleMatches = winnersHtml.match(/data-compare-toggle="/g) ?? [];
+    assert.equal(
+      compareToggleMatches.length,
+      3,
+      `Expected 3 Compare buttons inside CategoryWinnersGrid on ${cat.slug}`
+    );
+
+    const route = allRoutes.find((r) => r.path === `/category/${cat.slug}`);
+    assert.ok(route);
+    assert.equal(route.schemas.filter((s) => s['@type'] === 'FAQPage').length, 1);
+  }
+});
+
 
 
 

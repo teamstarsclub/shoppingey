@@ -1,13 +1,15 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
-import { ArrowRight, Check, SlidersHorizontal, X } from 'lucide-react';
+import { ArrowRight, Check, ChevronDown, HelpCircle, SlidersHorizontal, X } from 'lucide-react';
 import { CATEGORIES, type PriceTier } from '../data/catalogMeta';
 import { REVIEW_SUMMARIES } from '../data/reviewsSummary.generated';
 import {
   buildBreadcrumbJsonLd,
   buildCategoryCollectionJsonLd,
+  buildCategoryFaqJsonLd,
   buildCategorySeoTitle,
   buildUpdatedFilterSearch,
   formatDisplayDate,
+  getCategoryBuyingGuide,
   getCategoryBySlug,
   getCategoryReviewCountFrom,
   getCategoryTierCounts,
@@ -22,6 +24,7 @@ import { AdSlot } from '../components/AdSlot';
 import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { CategoryWinnersGrid } from '../components/CategoryWinnersGrid';
+import { CompareToggleButton } from '../components/CompareTray';
 import { ComparisonTable } from '../components/ComparisonTable';
 import { Link } from '../components/Link';
 import { ProductImage } from '../components/ProductImage';
@@ -88,6 +91,8 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
 
   const allCategoryReviews = getReviewsByCategoryFrom(category.slug, REVIEW_SUMMARIES);
   const categoryWinners = selectCategoryWinners(allCategoryReviews);
+  const buyingGuide = getCategoryBuyingGuide(category.slug);
+  const categoryFaqSchema = buildCategoryFaqJsonLd(category);
   const tierCounts = getCategoryTierCounts(allCategoryReviews);
   const filteredReviews = allCategoryReviews.filter(
     (rev) => tierFilter === 'all' || rev.priceTier === tierFilter
@@ -103,6 +108,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
   const schemas = [
     buildCategoryCollectionJsonLd(category, allCategoryReviews),
     buildBreadcrumbJsonLd(breadcrumbs),
+    ...(categoryFaqSchema ? [categoryFaqSchema] : []),
   ];
 
   return (
@@ -347,13 +353,22 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                     </p>
                   </div>
 
-                  <Link
-                    to={`/review/${review.slug}`}
-                    className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 text-sm font-semibold text-white bg-[#131921] hover:bg-[#232F3E] dark:bg-[#F59E0B] dark:text-[#131921] dark:hover:bg-[#D97706] rounded-md transition-colors whitespace-nowrap"
-                  >
-                    <span>Read Full Review</span>
-                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                  </Link>
+                  <div className="flex flex-col gap-2">
+                    <Link
+                      to={`/review/${review.slug}`}
+                      className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 text-sm font-semibold text-white bg-[#131921] hover:bg-[#232F3E] dark:bg-[#F59E0B] dark:text-[#131921] dark:hover:bg-[#D97706] rounded-md transition-colors whitespace-nowrap"
+                    >
+                      <span>Read Full Review</span>
+                      <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                    </Link>
+
+                    <CompareToggleButton
+                      slug={review.slug}
+                      productName={review.productName}
+                      size="md"
+                      className="w-full"
+                    />
+                  </div>
 
                   <AmazonAffiliateButton asin={review.asin} productName={review.productName} align="left" />
                 </div>
@@ -375,6 +390,101 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
           routeKey={`${category.slug}-bottom-${tierFilter}`}
           className="mt-8"
         />
+
+        {/* Department Buying Guide & Buyer FAQs (matching FAQPage JSON-LD) */}
+        {buyingGuide && (
+          <section
+            id="category-buying-guide"
+            aria-labelledby="category-buying-guide-heading"
+            className="mt-10 space-y-6"
+          >
+            <div className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-6 sm:p-8">
+              <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-4 border-b border-[#E5E7EB] dark:border-[#283442]">
+                <div>
+                  <p className="text-xs font-semibold text-[#B45309] dark:text-[#F59E0B]">
+                    {category.name} Buying Guide
+                  </p>
+                  <h2
+                    id="category-buying-guide-heading"
+                    className="text-lg sm:text-xl font-bold text-[#111827] dark:text-[#F3F4F6] mt-0.5"
+                  >
+                    {buyingGuide.heading}
+                  </h2>
+                </div>
+                <Link
+                  to="/how-we-review"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#111827] dark:text-[#F3F4F6] hover:text-[#B45309] dark:hover:text-[#F59E0B] underline whitespace-nowrap shrink-0"
+                >
+                  <span>Our 5-point testing rubric</span>
+                  <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                </Link>
+              </div>
+
+              <p className="mt-4 text-sm leading-relaxed text-[#4B5563] dark:text-[#9CA3AF] max-w-3xl">
+                {buyingGuide.intro}
+              </p>
+
+              <ol className="mt-5 grid grid-cols-1 md:grid-cols-3 gap-4">
+                {buyingGuide.tips.map((tip, idx) => (
+                  <li
+                    key={tip.title}
+                    className="p-4 rounded-lg bg-[#F9FAFB] dark:bg-[#18222D] border border-[#E5E7EB] dark:border-[#283442]"
+                  >
+                    <span className="font-mono text-xs font-bold text-[#B45309] dark:text-[#F59E0B] tabular-nums">
+                      0{idx + 1}.
+                    </span>
+                    <h3 className="mt-1 text-sm font-bold text-[#111827] dark:text-[#F3F4F6] leading-snug">
+                      {tip.title}
+                    </h3>
+                    <p className="mt-1.5 text-xs leading-relaxed text-[#4B5563] dark:text-[#9CA3AF]">
+                      {tip.detail}
+                    </p>
+                  </li>
+                ))}
+              </ol>
+            </div>
+
+            <div
+              id="category-faqs"
+              className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-6 sm:p-8"
+            >
+              <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-4">
+                <div>
+                  <p className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#B45309] dark:text-[#F59E0B]">
+                    <HelpCircle className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>Department FAQ</span>
+                  </p>
+                  <h2 className="text-lg sm:text-xl font-bold text-[#111827] dark:text-[#F3F4F6] mt-0.5">
+                    {category.name} Buying Questions Answered
+                  </h2>
+                </div>
+                <a
+                  href="#category-winners"
+                  className="text-xs font-semibold text-[#B45309] dark:text-[#F59E0B] hover:underline whitespace-nowrap"
+                >
+                  Jump to Top 3 Winners
+                </a>
+              </div>
+
+              <div className="divide-y divide-[#E5E7EB] dark:divide-[#283442] border-t border-b border-[#E5E7EB] dark:border-[#283442]">
+                {buyingGuide.faqs.map((faq, idx) => (
+                  <details key={faq.question} className="group py-4" open={idx === 0}>
+                    <summary className="flex items-center justify-between gap-4 cursor-pointer text-[15px] font-semibold text-[#111827] dark:text-[#F3F4F6] hover:text-[#B45309] dark:hover:text-[#F59E0B] transition-colors">
+                      <span>{faq.question}</span>
+                      <ChevronDown
+                        className="w-4 h-4 text-[#6B7280] dark:text-[#9CA3AF] shrink-0 faq-chevron transition-transform duration-200"
+                        aria-hidden="true"
+                      />
+                    </summary>
+                    <p className="mt-2.5 text-sm leading-relaxed text-[#4B5563] dark:text-[#9CA3AF] pr-6">
+                      {faq.answer}
+                    </p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* More Categories to Explore (Internal Crawlability Strip) */}
         <section

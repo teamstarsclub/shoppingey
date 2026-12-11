@@ -5,6 +5,7 @@ import {
   type CategorySlug,
   type CriteriaScores,
   type PriceTier,
+  type ProductFaq,
   type ProductReview,
   type ReviewSummary,
   type SameCategoryCrossLink,
@@ -1494,6 +1495,317 @@ export function buildFaqJsonLd(review: ProductReview): Record<string, unknown> {
       '@id': `${reviewUrl}#webpage`,
     },
     mainEntity: review.faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer,
+      },
+    })),
+  };
+}
+
+export interface CategoryBuyingTip {
+  title: string;
+  detail: string;
+}
+
+export interface CategoryBuyingGuide {
+  heading: string;
+  intro: string;
+  tips: CategoryBuyingTip[];
+  faqs: ProductFaq[];
+}
+
+export const CATEGORY_BUYING_GUIDES: Record<CategorySlug, CategoryBuyingGuide> = {
+  'home-tech': {
+    heading: 'How to Choose Reliable Smart Home & Security Hardware',
+    intro:
+      'Skip mandatory subscription traps and fragile 2.4GHz hubs by checking local automation standards, storage privacy, and thermal reliability before buying.',
+    tips: [
+      {
+        title: 'Prioritize Matter-over-Thread or Local Storage Support',
+        detail:
+          'Smart switches, plugs, and cameras that support Matter, Apple Home, or microSD recording keep working smoothly even when cloud servers hiccup.',
+      },
+      {
+        title: 'Match Wi-Fi Band & Router Backhaul to Floorplan',
+        detail:
+          'Tri-band Wi-Fi 6E mesh nodes eliminate congestion across thicker plaster walls and free up bandwidth for 2K video doorbells and security cameras.',
+      },
+      {
+        title: 'Check True Lifetime Cost Beyond the Box',
+        detail:
+          'A Budget-Friendly camera can cost more over two years if person alerts or event history sit behind a monthly cloud paywall.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which Home & Tech products avoid monthly cloud subscriptions?',
+        answer:
+          'Look for security cameras and smart doorbells offering onboard microSD slots, local chime receivers, or Matter-compatible automation hubs rather than mandatory cloud tiers.',
+      },
+      {
+        question: 'Is Wi-Fi 6E or Matter worth upgrading for everyday smart homes?',
+        answer:
+          'Yes if you run more than fifteen connected devices. Matter simplifies cross-platform pairing across iOS and Android, while 6GHz mesh backhaul cuts drop-offs for outdoor hardware.',
+      },
+      {
+        question: 'How does Shoppingey.com test smart home uptime and app latency?',
+        answer:
+          'We bench-test every Home & Tech device for multi-week Wi-Fi reconnection stability, notification response times, HEPA airflow or sensor calibration accuracy, and app clarity.',
+      },
+      {
+        question: 'Are Budget-Friendly smart switches and leak detectors reliable enough?',
+        answer:
+          'Several Budget-Friendly and Mid-Range picks in our rankings pass full UL safety and failover tests; reserve Premium picks for complex multi-zone HVAC, water shutoff valves, or tri-band mesh kits.',
+      },
+    ],
+  },
+  'home-electronics': {
+    heading: 'How to Choose High-Value Home Audio, Video & USB-C Gear',
+    intro:
+      'Ignore inflated peak wattage and synthetic contrast claims—look for sustained GaN thermal stability, verified HDMI eARC routing, and honest ANSI brightness.',
+    tips: [
+      {
+        title: 'Verify Sustained Wattage & USB-C PD 3.1 Handshakes',
+        detail:
+          'Multi-port GaN chargers and docks should maintain full laptop charging output without thermal throttling or renegotiating power every time a phone plugs in.',
+      },
+      {
+        title: 'Compare Room Placement & HDMI eARC Bandwidth',
+        detail:
+          'Upgrading living room audio starts with HDMI eARC compatibility and balanced subwoofer integration rather than chasing oversized channel counts on tiny enclosures.',
+      },
+      {
+        title: 'Judge Displays & Projectors by ANSI Lumens and Uniformity',
+        detail:
+          'Measured ANSI brightness, native resolution, and fan decibels predict movie-night clarity far better than generic marketing contrast ratios.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I need a Dolby Atmos soundbar with a wireless subwoofer for a mid-sized room?',
+        answer:
+          'A dedicated wireless subwoofer makes dialogue cleaner at moderate evening volumes because the main bar stops straining to reproduce deep movie explosions.',
+      },
+      {
+        question: 'What makes a GaN USB-C charger or power bank safe for laptops?',
+        answer:
+          'Tested units hold programmable PPS voltage steps steady under continuous 100W to 140W loads without surface temperatures exceeding comfortable touch thresholds.',
+      },
+      {
+        question: 'How bright should a portable projector be for ambient indoor viewing?',
+        answer:
+          'Reserve lower-lumen portable LED cubes for darkened bedrooms; choose higher-output laser or dedicated home theater models when ambient evening light is present.',
+      },
+      {
+        question: 'How do Shoppingey editors compare Budget-Friendly vs. Premium electronics?',
+        answer:
+          'We benchmark real signal stability, measured noise floors, build materials, and firmware update cadence across identical test media—see our 5-point rubric on How We Review.',
+      },
+    ],
+  },
+  'home-kitchen': {
+    heading: 'How to Pick Kitchen Appliances Worth Countertop Space',
+    intro:
+      'Great weekday cooking gear heats evenly, resists nonstick wear, and cleans up in under three minutes without hogging half your prep counter.',
+    tips: [
+      {
+        title: 'Measure Footprint & Overhead Cabinet Clearance First',
+        detail:
+          'Dual-basket air fryers, stand mixers, and thermal coffee brewers need extra rear vent or bowl-lift clearance so steam never warps upper wood cabinetry.',
+      },
+      {
+        title: 'Check Heating Element Stability & Recovery Time',
+        detail:
+          'Thermocouple probes expose which blenders, espresso boilers, and induction burners hold accurate temperatures back-to-back during meal prep.',
+      },
+      {
+        title: 'Favor Removable, Dishwasher-Safe Prep Surfaces',
+        detail:
+          'Appliances with sealed stainless basins, removable grill plates, and wide carafe openings stay in daily rotation months after novelty wears off.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Are dual-basket air fryers worth the extra counter width over single-basket models?',
+        answer:
+          'If you cook proteins and vegetables at different temperatures simultaneously, synced finish dual baskets save an entire batch cycle nearly every weeknight.',
+      },
+      {
+        question: 'What temperature stability matters most for pour-over coffee and espresso?',
+        answer:
+          'PID-regulated kettles and compact espresso machines that stay within a couple degrees avoid bitter over-extraction or sour light roasts.',
+      },
+      {
+        question: 'How do Shoppingey kitchen tests avoid paid hype or short-term unboxing bias?',
+        answer:
+          'We run multi-week weekday cooking cycles testing searing evenness, acoustic noise, cleanup friction, and coating durability before assigning any 10-point score.',
+      },
+      {
+        question: 'Which kitchen gear justifies the Premium price tier vs. Budget-Friendly?',
+        answer:
+          'Invest in Mid-Range or Premium tiers for daily motors (stand mixers, conical burr grinders, high-watt blenders) while many Budget-Friendly scales, kettles, and thermometers excel.',
+      },
+    ],
+  },
+  'home-decor': {
+    heading: 'How to Evaluate Lighting, Textiles & Accents Sight-Unseen',
+    intro:
+      'Studio lifestyle photos mask cool harsh LEDs, thin veneer finishes, and hollow hardware—use measurable CRI, Kelvin warmth, and material weight instead.',
+    tips: [
+      {
+        title: 'Look for CRI 90+ and Warm 2700K–3000K Illumination',
+        detail:
+          'High color rendering index lamps and sconces keep wood grain, art prints, and wall paint looking natural instead of flat or greenish after dark.',
+      },
+      {
+        title: 'Verify Solid Materials & Base Weight Stability',
+        detail:
+          'Weighted spun brass bases, kiln-dried solid oak, and dense stoneware vases resist tipping on side tables and shelves in busy households.',
+      },
+      {
+        title: 'Balance Cordless Convenience With Stepless Dimming',
+        detail:
+          'USB-C rechargeable accent lamps and motorized linen shades let you place warm ambiance in shelves and entryways without dangling cords.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What battery runtime should I expect from cordless LED table and picture lamps?',
+        answer:
+          'Top tested rechargeable lamps run 20 to 60 hours at ambient evening brightness and top up cleanly via standard USB-C cables.',
+      },
+      {
+        question: 'How do washable rugs and linen throws hold up to pets and foot traffic?',
+        answer:
+          'Low-pile woven runners and tightly loomed Belgian waffle throws trap far less lint and survive gentle cold machine washes without edge curling.',
+      },
+      {
+        question: 'Why does Color Rendering Index (CRI) matter for home lighting decor?',
+        answer:
+          'Fixtures rated at CRI 90 or higher render skin tones, textiles, and oak tones accurately, making cozy living rooms feel cohesive rather than sterile.',
+      },
+      {
+        question: 'How are Home Decor items scored across Budget-Friendly vs. Premium tiers?',
+        answer:
+          'We evaluate finish consistency, hardware joinery, flicker-free dimming, and real material heft—so well-crafted Budget-Friendly frames can score beside Premium statement pieces.',
+      },
+    ],
+  },
+  tools: {
+    heading: 'How to Choose Dependable Cordless Power Tools & Shop Testers',
+    intro:
+      'Reliable workshop gear delivers clean torque without stripped fasteners, excessive chuck wobble, or proprietary battery packs that throttle halfway through a cut.',
+    tips: [
+      {
+        title: 'Choose Brushless Motors for Sustained Torque & Runtime',
+        detail:
+          '20V brushless drills, impact drivers, routers, and saws generate less internal heat and extract dramatically more work per amp-hour charge.',
+      },
+      {
+        title: 'Check Chuck Runout, Detents & Digital Readout Contrast',
+        detail:
+          'Tight all-metal 1/2-inch chucks, crisp torque wrench audible buzzers, and backlit green lasers speed up framing, trim carpentry, and diagnostics.',
+      },
+      {
+        title: 'Match Kit Voltage & Grip Ergonomics to Your Typical Projects',
+        detail:
+          'Compact balanced housings and rubber overmolds reduce wrist fatigue overhead while keeping heavy electrical and plumbing diagnostics accurate.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is a 20V brushless drill kit or impact driver better for first-time homeowners?',
+        answer:
+          'Start with a 20V brushless drill/driver for precise hole boring and controlled cabinet screws, then add an impact driver for deck lag bolts and framing.',
+      },
+      {
+        question: 'Are green-beam laser levels noticeably easier to read indoors than red beams?',
+        answer:
+          'Yes—in sunlit kitchens and workshops, tested 515nm green cross-line lasers stay crisp roughly three to four times farther than older red-diode models.',
+      },
+      {
+        question: 'What diagnostics tools belong in an everyday home troubleshooting kit?',
+        answer:
+          'A deep-scanning 5-in-1 stud/AC wire finder, True-RMS clamp multimeter, and handheld thermal camera quickly pinpoint drafts, overloaded breakers, and hidden studs.',
+      },
+      {
+        question: 'How does Shoppingey bench-test Amazon tools without brand bias?',
+        answer:
+          'We run timed fastener drives, arbor runout checks, drop tests, and thermal checks under real load—never accepting manufacturer-scripted test rigs.',
+      },
+    ],
+  },
+  'gardening-gadgets': {
+    heading: 'How to Pick Weatherproof Irrigation & Lawn Maintenance Gear',
+    intro:
+      'Sub-standard garden hardware cracks after one frost or leaks at the spigot—invest in machined brass couplings, IPX5 electronics, and brushless yard power.',
+    tips: [
+      {
+        title: 'Insist on Brass Swivel Threads for Spigot & Valve Fittings',
+        detail:
+          'Brass hose inlets handle full 80 PSI static residential water pressure cleanly without cross-threading or weeping under UV heat.',
+      },
+      {
+        title: 'Choose IPX5+ Weather Sealing & Rain-Delay Automation',
+        detail:
+          'Smart dual-zone hose timers and outdoor lanterns with sealed battery trays prevent moisture corrosion through sudden summer downpours.',
+      },
+      {
+        title: 'Balance Cordless Yard Weight With Brushless Cutting Speed',
+        detail:
+          'Electric pruning shears, mini chainsaws, and flat-free dump carts save hours across beds and hedgerows without fuel mixing or pull-cord headaches.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can smart Wi-Fi hose timers prevent overwatering during rainy weeks?',
+        answer:
+          'Yes—tested Wi-Fi timers pull local forecast rain-delay triggers automatically, cutting wasted water without manual unplugging every storm.',
+      },
+      {
+        question: 'Are cordless electric pruning shears and mini chainsaws safe for weekend homeowners?',
+        answer:
+          'Look for dual-trigger safety interlocks, automatic bar oilers, and blade tip guards so clean cuts stay effortless around fruit trees and shrubs.',
+      },
+      {
+        question: 'Why do brass spigot inlets outlast plastic water timers on outdoor faucets?',
+        answer:
+          'Sun-baked plastic threads deform under metal hose collars at 60–80 PSI, whereas solid brass couplings seat cleanly season after season.',
+      },
+      {
+        question: 'Do Budget-Friendly garden meters and pathway lights hold up outdoors?',
+        answer:
+          'Die-cast aluminum solar path lights and sealed 4-in-1 digital soil testers punch well above their tier; reserve Premium picks for full-yard cordless blowers and haulers.',
+      },
+    ],
+  },
+};
+
+export function getCategoryBuyingGuide(
+  slug: CategorySlug | string
+): CategoryBuyingGuide | undefined {
+  return CATEGORY_BUYING_GUIDES[slug as CategorySlug];
+}
+
+export function buildCategoryFaqJsonLd(
+  category: Category
+): Record<string, unknown> | null {
+  const guide = getCategoryBuyingGuide(category.slug);
+  if (!guide || guide.faqs.length === 0) return null;
+
+  const categoryUrl = `${SITE_CONFIG.domain}/category/${category.slug}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    '@id': `${categoryUrl}#faq`,
+    url: categoryUrl,
+    mainEntityOfPage: {
+      '@id': `${categoryUrl}#webpage`,
+    },
+    mainEntity: guide.faqs.map((faq) => ({
       '@type': 'Question',
       name: faq.question,
       acceptedAnswer: {

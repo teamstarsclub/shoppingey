@@ -31,6 +31,7 @@ import { AdSlot } from '../components/AdSlot';
 import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { BuyerFitCard } from '../components/BuyerFitCard';
+import { CompareToggleButton } from '../components/CompareTray';
 import { ComparisonTable } from '../components/ComparisonTable';
 import { Link } from '../components/Link';
 import { ProductImage } from '../components/ProductImage';
@@ -418,21 +419,28 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
             {/* Above-the-Fold Affiliate CTA Box */}
             <div className="mt-6 pt-5 border-t border-[#E5E7EB] dark:border-[#283442] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <AmazonAffiliateButton asin={review.asin} productName={review.productName} align="left" />
-              <div className="text-xs text-[#4B5563] dark:text-[#9CA3AF] space-y-1 sm:text-right">
-                <p>
-                  Category:{' '}
-                  {category && (
-                    <Link
-                      to={`/category/${category.slug}`}
-                      className="font-semibold text-[#111827] dark:text-[#F3F4F6] hover:text-[#B45309] dark:hover:text-[#F59E0B] underline"
-                    >
-                      {category.name}
-                    </Link>
-                  )}
-                </p>
-                <p className="font-mono text-[11px] text-[#6B7280] dark:text-[#9CA3AF]">
-                  Ref ASIN: {review.asin}
-                </p>
+              <div className="text-xs text-[#4B5563] dark:text-[#9CA3AF] space-y-2 sm:text-right">
+                <div className="space-y-1">
+                  <p>
+                    Category:{' '}
+                    {category && (
+                      <Link
+                        to={`/category/${category.slug}`}
+                        className="font-semibold text-[#111827] dark:text-[#F3F4F6] hover:text-[#B45309] dark:hover:text-[#F59E0B] underline"
+                      >
+                        {category.name}
+                      </Link>
+                    )}
+                  </p>
+                  <p className="font-mono text-[11px] text-[#6B7280] dark:text-[#9CA3AF]">
+                    Ref ASIN: {review.asin}
+                  </p>
+                </div>
+                <CompareToggleButton
+                  slug={review.slug}
+                  productName={review.productName}
+                  size="sm"
+                />
               </div>
             </div>
           </div>

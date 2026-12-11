@@ -3,6 +3,7 @@ import { ArrowRight, Check } from 'lucide-react';
 import type { ProductReview, ReviewSummary } from '../data/catalogMeta';
 import { getCategoryBySlug } from '../utils/catalogCore';
 import { AmazonAffiliateButton } from './AmazonAffiliateButton';
+import { CompareToggleButton } from './CompareTray';
 import { Link } from './Link';
 import { ProductImage } from './ProductImage';
 import { StarRating } from './StarRating';
@@ -78,13 +79,16 @@ export const ReviewCard: React.FC<ReviewCardProps> = ({ review }) => {
 
         {/* Actions Footer */}
         <div className="mt-5 pt-4 border-t border-[#F3F4F6] dark:border-[#283442] flex flex-col gap-3">
-          <Link
-            to={`/review/${review.slug}`}
-            className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 text-[13px] font-semibold text-[#111827] dark:text-[#F3F4F6] bg-[#F3F4F6] dark:bg-[#1F2937] hover:bg-[#E5E7EB] dark:hover:bg-[#283442] rounded-md transition-colors whitespace-nowrap"
-          >
-            <span>Read Full Review</span>
-            <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-          </Link>
+          <div className="flex items-stretch gap-2">
+            <Link
+              to={`/review/${review.slug}`}
+              className="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 text-[13px] font-semibold text-[#111827] dark:text-[#F3F4F6] bg-[#F3F4F6] dark:bg-[#1F2937] hover:bg-[#E5E7EB] dark:hover:bg-[#283442] rounded-md transition-colors whitespace-nowrap"
+            >
+              <span>Read Full Review</span>
+              <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </Link>
+            <CompareToggleButton slug={review.slug} productName={review.productName} />
+          </div>
 
           <AmazonAffiliateButton asin={review.asin} productName={review.productName} align="center" />
         </div>

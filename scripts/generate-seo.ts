@@ -22,6 +22,7 @@ import {
   buildAboutTeamJsonLd,
   buildBreadcrumbJsonLd,
   buildCategoryCollectionJsonLd,
+  buildCategoryFaqJsonLd,
   buildCategorySeoTitle,
   buildFaqJsonLd,
   buildHomePageJsonLd,
@@ -250,6 +251,7 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
 
   const categoryRoutes: StaticRouteSpec[] = CATEGORIES.map((category) => {
     const categoryReviews = getReviewsByCategory(category.slug, REVIEWS);
+    const categoryFaqSchema = buildCategoryFaqJsonLd(category);
     const catLastMod =
       categoryReviews
         .map((r) => r.lastUpdated)
@@ -274,6 +276,7 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
           { name: 'Home', path: '/' },
           { name: category.name, path: `/category/${category.slug}` },
         ]),
+        ...(categoryFaqSchema ? [categoryFaqSchema] : []),
       ],
     };
   });
