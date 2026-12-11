@@ -22,10 +22,12 @@ import {
   getAmazonAffiliateUrl,
   getCategoryBySlug,
   getCategoryReviewCount,
+  getCategoryTierCounts,
   getCompanionReviews,
   getReviewsByCategory,
   getSameCategoryCrossLinks,
   searchReviews,
+  selectCategoryWinners,
   sortReviews,
 } from './catalog';
 import {
@@ -1480,5 +1482,56 @@ test('Core Web Vitals media pipeline: all 132 catalog assets have compact WebP 4
       headHtml.includes(`property="og:image" content="${route.image}"`),
       `Route ${route.path} og:image must remain standard raster format for social crawlers`
     );
+  }
+});
+
+test('CategoryPage winner showcase renders 3 distinct Top Picks (Best Overall, Best Value, Premium Pick) and live price-tier counts', async () => {
+  const { CategoryPage } = await import('../pages/CategoryPage');
+
+  for (const cat of CATEGORIES) {
+    const catReviews = getReviewsByCategory(cat.slug, REVIEWS);
+    const winners = selectCategoryWinners(catReviews);
+    assert.equal(winners.length, 3, `Expected 3 winners for ${cat.slug}`);
+    assert.deepEqual(
+      winners.map((w) => w.slot),
+      ['overall', 'value', 'premium']
+    );
+    assert.equal(
+      new Set(winners.map((w) => w.review.slug)).size,
+      3,
+      `All 3 winner picks in ${cat.slug} must be unique`
+    );
+    assert.equal(
+      winners.find((w) => w.slot === 'value')?.review.priceTier,
+      'Budget-Friendly',
+      `Best Value winner in ${cat.slug} should select Budget-Friendly tier`
+    );
+    assert.equal(
+      winners.find((w) => w.slot === 'premium')?.review.priceTier,
+      'Premium',
+      `Premium Pick in ${cat.slug} must select Premium tier`
+    );
+
+    const counts = getCategoryTierCounts(catReviews);
+    assert.equal(counts.all, 22);
+    assert.equal(counts['Budget-Friendly'] + counts['Mid-Range'] + counts.Premium, 22);
+
+    const html = renderToStaticMarkup(React.createElement(CategoryPage, { slug: cat.slug }));
+    const winnersStart = html.indexOf('id="category-winners"');
+    const toolbarStart = html.indexOf('id="all-department-reviews"');
+    assert.ok(
+      winnersStart > 0 && toolbarStart > winnersStart,
+      `CategoryPage ${cat.slug} must render #category-winners above filter toolbar`
+    );
+    const winnersSection = html.slice(winnersStart, toolbarStart);
+    assert.ok(winnersSection.includes('Best Overall'));
+    assert.ok(winnersSection.includes('Best Value'));
+    assert.ok(winnersSection.includes('Premium Pick'));
+    assert.ok(winnersSection.includes('class="amazon-affiliate-button"'));
+    assert.equal(containsStaticDollarPrice(winnersSection), false);
+    assert.ok(html.includes(`All Tiers (${counts.all})`));
+    assert.ok(html.includes(`Budget-Friendly (${counts['Budget-Friendly']})`));
+    assert.ok(html.includes(`Mid-Range (${counts['Mid-Range']})`));
+    assert.ok(html.includes(`Premium (${counts.Premium})`));
   }
 });

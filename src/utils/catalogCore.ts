@@ -304,6 +304,100 @@ export function sortReviews<T extends CatalogReviewLike>(
   }
 }
 
+export type CategoryWinnerSlot = 'overall' | 'value' | 'premium';
+
+export interface CategoryWinner<T extends CatalogReviewLike = CatalogReviewLike> {
+  slot: CategoryWinnerSlot;
+  label: string;
+  subtitle: string;
+  review: T;
+}
+
+/**
+ * Selects 3 distinct category winners (Best Overall, Best Value, Premium Pick)
+ * deterministically using lab scores, editorial badges, and price tiers.
+ */
+export function selectCategoryWinners<T extends CatalogReviewLike>(
+  reviews: readonly T[]
+): CategoryWinner<T>[] {
+  if (reviews.length < 3) return [];
+
+  const premiumCount = reviews.filter((r) => r.priceTier === 'Premium').length;
+  const byQualityDesc = (a: T, b: T) =>
+    b.scoreOutOf10 - a.scoreOutOf10 ||
+    b.rating - a.rating ||
+    b.lastUpdated.localeCompare(a.lastUpdated);
+
+  const overallCandidates = [...reviews].sort((a, b) => {
+    const aReserve = premiumCount === 1 && a.priceTier === 'Premium' ? 1 : 0;
+    const bReserve = premiumCount === 1 && b.priceTier === 'Premium' ? 1 : 0;
+    if (aReserve !== bReserve) return aReserve - bReserve;
+    const aTop = a.editorialBadge === 'Shoppingey Top Pick' ? 1 : 0;
+    const bTop = b.editorialBadge === 'Shoppingey Top Pick' ? 1 : 0;
+    if (aTop !== bTop) return bTop - aTop;
+    return byQualityDesc(a, b);
+  });
+  const bestOverall = overallCandidates[0];
+
+  const valueCandidates = reviews
+    .filter((r) => r.slug !== bestOverall.slug)
+    .sort((a, b) => {
+      const rankValue = (item: T) =>
+        item.priceTier === 'Budget-Friendly' && item.editorialBadge === 'Best Value'
+          ? 3
+          : item.priceTier === 'Budget-Friendly'
+            ? 2
+            : item.editorialBadge === 'Best Value'
+              ? 1
+              : 0;
+      const diff = rankValue(b) - rankValue(a);
+      return diff !== 0 ? diff : byQualityDesc(a, b);
+    });
+  const bestValue = valueCandidates[0];
+
+  const premiumCandidates = reviews
+    .filter((r) => r.slug !== bestOverall.slug && r.slug !== bestValue.slug)
+    .sort((a, b) => {
+      const aPrem = a.priceTier === 'Premium' ? 1 : 0;
+      const bPrem = b.priceTier === 'Premium' ? 1 : 0;
+      if (aPrem !== bPrem) return bPrem - aPrem;
+      return byQualityDesc(a, b);
+    });
+  const premiumPick = premiumCandidates[0];
+
+  return [
+    {
+      slot: 'overall',
+      label: 'Best Overall',
+      subtitle: 'Top lab benchmark across all criteria',
+      review: bestOverall,
+    },
+    {
+      slot: 'value',
+      label: 'Best Value',
+      subtitle: 'Standout quality for the price tier',
+      review: bestValue,
+    },
+    {
+      slot: 'premium',
+      label: 'Premium Pick',
+      subtitle: 'Upgraded build & flagship performance',
+      review: premiumPick,
+    },
+  ];
+}
+
+export function getCategoryTierCounts(
+  reviews: readonly CatalogReviewLike[]
+): Record<'all' | PriceTier, number> {
+  return {
+    all: reviews.length,
+    'Budget-Friendly': reviews.filter((r) => r.priceTier === 'Budget-Friendly').length,
+    'Mid-Range': reviews.filter((r) => r.priceTier === 'Mid-Range').length,
+    Premium: reviews.filter((r) => r.priceTier === 'Premium').length,
+  };
+}
+
 export interface ResolvedCompanion<T extends CatalogReviewLike = ProductReview> {
   review: T;
   category: Category | undefined;

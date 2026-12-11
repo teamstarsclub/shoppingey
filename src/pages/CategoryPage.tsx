@@ -9,13 +9,16 @@ import {
   formatDisplayDate,
   getCategoryBySlug,
   getCategoryReviewCountFrom,
+  getCategoryTierCounts,
   getReviewsByCategoryFrom,
+  selectCategoryWinners,
   sortReviews,
   type SortOption,
 } from '../utils/catalogCore';
 import { AdSlot } from '../components/AdSlot';
 import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
 import { Breadcrumbs } from '../components/Breadcrumbs';
+import { CategoryWinnersGrid } from '../components/CategoryWinnersGrid';
 import { ComparisonTable } from '../components/ComparisonTable';
 import { Link } from '../components/Link';
 import { ProductImage } from '../components/ProductImage';
@@ -46,6 +49,8 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
   }
 
   const allCategoryReviews = getReviewsByCategoryFrom(category.slug, REVIEW_SUMMARIES);
+  const categoryWinners = selectCategoryWinners(allCategoryReviews);
+  const tierCounts = getCategoryTierCounts(allCategoryReviews);
   const filteredReviews = allCategoryReviews.filter(
     (rev) => tierFilter === 'all' || rev.priceTier === tierFilter
   );
@@ -92,10 +97,18 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
           </p>
         </section>
 
+        {/* Above-the-Fold Top-3 Winner Showcase (Best Overall, Best Value, Premium Pick) */}
+        <CategoryWinnersGrid
+          categoryName={category.name}
+          winners={categoryWinners}
+          className="mb-8"
+        />
+
         {/* Scalable Filter & Sort Toolbar */}
         <section
+          id="all-department-reviews"
           aria-label="Filter and sort reviews"
-          className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg px-4 py-3 mb-6 flex flex-col md:flex-row md:items-center justify-between gap-3"
+          className="scroll-mt-28 bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg px-4 py-3 mb-6 flex flex-col md:flex-row md:items-center justify-between gap-3"
         >
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#4B5563] dark:text-[#9CA3AF] mr-1">
@@ -105,18 +118,19 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
             <div className="inline-flex flex-wrap items-center gap-1 p-1 bg-[#F3F4F6] dark:bg-[#0B1117] rounded-md">
               {PRICE_TIERS.map((tier) => {
                 const active = tierFilter === tier;
+                const count = tierCounts[tier];
                 return (
                   <button
                     key={tier}
                     type="button"
                     onClick={() => setTierFilter(tier)}
-                    className={`px-3 py-1.5 text-xs font-medium rounded transition-colors whitespace-nowrap cursor-pointer ${
+                    className={`px-3 py-1.5 text-xs font-medium rounded transition-colors whitespace-nowrap cursor-pointer tabular-nums ${
                       active
                         ? 'bg-white dark:bg-[#1F2937] text-[#111827] dark:text-[#F3F4F6] shadow-xs font-semibold'
                         : 'text-[#4B5563] dark:text-[#9CA3AF] hover:text-[#111827] dark:hover:text-[#F3F4F6]'
                     }`}
                   >
-                    {tier === 'all' ? 'All Tiers' : tier}
+                    {tier === 'all' ? `All Tiers (${count})` : `${tier} (${count})`}
                   </button>
                 );
               })}
@@ -205,7 +219,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                     <ProductImage
                       src={review.image}
                       alt={review.imageAlt}
-                      priority={idx === 0}
+                      priority={false}
                       className="group-hover:scale-[1.03]"
                     />
                   </Link>
