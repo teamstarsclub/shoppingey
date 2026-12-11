@@ -19,6 +19,7 @@ import {
   buildSameCategoryCrossLinkMap,
   buildSchemaGraphJsonLd,
   buildSitewideJsonLd,
+  buildUpdatedFilterSearch,
   containsStaticDollarPrice,
   getAmazonAffiliateUrl,
   getCategoryBySlug,
@@ -27,6 +28,7 @@ import {
   getCompanionReviews,
   getReviewsByCategory,
   getSameCategoryCrossLinks,
+  parseCatalogFilterParams,
   searchReviews,
   selectCategoryWinners,
   sortReviews,
@@ -1582,4 +1584,53 @@ test('Header instant search emits combobox ARIA, keyboard shortcut hint, and gua
   assert.ok(headerHtml.includes('>/</kbd>'), 'Desktop search bar should show "/" keyboard shortcut hint');
   assert.ok(headerHtml.includes('data-testid="theme-toggle"'));
 });
+
+test('HomePage search-first layout, Price Tier & Sort filters, and URL filter param sync work cleanly', async () => {
+  const { HomePage } = await import('../pages/HomePage');
+
+  assert.deepEqual(parseCatalogFilterParams('?tier=Budget-Friendly&sort=newest&dept=tools'), {
+    tier: 'Budget-Friendly',
+    sort: 'newest',
+    dept: 'tools',
+  });
+  assert.deepEqual(parseCatalogFilterParams('?tier=invalid&sort=bogus&dept=nope'), {
+    tier: 'all',
+    sort: 'rating',
+    dept: 'all',
+  });
+  assert.equal(
+    buildUpdatedFilterSearch('?q=drill&tier=Budget-Friendly', { sort: 'price-asc' }),
+    '?q=drill&tier=Budget-Friendly&sort=price-asc'
+  );
+  assert.equal(
+    buildUpdatedFilterSearch('?q=drill&tier=Budget-Friendly', { tier: 'all' }),
+    '?q=drill'
+  );
+
+  // Default HomePage keeps Price Tier + Sort controls and Hero CTA
+  const homeHtml = renderToStaticMarkup(React.createElement(HomePage, {}));
+  assert.ok(homeHtml.includes('Browse Top-Rated Picks'));
+  assert.ok(homeHtml.includes('id="home-sort-select"'));
+  assert.ok(homeHtml.includes('Budget-Friendly ('));
+  assert.ok(homeHtml.includes('All Tiers (132)'));
+
+  // Search-first mode places #featured-reviews above #browse-categories-heading
+  const searchHtml = renderToStaticMarkup(React.createElement(HomePage, { initialQuery: 'drill' }));
+  const searchFeaturedIdx = searchHtml.indexOf('id="featured-reviews"');
+  const searchCategoriesIdx = searchHtml.indexOf('id="browse-categories-heading"');
+  assert.ok(
+    searchFeaturedIdx > 0 && searchCategoriesIdx > searchFeaturedIdx,
+    'When initialQuery is set, #featured-reviews must render above Browse by Category'
+  );
+  assert.ok(searchHtml.includes('Search Results for'));
+  assert.ok(searchHtml.includes('id="home-sort-select"'));
+
+  // Zero-result search offers popular buyer recovery links
+  const emptySearchHtml = renderToStaticMarkup(
+    React.createElement(HomePage, { initialQuery: 'nonexistentproductxyz' })
+  );
+  assert.ok(emptySearchHtml.includes('/?q=Air%20Fryer'));
+  assert.ok(emptySearchHtml.includes('View All Featured Reviews'));
+});
+
 

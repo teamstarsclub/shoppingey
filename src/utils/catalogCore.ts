@@ -398,6 +398,69 @@ export function getCategoryTierCounts(
   };
 }
 
+export type TierFilter = 'all' | PriceTier;
+
+const VALID_PRICE_TIERS: ReadonlySet<PriceTier> = new Set([
+  'Budget-Friendly',
+  'Mid-Range',
+  'Premium',
+]);
+
+const VALID_SORT_OPTIONS: ReadonlySet<SortOption> = new Set([
+  'rating',
+  'newest',
+  'price-asc',
+  'price-desc',
+]);
+
+export interface CatalogFilterState {
+  tier: TierFilter;
+  sort: SortOption;
+  dept: 'all' | CategorySlug;
+}
+
+export function parseCatalogFilterParams(
+  search: string,
+  validDepartments: readonly Category[] = CATEGORIES
+): CatalogFilterState {
+  const params = new URLSearchParams(search);
+  const rawTier = params.get('tier');
+  const rawSort = params.get('sort');
+  const rawDept = params.get('dept');
+
+  const tier: TierFilter =
+    rawTier && VALID_PRICE_TIERS.has(rawTier as PriceTier) ? (rawTier as PriceTier) : 'all';
+  const sort: SortOption =
+    rawSort && VALID_SORT_OPTIONS.has(rawSort as SortOption) ? (rawSort as SortOption) : 'rating';
+  const dept: 'all' | CategorySlug =
+    rawDept && validDepartments.some((c) => c.slug === rawDept)
+      ? (rawDept as CategorySlug)
+      : 'all';
+
+  return { tier, sort, dept };
+}
+
+export function buildUpdatedFilterSearch(
+  currentSearch: string,
+  updates: Partial<CatalogFilterState>
+): string {
+  const params = new URLSearchParams(currentSearch);
+  if (updates.tier !== undefined) {
+    if (updates.tier === 'all') params.delete('tier');
+    else params.set('tier', updates.tier);
+  }
+  if (updates.sort !== undefined) {
+    if (updates.sort === 'rating') params.delete('sort');
+    else params.set('sort', updates.sort);
+  }
+  if (updates.dept !== undefined) {
+    if (updates.dept === 'all') params.delete('dept');
+    else params.set('dept', updates.dept);
+  }
+  const qs = params.toString();
+  return qs ? `?${qs}` : '';
+}
+
 export interface BuyerFitSummary {
   strongestMetricLabel: string;
   strongestMetricScore: number;

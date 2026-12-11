@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { ArrowRight, Check, SlidersHorizontal, X } from 'lucide-react';
 import { CATEGORIES, type PriceTier } from '../data/catalogMeta';
 import { REVIEW_SUMMARIES } from '../data/reviewsSummary.generated';
@@ -6,14 +6,17 @@ import {
   buildBreadcrumbJsonLd,
   buildCategoryCollectionJsonLd,
   buildCategorySeoTitle,
+  buildUpdatedFilterSearch,
   formatDisplayDate,
   getCategoryBySlug,
   getCategoryReviewCountFrom,
   getCategoryTierCounts,
   getReviewsByCategoryFrom,
+  parseCatalogFilterParams,
   selectCategoryWinners,
   sortReviews,
   type SortOption,
+  type TierFilter,
 } from '../utils/catalogCore';
 import { AdSlot } from '../components/AdSlot';
 import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
@@ -36,13 +39,48 @@ const PRICE_TIERS: Array<'all' | PriceTier> = ['all', 'Budget-Friendly', 'Mid-Ra
 
 export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
   const category = getCategoryBySlug(slug, CATEGORIES);
-  const [sortBy, setSortBy] = useState<SortOption>('rating');
-  const [tierFilter, setTierFilter] = useState<'all' | PriceTier>('all');
+  const initialFilterState =
+    typeof window !== 'undefined'
+      ? parseCatalogFilterParams(window.location.search, CATEGORIES)
+      : { tier: 'all' as TierFilter, sort: 'rating' as SortOption, dept: 'all' as const };
+  const [sortBy, setSortBy] = useState<SortOption>(initialFilterState.sort);
+  const [tierFilter, setTierFilter] = useState<TierFilter>(initialFilterState.tier);
+  const prevSlugRef = useRef(slug);
 
   useEffect(() => {
-    setSortBy('rating');
-    setTierFilter('all');
+    if (prevSlugRef.current !== slug) {
+      prevSlugRef.current = slug;
+      const synced =
+        typeof window !== 'undefined'
+          ? parseCatalogFilterParams(window.location.search, CATEGORIES)
+          : { tier: 'all' as TierFilter, sort: 'rating' as SortOption, dept: 'all' as const };
+      setSortBy(synced.sort);
+      setTierFilter(synced.tier);
+    }
   }, [slug]);
+
+  const syncFilterToUrl = useCallback(
+    (updates: Partial<{ tier: TierFilter; sort: SortOption }>) => {
+      if (typeof window === 'undefined') return;
+      const nextSearch = buildUpdatedFilterSearch(window.location.search, updates);
+      const nextUrl = `${window.location.pathname}${nextSearch}${window.location.hash}`;
+      const currentUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+      if (nextUrl !== currentUrl) {
+        window.history.replaceState({}, '', nextUrl);
+      }
+    },
+    []
+  );
+
+  const handleTierChange = (tier: TierFilter) => {
+    setTierFilter(tier);
+    syncFilterToUrl({ tier });
+  };
+
+  const handleSortChange = (sort: SortOption) => {
+    setSortBy(sort);
+    syncFilterToUrl({ sort });
+  };
 
   if (!category) {
     return <NotFoundPage path={`/category/${slug}`} />;
@@ -123,7 +161,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                   <button
                     key={tier}
                     type="button"
-                    onClick={() => setTierFilter(tier)}
+                    onClick={() => handleTierChange(tier)}
                     className={`px-3 py-1.5 text-xs font-medium rounded transition-colors whitespace-nowrap cursor-pointer tabular-nums ${
                       active
                         ? 'bg-white dark:bg-[#1F2937] text-[#111827] dark:text-[#F3F4F6] shadow-xs font-semibold'
@@ -148,7 +186,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
               <select
                 id="category-sort-select"
                 value={sortBy}
-                onChange={(e) => setSortBy(e.target.value as SortOption)}
+                onChange={(e) => handleSortChange(e.target.value as SortOption)}
                 className="text-xs font-medium text-[#111827] dark:text-[#F3F4F6] bg-[#F9FAFB] dark:bg-[#18222D] border border-[#E5E7EB] dark:border-[#283442] rounded-md px-2.5 py-1.5 cursor-pointer hover:border-[#D1D5DB] dark:hover:border-[#3A4A5C]"
               >
                 <option value="rating">Highest Rated</option>
@@ -190,7 +228,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
             </p>
             <button
               type="button"
-              onClick={() => setTierFilter('all')}
+              onClick={() => handleTierChange('all')}
               className="mt-4 px-4 py-2 text-xs font-semibold text-white bg-[#131921] hover:bg-[#232F3E] dark:bg-[#F59E0B] dark:text-[#131921] dark:hover:bg-[#D97706] rounded-md transition-colors cursor-pointer"
             >
               Show All {category.name} Reviews

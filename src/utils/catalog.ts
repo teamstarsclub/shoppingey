@@ -36,6 +36,8 @@ import {
   getReviewsByCategoryFrom,
   HOME_META_DESCRIPTION,
   HOME_SEO_TITLE,
+  buildUpdatedFilterSearch,
+  parseCatalogFilterParams,
   resolveAmazonSearchQueryCore,
   searchReviews,
   selectCategoryWinners,
@@ -43,12 +45,14 @@ import {
   sortReviews,
   type BreadcrumbItem,
   type BuyerFitSummary,
+  type CatalogFilterState,
   type CatalogReviewLike,
   type CategoryWinner,
   type CategoryWinnerSlot,
   type ResolvedCompanion,
   type ReviewSocialMeta,
   type SortOption,
+  type TierFilter,
 } from './catalogCore';
 
 export {
@@ -72,12 +76,15 @@ export {
   getSameCategoryCrossLinks,
   HOME_META_DESCRIPTION,
   HOME_SEO_TITLE,
+  buildUpdatedFilterSearch,
+  parseCatalogFilterParams,
   searchReviews,
   selectCategoryWinners,
   serializeJsonLd,
   sortReviews,
   type BreadcrumbItem,
   type BuyerFitSummary,
+  type CatalogFilterState,
   type CatalogReviewLike,
   type CategoryWinner,
   type CategoryWinnerSlot,
@@ -86,6 +93,7 @@ export {
   type SameCategoryCrossLink,
   type SameCategoryCrossLinkOptions,
   type SortOption,
+  type TierFilter,
 };
 
 export function resolveAmazonSearchQuery(asin: string, productName?: string): string {
