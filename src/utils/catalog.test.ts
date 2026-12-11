@@ -10,6 +10,7 @@ import { Header } from '../components/Header';
 import { CATEGORIES, REVIEWS, SITE_CONFIG, type ProductReview } from '../data/reviews';
 import {
   buildBreadcrumbJsonLd,
+  buildBuyerFitSummary,
   buildCategoryCollectionJsonLd,
   buildFaqJsonLd,
   buildHomePageJsonLd,
@@ -1534,4 +1535,31 @@ test('CategoryPage winner showcase renders 3 distinct Top Picks (Best Overall, B
     assert.ok(html.includes(`Mid-Range (${counts['Mid-Range']})`));
     assert.ok(html.includes(`Premium (${counts.Premium})`));
   }
+});
+
+test('ReviewPage conversion & E-E-A-T UX: BuyerFitCard, scroll-spy TOC progress, and verified reviewer attribution card', async () => {
+  const { ReviewPage } = await import('../pages/ReviewPage');
+
+  for (const rev of REVIEWS.slice(0, 12)) {
+    const fit = buildBuyerFitSummary(rev);
+    assert.ok(fit.strongestMetricLabel.length > 0);
+    assert.ok(fit.strongestMetricScore >= 7 && fit.strongestMetricScore <= 10);
+    assert.ok(fit.buyIfPoints.length >= 2 && fit.buyIfPoints.length <= 3);
+    assert.ok(fit.skipIfPoints.length >= 1 && fit.skipIfPoints.length <= 2);
+    assert.equal(containsStaticDollarPrice(fit.buyIfPoints.join(' ')), false);
+    assert.equal(containsStaticDollarPrice(fit.skipIfPoints.join(' ')), false);
+  }
+
+  const sampleReview = REVIEWS[0];
+  const html = renderToStaticMarkup(React.createElement(ReviewPage, { slug: sampleReview.slug }));
+  assert.ok(html.includes('id="buyer-fit"'), 'ReviewPage must render #buyer-fit decision card');
+  assert.ok(html.includes('Buy It If'));
+  assert.ok(html.includes('Skip It If'));
+  assert.ok(html.includes('href="#head-to-head-comparison"'));
+  assert.ok(html.includes('href="#buyer-fit"'), 'TOC must link to #buyer-fit');
+  assert.ok(html.includes('aria-current="location"'), 'Desktop TOC must mark active section');
+  assert.ok(html.includes('id="reviewed-by"'), 'ReviewPage must render #reviewed-by E-E-A-T attribution box');
+  assert.ok(html.includes(sampleReview.author.name));
+  assert.ok(html.includes('href="/how-we-review"'));
+  assert.equal(containsStaticDollarPrice(html.slice(html.indexOf('id="buyer-fit"'), html.indexOf('id="review-body"'))), false);
 });

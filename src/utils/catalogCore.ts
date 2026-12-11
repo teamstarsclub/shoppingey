@@ -398,6 +398,63 @@ export function getCategoryTierCounts(
   };
 }
 
+export interface BuyerFitSummary {
+  strongestMetricLabel: string;
+  strongestMetricScore: number;
+  buyIfPoints: string[];
+  skipIfPoints: string[];
+}
+
+const CRITERIA_LABELS: ReadonlyArray<{ key: keyof CriteriaScores; label: string }> = [
+  { key: 'performance', label: 'Performance' },
+  { key: 'buildQuality', label: 'Build Quality' },
+  { key: 'value', label: 'Value' },
+  { key: 'easeOfUse', label: 'Ease of Use' },
+  { key: 'durability', label: 'Durability' },
+];
+
+/**
+ * Derives a concise, factual Buy If / Skip If decision matrix directly from a
+ * review's measured criteria scores, highlights, pros, and cons.
+ */
+export function buildBuyerFitSummary(review: ProductReview): BuyerFitSummary {
+  const rankedCriteria = [...CRITERIA_LABELS].sort(
+    (a, b) => review.criteriaScores[b.key] - review.criteriaScores[a.key]
+  );
+  const topCriterion = rankedCriteria[0];
+
+  const buyIfPoints: string[] = [];
+  if (review.pros[0]) {
+    buyIfPoints.push(review.pros[0]);
+  }
+  if (review.pros[1]) {
+    buyIfPoints.push(review.pros[1]);
+  }
+  buyIfPoints.push(
+    `You prioritize ${topCriterion.label.toLowerCase()} (${review.criteriaScores[topCriterion.key].toFixed(1)}/10) in the ${review.priceTier} tier.`
+  );
+
+  const skipIfPoints: string[] = [];
+  if (review.cons[0]) {
+    skipIfPoints.push(review.cons[0]);
+  }
+  if (review.cons[1]) {
+    skipIfPoints.push(review.cons[1]);
+  } else {
+    const lowestCriterion = rankedCriteria[rankedCriteria.length - 1];
+    skipIfPoints.push(
+      `You need top-tier ${lowestCriterion.label.toLowerCase()} above ${review.criteriaScores[lowestCriterion.key].toFixed(1)}/10.`
+    );
+  }
+
+  return {
+    strongestMetricLabel: topCriterion.label,
+    strongestMetricScore: review.criteriaScores[topCriterion.key],
+    buyIfPoints: buyIfPoints.slice(0, 3),
+    skipIfPoints: skipIfPoints.slice(0, 2),
+  };
+}
+
 export interface ResolvedCompanion<T extends CatalogReviewLike = ProductReview> {
   review: T;
   category: Category | undefined;

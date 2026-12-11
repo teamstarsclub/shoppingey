@@ -29,6 +29,7 @@ import {
 import { AdSlot } from '../components/AdSlot';
 import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
 import { Breadcrumbs } from '../components/Breadcrumbs';
+import { BuyerFitCard } from '../components/BuyerFitCard';
 import { ComparisonTable } from '../components/ComparisonTable';
 import { Link } from '../components/Link';
 import { ProductImage } from '../components/ProductImage';
@@ -48,6 +49,7 @@ type GalleryView = 'studio' | 'detail' | 'specs';
 const TOC_ITEMS = [
   { id: 'verdict-scores', label: 'Verdict & Lab Scores' },
   { id: 'pros-cons', label: 'Pros & Cons' },
+  { id: 'buyer-fit', label: 'Buy or Skip Check' },
   { id: 'review-body', label: 'Key Features & Performance' },
   { id: 'specifications', label: 'Technical Specifications' },
   { id: 'head-to-head-comparison', label: 'Head-to-Head Comparison' },
@@ -56,6 +58,13 @@ const TOC_ITEMS = [
   { id: 'faqs', label: 'Buyer FAQs' },
   { id: 'more-in-category', label: 'More in This Department' },
 ];
+
+function getInitials(fullName: string): string {
+  const parts = fullName.trim().split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return 'SE';
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return `${parts[0][0]}${parts[parts.length - 1][0]}`.toUpperCase();
+}
 
 function CriteriaMeter({ label, score }: { label: string; score: number }) {
   const pct = Math.min(100, Math.max(0, score * 10));
@@ -142,19 +151,43 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
 }) => {
   const [galleryView, setGalleryView] = useState<GalleryView>('studio');
   const [showMobileStickyBar, setShowMobileStickyBar] = useState(false);
+  const [activeTocId, setActiveTocId] = useState<string>(TOC_ITEMS[0].id);
+  const [readingProgress, setReadingProgress] = useState<number>(0);
   const buyBoxRef = useRef<HTMLDivElement>(null);
+  const articleRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     setGalleryView('studio');
     setShowMobileStickyBar(false);
+    setActiveTocId(TOC_ITEMS[0].id);
+    setReadingProgress(0);
   }, [review.slug]);
 
   useEffect(() => {
     const handleScroll = () => {
-      if (!buyBoxRef.current) return;
-      const rect = buyBoxRef.current.getBoundingClientRect();
-      setShowMobileStickyBar(rect.bottom < 80);
+      if (buyBoxRef.current) {
+        const rect = buyBoxRef.current.getBoundingClientRect();
+        setShowMobileStickyBar(rect.bottom < 80);
+      }
+
+      if (articleRef.current) {
+        const artRect = articleRef.current.getBoundingClientRect();
+        const totalScrollable = Math.max(1, artRect.height - window.innerHeight * 0.55);
+        const passed = Math.min(totalScrollable, Math.max(0, -artRect.top + 140));
+        setReadingProgress(Math.round((passed / totalScrollable) * 100));
+      }
+
+      let currentId = TOC_ITEMS[0].id;
+      for (const item of TOC_ITEMS) {
+        const el = document.getElementById(item.id);
+        if (!el) continue;
+        if (el.getBoundingClientRect().top <= 170) {
+          currentId = item.id;
+        }
+      }
+      setActiveTocId(currentId);
     };
+
     window.addEventListener('scroll', handleScroll, { passive: true });
     handleScroll();
     return () => window.removeEventListener('scroll', handleScroll);
@@ -418,7 +451,7 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
                     className="flex items-center gap-2 text-[#374151] dark:text-[#D1D5DB] hover:text-[#B45309] dark:hover:text-[#F59E0B] py-0.5"
                   >
                     <span className="font-mono text-xs text-[#9CA3AF] dark:text-[#6B7280] tabular-nums">
-                      0{idx + 1}.
+                      {String(idx + 1).padStart(2, '0')}.
                     </span>
                     <span>{item.label}</span>
                   </a>
@@ -430,31 +463,58 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
 
         {/* Main Review Grid: Sticky Desktop Sidebar TOC + Editorial Article */}
         <div className="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          {/* Sticky Desktop Table of Contents Sidebar */}
+          {/* Sticky Desktop Table of Contents Sidebar with Active Scroll-Spy */}
           <aside className="hidden lg:block lg:col-span-3 sticky top-[118px] space-y-5">
             <nav
               aria-label="Table of contents"
-              className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-5"
+              className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg overflow-hidden"
             >
-              <h2 className="text-xs font-bold tracking-wide text-[#4B5563] dark:text-[#9CA3AF] mb-3 flex items-center gap-1.5">
-                <List className="w-3.5 h-3.5 text-[#D97706] dark:text-[#F59E0B]" aria-hidden="true" />
-                On This Page
-              </h2>
-              <ol className="space-y-2 text-[13px]">
-                {TOC_ITEMS.map((item, idx) => (
-                  <li key={item.id}>
-                    <a
-                      href={`#${item.id}`}
-                      className="flex items-center gap-2 text-[#374151] dark:text-[#D1D5DB] hover:text-[#B45309] dark:hover:text-[#F59E0B] py-1 transition-colors"
-                    >
-                      <span className="font-mono text-[11px] text-[#9CA3AF] dark:text-[#6B7280] tabular-nums">
-                        0{idx + 1}
-                      </span>
-                      <span className="font-medium">{item.label}</span>
-                    </a>
-                  </li>
-                ))}
-              </ol>
+              <div className="h-1 w-full bg-[#F3F4F6] dark:bg-[#1F2937]" aria-hidden="true">
+                <div
+                  className="h-full bg-[#F59E0B] transition-[width] duration-150"
+                  style={{ width: `${readingProgress}%` }}
+                />
+              </div>
+              <div className="p-5">
+                <div className="flex items-center justify-between gap-2 mb-3">
+                  <h2 className="text-xs font-bold tracking-wide text-[#4B5563] dark:text-[#9CA3AF] flex items-center gap-1.5">
+                    <List className="w-3.5 h-3.5 text-[#D97706] dark:text-[#F59E0B]" aria-hidden="true" />
+                    On This Page
+                  </h2>
+                  <span className="font-mono text-[11px] text-[#6B7280] dark:text-[#9CA3AF] tabular-nums">
+                    {readingProgress}%
+                  </span>
+                </div>
+                <ol className="space-y-1 text-[13px]">
+                  {TOC_ITEMS.map((item, idx) => {
+                    const isActive = activeTocId === item.id;
+                    return (
+                      <li key={item.id}>
+                        <a
+                          href={`#${item.id}`}
+                          aria-current={isActive ? 'location' : undefined}
+                          className={`flex items-center gap-2 py-1.5 rounded-r transition-colors ${
+                            isActive
+                              ? 'border-l-2 border-[#F59E0B] pl-2.5 bg-[#FFFBEB] dark:bg-[#F59E0B]/10 text-[#B45309] dark:text-[#F59E0B] font-semibold'
+                              : 'border-l-2 border-transparent pl-2.5 text-[#374151] dark:text-[#D1D5DB] hover:text-[#B45309] dark:hover:text-[#F59E0B]'
+                          }`}
+                        >
+                          <span
+                            className={`font-mono text-[11px] tabular-nums ${
+                              isActive
+                                ? 'text-[#B45309] dark:text-[#F59E0B]'
+                                : 'text-[#9CA3AF] dark:text-[#6B7280]'
+                            }`}
+                          >
+                            {String(idx + 1).padStart(2, '0')}
+                          </span>
+                          <span className="truncate">{item.label}</span>
+                        </a>
+                      </li>
+                    );
+                  })}
+                </ol>
+              </div>
             </nav>
 
             {/* Compact Sidebar Quick CTA */}
@@ -473,7 +533,7 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
           </aside>
 
           {/* Editorial Review Main Column */}
-          <article className="lg:col-span-9 space-y-8 min-w-0">
+          <article ref={articleRef} className="lg:col-span-9 space-y-8 min-w-0">
             {/* 1. Verdict & 5-Point Lab Score Breakdown */}
             <section
               id="verdict-scores"
@@ -562,6 +622,12 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
                 </div>
               </div>
             </section>
+
+            {/* 2b. Buy It If / Skip It If Decision Summary */}
+            <BuyerFitCard
+              review={review}
+              hasAlternativesTable={Boolean(category && sameCategoryCrossLinks.length > 0)}
+            />
 
             {/* 3. Detailed Editorial Review Sections */}
             <section
@@ -790,6 +856,54 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
                     </p>
                   </details>
                 ))}
+              </div>
+            </section>
+
+            {/* 7b. E-E-A-T Reviewer Attribution & Testing Transparency */}
+            <section
+              id="reviewed-by"
+              aria-labelledby="reviewed-by-heading"
+              className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-5"
+            >
+              <div className="flex items-start gap-4">
+                <div
+                  aria-hidden="true"
+                  className="w-11 h-11 rounded-lg bg-[#131921] dark:bg-[#F59E0B] text-[#F59E0B] dark:text-[#131921] font-extrabold text-sm flex items-center justify-center shrink-0"
+                >
+                  {getInitials(review.author.name)}
+                </div>
+                <div className="space-y-1">
+                  <p className="text-xs font-semibold text-[#B45309] dark:text-[#F59E0B]">
+                    Tested &amp; Verified Editorial Assessment
+                  </p>
+                  <h2 id="reviewed-by-heading" className="text-base font-bold text-[#111827] dark:text-[#F3F4F6]">
+                    {review.author.name}{' '}
+                    <span className="font-normal text-sm text-[#4B5563] dark:text-[#9CA3AF]">
+                      — {review.author.role}
+                    </span>
+                  </h2>
+                  <p className="text-xs leading-relaxed text-[#4B5563] dark:text-[#9CA3AF] max-w-2xl">
+                    Evaluated on our standardized 5-point Shoppingey testing rubric with zero brand sponsorship. Specs and scorecards last verified on{' '}
+                    <time dateTime={review.lastUpdated} className="font-semibold text-[#111827] dark:text-[#F3F4F6]">
+                      {formatDisplayDate(review.lastUpdated)}
+                    </time>
+                    .
+                  </p>
+                </div>
+              </div>
+              <div className="flex flex-wrap sm:flex-col items-start sm:items-end gap-2 shrink-0 text-xs font-semibold">
+                <Link
+                  to="/how-we-review"
+                  className="text-[#111827] dark:text-[#F3F4F6] hover:text-[#B45309] dark:hover:text-[#F59E0B] underline whitespace-nowrap"
+                >
+                  Read 5-point testing process
+                </Link>
+                <Link
+                  to="/about"
+                  className="text-[#4B5563] dark:text-[#9CA3AF] hover:text-[#111827] dark:hover:text-[#F3F4F6] whitespace-nowrap"
+                >
+                  About our editorial standards
+                </Link>
               </div>
             </section>
 

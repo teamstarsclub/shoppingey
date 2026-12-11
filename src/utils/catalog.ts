@@ -12,6 +12,7 @@ import {
 import {
   AMAZON_SEARCH_QUERIES,
   buildBreadcrumbJsonLd,
+  buildBuyerFitSummary,
   buildCategoryCollectionJsonLd,
   buildCategorySeoTitle,
   buildFaqJsonLd,
@@ -41,6 +42,7 @@ import {
   serializeJsonLd,
   sortReviews,
   type BreadcrumbItem,
+  type BuyerFitSummary,
   type CatalogReviewLike,
   type CategoryWinner,
   type CategoryWinnerSlot,
@@ -52,6 +54,7 @@ import {
 export {
   AMAZON_SEARCH_QUERIES,
   buildBreadcrumbJsonLd,
+  buildBuyerFitSummary,
   buildCategoryCollectionJsonLd,
   buildCategorySeoTitle,
   buildFaqJsonLd,
@@ -74,6 +77,7 @@ export {
   serializeJsonLd,
   sortReviews,
   type BreadcrumbItem,
+  type BuyerFitSummary,
   type CatalogReviewLike,
   type CategoryWinner,
   type CategoryWinnerSlot,
