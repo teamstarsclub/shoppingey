@@ -1135,6 +1135,90 @@ function slugifyFragment(value: string): string {
     .replace(/^-+|-+$/g, '');
 }
 
+export function getAuthorFragmentId(authorName: string): string {
+  return slugifyFragment(authorName);
+}
+
+export interface EditorialTeamProfile<T extends CatalogReviewLike = CatalogReviewLike> {
+  name: string;
+  role: string;
+  fragmentId: string;
+  reviewCount: number;
+  departments: Category[];
+  flagshipReview: T;
+}
+
+export function getEditorialTeamProfiles<T extends CatalogReviewLike>(
+  reviews: readonly T[],
+  categories: readonly Category[] = CATEGORIES
+): EditorialTeamProfile<T>[] {
+  const byName = new Map<
+    string,
+    {
+      name: string;
+      role: string;
+      fragmentId: string;
+      reviewCount: number;
+      deptSlugs: Set<CategorySlug>;
+      flagshipReview: T;
+    }
+  >();
+
+  for (const rev of reviews) {
+    const existing = byName.get(rev.author.name);
+    if (!existing) {
+      byName.set(rev.author.name, {
+        name: rev.author.name,
+        role: rev.author.role,
+        fragmentId: getAuthorFragmentId(rev.author.name),
+        reviewCount: 1,
+        deptSlugs: new Set([rev.categorySlug]),
+        flagshipReview: rev,
+      });
+    } else {
+      existing.reviewCount += 1;
+      existing.deptSlugs.add(rev.categorySlug);
+      if (
+        rev.scoreOutOf10 > existing.flagshipReview.scoreOutOf10 ||
+        (rev.scoreOutOf10 === existing.flagshipReview.scoreOutOf10 &&
+          rev.rating > existing.flagshipReview.rating)
+      ) {
+        existing.flagshipReview = rev;
+      }
+    }
+  }
+
+  return Array.from(byName.values())
+    .map((entry) => ({
+      name: entry.name,
+      role: entry.role,
+      fragmentId: entry.fragmentId,
+      reviewCount: entry.reviewCount,
+      departments: categories.filter((c) => entry.deptSlugs.has(c.slug)),
+      flagshipReview: entry.flagshipReview,
+    }))
+    .sort((a, b) => b.reviewCount - a.reviewCount || a.name.localeCompare(b.name));
+}
+
+export function buildAboutTeamJsonLd(
+  reviews: readonly CatalogReviewLike[],
+  categories: readonly Category[] = CATEGORIES
+): Record<string, unknown>[] {
+  const profiles = getEditorialTeamProfiles(reviews, categories);
+  return profiles.map((profile) => ({
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    '@id': `${SITE_CONFIG.domain}/about#${profile.fragmentId}`,
+    name: profile.name,
+    jobTitle: profile.role,
+    url: `${SITE_CONFIG.domain}/about#${profile.fragmentId}`,
+    worksFor: {
+      '@id': `${SITE_CONFIG.domain}/#organization`,
+    },
+    knowsAbout: profile.departments.map((d) => d.name),
+  }));
+}
+
 export function buildBreadcrumbJsonLd(items: BreadcrumbItem[]): Record<string, unknown> {
   const lastItem = items[items.length - 1];
   const lastPath = lastItem ? normalizePathForUrl(lastItem.path) : '/';

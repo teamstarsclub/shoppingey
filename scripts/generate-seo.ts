@@ -19,6 +19,7 @@ import { generateAdsTxt } from '../src/config/adsense';
 import { CATEGORIES, REVIEWS, SITE_CONFIG, toReviewSummary } from '../src/data/reviews';
 import { getResponsiveImageVariants } from '../src/utils/router';
 import {
+  buildAboutTeamJsonLd,
   buildBreadcrumbJsonLd,
   buildCategoryCollectionJsonLd,
   buildCategorySeoTitle,
@@ -243,6 +244,7 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
         { name: 'Home', path: '/' },
         { name: page.heading, path: page.path },
       ]),
+      ...(page.pageKey === 'about' ? buildAboutTeamJsonLd(REVIEWS, CATEGORIES) : []),
     ],
   }));
 

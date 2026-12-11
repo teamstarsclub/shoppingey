@@ -22,6 +22,7 @@ import {
   buildReviewSeoTitle,
   buildReviewSocialMeta,
   formatDisplayDate,
+  getAuthorFragmentId,
   getCategoryBySlug,
   getCompanionReviewsFrom,
   getSameCategoryCrossLinksFrom,
@@ -194,6 +195,7 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
   }, [review.slug]);
 
   const category = getCategoryBySlug(review.categorySlug, CATEGORIES);
+  const authorProfilePath = `/about#${getAuthorFragmentId(review.author.name)}`;
   const companions = getCompanionReviewsFrom(review, allCatalogSummaries, CATEGORIES);
   const sameCategoryCrossLinks = getSameCategoryCrossLinksFrom(review, sameCategoryReviews, {
     minLinks: 3,
@@ -366,8 +368,14 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
             {/* Clean Editorial Metadata Line */}
             <div className="mt-3 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-[#4B5563] dark:text-[#9CA3AF]">
               <span>
-                By <strong className="font-semibold text-[#111827] dark:text-[#F3F4F6]">{review.author.name}</strong>,{' '}
-                {review.author.role}
+                By{' '}
+                <Link
+                  to={authorProfilePath}
+                  className="font-semibold text-[#111827] dark:text-[#F3F4F6] hover:text-[#B45309] dark:hover:text-[#F59E0B] underline"
+                >
+                  {review.author.name}
+                </Link>
+                , {review.author.role}
               </span>
               <span aria-hidden="true">·</span>
               <span>
@@ -899,10 +907,10 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
                   Read 5-point testing process
                 </Link>
                 <Link
-                  to="/about"
-                  className="text-[#4B5563] dark:text-[#9CA3AF] hover:text-[#111827] dark:hover:text-[#F3F4F6] whitespace-nowrap"
+                  to={authorProfilePath}
+                  className="text-[#4B5563] dark:text-[#9CA3AF] hover:text-[#111827] dark:hover:text-[#F3F4F6] underline whitespace-nowrap"
                 >
-                  About our editorial standards
+                  View {review.author.name}&rsquo;s profile
                 </Link>
               </div>
             </section>

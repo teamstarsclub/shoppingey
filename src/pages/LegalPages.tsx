@@ -1,7 +1,13 @@
 import React, { useState } from 'react';
-import { CheckCircle2, Mail, ShieldCheck } from 'lucide-react';
-import { SITE_CONFIG } from '../data/catalogMeta';
-import { buildBreadcrumbJsonLd, buildWebPageJsonLd } from '../utils/catalogCore';
+import { ArrowRight, Award, CheckCircle2, Mail, ShieldCheck } from 'lucide-react';
+import { CATEGORIES, SITE_CONFIG } from '../data/catalogMeta';
+import { REVIEW_SUMMARIES } from '../data/reviewsSummary.generated';
+import {
+  buildAboutTeamJsonLd,
+  buildBreadcrumbJsonLd,
+  buildWebPageJsonLd,
+  getEditorialTeamProfiles,
+} from '../utils/catalogCore';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { Link } from '../components/Link';
 import { SchemaMarkup } from '../components/SchemaMarkup';
@@ -233,6 +239,19 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ page }) => {
     page === 'about' ? 'AboutPage' : page === 'contact' ? 'ContactPage' : 'WebPage';
   const isIndexablePage = page === 'about' || page === 'how-we-review';
 
+  const teamProfiles = page === 'about' ? getEditorialTeamProfiles(REVIEW_SUMMARIES, CATEGORIES) : [];
+
+  const schemas: Record<string, unknown>[] = [
+    buildWebPageJsonLd({
+      type: schemaType,
+      name: meta.heading,
+      description: meta.description,
+      path: meta.path,
+    }),
+    buildBreadcrumbJsonLd(breadcrumbs),
+    ...(page === 'about' ? buildAboutTeamJsonLd(REVIEW_SUMMARIES, CATEGORIES) : []),
+  ];
+
   return (
     <>
       <SEOHead
@@ -246,18 +265,7 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ page }) => {
             : 'noindex, follow'
         }
       />
-      <SchemaMarkup
-        id={`legal-${page}`}
-        schemas={[
-          buildWebPageJsonLd({
-            type: schemaType,
-            name: meta.heading,
-            description: meta.description,
-            path: meta.path,
-          }),
-          buildBreadcrumbJsonLd(breadcrumbs),
-        ]}
-      />
+      <SchemaMarkup id={`legal-${page}`} schemas={schemas} />
 
       <div className="max-w-[960px] mx-auto px-4 sm:px-6 py-8">
         <Breadcrumbs items={breadcrumbs} className="mb-5" />
@@ -273,7 +281,7 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ page }) => {
           </header>
 
           {page === 'about' && (
-            <div className="space-y-5 text-[15px] leading-relaxed text-[#374151] dark:text-[#D1D5DB]">
+            <div className="space-y-6 text-[15px] leading-relaxed text-[#374151] dark:text-[#D1D5DB]">
               <p>
                 <strong className="text-[#111827] dark:text-[#F3F4F6]">Shoppingey.com</strong> is an independent consumer product review
                 publication focused on cutting through marketplace clutter on Amazon. Across our
@@ -299,6 +307,98 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ page }) => {
                 editors maintain curated department hubs spotlighting products that genuinely earn
                 their space in your home, kitchen, workshop, or garden.
               </p>
+
+              {/* Editorial Team Directory with matching #author-slug anchors */}
+              <section
+                id="editorial-team"
+                aria-labelledby="editorial-team-heading"
+                className="pt-6 border-t border-[#E5E7EB] dark:border-[#283442]"
+              >
+                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-4">
+                  <div>
+                    <h2
+                      id="editorial-team-heading"
+                      className="text-lg font-bold text-[#111827] dark:text-[#F3F4F6]"
+                    >
+                      Meet Our Editorial Testing Team
+                    </h2>
+                    <p className="text-xs text-[#4B5563] dark:text-[#9CA3AF] mt-0.5">
+                      Every review across our {REVIEW_SUMMARIES.length}-product catalog is authored and signed by a named specialist.
+                    </p>
+                  </div>
+                  <Link
+                    to="/how-we-review"
+                    className="inline-flex items-center gap-1 text-xs font-semibold text-[#B45309] dark:text-[#F59E0B] hover:underline whitespace-nowrap"
+                  >
+                    <span>See our testing methodology</span>
+                    <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                  </Link>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  {teamProfiles.map((profile) => {
+                    const initials = profile.name
+                      .split(/\s+/)
+                      .map((part) => part[0])
+                      .slice(0, 2)
+                      .join('')
+                      .toUpperCase();
+                    return (
+                      <article
+                        key={profile.fragmentId}
+                        id={profile.fragmentId}
+                        className="scroll-mt-28 bg-[#F9FAFB] dark:bg-[#18222D] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-4 flex flex-col justify-between gap-3"
+                      >
+                        <div className="flex items-start gap-3">
+                          <div
+                            aria-hidden="true"
+                            className="w-10 h-10 rounded-lg bg-[#131921] dark:bg-[#F59E0B] text-[#F59E0B] dark:text-[#131921] font-extrabold text-xs flex items-center justify-center shrink-0"
+                          >
+                            {initials}
+                          </div>
+                          <div className="min-w-0 flex-1">
+                            <h3 className="text-sm font-bold text-[#111827] dark:text-[#F3F4F6]">
+                              {profile.name}
+                            </h3>
+                            <p className="text-xs text-[#4B5563] dark:text-[#9CA3AF]">
+                              {profile.role}
+                            </p>
+                            <p className="text-[11px] font-semibold text-[#B45309] dark:text-[#F59E0B] mt-1 tabular-nums">
+                              {profile.reviewCount} published {profile.reviewCount === 1 ? 'review' : 'reviews'}
+                            </p>
+                          </div>
+                        </div>
+
+                        <div className="pt-2.5 border-t border-[#E5E7EB] dark:border-[#283442] space-y-1.5 text-xs">
+                          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[#4B5563] dark:text-[#9CA3AF]">
+                            <span>Coverage:</span>
+                            {profile.departments.map((dept, idx) => (
+                              <React.Fragment key={dept.slug}>
+                                <Link
+                                  to={`/category/${dept.slug}`}
+                                  className="font-semibold text-[#111827] dark:text-[#F3F4F6] hover:text-[#B45309] dark:hover:text-[#F59E0B] underline"
+                                >
+                                  {dept.name}
+                                </Link>
+                                {idx < profile.departments.length - 1 && <span aria-hidden="true">·</span>}
+                              </React.Fragment>
+                            ))}
+                          </div>
+                          <p className="text-[#4B5563] dark:text-[#9CA3AF] truncate">
+                            Top-rated review:{' '}
+                            <Link
+                              to={`/review/${profile.flagshipReview.slug}`}
+                              className="font-semibold text-[#111827] dark:text-[#F3F4F6] hover:text-[#B45309] dark:hover:text-[#F59E0B] underline"
+                            >
+                              {profile.flagshipReview.productName} ({profile.flagshipReview.scoreOutOf10.toFixed(1)}/10)
+                            </Link>
+                          </p>
+                        </div>
+                      </article>
+                    );
+                  })}
+                </div>
+              </section>
             </div>
           )}
 
@@ -354,6 +454,67 @@ export const LegalPages: React.FC<LegalPagesProps> = ({ page }) => {
                   </li>
                 ))}
               </ol>
+
+              {/* Transparent Scoring Scale Breakdown */}
+              <section
+                aria-labelledby="score-scale-heading"
+                className="pt-6 border-t border-[#E5E7EB] dark:border-[#283442] space-y-4"
+              >
+                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+                  <div>
+                    <h2 id="score-scale-heading" className="text-lg font-bold text-[#111827] dark:text-[#F3F4F6]">
+                      What Our 10-Point Shoppingey Scores Mean
+                    </h2>
+                    <p className="text-xs text-[#4B5563] dark:text-[#9CA3AF] mt-0.5">
+                      Consistent scoring benchmarks enforced by{' '}
+                      <Link to="/about#editorial-team" className="underline font-semibold text-[#111827] dark:text-[#F3F4F6]">
+                        our specialist editorial team
+                      </Link>
+                      .
+                    </p>
+                  </div>
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+                  <div className="p-4 rounded-lg bg-[#FFFBEB] dark:bg-[#F59E0B]/10 border border-[#FDE68A] dark:border-[#F59E0B]/30">
+                    <p className="font-mono font-bold text-[#B45309] dark:text-[#F59E0B] flex items-center gap-1.5">
+                      <Award className="w-4 h-4 shrink-0" aria-hidden="true" />
+                      9.0 – 10.0 · Top Pick
+                    </p>
+                    <p className="mt-1.5 text-[#374151] dark:text-[#D1D5DB] leading-relaxed">
+                      Standout benchmark performance across durability, daily ergonomics, and tier value with minimal trade-offs.
+                    </p>
+                  </div>
+                  <div className="p-4 rounded-lg bg-[#F9FAFB] dark:bg-[#18222D] border border-[#E5E7EB] dark:border-[#283442]">
+                    <p className="font-mono font-bold text-[#111827] dark:text-[#F3F4F6]">
+                      8.0 – 8.9 · Recommended
+                    </p>
+                    <p className="mt-1.5 text-[#4B5563] dark:text-[#9CA3AF] leading-relaxed">
+                      Dependable everyday hardware that solves its core job reliably, even if a few premium extras are absent.
+                    </p>
+                  </div>
+                  <div className="p-4 rounded-lg bg-[#F9FAFB] dark:bg-[#18222D] border border-[#E5E7EB] dark:border-[#283442]">
+                    <p className="font-mono font-bold text-[#111827] dark:text-[#F3F4F6]">
+                      7.0 – 7.9 · Niche Fit
+                    </p>
+                    <p className="mt-1.5 text-[#4B5563] dark:text-[#9CA3AF] leading-relaxed">
+                      Solid for specific budgets or compact spaces, though buyers with heavier workloads may prefer a higher-tier option.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="pt-2 flex flex-wrap items-center gap-2 text-xs">
+                  <span className="font-semibold text-[#4B5563] dark:text-[#9CA3AF]">Explore tested hubs:</span>
+                  {CATEGORIES.map((cat) => (
+                    <Link
+                      key={cat.slug}
+                      to={`/category/${cat.slug}`}
+                      className="px-2.5 py-1 rounded bg-[#F3F4F6] dark:bg-[#18222D] border border-[#E5E7EB] dark:border-[#283442] text-[#111827] dark:text-[#F3F4F6] hover:border-[#F59E0B] font-medium transition-colors"
+                    >
+                      {cat.name}
+                    </Link>
+                  ))}
+                </div>
+              </section>
             </div>
           )}
 

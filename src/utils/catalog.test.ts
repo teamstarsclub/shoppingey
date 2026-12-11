@@ -9,6 +9,7 @@ import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
 import { Header, POPULAR_BUYER_QUERIES } from '../components/Header';
 import { CATEGORIES, REVIEWS, SITE_CONFIG, type ProductReview } from '../data/reviews';
 import {
+  buildAboutTeamJsonLd,
   buildBreadcrumbJsonLd,
   buildBuyerFitSummary,
   buildCategoryCollectionJsonLd,
@@ -22,10 +23,12 @@ import {
   buildUpdatedFilterSearch,
   containsStaticDollarPrice,
   getAmazonAffiliateUrl,
+  getAuthorFragmentId,
   getCategoryBySlug,
   getCategoryReviewCount,
   getCategoryTierCounts,
   getCompanionReviews,
+  getEditorialTeamProfiles,
   getReviewsByCategory,
   getSameCategoryCrossLinks,
   parseCatalogFilterParams,
@@ -1632,5 +1635,60 @@ test('HomePage search-first layout, Price Tier & Sort filters, and URL filter pa
   assert.ok(emptySearchHtml.includes('/?q=Air%20Fryer'));
   assert.ok(emptySearchHtml.includes('View All Featured Reviews'));
 });
+
+test('E-E-A-T editorial author profiles, Person JSON-LD @id graph, scoring scale, and review author anchors stay aligned', async () => {
+  const { LegalPages } = await import('../pages/LegalPages');
+  const { ReviewPage } = await import('../pages/ReviewPage');
+  const { buildAllSeoRoutes } = await import('../../scripts/generate-seo');
+
+  const profiles = getEditorialTeamProfiles(REVIEWS, CATEGORIES);
+  assert.ok(profiles.length >= 6);
+  const totalAuthored = profiles.reduce((sum, p) => sum + p.reviewCount, 0);
+  assert.equal(totalAuthored, REVIEWS.length, 'Editorial profiles must account for all 132 reviews');
+
+  const personSchemas = buildAboutTeamJsonLd(REVIEWS, CATEGORIES);
+  assert.equal(personSchemas.length, profiles.length);
+  const personIds = new Set(personSchemas.map((s) => s['@id']));
+
+  for (const rev of REVIEWS) {
+    const revSchema = buildProductReviewJsonLd(rev, getCategoryBySlug(rev.categorySlug)) as {
+      review: { author: { '@id': string } };
+    };
+    assert.ok(
+      personIds.has(revSchema.review.author['@id']),
+      `Review author @id ${revSchema.review.author['@id']} must match a Person schema on /about`
+    );
+  }
+
+  const aboutHtml = renderToStaticMarkup(React.createElement(LegalPages, { page: 'about' }));
+  assert.ok(aboutHtml.includes('id="editorial-team"'));
+  assert.equal(containsStaticDollarPrice(aboutHtml), false);
+  for (const profile of profiles) {
+    assert.ok(
+      aboutHtml.includes(`id="${profile.fragmentId}"`),
+      `/about must render card with id="${profile.fragmentId}" for ${profile.name}`
+    );
+    assert.ok(aboutHtml.includes(profile.name));
+  }
+
+  const howHtml = renderToStaticMarkup(React.createElement(LegalPages, { page: 'how-we-review' }));
+  assert.ok(howHtml.includes('9.0 – 10.0 · Top Pick'));
+  assert.ok(howHtml.includes('href="/about#editorial-team"'));
+  assert.equal(containsStaticDollarPrice(howHtml), false);
+  for (const cat of CATEGORIES) {
+    assert.ok(howHtml.includes(`href="/category/${cat.slug}"`));
+  }
+
+  const sampleReview = REVIEWS[0];
+  const expectedFragment = getAuthorFragmentId(sampleReview.author.name);
+  const reviewHtml = renderToStaticMarkup(React.createElement(ReviewPage, { slug: sampleReview.slug }));
+  assert.ok(reviewHtml.includes(`href="/about#${expectedFragment}"`));
+
+  const aboutRoute = buildAllSeoRoutes().find((r) => r.path === '/about');
+  assert.ok(aboutRoute);
+  const routePersonCount = aboutRoute.schemas.filter((s) => s['@type'] === 'Person').length;
+  assert.equal(routePersonCount, profiles.length);
+});
+
 
 
