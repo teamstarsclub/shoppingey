@@ -6,7 +6,7 @@ import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { AdContainer } from '../components/AdContainer';
 import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
-import { Header } from '../components/Header';
+import { Header, POPULAR_BUYER_QUERIES } from '../components/Header';
 import { CATEGORIES, REVIEWS, SITE_CONFIG, type ProductReview } from '../data/reviews';
 import {
   buildBreadcrumbJsonLd,
@@ -1563,3 +1563,23 @@ test('ReviewPage conversion & E-E-A-T UX: BuyerFitCard, scroll-spy TOC progress,
   assert.ok(html.includes('href="/how-we-review"'));
   assert.equal(containsStaticDollarPrice(html.slice(html.indexOf('id="buyer-fit"'), html.indexOf('id="review-body"'))), false);
 });
+
+test('Header instant search emits combobox ARIA, keyboard shortcut hint, and guaranteed-match buyer queries', () => {
+  assert.equal(POPULAR_BUYER_QUERIES.length, 6);
+  for (const popularQuery of POPULAR_BUYER_QUERIES) {
+    assert.ok(popularQuery.trim().length > 0);
+    const matches = searchReviews(REVIEWS, popularQuery, 'all');
+    assert.ok(
+      matches.length >= 1,
+      `Popular buyer query "${popularQuery}" must match at least 1 product review`
+    );
+  }
+
+  const headerHtml = renderToStaticMarkup(React.createElement(Header, { activePath: '/' }));
+  assert.ok(headerHtml.includes('role="combobox"'));
+  assert.ok(headerHtml.includes('aria-controls="header-search-listbox"'));
+  assert.ok(headerHtml.includes('id="header-search-input"'));
+  assert.ok(headerHtml.includes('>/</kbd>'), 'Desktop search bar should show "/" keyboard shortcut hint');
+  assert.ok(headerHtml.includes('data-testid="theme-toggle"'));
+});
+

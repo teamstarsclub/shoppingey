@@ -1,8 +1,8 @@
-import React, { useState, useRef, useEffect } from 'react';
-import { ArrowRight, Moon, Search, ShieldCheck, Sun, X } from 'lucide-react';
+import React, { useState, useRef, useEffect, useMemo } from 'react';
+import { ArrowRight, Moon, Search, ShieldCheck, Sun, TrendingUp, X } from 'lucide-react';
 import { CATEGORIES, type CategorySlug } from '../data/catalogMeta';
 import { REVIEW_SUMMARIES } from '../data/reviewsSummary.generated';
-import { getCategoryBySlug, searchReviews } from '../utils/catalogCore';
+import { getCategoryBySlug, searchReviews, sortReviews } from '../utils/catalogCore';
 import { navigateTo, resolveAssetUrl } from '../utils/router';
 import { useTheme } from '../utils/theme';
 import { Link } from './Link';
@@ -13,18 +13,59 @@ export interface HeaderProps {
   activePath: string;
 }
 
+export const POPULAR_BUYER_QUERIES: readonly string[] = [
+  'Air Fryer',
+  'Brushless Drill',
+  'Blackout Curtains',
+  'Thermal Camera',
+  'Video Doorbell',
+  'Garden Cart',
+];
+
+const DROPDOWN_RESULT_LIMIT = 10;
+
 export const Header: React.FC<HeaderProps> = ({ activePath }) => {
   const { isDark, toggleTheme } = useTheme();
   const [selectedCategory, setSelectedCategory] = useState<CategorySlug | 'all'>('all');
   const [query, setQuery] = useState('');
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
+  const [highlightedIndex, setHighlightedIndex] = useState(-1);
   const searchContainerRef = useRef<HTMLDivElement>(null);
+  const searchInputRef = useRef<HTMLInputElement>(null);
 
   const trimmedQuery = query.trim();
-  const instantResults =
-    trimmedQuery.length > 0 || selectedCategory !== 'all'
-      ? searchReviews(REVIEW_SUMMARIES, query, selectedCategory)
-      : REVIEW_SUMMARIES;
+  const isShowingShowcase = trimmedQuery.length === 0 && selectedCategory === 'all';
+
+  const flagshipPerDepartment = useMemo(
+    () =>
+      CATEGORIES.map(
+        (cat) =>
+          sortReviews(
+            REVIEW_SUMMARIES.filter((r) => r.categorySlug === cat.slug),
+            'rating'
+          )[0]
+      ).filter(Boolean),
+    []
+  );
+
+  const instantResults = useMemo(() => {
+    if (isShowingShowcase) {
+      return flagshipPerDepartment;
+    }
+    return sortReviews(searchReviews(REVIEW_SUMMARIES, query, selectedCategory), 'rating');
+  }, [isShowingShowcase, flagshipPerDepartment, query, selectedCategory]);
+
+  const visibleResults = instantResults.slice(0, DROPDOWN_RESULT_LIMIT);
+
+  useEffect(() => {
+    setHighlightedIndex(-1);
+  }, [query, selectedCategory]);
+
+  useEffect(() => {
+    if (!isDropdownOpen) {
+      setHighlightedIndex(-1);
+    }
+  }, [isDropdownOpen]);
 
   useEffect(() => {
     const handleOutsideClick = (event: MouseEvent) => {
@@ -35,24 +76,62 @@ export const Header: React.FC<HeaderProps> = ({ activePath }) => {
         setIsDropdownOpen(false);
       }
     };
-    const handleKeyDown = (event: KeyboardEvent) => {
+    const handleGlobalKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
         setIsDropdownOpen(false);
+        return;
+      }
+
+      const activeTag = (document.activeElement?.tagName ?? '').toLowerCase();
+      const isEditingField =
+        activeTag === 'input' ||
+        activeTag === 'textarea' ||
+        activeTag === 'select' ||
+        (document.activeElement as HTMLElement | null)?.isContentEditable;
+
+      const isCmdOrCtrlK = (event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k';
+      const isSlashShortcut = event.key === '/' && !event.metaKey && !event.ctrlKey && !event.altKey;
+
+      if (isCmdOrCtrlK || (isSlashShortcut && !isEditingField)) {
+        event.preventDefault();
+        searchInputRef.current?.focus();
+        setIsDropdownOpen(true);
       }
     };
     document.addEventListener('mousedown', handleOutsideClick);
-    document.addEventListener('keydown', handleKeyDown);
+    document.addEventListener('keydown', handleGlobalKeyDown);
     return () => {
       document.removeEventListener('mousedown', handleOutsideClick);
-      document.removeEventListener('keydown', handleKeyDown);
+      document.removeEventListener('keydown', handleGlobalKeyDown);
     };
   }, []);
 
+  const handleSelectResult = (slug: string) => {
+    setIsDropdownOpen(false);
+    setHighlightedIndex(-1);
+    setQuery('');
+    navigateTo(`/review/${slug}`);
+  };
+
+  const handleViewAllSearchResults = () => {
+    if (!trimmedQuery) return;
+    setIsDropdownOpen(false);
+    setHighlightedIndex(-1);
+    navigateTo(`/?q=${encodeURIComponent(trimmedQuery)}`);
+  };
+
   const handleSubmit = (event: React.FormEvent) => {
     event.preventDefault();
+    if (highlightedIndex >= 0 && visibleResults[highlightedIndex]) {
+      handleSelectResult(visibleResults[highlightedIndex].slug);
+      return;
+    }
     if (trimmedQuery && instantResults.length === 1) {
-      setIsDropdownOpen(false);
-      navigateTo(`/review/${instantResults[0].slug}`);
+      handleSelectResult(instantResults[0].slug);
+      return;
+    }
+    if (trimmedQuery && instantResults.length > 1) {
+      handleViewAllSearchResults();
       return;
     }
     if (!trimmedQuery && selectedCategory !== 'all') {
@@ -63,10 +142,31 @@ export const Header: React.FC<HeaderProps> = ({ activePath }) => {
     setIsDropdownOpen(true);
   };
 
-  const handleSelectResult = (slug: string) => {
-    setIsDropdownOpen(false);
-    setQuery('');
-    navigateTo(`/review/${slug}`);
+  const handleInputKeyDown = (event: React.KeyboardEvent<HTMLInputElement>) => {
+    if (event.key === 'ArrowDown') {
+      event.preventDefault();
+      if (!isDropdownOpen) {
+        setIsDropdownOpen(true);
+        if (visibleResults.length > 0) {
+          setHighlightedIndex(0);
+        }
+        return;
+      }
+      if (visibleResults.length > 0) {
+        setHighlightedIndex((prev) => (prev + 1) % visibleResults.length);
+      }
+    } else if (event.key === 'ArrowUp') {
+      event.preventDefault();
+      if (visibleResults.length > 0) {
+        setHighlightedIndex((prev) =>
+          prev <= 0 ? visibleResults.length - 1 : prev - 1
+        );
+      }
+    } else if (event.key === 'Escape') {
+      event.preventDefault();
+      setIsDropdownOpen(false);
+      setHighlightedIndex(-1);
+    }
   };
 
   return (
@@ -129,25 +229,50 @@ export const Header: React.FC<HeaderProps> = ({ activePath }) => {
                   Search product reviews
                 </label>
                 <input
+                  ref={searchInputRef}
                   id="header-search-input"
-                  type="search"
+                  type="text"
+                  enterKeyHint="search"
+                  role="combobox"
+                  aria-expanded={isDropdownOpen}
+                  aria-controls="header-search-listbox"
+                  aria-autocomplete="list"
+                  aria-activedescendant={
+                    highlightedIndex >= 0 && visibleResults[highlightedIndex]
+                      ? `search-option-${visibleResults[highlightedIndex].slug}`
+                      : undefined
+                  }
                   value={query}
                   onFocus={() => setIsDropdownOpen(true)}
+                  onClick={() => setIsDropdownOpen(true)}
                   onChange={(e) => {
                     setQuery(e.target.value);
                     setIsDropdownOpen(true);
                   }}
+                  onKeyDown={handleInputKeyDown}
                   placeholder="Search tested Amazon products (e.g. air fryer, drill, doorbell)..."
                   autoComplete="off"
                   className="flex-1 min-w-0 px-3 text-sm bg-transparent text-[#111827] dark:text-[#F3F4F6] placeholder:text-[#6B7280] dark:placeholder:text-[#9CA3AF] focus:outline-none"
                 />
 
+                {!query && (
+                  <kbd
+                    aria-hidden="true"
+                    className="hidden lg:inline-flex items-center self-center mr-2 px-1.5 py-0.5 text-[11px] font-mono font-semibold text-[#6B7280] dark:text-[#9CA3AF] bg-[#F3F4F6] dark:bg-[#232F3E] border border-[#E5E7EB] dark:border-[#374151] rounded"
+                  >
+                    /
+                  </kbd>
+                )}
+
                 {query && (
                   <button
                     type="button"
-                    onClick={() => setQuery('')}
+                    onClick={() => {
+                      setQuery('');
+                      searchInputRef.current?.focus();
+                    }}
                     aria-label="Clear search query"
-                    className="px-2 text-[#6B7280] dark:text-[#9CA3AF] hover:text-[#111827] dark:hover:text-white transition-colors"
+                    className="px-2 text-[#6B7280] dark:text-[#9CA3AF] hover:text-[#111827] dark:hover:text-white transition-colors cursor-pointer"
                   >
                     <X className="w-4 h-4" />
                   </button>
@@ -174,8 +299,8 @@ export const Header: React.FC<HeaderProps> = ({ activePath }) => {
                       {trimmedQuery
                         ? `${instantResults.length} matching review${instantResults.length === 1 ? '' : 's'} for "${trimmedQuery}"`
                         : selectedCategory === 'all'
-                          ? `All ${instantResults.length} Flagship Reviews`
-                          : `${getCategoryBySlug(selectedCategory)?.name ?? ''} Reviews`}
+                          ? `Top Rated Pick Per Department (${REVIEW_SUMMARIES.length} total reviews)`
+                          : `${getCategoryBySlug(selectedCategory)?.name ?? ''} (${instantResults.length} reviews)`}
                     </span>
                     <button
                       type="button"
@@ -186,52 +311,132 @@ export const Header: React.FC<HeaderProps> = ({ activePath }) => {
                     </button>
                   </div>
 
+                  {/* Quick Popular Buyer Intent Queries when empty */}
+                  {!trimmedQuery && (
+                    <div className="px-3.5 py-2.5 border-b border-[#F3F4F6] dark:border-[#1E2936] bg-white dark:bg-[#131B24]">
+                      <p className="text-[11px] font-semibold uppercase tracking-wider text-[#6B7280] dark:text-[#9CA3AF] mb-2 flex items-center gap-1.5">
+                        <TrendingUp className="w-3 h-3 text-[#D97706] dark:text-[#F59E0B]" aria-hidden="true" />
+                        <span>Popular Searches</span>
+                      </p>
+                      <div className="flex flex-wrap gap-1.5">
+                        {POPULAR_BUYER_QUERIES.map((popularQuery) => (
+                          <button
+                            key={popularQuery}
+                            type="button"
+                            onClick={() => {
+                              setQuery(popularQuery);
+                              searchInputRef.current?.focus();
+                            }}
+                            className="px-2.5 py-1 text-xs font-medium text-[#111827] dark:text-[#E5E7EB] bg-[#F3F4F6] dark:bg-[#18222D] hover:bg-[#FEF3C7] dark:hover:bg-[#F59E0B]/20 hover:text-[#92400E] dark:hover:text-[#FDE68A] border border-[#E5E7EB] dark:border-[#283442] rounded-md transition-colors cursor-pointer"
+                          >
+                            {popularQuery}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
                   {instantResults.length === 0 ? (
-                    <div className="px-4 py-6 text-center">
-                      <p className="text-sm font-medium text-[#111827] dark:text-[#F3F4F6]">
-                        No tested reviews matched &ldquo;{trimmedQuery}&rdquo;
-                      </p>
-                      <p className="text-xs text-[#4B5563] dark:text-[#9CA3AF] mt-1">
-                        Try searching by product type like &ldquo;air fryer&rdquo;, &ldquo;lamp&rdquo;, &ldquo;drill&rdquo;, or &ldquo;hose timer&rdquo;.
-                      </p>
+                    <div className="px-4 py-6 text-center space-y-3">
+                      <div>
+                        <p className="text-sm font-medium text-[#111827] dark:text-[#F3F4F6]">
+                          No tested reviews matched &ldquo;{trimmedQuery}&rdquo;
+                        </p>
+                        <p className="text-xs text-[#4B5563] dark:text-[#9CA3AF] mt-1">
+                          Try one of our popular buyer-intent searches below:
+                        </p>
+                      </div>
+                      <div className="flex flex-wrap items-center justify-center gap-1.5">
+                        {POPULAR_BUYER_QUERIES.slice(0, 4).map((fallbackQuery) => (
+                          <button
+                            key={fallbackQuery}
+                            type="button"
+                            onClick={() => {
+                              setSelectedCategory('all');
+                              setQuery(fallbackQuery);
+                            }}
+                            className="px-2.5 py-1 text-xs font-medium text-[#111827] dark:text-[#E5E7EB] bg-[#F3F4F6] dark:bg-[#18222D] hover:bg-[#E5E7EB] dark:hover:bg-[#232F3E] border border-[#E5E7EB] dark:border-[#283442] rounded-md transition-colors cursor-pointer"
+                          >
+                            {fallbackQuery}
+                          </button>
+                        ))}
+                      </div>
                     </div>
                   ) : (
-                    <ul className="divide-y divide-[#F3F4F6] dark:divide-[#1E2936] max-h-[360px] overflow-y-auto">
-                      {instantResults.map((review) => {
-                        const cat = getCategoryBySlug(review.categorySlug);
-                        return (
-                          <li key={review.slug}>
-                            <button
-                              type="button"
-                              onClick={() => handleSelectResult(review.slug)}
-                              className="w-full px-3.5 py-2.5 flex items-center gap-3 text-left hover:bg-[#F9FAFB] dark:hover:bg-[#18222D] transition-colors cursor-pointer"
+                    <>
+                      <ul
+                        id="header-search-listbox"
+                        role="listbox"
+                        aria-label="Matching product reviews"
+                        className="divide-y divide-[#F3F4F6] dark:divide-[#1E2936] max-h-[340px] overflow-y-auto"
+                      >
+                        {visibleResults.map((review, idx) => {
+                          const cat = getCategoryBySlug(review.categorySlug);
+                          const isHighlighted = idx === highlightedIndex;
+                          return (
+                            <li
+                              key={review.slug}
+                              id={`search-option-${review.slug}`}
+                              role="option"
+                              aria-selected={isHighlighted}
                             >
-                              <ResponsivePicture
-                                src={review.image}
-                                alt={review.productName}
-                                width={56}
-                                height={42}
-                                sizes="56px"
-                                className="w-14 h-11 object-contain bg-white border border-[#E5E7EB] dark:border-[#283442] rounded p-0.5 shrink-0"
-                              />
-                              <div className="min-w-0 flex-1">
-                                <p className="text-sm font-semibold text-[#111827] dark:text-[#F3F4F6] truncate">
-                                  {review.productName}
-                                </p>
-                                <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 mt-0.5 text-xs text-[#4B5563] dark:text-[#9CA3AF]">
-                                  <span>{cat?.name}</span>
-                                  <span aria-hidden="true">·</span>
-                                  <StarRating rating={review.rating} size="sm" />
-                                  <span aria-hidden="true">·</span>
-                                  <span>{review.priceTier}</span>
+                              <button
+                                type="button"
+                                onMouseEnter={() => setHighlightedIndex(idx)}
+                                onClick={() => handleSelectResult(review.slug)}
+                                className={`w-full px-3.5 py-2.5 flex items-center gap-3 text-left transition-colors cursor-pointer ${
+                                  isHighlighted
+                                    ? 'bg-[#FFFBEB] dark:bg-[#1E2936]'
+                                    : 'hover:bg-[#F9FAFB] dark:hover:bg-[#18222D]'
+                                }`}
+                              >
+                                <ResponsivePicture
+                                  src={review.image}
+                                  alt={review.productName}
+                                  width={56}
+                                  height={42}
+                                  sizes="56px"
+                                  className="w-14 h-11 object-contain bg-white border border-[#E5E7EB] dark:border-[#283442] rounded p-0.5 shrink-0"
+                                />
+                                <div className="min-w-0 flex-1">
+                                  <p className="text-sm font-semibold text-[#111827] dark:text-[#F3F4F6] truncate">
+                                    {review.productName}
+                                  </p>
+                                  <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 mt-0.5 text-xs text-[#4B5563] dark:text-[#9CA3AF]">
+                                    <span>{cat?.name}</span>
+                                    <span aria-hidden="true">·</span>
+                                    <StarRating rating={review.rating} size="sm" />
+                                    <span aria-hidden="true">·</span>
+                                    <span className="font-mono font-semibold text-[#111827] dark:text-[#F3F4F6] tabular-nums">
+                                      {review.scoreOutOf10.toFixed(1)}/10
+                                    </span>
+                                    <span aria-hidden="true">·</span>
+                                    <span>{review.priceTier}</span>
+                                  </div>
                                 </div>
-                              </div>
-                              <ArrowRight className="w-4 h-4 text-[#9CA3AF] shrink-0" aria-hidden="true" />
-                            </button>
-                          </li>
-                        );
-                      })}
-                    </ul>
+                                <ArrowRight className="w-4 h-4 text-[#9CA3AF] shrink-0" aria-hidden="true" />
+                              </button>
+                            </li>
+                          );
+                        })}
+                      </ul>
+
+                      {trimmedQuery && instantResults.length > 1 && (
+                        <div className="px-3.5 py-2 bg-[#F9FAFB] dark:bg-[#18222D] border-t border-[#E5E7EB] dark:border-[#283442] flex items-center justify-between gap-2">
+                          <span className="text-[11px] text-[#6B7280] dark:text-[#9CA3AF]">
+                            Use ↑↓ keys to pick or Enter for full grid
+                          </span>
+                          <button
+                            type="button"
+                            onClick={handleViewAllSearchResults}
+                            className="inline-flex items-center gap-1 text-xs font-semibold text-[#B45309] dark:text-[#F59E0B] hover:underline cursor-pointer"
+                          >
+                            <span>View all {instantResults.length} matches</span>
+                            <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                          </button>
+                        </div>
+                      )}
+                    </>
                   )}
                 </div>
               )}
