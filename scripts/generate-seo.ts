@@ -17,6 +17,7 @@ import { renderToString } from 'react-dom/server';
 import { SsrApp } from '../src/SsrApp';
 import { generateAdsTxt } from '../src/config/adsense';
 import { CATEGORIES, REVIEWS, SITE_CONFIG, toReviewSummary } from '../src/data/reviews';
+import { getResponsiveImageVariants } from '../src/utils/router';
 import {
   buildBreadcrumbJsonLd,
   buildCategoryCollectionJsonLd,
@@ -631,17 +632,22 @@ export function renderRouteHtml(baseTemplate: string, route: StaticRouteSpec): s
     html = html.replace('</head>', `    ${dynamicSocialTags.join('\n    ')}\n  </head>`);
   }
 
-  // Remove any previous hero preload links and add high-priority LCP preload on homepage & review pages
+  // Remove any previous hero preload links and add high-priority WebP LCP preload on homepage & review pages
   html = html.replace(/\s*<link\s+rel=["']preload["'][^>]*data-lcp-preload=["']true["'][^>]*>/gi, '');
   if (route.path === '/' || route.path.startsWith('/review/')) {
     const lcpAssetPath =
       route.path === '/'
         ? CATEGORIES[0].featuredImage
         : route.image.replace(SITE_CONFIG.domain, '');
-    html = html.replace(
-      '</head>',
-      `    <link rel="preload" as="image" href="${escapeHtml(lcpAssetPath)}" fetchpriority="high" data-lcp-preload="true" />\n  </head>`
-    );
+    const lcpSizes =
+      route.path === '/'
+        ? '(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 420px'
+        : '(max-width: 1024px) 92vw, 520px';
+    const webpVariants = getResponsiveImageVariants(lcpAssetPath, '/');
+    const preloadTag = webpVariants
+      ? `<link rel="preload" as="image" type="image/webp" href="${escapeHtml(webpVariants.webp800)}" imagesrcset="${escapeHtml(webpVariants.webpSrcSet)}" imagesizes="${escapeHtml(lcpSizes)}" fetchpriority="high" data-lcp-preload="true" />`
+      : `<link rel="preload" as="image" href="${escapeHtml(lcpAssetPath)}" fetchpriority="high" data-lcp-preload="true" />`;
+    html = html.replace('</head>', `    ${preloadTag}\n  </head>`);
   }
 
   // Strip previous pre-rendered JSON-LD blocks and inject exact sitewide + route JSON-LD

@@ -96,6 +96,39 @@ export function resolveAssetUrl(assetPath: string, basePath = getBasePath()): st
   return withBasePath(assetPath, basePath);
 }
 
+export interface ResponsiveImageVariants {
+  fallbackSrc: string;
+  webp480: string;
+  webp800: string;
+  webpSrcSet: string;
+}
+
+const CATALOG_RASTER_IMAGE_PATTERN = /^(.*\/src\/assets\/images\/.+)\.(jpe?g|png)$/i;
+
+/**
+ * Resolves pre-generated 480w and 800w WebP variants for local catalog images
+ * while preserving the resolved fallback URL for legacy crawlers & OG tags.
+ */
+export function getResponsiveImageVariants(
+  assetPath: string,
+  basePath = getBasePath()
+): ResponsiveImageVariants | null {
+  const fallbackSrc = resolveAssetUrl(assetPath, basePath);
+  const match = fallbackSrc.match(CATALOG_RASTER_IMAGE_PATTERN);
+  if (!match) {
+    return null;
+  }
+  const stem = match[1];
+  const webp480 = `${stem}-480w.webp`;
+  const webp800 = `${stem}-800w.webp`;
+  return {
+    fallbackSrc,
+    webp480,
+    webp800,
+    webpSrcSet: `${webp480} 480w, ${webp800} 800w`,
+  };
+}
+
 export function parsePathname(pathname: string, search = '', basePath = getBasePath()): AppRoute {
   const cleanPath = stripBasePath(pathname, basePath);
 

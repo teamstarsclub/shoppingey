@@ -1,9 +1,9 @@
 import React from 'react';
 import { ArrowRight, Scale } from 'lucide-react';
 import type { ProductReview, ReviewSummary } from '../data/catalogMeta';
-import { resolveAssetUrl } from '../utils/router';
 import { AmazonAffiliateButton } from './AmazonAffiliateButton';
 import { Link } from './Link';
+import { ResponsivePicture } from './ResponsivePicture';
 import { StarRating } from './StarRating';
 
 export interface ComparisonTableProps {
@@ -100,14 +100,12 @@ export const ComparisonTable: React.FC<ComparisonTableProps> = ({
                         className="w-16 h-12 rounded bg-[#F8F9FA] dark:bg-[#F3F4F6] border border-[#E5E7EB] dark:border-[#283442] p-1 flex items-center justify-center shrink-0 overflow-hidden"
                         aria-label={`View ${item.productName}`}
                       >
-                        <img
-                          src={resolveAssetUrl(item.image)}
+                        <ResponsivePicture
+                          src={item.image}
                           alt={item.productName}
                           width={64}
                           height={48}
-                          loading="lazy"
-                          decoding="async"
-                          referrerPolicy="no-referrer"
+                          sizes="64px"
                           className="w-full h-full object-contain mix-blend-multiply"
                         />
                       </Link>

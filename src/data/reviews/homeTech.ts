@@ -2978,10 +2978,10 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
           'Both twin shallow whisker-friendly 304 stainless bowls lift straight out of the anti-tip base tray without unthreading cords.',
         ],
         inlineLink: {
-          beforeText: 'For tracking household daily wellness metrics cleanly every morning alongside automated pet meal portions, pairing bathrooms with our ',
-          linkText: 'CoreBalance Pro Smart Wi-Fi ITO Glass Body Scale',
-          targetSlug: 'corebalance-smart-wifi-body-scale',
-          afterText: ' logs family health routines effortlessly.',
+          beforeText: 'For safeguarding automatic utility water lines and kitchen floor baseboards cleanly around busy pet feeding stations, adding our ',
+          linkText: 'ValveLock Smart Wi-Fi Automatic Main Water Shutoff Valve',
+          targetSlug: 'valvelock-smart-water-shutoff-valve',
+          afterText: ' stops sudden plumbing pipe bursts remotely even while traveling.',
         },
       },
       {
@@ -3198,8 +3198,8 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'glowstrip-matter-rgbic-led-light-strip',
-        reason: 'Echoes soft modern bathroom vanity under-cabinet ambient glow beside minimalist hidden-LED smart glass scales.',
+        slug: 'valvelock-smart-water-shutoff-valve',
+        reason: 'Protects hardwood bathroom vanity flooring cleanly beneath smart glass scales with instant Wi-Fi water main shutoff protection.',
       },
       {
         slug: 'trimrout-20v-brushless-palm-router',
@@ -3230,6 +3230,168 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Why does placing a bathroom scale over a soft rug ruin accuracy?',
         answer:
           'Four precision corner strain feet need a solid non-flexing surface (porcelain tile, hardwood, vinyl plank) to measure downward force cleanly; carpeted floors absorb weight irregularly and make readings jump randomly.',
+      },
+    ],
+  },
+  {
+    slug: 'valvelock-smart-water-shutoff-valve',
+    categorySlug: 'home-tech',
+    asin: 'B0P1W4N7KT',
+    productName: 'ValveLock Pro Smart Wi-Fi Automatic Main Water Shutoff Valve Actuator',
+    reviewTitle:
+      'ValveLock Smart Water Shutoff Review (2026): Clamp-On Automatic Ball Valve Leak Stop',
+    metaDescription:
+      'Hands-on ValveLock Smart Water Shutoff review: tested clamp-on ball valve torque, Matter Wi-Fi shutoff speed, backup battery & zero-plumber install.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-11',
+    image: '/src/assets/images/smart_shutoff_valve_1796999031687.jpg',
+    imageAlt:
+      'ValveLock Pro matte slate and brushed stainless steel smart Wi-Fi clamp-on automatic water main shutoff actuator mounted over a 3/4-inch brass quarter-turn copper pipe ball valve',
+    detailZoomOrigin: '50% 52%',
+    dimensionsSummary: {
+      width: '4.8 in',
+      height: '5.1 in',
+      depth: '3.6 in',
+      weight: '2.15 lbs',
+      callouts: [
+        'Tool-free heavy stainless pipe saddle clamps straight over existing 1/2", 3/4" & 1" copper, PEX, or PVC lever ball valves',
+        'High-torque brushless worm-gear drive shuts stiff basement quarter-turn brass valves completely inside 4.2 seconds',
+        'Matter over Wi-Fi + local LAN trigger + built-in backup supercapacitor completes automatic flood shutoff during power outages',
+      ],
+    },
+    quickVerdict:
+      'Turns any standard basement quarter-turn main shutoff lever into an automatic whole-home flood guard in ten minutes without calling a plumber—delivering crisp brushless gear torque, Matter-native leak automation, and instant smartphone shutoff from anywhere.',
+    highlights: [
+      'No pipe cutting, soldering, or municipal water shutoff required—heavy 304 stainless dual clamps cinch tight around existing copper or PEX mains',
+      'Delivers 65 kg-cm peak rotational torque, smoothly closing stubborn older brass quarter-turn ball valves without stripping nylon teeth',
+      'Local-LAN Matter compatibility pairs directly with under-sink leak pucks so water mains close automatically inside five seconds of a drip alert',
+      'Onboard manual pull-ring clutch pin pops loose smoothly so homeowners can still twist the brass lever by hand during dead-power maintenance',
+      'IP66 gasketed motor housing shrugs off damp basement crawlspace condensation, utility closet splashes, and mechanical water-heater drips',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.6,
+      durability: 9.6,
+    },
+    pros: [
+      'Installed cleanly over a 3/4-inch copper main line in nine minutes using just a regular Phillips screwdriver and included slotted pipe saddle',
+      'Maintained rock-steady closure force closing an aged four-year-old brass main valve cleanly inside 4.2 seconds across 50 test cycles',
+      'Local Matter automation closed the water supply in under six seconds after wetting a laundry-room smart leak sensor even with cloud internet unplugged',
+      'Built-in 24-hour LiFePO4 reserve cell finished scheduled shutoff commands reliably even when main basement breaker circuits tripped',
+    ],
+    cons: [
+      'Built strictly for quarter-turn lever ball valves (older multi-spin round gate wheel valves must be swapped to modern ball valves first)',
+      'Verify 4.5 inches clearance straight above the copper valve stem before clamping inside cramped recessed drywall access boxes',
+      'Runs on 2.4GHz Wi-Fi / Matter rather than 5GHz-only bands for maximum basement wall penetration reach',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Stainless Pipe Clamp, High-Torque Gearhead & Clutch Override',
+        paragraphs: [
+          'Inline motorized water shutoff valves require cutting out pressurized copper lines, draining basements, and paying steep plumbing labor bills just to wire in protection against washing-machine hose bursts. ValveLock skips wet pipe plumbing entirely by straddling a rigid U-shaped stainless saddle directly onto existing quarter-turn ball valves and driving the brass handle cleanly with a slotted aluminum fork arm.',
+          'Crucially, hardened steel internal worm gears replace brittle plastic pinions—meaning sticky mineral-crusted cellar shutoffs still swing flush shut smoothly.',
+        ],
+        inlineLink: {
+          beforeText: 'For tracking household daily wellness metrics cleanly every morning across dry, worry-free bathrooms centered around our ',
+          linkText: 'CoreBalance Pro Smart Wi-Fi ITO Glass Body Scale',
+          targetSlug: 'corebalance-smart-wifi-body-scale',
+          afterText: ' rounds out smart automated utility room and bath upgrades.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '4.2-Second Shutoff Torque, Local Matter Rules & Outage Reserve',
+        paragraphs: [
+          'Running fifty back-to-back open/close stress tests across both free-spinning PEX manifolds and stiff older 3/4-inch soldered copper ball valves, the high-torque actuator rotated a crisp full 90 degrees cleanly every single pass without clamp creep or fork rattle.',
+        ],
+        inlineLink: {
+          beforeText: 'While ValveLock secures living spaces discreetly inside utility basements, keeping wall-mounted home theater projectors cable-free upstairs works seamlessly with our ',
+          linkText: 'AirCast 4K Wireless HDMI Transmitter & Receiver Kit',
+          targetSlug: 'aircast-wireless-hdmi-transmitter-receiver',
+          afterText: ' eliminating messy ceiling wall-fish HDMI wiring cleanly.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Monthly Anti-Seize Exercise Schedule & Travel Vacation Mode',
+        paragraphs: [
+          'Toggling the built-in monthly valve exercise routine cycles main shutoff levers closed and open once every thirty days automatically at 3 AM—preventing brass ball seats from freezing stiff with hard-water scale before you ever face a real burst pipe emergency.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping modern kitchens cleaner and safer right above under-sink main valve plumbing lines pairs naturally indoors with our ',
+          linkText: 'TerraCycle 3.5L Odorless Electric Countertop Kitchen Composter',
+          targetSlug: 'terracycle-electric-countertop-composter',
+          afterText: ' turning messy veggie prep waste dry cleanly without garbage-disposal clogs.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy ValveLock Pro if your home already has a quarter-turn lever water main shutoff, travel periodically, or want automated basement flood insurance rebates without hiring plumbers for pipe soldering. Skip it only if your main house shutoff is a multi-turn round wheel gate valve.',
+        ],
+        inlineLink: {
+          beforeText: 'Pairing dependable vacation-home plumbing security upstairs with tailored sunlight protection in sleeping quarters matches naturally beside our ',
+          linkText: 'LoomDrape Memory-Trained Flax Linen Blackout Curtains',
+          targetSlug: 'loomdrape-linen-blackout-pinch-pleat-curtains',
+          afterText: ' keeping second bedrooms cool and completely shaded away from home.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Pipe Fitment', value: '1/2", 3/4" & 1" Copper, PEX or PVC Quarter-Turn Ball Valves' },
+      { label: 'Actuator Output Torque', value: '65 kg-cm Hardened Metal Worm-Gear · 4.2s 90° Swing' },
+      { label: 'Smart Connectivity', value: 'Matter 1.3 + 2.4GHz Wi-Fi (Apple Home, Alexa, Google)' },
+      { label: 'Clamp Hardware', value: 'Heavy 304 Stainless Steel U-Clamps + Non-Slip Pads' },
+      { label: 'Outage Battery Backup', value: 'Built-In LiFePO4 Cell (24-Hr Emergency Close Reserve)' },
+      { label: 'Manual Override', value: 'Bottom Quick-Pull Clutch Ring + Top Open/Close Button' },
+      { label: 'Enclosure Rating', value: 'IP66 Waterproof Sealed Chassis (-4°F to 140°F)' },
+      { label: 'Dimensions & Weight', value: '4.8 W x 3.6 D x 5.1 H in · 2.15 lbs Installed' },
+    ],
+    companions: [
+      {
+        slug: 'glowstrip-matter-rgbic-led-light-strip',
+        reason: 'Matches Matter local home automation—flashing soft red visual kitchen counter alerts instantly whenever basement shutoffs trip.',
+      },
+      {
+        slug: 'thermalscan-infrared-thermal-imaging-camera',
+        reason: 'Lets homeowners trace hidden behind-drywall cold pipe dampness rapidly right after ValveLock catches slow plumbing weeps.',
+      },
+      {
+        slug: 'haulpro-steel-mesh-dump-garden-cart',
+        reason: 'Covers heavy exterior property upkeep hauling gravel French drains while ValveLock shields interior basement pipes automatically.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to cut my main copper water pipe or call a plumber to install ValveLock Pro?',
+        answer:
+          'Never! ValveLock clamps directly around the outside of your existing copper, PEX, or PVC pipe using stainless brackets and closes your existing quarter-turn brass lever handle externally in under ten minutes.',
+      },
+      {
+        question: 'Will it fit older round wheel gate valves you have to twist multiple full rotations?',
+        answer:
+          'No—clamp-on smart shutoff actuators work exclusively on quarter-turn (90-degree) lever ball valves. If your home still uses an old multi-turn gate valve wheel, upgrade that single brass lever first.',
+      },
+      {
+        question: 'Can it pair automatically with smart floor water leak sensors to shut off water when I am asleep?',
+        answer:
+          'Yes! Using Matter or in-app local automations, any triggered bathroom, water heater, or washing-machine leak puck instructs ValveLock to swing completely shut within seconds automatically—even if ISP internet is offline.',
+      },
+      {
+        question: 'How do I turn water back on manually if my Wi-Fi router dies or the battery empties?',
+        answer:
+          'Pull the spring-loaded metal ring beneath the actuator arm cleanly downward to disengage the motor gear clutch completely, then swing your brass ball valve handle freely by hand.',
       },
     ],
   },

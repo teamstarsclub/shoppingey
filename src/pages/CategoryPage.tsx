@@ -18,8 +18,8 @@ import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { ComparisonTable } from '../components/ComparisonTable';
 import { Link } from '../components/Link';
-import { resolveAssetUrl } from '../utils/router';
 import { ProductImage } from '../components/ProductImage';
+import { ResponsivePicture } from '../components/ResponsivePicture';
 import { SchemaMarkup } from '../components/SchemaMarkup';
 import { SEOHead } from '../components/SEOHead';
 import { StarRating } from '../components/StarRating';
@@ -205,7 +205,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                     <ProductImage
                       src={review.image}
                       alt={review.imageAlt}
-                      priority={true}
+                      priority={idx === 0}
                       className="group-hover:scale-[1.03]"
                     />
                   </Link>
@@ -344,13 +344,12 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                   to={`/category/${other.slug}`}
                   className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-4 flex items-center gap-3.5 hover:border-[#D1D5DB] dark:hover:border-[#3A4A5C] hover:shadow-sm transition-all group"
                 >
-                  <img
-                    src={resolveAssetUrl(other.featuredImage)}
+                  <ResponsivePicture
+                    src={other.featuredImage}
                     alt={other.name}
                     width={64}
                     height={48}
-                    loading="lazy"
-                    referrerPolicy="no-referrer"
+                    sizes="64px"
                     className="w-16 h-12 object-contain bg-white dark:bg-[#F3F4F6] border border-[#F3F4F6] dark:border-[#283442] rounded p-0.5 shrink-0"
                   />
                   <div className="min-w-0 flex-1">

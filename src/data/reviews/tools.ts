@@ -2978,10 +2978,10 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
           'When switching between fine scroll teeth and aggressive framing blades, flipping the spring lever fires hot blades clean away from bare thumbs.',
         ],
         inlineLink: {
-          beforeText: 'For finishing delicate curved wood table profiles with razor-crisp decorative chamfers and flush laminate trims right after cutting shapes with our ',
-          linkText: 'TrimRout 20V Brushless Compact Cordless Palm Wood Router',
-          targetSlug: 'trimrout-20v-brushless-palm-router',
-          afterText: ' turns curved furniture blanks genuinely heirloom smooth.',
+          beforeText: 'For scanning hidden subfloor joists, radiant heat tubing & exterior wall insulation gaps safely ahead of interior cutout work using our ',
+          linkText: 'ThermalScan Pro 256x192 Infrared Thermal Imaging Camera',
+          targetSlug: 'thermalscan-infrared-thermal-imaging-camera',
+          afterText: ' prevents costly accidental pipe or wire strikes behind drywall.',
         },
       },
       {
@@ -3198,8 +3198,8 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'griplock-ratcheting-combo-wrench-set',
-        reason: 'Tunes router table fence locking hardware fast right beside precision 1/4-inch collet setup wrenches.',
+        slug: 'thermalscan-infrared-thermal-imaging-camera',
+        reason: 'Reveals hidden drywall wiring runs and radiant floor tubing temperature lines clearly ahead of woodworking mortises.',
       },
       {
         slug: 'chefforge-12cup-food-processor',
@@ -3230,6 +3230,168 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Can I turn speeds low enough for plastics or acrylic edge trimming without melting chips?',
         answer:
           'Yes! Rolling the top numbered speed dial down to Setting 1–2 drops RPM calmly around 10,000–13,000 RPM so acrylic Plexiglas slices cleanly instead of gumming melted beads onto cutters.',
+      },
+    ],
+  },
+  {
+    slug: 'thermalscan-infrared-thermal-imaging-camera',
+    categorySlug: 'tools',
+    asin: 'B0P5T9R2IR',
+    productName: 'ThermalScan Pro 256x192 Handheld Infrared Thermal Imaging Camera',
+    reviewTitle:
+      'ThermalScan Infrared Camera Review (2026): 256x192 IR Resolution & Wall Drafts',
+    metaDescription:
+      'Hands-on ThermalScan 256x192 Thermal Camera review: tested wall insulation draft precision, roof moisture sensitivity, macro sharpness & battery life.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Premium',
+    rating: 4.9,
+    scoreOutOf10: 9.7,
+    author: {
+      name: 'David Kowalski',
+      role: 'Workshop & Power Tools Editor',
+    },
+    lastUpdated: '2026-12-11',
+    image: '/src/assets/images/thermal_imaging_camera_1796999033513.jpg',
+    imageAlt:
+      'ThermalScan Pro rugged matte charcoal and burnt-orange handheld pistol-grip 256x192 infrared thermal imaging camera displaying live orange-blue hot pipe heat signatures on LCD screen',
+    detailZoomOrigin: '50% 44%',
+    dimensionsSummary: {
+      width: '3.6 in',
+      height: '9.4 in',
+      depth: '4.1 in',
+      weight: '1.15 lbs',
+      callouts: [
+        'True 256x192 native vanadium oxide (VOx) IR sensor + 25Hz silky smooth refresh reveals wall studs & cold air leaks sharply',
+        'High <40mK thermal sensitivity spots subtle damp roof ceiling stains, hot breaker lugs & radiant floor pipe runs immediately',
+        'Visual + Thermal edge-fusion overlay + built-in 32GB snap memory & 11-hour USB-C rechargeable lithium pack',
+      ],
+    },
+    quickVerdict:
+      'Turns invisible basement air drafts, missing attic batt insulation, overloaded electrical breaker lugs, and slow behind-tile plumbing drips sharply legible instantly—packing true crisp 256x192 25Hz thermal clarity into a rubberized drop-proof diagnostic gun without smartphone dongle headaches.',
+    highlights: [
+      'True native 256x192 infrared resolution (49,152 temperature pixels) delivers over 4x crisper detail than cheap blurry 120x90 starters',
+      'Ultra-sensitive <0.04°C (40mK) NETD sensor picks out wood framing studs cleanly through solid insulated drywall in winter or AC summer',
+      '25Hz smooth video frame rate pans calmly down baseboards and breaker boxes without dizzying slow 9Hz freeze stutters',
+      'Dual visual + thermal fusion edge outline mode prints sharp cabinet/breaker labels cleanly atop raw heat colormaps for easy PDF reports',
+      'Captures instant hi/lo/center auto-tracking temperature targets (-4°F to 1,022°F) onto 32GB onboard storage via trigger pull',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.8,
+      value: 9.5,
+      easeOfUse: 9.7,
+      durability: 9.7,
+    },
+    pros: [
+      'Instantly revealed two uninsulated hollow rim-joist cavities behind finished basement sheetrock invisible to the naked eye',
+      'Exposed a loose hot 20A garage circuit breaker screw running 34°F hotter than neighboring switches during a two-minute panel audit',
+      'Standalone dedicated IPS 3.2-inch gun avoided draining phone batteries or blocking calls while crawling cramped hot attics',
+      '6.6-foot drop rating + IP54 sealed silicone lens cover survived concrete shop knocks and sawdust cleanly',
+    ],
+    cons: [
+      'Reflective shiny bare stainless steel & mirrors bounce ambient room heat artificially—place matte painter’s tape over chrome fittings first for true temp reads',
+      'Infrared heat cameras cannot "X-ray" through solid glass panes (measuring surface window glass reflections rather than objects outdoors)',
+      'Higher initial cost than basic point-and-shoot laser spot temp guns, though vastly superior diagnosing broad wall voids',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Native 256x192 VOx Detector, 25Hz Screen & Rugged Drop Armor',
+        paragraphs: [
+          'Cheap entry-level 96x96 or 120x90 thermal imagers render blurry blocky heat blobs at sloppy 9Hz shutter clicks where spotting whether warmth sits on a plumbing valve or adjacent wall framing feels pure guesswork. ThermalScan packs a true 256x192 vanadium-oxide sensor running fluid 25Hz real-time refresh behind an armored recessed 3.2-inch screen.',
+          'Crucially, keeping battery, display, and processor integrated inside one standalone rubber-bumpered pistol frame prevents tiny fragile phone USB dongles from snapping off inside crawlspaces.',
+        ],
+        inlineLink: {
+          beforeText: 'For milling clean interior wall trim upgrades neatly straight after mapping concealed wall studs and HVAC ducts cleanly behind plaster with our ',
+          linkText: 'TrimRout 20V Brushless Compact Cordless Palm Wood Router',
+          targetSlug: 'trimrout-20v-brushless-palm-router',
+          afterText: ' leaves custom casing woodwork spotless zero surprises.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Wall Draft Diagnostics, Electrical Breaker Heat & Roof Leak Moisture',
+        paragraphs: [
+          'Sweeping basement ceilings, attic kneewalls, and main 200A service panels spotted subtle cool evaporative damp zones around an older shower pan curb and pinned down frosty air-bypass seams around attic pull-down ladders immediately—printing clear side-by-side visible/thermal JPG logs.',
+        ],
+        inlineLink: {
+          beforeText: 'Rolling outside into yards afterward cleanly to tackle wet spring yard trenches & drainage gravel jobs stays effortless on our ',
+          linkText: 'HaulPro 800-lb Steel Mesh Dump Garden Cart',
+          targetSlug: 'haulpro-steel-mesh-dump-garden-cart',
+          afterText: ' hauling soggy grading soil straight past house foundations.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'One-Trigger Photo Logs, Dual Fusion Edges & 11-Hour Charge',
+        paragraphs: [
+          'Flipping between Ironbow, White-Hot, and Rainbow palettes takes one crisp thumb button while adjustable emissivity presets calibrate accurately for brick masonry, black rubber wiring jackets, or bare drywall—all powered eleven solid hours via standard USB-C.',
+        ],
+        inlineLink: {
+          beforeText: 'Tracing subtle icy crawlspace water pipe spots early before adding automated flood defense clamps seamlessly onto mains via our ',
+          linkText: 'ValveLock Smart Wi-Fi Automatic Main Water Shutoff Valve',
+          targetSlug: 'valvelock-smart-water-shutoff-valve',
+          afterText: ' ending burst basement plumbing nightmares permanently.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy ThermalScan Pro if you own a home, renovate older properties, troubleshoot radiant floor hydronics, verify attic insulation rebates, or perform preventive electrical maintenance safely. Skip it only if you solely measure pizza stone or griddle center temperatures (get a simple laser IR spot thermometer).',
+        ],
+        inlineLink: {
+          beforeText: 'Inspecting hot concealed ceiling projector transformers and attic audio media wiring runs cleanly alongside wireless casting gear using our ',
+          linkText: 'AirCast 4K Wireless HDMI Transmitter & Receiver Kit',
+          targetSlug: 'aircast-wireless-hdmi-transmitter-receiver',
+          afterText: ' keeps home theater setups both cool and wire-free.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'IR Sensor Resolution', value: 'True 256 x 192 Native VOx (49,152 Pixels) · 25Hz' },
+      { label: 'Thermal Sensitivity', value: '< 40 mK (0.04°C NETD High-Contrast Detail)' },
+      { label: 'Temperature Span', value: '-4°F to 1,022°F (-20°C to 550°C) · Auto Hi/Lo Cursor' },
+      { label: 'Imaging & Fusion', value: 'Thermal, Visible 2MP, Picture-in-Picture & Edge Fusion' },
+      { label: 'Onboard Storage', value: '32GB Internal Memory (~30,000+ JPG Thermal Audits)' },
+      { label: 'Display & Battery', value: '3.2-In IPS Color Screen · 11-Hr USB-C Li-Ion Pack' },
+      { label: 'Drop & Seal Spec', value: 'IP54 Dust/Splash Resistant · 6.6-Foot Concrete Drop Rated' },
+      { label: 'Size & Weight', value: '9.4 H x 3.6 W x 4.1 D in · 1.15 lbs Rubberized Frame' },
+    ],
+    companions: [
+      {
+        slug: 'griplock-ratcheting-combo-wrench-set',
+        reason: 'Steps straight into mechanical fixes—tightening warm plumbing unions or squeaky radiator valves immediately after scanning hotspots.',
+      },
+      {
+        slug: 'terracycle-electric-countertop-composter',
+        reason: 'Pairs curious everyday home-science tools cleanly between thermal DIY inspections and modern energy-smart appliances.',
+      },
+      {
+        slug: 'loomdrape-linen-blackout-pinch-pleat-curtains',
+        reason: 'Demonstrates visible thermal energy retention gains directly before and after hanging insulated blackout window drapes.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can this handheld infrared thermal camera actually see water leaks hidden behind drywall?',
+        answer:
+          'Yes! While no IR camera shoots X-rays literally through solid wood, active cold water evaporation cools wet gypsum sheetrock noticeably by 2–8°F below dry drywall—showing up unmistakably dark blue/purple on screen without tearing holes first.',
+      },
+      {
+        question: 'Why does a 256x192 thermal camera matter so much more than cheaper 96x96 budget models?',
+        answer:
+          'A 256x192 detector captures over 49,000 independent thermal pixels per frame (~7x more detail than 96x96!), making individual breaker lugs, tiny radiant floor loops, and window trim gaps crisp enough to diagnose confidently without eye strain.',
+      },
+      {
+        question: 'Can thermal imaging see safely through home double-pane glass windows to count wildlife outside?',
+        answer:
+          'No—ordinary silicate window glass blocks long-wave infrared radiation completely like a solid mirror! Stand outdoors when scanning yard areas, and inspect interior glass seals from inside.',
+      },
+      {
+        question: 'Do I have to carry my phone or pay for monthly app subscriptions to save inspection reports?',
+        answer:
+          'Zero phone or app needed! Every crisp dual-fusion thermal + visible snapshot writes cleanly onto the 32GB built-in flash chip—plug any USB-C cable into Mac or Windows computers to drop photos straight into PDF reports.',
       },
     ],
   },

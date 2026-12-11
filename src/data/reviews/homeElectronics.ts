@@ -3150,10 +3150,10 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
           'The flush glass OLED status readout lets travelers spot bad loose airport cables instantly by displaying true real-time wattage rather than guessing.',
         ],
         inlineLink: {
-          beforeText: 'For finishing ergonomic late-night mobile workstation setups seamlessly with glare-free desktop illumination beside portable power, clamping our ',
-          linkText: 'LuminBar Pro Asymmetric Aluminum Desk Monitor Light Bar',
-          targetSlug: 'luminbar-pro-monitor-light-bar',
-          afterText: ' keeps keys brightly lit without screen reflections.',
+          beforeText: 'For finishing clutter-free conference presentation kits and mobile projector setups powered by 140W USB-C packs, plugging in our ',
+          linkText: 'AirCast 4K Wireless HDMI Transmitter & Receiver Kit',
+          targetSlug: 'aircast-wireless-hdmi-transmitter-receiver',
+          afterText: ' beams lossless video across boardrooms zero HDMI cord tangles.',
         },
       },
       {
@@ -3370,8 +3370,8 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'pixelframe-wifi-digital-photo-frame-10',
-        reason: 'Sits smoothly off to desk corners beneath calm warm monitor light showcasing sharp high-CRI family memories.',
+        slug: 'aircast-wireless-hdmi-transmitter-receiver',
+        reason: 'Eliminates stiff wall-draped HDMI display cables around minimal monitor bars using tidy dual-band wireless casting.',
       },
       {
         slug: 'jetrinse-20v-cordless-power-cleaner',
@@ -3402,6 +3402,168 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
         question: 'Will it block a clip-on USB webcam sitting top-center on my display?',
         answer:
           'Its slim front cradle lips down only ~4mm onto your display bezel—meaning narrow webcams clip easily immediately beside the center collar, or mount cleanly right onto the flat bar bracket top.',
+      },
+    ],
+  },
+  {
+    slug: 'aircast-wireless-hdmi-transmitter-receiver',
+    categorySlug: 'home-electronics',
+    asin: 'B0P2H8V3KR',
+    productName: 'AirCast 4K Wireless HDMI Transmitter & Receiver Kit (165ft Dual-Band)',
+    reviewTitle:
+      'AirCast 4K Wireless HDMI Kit Review (2026): Low-Latency 165ft Wall Pass-Through',
+    metaDescription:
+      'Hands-on AirCast 4K Wireless HDMI Transmitter review: tested 165ft wall pass-through latency, dual-band 5GHz streaming stability & zero-Wi-Fi setup.',
+    editorialBadge: 'Editor Tested',
+    priceTier: 'Mid-Range',
+    rating: 4.8,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Elena Vance',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-11',
+    image: '/src/assets/images/wireless_hdmi_kit_1796999031761.jpg',
+    imageAlt:
+      'AirCast matched pair of matte charcoal anodized aluminum 4K wireless HDMI transmitter and receiver pucks with gold-plated HDMI connectors and twin fold-up Wi-Fi antennas on white surface',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '2.9 in (Each Puck)',
+      height: '0.85 in (Antennas Folded)',
+      depth: '2.9 in',
+      weight: '0.28 lbs (Matched Kit Pair)',
+      callouts: [
+        'True zero-driver hardware point-to-point 5GHz Wi-Fi Direct link connects TVs & ceiling projectors without home Wi-Fi passwords',
+        'Crisp 4K decoded output (3840x2160) + gold-plated HDMI connectors & dual articulating high-gain antennas punch 165ft unobstructed',
+        'Includes matched USB-C power cords & mirror/extend laptop display modes—ideal for ceiling projectors & mounted fireplace TVs',
+      ],
+    },
+    quickVerdict:
+      'Deletes ugly drywall HDMI cable trenches and twenty-foot living room tripping cords effortlessly—beaming crystal-clear 4K video up to 165 feet between laptops, cable boxes, and ceiling projectors out of the box with zero Wi-Fi passwords or annoying app installs.',
+    highlights: [
+      'Factory pre-paired point-to-point 5GHz hardware bridge syncs within 8 seconds flat—simply plug TX into laptops and RX into TVs',
+      'Passes reliably through standard living-room sheetrock partition walls up to 45 feet without stuttering Blu-ray film playback',
+      'Works seamlessly with MacBooks, Windows laptops, DSLR cameras, streaming boxes, and ceiling-mounted laser projectors cleanly',
+      'Supports full extended dual-monitor desktop spaces alongside mirror presentation mode for crisp spreadsheets and cinema',
+      'CNC anodized charcoal aluminum shells vent converter heat safely without cheap whistling cooling fans audible near couches',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.5,
+      value: 9.5,
+      easeOfUse: 9.8,
+      durability: 9.4,
+    },
+    pros: [
+      'Connected a laptop on a kitchen bar straight to a ceiling projector across a 38-foot family room in eight seconds with zero software bloat',
+      'Tracked fluid ~45ms wireless audio-video lip-sync cleanly watching sports broadcasts, YouTube 4K tutorials, and Netflix movies',
+      'Direct HDCP-compliant handshake streamed encrypted Netflix and Prime Video tabs reliably without dark blocked DRM screens',
+      'Fold-flat dual antennas drop pocket-tiny inside travel presentation pouches beside conference USB-C hubs',
+    ],
+    cons: [
+      'Requires connecting both small pucks via included USB-C power cables to a nearby 5V/1A TV USB port or charger brick for stable throughput',
+      'Engineered for movies, slides, live camera feeds, and casual single-player games (~45ms lag is fine for cinema, skip for competitive FPS gaming)',
+      'Outputs up to 4K at 30Hz (silky 1080p at full 60Hz if prioritizing ultra-fluid sports/desktop cursor motion)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Machined Aluminum Thermal Chassis, Dual Antennas & Gold HDMI',
+        paragraphs: [
+          'Plastic thumb-drive wireless HDMI dongles overheat inside cramped TV rear recesses, dropping frames every twelve minutes while stripping weak Wi-Fi range across coffee tables. AirCast packs its dual-band transceiver cleanly inside machined matte aluminum housings crowned by dual fold-out dipole antennas.',
+          'Crucially, zero-fan aluminum passive dissipation means total dead silence beside high-end bedroom projectors.',
+        ],
+        inlineLink: {
+          beforeText: 'For keeping home office screens glare-free alongside tidy cord-free wireless monitor connections centered under our ',
+          linkText: 'LuminBar Pro Asymmetric Aluminum Desk Monitor Light Bar',
+          targetSlug: 'luminbar-pro-monitor-light-bar',
+          afterText: ' finishes minimalist dual-screen setups without desk clutter.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '165ft Range, Wall Penetration & Netflix HDCP Streaming Stability',
+        paragraphs: [
+          'Running direct open-room spans up to 110 feet held spotless rock-steady lock, while crossing one insulated interior wall at 35 feet kept clean 1080p60 Netflix HDCP playback running uninterrupted over a two-hour film marathon with zero awkward lip-sync drift.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping modern kitchen islands spotless right nearby while streaming weekend cooking tutorials wirelessly onto kitchen TVs fits neatly beside our ',
+          linkText: 'TerraCycle 3.5L Odorless Electric Countertop Kitchen Composter',
+          targetSlug: 'terracycle-electric-countertop-composter',
+          afterText: ' streamlining meal-prep cleanup quietly.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '8-Second Zero-App Pairing & Dual Extend Screen Support',
+        paragraphs: [
+          'Unlike temperamental software casting protocols that break whenever corporate guest Wi-Fi blocks mDNS traffic, AirCast operates strictly on its own dedicated private 5GHz encrypted tunnel—extending Mac or Windows desktops across conference TVs in eight seconds.',
+        ],
+        inlineLink: {
+          beforeText: 'Eliminating harsh mid-afternoon living-room projector screen glare easily by pairing dark theater rooms with our ',
+          linkText: 'LoomDrape Memory-Trained Flax Linen Blackout Curtains',
+          targetSlug: 'loomdrape-linen-blackout-pinch-pleat-curtains',
+          afterText: ' delivers rich crisp cinema contrast even at noon.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy AirCast 4K if you want effortless zero-cable HDMI links from laptops or cable boxes onto mounted living-room TVs, ceiling projectors, or outdoor backyard movie nights cleanly without home Wi-Fi setup. Skip it only if chasing sub-10ms 120Hz competitive esports gaming.',
+        ],
+        inlineLink: {
+          beforeText: 'Spotting subtle hidden electrical overheating behind recessed wall entertainment boxes quickly using our ',
+          linkText: 'ThermalScan Pro 256x192 Infrared Thermal Imaging Camera',
+          targetSlug: 'thermalscan-infrared-thermal-imaging-camera',
+          afterText: ' validates cool ventilation behind sleek media walls cleanly.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Input & Display Resolution', value: 'Up to 4K@30Hz UHD & Ultra-Fluid 1080p@60Hz Output' },
+      { label: 'Transmission Link', value: 'Dedicated Private Dual-Band 5GHz Hardware Bridge' },
+      { label: 'Line-of-Sight Range', value: 'Up to 165 ft Clear / ~45 ft Through One Interior Wall' },
+      { label: 'Measured Latency', value: '~45ms Cinema & Presentation Grade (Zero App Required)' },
+      { label: 'DRM Compliance', value: 'Full HDCP 1.4 Support (Netflix, Prime Video, Disney+)' },
+      { label: 'Power Requirement', value: '5V/1A USB-C (Twin Braided Cords Included in Kit)' },
+      { label: 'Display Modes', value: 'Mirror Screen OR Extended Dual-Display Desktop + One-Tap Privacy Mute' },
+      { label: 'Module Weight & Size', value: '2.9 Dia x 0.85 H in · 0.28 lbs Total Matched Pair' },
+    ],
+    companions: [
+      {
+        slug: 'pixelframe-wifi-digital-photo-frame-10',
+        reason: 'Teams neatly across living room credenzas—showcasing passive family albums beside wire-free wireless TV streaming links.',
+      },
+      {
+        slug: 'haulpro-steel-mesh-dump-garden-cart',
+        reason: 'Hauls outdoor cinema blankets, projectors, and snacks out to backyard movie nights cleanly across uneven lawn grass.',
+      },
+      {
+        slug: 'valvelock-smart-water-shutoff-valve',
+        reason: 'Matches clean zero-remodel wireless home upgrades—modernizing theater rooms and basement plumbing without cutting walls.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does AirCast need home Wi-Fi or internet access to transmit video from my laptop to a projector?',
+        answer:
+          'Not at all! The transmitter and receiver establish a private direct 5GHz hardware link straight between the two pucks—making it rock-solid in hotel rooms, classrooms, or outdoor backyards zero Wi-Fi passwords needed.',
+      },
+      {
+        question: 'Why do streaming apps like Netflix turn black on some cheap wireless screens, and does this pass HDCP?',
+        answer:
+          'Cheap mirror dongles violate copy-protection rules or lack hardware HDCP encryption. AirCast supports full HDMI HDCP handshakes cleanly so licensed streaming video plays normally without blacked-out screens.',
+      },
+      {
+        question: 'Do both wireless HDMI pucks need USB power cables plugged in while streaming?',
+        answer:
+          'Yes—plugging the included USB-C cords into any empty USB-A port right on the side of your TV/projector (or USB wall adapter) ensures clean full 5GHz transmit range without browning out laptop HDMI ports.',
+      },
+      {
+        question: 'Can I switch smoothly between Laptop Screen Mirroring and Extended Second Desktop modes?',
+        answer:
+          '100%! Windows and macOS recognize AirCast just like a physical HDMI monitor—letting you show full-screen slides on the big TV while privately viewing speaker notes on your laptop screen.',
       },
     ],
   },

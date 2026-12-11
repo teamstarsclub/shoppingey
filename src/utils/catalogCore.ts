@@ -164,6 +164,14 @@ export const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0N4C9M3PL: 'Height Adjustable Walnut Brass Jar Candle Warmer Lamp',
   B0N5R7T3KM: '20V Brushless Compact Cordless Palm Wood Router Kit',
   B0N6J4R9MP: '20V 600 PSI Brushless Cordless Portable Power Cleaner',
+
+  // New R22 Expansion Across All 6 Departments
+  B0P1W4N7KT: 'Clamp On Smart Wi-Fi Automatic Water Main Shutoff Valve',
+  B0P2H8V3KR: '4K Wireless HDMI Transmitter and Receiver Extender Kit',
+  B0P3C5L9MT: 'Electric Countertop Kitchen Food Waste Composter Odorless',
+  B0P4D6K8LN: 'Memory Trained Pinch Pleat Linen 100% Blackout Curtains',
+  B0P5T9R2IR: '256x192 Handheld Infrared Thermal Imaging Camera Home',
+  B0P6G3M8WD: '800lb Steel Mesh Dump Garden Cart 10 Inch Flat Free Tires',
 };
 
 export function resolveAmazonSearchQueryCore(

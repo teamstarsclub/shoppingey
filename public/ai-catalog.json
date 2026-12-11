@@ -8,49 +8,49 @@
     "llmsTxtUrl": "https://www.shoppingey.com/llms.txt",
     "sitemapUrl": "https://www.shoppingey.com/sitemap.xml"
   },
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "categories": [
     {
       "slug": "home-tech",
       "name": "Home & Tech",
       "url": "https://www.shoppingey.com/category/home-tech",
       "description": "Independent Amazon Home & Tech product reviews tested for reliability, app latency, local storage, and long-term value at Shoppingey.com.",
-      "reviewCount": 21
+      "reviewCount": 22
     },
     {
       "slug": "home-electronics",
       "name": "Home Electronics",
       "url": "https://www.shoppingey.com/category/home-electronics",
       "description": "Independent Amazon Home Electronics reviews testing Dolby Atmos soundbars, 4K streamers, projectors, ANC headphones, and GaN USB-C chargers.",
-      "reviewCount": 21
+      "reviewCount": 22
     },
     {
       "slug": "home-kitchen",
       "name": "Home & Kitchen",
       "url": "https://www.shoppingey.com/category/home-kitchen",
       "description": "Hands-on Amazon Home & Kitchen appliance reviews covering cooking performance, build quality, cleanup ease, and real durability.",
-      "reviewCount": 21
+      "reviewCount": 22
     },
     {
       "slug": "home-decor",
       "name": "Home Decor",
       "url": "https://www.shoppingey.com/category/home-decor",
       "description": "Honest Amazon Home Decor reviews evaluating lighting quality, finish durability, materials, and room-ready design at Shoppingey.com.",
-      "reviewCount": 21
+      "reviewCount": 22
     },
     {
       "slug": "tools",
       "name": "Tools",
       "url": "https://www.shoppingey.com/category/tools",
       "description": "Bench-tested Amazon Tools reviews covering cordless drills, torque output, ergonomics, and battery endurance by Shoppingey.com editors.",
-      "reviewCount": 21
+      "reviewCount": 22
     },
     {
       "slug": "gardening-gadgets",
       "name": "Gardening Gadgets",
       "url": "https://www.shoppingey.com/category/gardening-gadgets",
       "description": "Field-tested Amazon Gardening Gadgets reviews for smart watering timers, leakproof brass valves, and outdoor durability at Shoppingey.com.",
-      "reviewCount": 21
+      "reviewCount": 22
     }
   ],
   "reviews": [
@@ -1206,6 +1206,17 @@
           ]
         },
         {
+          "slug": "valvelock-smart-water-shutoff-valve",
+          "url": "https://www.shoppingey.com/review/valvelock-smart-water-shutoff-valve",
+          "relevanceScore": 95.72,
+          "sharedTopics": [
+            "Wi-Fi",
+            "Built-In",
+            "and",
+            "Smart"
+          ]
+        },
+        {
           "slug": "meshcore-wifi-6e-triband-router-system",
           "url": "https://www.shoppingey.com/review/meshcore-wifi-6e-triband-router-system",
           "relevanceScore": 91.62,
@@ -1214,17 +1225,6 @@
             "Wi-Fi",
             "smart",
             "GHz"
-          ]
-        },
-        {
-          "slug": "auravision-2k-smart-wifi-video-doorbell",
-          "url": "https://www.shoppingey.com/review/auravision-2k-smart-wifi-video-doorbell",
-          "relevanceScore": 86.56,
-          "sharedTopics": [
-            "Wi-Fi",
-            "and",
-            "Smart",
-            "Battery"
           ]
         }
       ]
@@ -1585,6 +1585,17 @@
       ],
       "relatedSameCategory": [
         {
+          "slug": "valvelock-smart-water-shutoff-valve",
+          "url": "https://www.shoppingey.com/review/valvelock-smart-water-shutoff-valve",
+          "relevanceScore": 140.72,
+          "sharedTopics": [
+            "Wi-Fi",
+            "Water",
+            "and",
+            "Smart"
+          ]
+        },
+        {
           "slug": "safegrid-smart-garage-door-controller",
           "url": "https://www.shoppingey.com/review/safegrid-smart-garage-door-controller",
           "relevanceScore": 128.56,
@@ -1604,17 +1615,6 @@
             "and",
             "sensor",
             "Alerts"
-          ]
-        },
-        {
-          "slug": "aeroshade-smart-curtain-robot-opener",
-          "url": "https://www.shoppingey.com/review/aeroshade-smart-curtain-robot-opener",
-          "relevanceScore": 104.56,
-          "sharedTopics": [
-            "Sensors",
-            "and",
-            "lbs",
-            "Smart"
           ]
         }
       ]
@@ -1737,14 +1737,14 @@
           ]
         },
         {
-          "slug": "pawserve-smart-wifi-automatic-pet-feeder",
-          "url": "https://www.shoppingey.com/review/pawserve-smart-wifi-automatic-pet-feeder",
-          "relevanceScore": 66.66,
+          "slug": "valvelock-smart-water-shutoff-valve",
+          "url": "https://www.shoppingey.com/review/valvelock-smart-water-shutoff-valve",
+          "relevanceScore": 69.72,
           "sharedTopics": [
             "and",
-            "Sealed",
-            "Pet",
-            "Night"
+            "Matter",
+            "brushless",
+            "Sealed"
           ]
         }
       ]
@@ -2116,6 +2116,17 @@
           ]
         },
         {
+          "slug": "valvelock-smart-water-shutoff-valve",
+          "url": "https://www.shoppingey.com/review/valvelock-smart-water-shutoff-valve",
+          "relevanceScore": 113.72,
+          "sharedTopics": [
+            "Wi-Fi",
+            "Smart",
+            "Matter",
+            "sensor"
+          ]
+        },
+        {
           "slug": "aeroshade-smart-curtain-robot-opener",
           "url": "https://www.shoppingey.com/review/aeroshade-smart-curtain-robot-opener",
           "relevanceScore": 111.56,
@@ -2124,17 +2135,6 @@
             "and",
             "Opener",
             "Smart"
-          ]
-        },
-        {
-          "slug": "pulseswitch-smart-motion-wall-switch",
-          "url": "https://www.shoppingey.com/review/pulseswitch-smart-motion-wall-switch",
-          "relevanceScore": 108.56,
-          "sharedTopics": [
-            "Apple",
-            "Sensors",
-            "Smart",
-            "Alexa"
           ]
         }
       ]
@@ -2517,14 +2517,14 @@
           ]
         },
         {
-          "slug": "pawserve-smart-wifi-automatic-pet-feeder",
-          "url": "https://www.shoppingey.com/review/pawserve-smart-wifi-automatic-pet-feeder",
-          "relevanceScore": 86.66,
+          "slug": "valvelock-smart-water-shutoff-valve",
+          "url": "https://www.shoppingey.com/review/valvelock-smart-water-shutoff-valve",
+          "relevanceScore": 91.72,
           "sharedTopics": [
-            "and",
             "Wi-Fi",
-            "Backup",
-            "Smart"
+            "Smart",
+            "and",
+            "Battery"
           ]
         }
       ]
@@ -2755,6 +2755,17 @@
       ],
       "relatedSameCategory": [
         {
+          "slug": "valvelock-smart-water-shutoff-valve",
+          "url": "https://www.shoppingey.com/review/valvelock-smart-water-shutoff-valve",
+          "relevanceScore": 134.72,
+          "sharedTopics": [
+            "Matter",
+            "Smart",
+            "and",
+            "lbs"
+          ]
+        },
+        {
           "slug": "safegrid-smart-garage-door-controller",
           "url": "https://www.shoppingey.com/review/safegrid-smart-garage-door-controller",
           "relevanceScore": 111.56,
@@ -2774,17 +2785,6 @@
             "lbs",
             "Battery",
             "Per"
-          ]
-        },
-        {
-          "slug": "aquaguard-smart-wifi-water-leak-detector-kit",
-          "url": "https://www.shoppingey.com/review/aquaguard-smart-wifi-water-leak-detector-kit",
-          "relevanceScore": 104.56,
-          "sharedTopics": [
-            "Sensors",
-            "and",
-            "lbs",
-            "Smart"
           ]
         }
       ]
@@ -3145,6 +3145,17 @@
       ],
       "relatedSameCategory": [
         {
+          "slug": "valvelock-smart-water-shutoff-valve",
+          "url": "https://www.shoppingey.com/review/valvelock-smart-water-shutoff-valve",
+          "relevanceScore": 119.72,
+          "sharedTopics": [
+            "Wi-Fi",
+            "Stainless",
+            "Backup",
+            "Smart"
+          ]
+        },
+        {
           "slug": "mistopure-smart-wifi-humidifier-6l",
           "url": "https://www.shoppingey.com/review/mistopure-smart-wifi-humidifier-6l",
           "relevanceScore": 108.72,
@@ -3153,17 +3164,6 @@
             "Wi-Fi",
             "Dual",
             "Smart"
-          ]
-        },
-        {
-          "slug": "corebalance-smart-wifi-body-scale",
-          "url": "https://www.shoppingey.com/review/corebalance-smart-wifi-body-scale",
-          "relevanceScore": 103.66,
-          "sharedTopics": [
-            "Wi-Fi",
-            "and",
-            "USB-C",
-            "Battery"
           ]
         },
         {
@@ -3286,6 +3286,17 @@
           ]
         },
         {
+          "slug": "valvelock-smart-water-shutoff-valve",
+          "url": "https://www.shoppingey.com/review/valvelock-smart-water-shutoff-valve",
+          "relevanceScore": 112.72,
+          "sharedTopics": [
+            "Wi-Fi",
+            "Battery",
+            "Smart",
+            "and"
+          ]
+        },
+        {
           "slug": "aeroshade-smart-curtain-robot-opener",
           "url": "https://www.shoppingey.com/review/aeroshade-smart-curtain-robot-opener",
           "relevanceScore": 107.56,
@@ -3295,16 +3306,135 @@
             "Battery",
             "Per"
           ]
+        }
+      ]
+    },
+    {
+      "slug": "valvelock-smart-water-shutoff-valve",
+      "url": "https://www.shoppingey.com/review/valvelock-smart-water-shutoff-valve",
+      "asin": "B0P1W4N7KT",
+      "categorySlug": "home-tech",
+      "productName": "ValveLock Pro Smart Wi-Fi Automatic Main Water Shutoff Valve Actuator",
+      "reviewTitle": "ValveLock Smart Water Shutoff Review (2026): Clamp-On Automatic Ball Valve Leak Stop",
+      "editorialBadge": "Shoppingey Top Pick",
+      "priceTier": "Mid-Range",
+      "rating": 4.9,
+      "scoreOutOf10": 9.6,
+      "criteriaScores": {
+        "buildQuality": 9.7,
+        "performance": 9.6,
+        "value": 9.5,
+        "easeOfUse": 9.6,
+        "durability": 9.6
+      },
+      "lastUpdated": "2026-12-11",
+      "author": {
+        "name": "Marcus Halvorsen",
+        "role": "Senior Home Tech Editor"
+      },
+      "quickVerdict": "Turns any standard basement quarter-turn main shutoff lever into an automatic whole-home flood guard in ten minutes without calling a plumber—delivering crisp brushless gear torque, Matter-native leak automation, and instant smartphone shutoff from anywhere.",
+      "highlights": [
+        "No pipe cutting, soldering, or municipal water shutoff required—heavy 304 stainless dual clamps cinch tight around existing copper or PEX mains",
+        "Delivers 65 kg-cm peak rotational torque, smoothly closing stubborn older brass quarter-turn ball valves without stripping nylon teeth",
+        "Local-LAN Matter compatibility pairs directly with under-sink leak pucks so water mains close automatically inside five seconds of a drip alert",
+        "Onboard manual pull-ring clutch pin pops loose smoothly so homeowners can still twist the brass lever by hand during dead-power maintenance",
+        "IP66 gasketed motor housing shrugs off damp basement crawlspace condensation, utility closet splashes, and mechanical water-heater drips"
+      ],
+      "pros": [
+        "Installed cleanly over a 3/4-inch copper main line in nine minutes using just a regular Phillips screwdriver and included slotted pipe saddle",
+        "Maintained rock-steady closure force closing an aged four-year-old brass main valve cleanly inside 4.2 seconds across 50 test cycles",
+        "Local Matter automation closed the water supply in under six seconds after wetting a laundry-room smart leak sensor even with cloud internet unplugged",
+        "Built-in 24-hour LiFePO4 reserve cell finished scheduled shutoff commands reliably even when main basement breaker circuits tripped"
+      ],
+      "cons": [
+        "Built strictly for quarter-turn lever ball valves (older multi-spin round gate wheel valves must be swapped to modern ball valves first)",
+        "Verify 4.5 inches clearance straight above the copper valve stem before clamping inside cramped recessed drywall access boxes",
+        "Runs on 2.4GHz Wi-Fi / Matter rather than 5GHz-only bands for maximum basement wall penetration reach"
+      ],
+      "specs": [
+        {
+          "label": "Pipe Fitment",
+          "value": "1/2\", 3/4\" & 1\" Copper, PEX or PVC Quarter-Turn Ball Valves"
+        },
+        {
+          "label": "Actuator Output Torque",
+          "value": "65 kg-cm Hardened Metal Worm-Gear · 4.2s 90° Swing"
+        },
+        {
+          "label": "Smart Connectivity",
+          "value": "Matter 1.3 + 2.4GHz Wi-Fi (Apple Home, Alexa, Google)"
+        },
+        {
+          "label": "Clamp Hardware",
+          "value": "Heavy 304 Stainless Steel U-Clamps + Non-Slip Pads"
+        },
+        {
+          "label": "Outage Battery Backup",
+          "value": "Built-In LiFePO4 Cell (24-Hr Emergency Close Reserve)"
+        },
+        {
+          "label": "Manual Override",
+          "value": "Bottom Quick-Pull Clutch Ring + Top Open/Close Button"
+        },
+        {
+          "label": "Enclosure Rating",
+          "value": "IP66 Waterproof Sealed Chassis (-4°F to 140°F)"
+        },
+        {
+          "label": "Dimensions & Weight",
+          "value": "4.8 W x 3.6 D x 5.1 H in · 2.15 lbs Installed"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do I have to cut my main copper water pipe or call a plumber to install ValveLock Pro?",
+          "answer": "Never! ValveLock clamps directly around the outside of your existing copper, PEX, or PVC pipe using stainless brackets and closes your existing quarter-turn brass lever handle externally in under ten minutes."
+        },
+        {
+          "question": "Will it fit older round wheel gate valves you have to twist multiple full rotations?",
+          "answer": "No—clamp-on smart shutoff actuators work exclusively on quarter-turn (90-degree) lever ball valves. If your home still uses an old multi-turn gate valve wheel, upgrade that single brass lever first."
+        },
+        {
+          "question": "Can it pair automatically with smart floor water leak sensors to shut off water when I am asleep?",
+          "answer": "Yes! Using Matter or in-app local automations, any triggered bathroom, water heater, or washing-machine leak puck instructs ValveLock to swing completely shut within seconds automatically—even if ISP internet is offline."
+        },
+        {
+          "question": "How do I turn water back on manually if my Wi-Fi router dies or the battery empties?",
+          "answer": "Pull the spring-loaded metal ring beneath the actuator arm cleanly downward to disengage the motor gear clutch completely, then swing your brass ball valve handle freely by hand."
+        }
+      ],
+      "relatedSameCategory": [
+        {
+          "slug": "aquaguard-smart-wifi-water-leak-detector-kit",
+          "url": "https://www.shoppingey.com/review/aquaguard-smart-wifi-water-leak-detector-kit",
+          "relevanceScore": 140.56,
+          "sharedTopics": [
+            "Wi-Fi",
+            "Water",
+            "and",
+            "Smart"
+          ]
+        },
+        {
+          "slug": "aeroshade-smart-curtain-robot-opener",
+          "url": "https://www.shoppingey.com/review/aeroshade-smart-curtain-robot-opener",
+          "relevanceScore": 134.56,
+          "sharedTopics": [
+            "Matter",
+            "Smart",
+            "and",
+            "lbs"
+          ]
         },
         {
           "slug": "pawserve-smart-wifi-automatic-pet-feeder",
           "url": "https://www.shoppingey.com/review/pawserve-smart-wifi-automatic-pet-feeder",
-          "relevanceScore": 101.66,
+          "relevanceScore": 117.66,
           "sharedTopics": [
             "Wi-Fi",
-            "and",
-            "USB-C",
-            "battery"
+            "Stainless",
+            "Backup",
+            "Smart"
           ]
         }
       ]
@@ -3546,6 +3676,17 @@
           ]
         },
         {
+          "slug": "aircast-wireless-hdmi-transmitter-receiver",
+          "url": "https://www.shoppingey.com/review/aircast-wireless-hdmi-transmitter-receiver",
+          "relevanceScore": 117.62,
+          "sharedTopics": [
+            "and",
+            "projectors",
+            "4K",
+            "ceiling"
+          ]
+        },
+        {
           "slug": "crispview-16inch-2k-portable-usb-c-monitor",
           "url": "https://www.shoppingey.com/review/crispview-16inch-2k-portable-usb-c-monitor",
           "relevanceScore": 116.62,
@@ -3554,17 +3695,6 @@
             "USB-C",
             "Aluminum",
             "1080p"
-          ]
-        },
-        {
-          "slug": "cinecast-4k-streaming-media-player-box",
-          "url": "https://www.shoppingey.com/review/cinecast-4k-streaming-media-player-box",
-          "relevanceScore": 101.66,
-          "sharedTopics": [
-            "and",
-            "4K",
-            "Dolby",
-            "Bluetooth"
           ]
         }
       ]
@@ -3806,6 +3936,17 @@
           ]
         },
         {
+          "slug": "aircast-wireless-hdmi-transmitter-receiver",
+          "url": "https://www.shoppingey.com/review/aircast-wireless-hdmi-transmitter-receiver",
+          "relevanceScore": 112.62,
+          "sharedTopics": [
+            "4K",
+            "and",
+            "Wi-Fi",
+            "HDMI"
+          ]
+        },
+        {
           "slug": "soundpulse-dolby-atmos-soundbar-subwoofer",
           "url": "https://www.shoppingey.com/review/soundpulse-dolby-atmos-soundbar-subwoofer",
           "relevanceScore": 104.72,
@@ -3814,17 +3955,6 @@
             "and",
             "Atmos",
             "HDMI"
-          ]
-        },
-        {
-          "slug": "cinelux-4k-laser-ultra-short-throw-bar",
-          "url": "https://www.shoppingey.com/review/cinelux-4k-laser-ultra-short-throw-bar",
-          "relevanceScore": 101.72,
-          "sharedTopics": [
-            "4K",
-            "and",
-            "HDR10",
-            "Dolby"
           ]
         }
       ]
@@ -4207,14 +4337,14 @@
           ]
         },
         {
-          "slug": "lumebeam-1080p-portable-smart-projector",
-          "url": "https://www.shoppingey.com/review/lumebeam-1080p-portable-smart-projector",
-          "relevanceScore": 116.56,
+          "slug": "aircast-wireless-hdmi-transmitter-receiver",
+          "url": "https://www.shoppingey.com/review/aircast-wireless-hdmi-transmitter-receiver",
+          "relevanceScore": 119.62,
           "sharedTopics": [
             "and",
+            "Laptop",
             "USB-C",
-            "Aluminum",
-            "1080p"
+            "Aluminum"
           ]
         }
       ]
@@ -4456,6 +4586,17 @@
           ]
         },
         {
+          "slug": "aircast-wireless-hdmi-transmitter-receiver",
+          "url": "https://www.shoppingey.com/review/aircast-wireless-hdmi-transmitter-receiver",
+          "relevanceScore": 127.62,
+          "sharedTopics": [
+            "4K",
+            "and",
+            "HDMI",
+            "projectors"
+          ]
+        },
+        {
           "slug": "soundpulse-dolby-atmos-soundbar-subwoofer",
           "url": "https://www.shoppingey.com/review/soundpulse-dolby-atmos-soundbar-subwoofer",
           "relevanceScore": 119.72,
@@ -4464,17 +4605,6 @@
             "and",
             "Dolby",
             "eARC"
-          ]
-        },
-        {
-          "slug": "cinecast-4k-streaming-media-player-box",
-          "url": "https://www.shoppingey.com/review/cinecast-4k-streaming-media-player-box",
-          "relevanceScore": 101.66,
-          "sharedTopics": [
-            "4K",
-            "and",
-            "HDR10",
-            "Dolby"
           ]
         }
       ]
@@ -5366,6 +5496,17 @@
           ]
         },
         {
+          "slug": "aircast-wireless-hdmi-transmitter-receiver",
+          "url": "https://www.shoppingey.com/review/aircast-wireless-hdmi-transmitter-receiver",
+          "relevanceScore": 91.62,
+          "sharedTopics": [
+            "and",
+            "Wi-Fi",
+            "Display",
+            "App"
+          ]
+        },
+        {
           "slug": "lumebeam-1080p-portable-smart-projector",
           "url": "https://www.shoppingey.com/review/lumebeam-1080p-portable-smart-projector",
           "relevanceScore": 87.56,
@@ -5374,17 +5515,6 @@
             "Smart",
             "Wi-Fi",
             "bedroom"
-          ]
-        },
-        {
-          "slug": "luminbar-pro-monitor-light-bar",
-          "url": "https://www.shoppingey.com/review/luminbar-pro-monitor-light-bar",
-          "relevanceScore": 86.78,
-          "sharedTopics": [
-            "AND",
-            "Light",
-            "IPS",
-            "display"
           ]
         }
       ]
@@ -6035,6 +6165,136 @@
             "Monitor",
             "and",
             "USB-C"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "aircast-wireless-hdmi-transmitter-receiver",
+      "url": "https://www.shoppingey.com/review/aircast-wireless-hdmi-transmitter-receiver",
+      "asin": "B0P2H8V3KR",
+      "categorySlug": "home-electronics",
+      "productName": "AirCast 4K Wireless HDMI Transmitter & Receiver Kit (165ft Dual-Band)",
+      "reviewTitle": "AirCast 4K Wireless HDMI Kit Review (2026): Low-Latency 165ft Wall Pass-Through",
+      "editorialBadge": "Editor Tested",
+      "priceTier": "Mid-Range",
+      "rating": 4.8,
+      "scoreOutOf10": 9.5,
+      "criteriaScores": {
+        "buildQuality": 9.6,
+        "performance": 9.5,
+        "value": 9.5,
+        "easeOfUse": 9.8,
+        "durability": 9.4
+      },
+      "lastUpdated": "2026-12-11",
+      "author": {
+        "name": "Elena Vance",
+        "role": "Senior Home Tech Editor"
+      },
+      "quickVerdict": "Deletes ugly drywall HDMI cable trenches and twenty-foot living room tripping cords effortlessly—beaming crystal-clear 4K video up to 165 feet between laptops, cable boxes, and ceiling projectors out of the box with zero Wi-Fi passwords or annoying app installs.",
+      "highlights": [
+        "Factory pre-paired point-to-point 5GHz hardware bridge syncs within 8 seconds flat—simply plug TX into laptops and RX into TVs",
+        "Passes reliably through standard living-room sheetrock partition walls up to 45 feet without stuttering Blu-ray film playback",
+        "Works seamlessly with MacBooks, Windows laptops, DSLR cameras, streaming boxes, and ceiling-mounted laser projectors cleanly",
+        "Supports full extended dual-monitor desktop spaces alongside mirror presentation mode for crisp spreadsheets and cinema",
+        "CNC anodized charcoal aluminum shells vent converter heat safely without cheap whistling cooling fans audible near couches"
+      ],
+      "pros": [
+        "Connected a laptop on a kitchen bar straight to a ceiling projector across a 38-foot family room in eight seconds with zero software bloat",
+        "Tracked fluid ~45ms wireless audio-video lip-sync cleanly watching sports broadcasts, YouTube 4K tutorials, and Netflix movies",
+        "Direct HDCP-compliant handshake streamed encrypted Netflix and Prime Video tabs reliably without dark blocked DRM screens",
+        "Fold-flat dual antennas drop pocket-tiny inside travel presentation pouches beside conference USB-C hubs"
+      ],
+      "cons": [
+        "Requires connecting both small pucks via included USB-C power cables to a nearby 5V/1A TV USB port or charger brick for stable throughput",
+        "Engineered for movies, slides, live camera feeds, and casual single-player games (~45ms lag is fine for cinema, skip for competitive FPS gaming)",
+        "Outputs up to 4K at 30Hz (silky 1080p at full 60Hz if prioritizing ultra-fluid sports/desktop cursor motion)"
+      ],
+      "specs": [
+        {
+          "label": "Input & Display Resolution",
+          "value": "Up to 4K@30Hz UHD & Ultra-Fluid 1080p@60Hz Output"
+        },
+        {
+          "label": "Transmission Link",
+          "value": "Dedicated Private Dual-Band 5GHz Hardware Bridge"
+        },
+        {
+          "label": "Line-of-Sight Range",
+          "value": "Up to 165 ft Clear / ~45 ft Through One Interior Wall"
+        },
+        {
+          "label": "Measured Latency",
+          "value": "~45ms Cinema & Presentation Grade (Zero App Required)"
+        },
+        {
+          "label": "DRM Compliance",
+          "value": "Full HDCP 1.4 Support (Netflix, Prime Video, Disney+)"
+        },
+        {
+          "label": "Power Requirement",
+          "value": "5V/1A USB-C (Twin Braided Cords Included in Kit)"
+        },
+        {
+          "label": "Display Modes",
+          "value": "Mirror Screen OR Extended Dual-Display Desktop + One-Tap Privacy Mute"
+        },
+        {
+          "label": "Module Weight & Size",
+          "value": "2.9 Dia x 0.85 H in · 0.28 lbs Total Matched Pair"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does AirCast need home Wi-Fi or internet access to transmit video from my laptop to a projector?",
+          "answer": "Not at all! The transmitter and receiver establish a private direct 5GHz hardware link straight between the two pucks—making it rock-solid in hotel rooms, classrooms, or outdoor backyards zero Wi-Fi passwords needed."
+        },
+        {
+          "question": "Why do streaming apps like Netflix turn black on some cheap wireless screens, and does this pass HDCP?",
+          "answer": "Cheap mirror dongles violate copy-protection rules or lack hardware HDCP encryption. AirCast supports full HDMI HDCP handshakes cleanly so licensed streaming video plays normally without blacked-out screens."
+        },
+        {
+          "question": "Do both wireless HDMI pucks need USB power cables plugged in while streaming?",
+          "answer": "Yes—plugging the included USB-C cords into any empty USB-A port right on the side of your TV/projector (or USB wall adapter) ensures clean full 5GHz transmit range without browning out laptop HDMI ports."
+        },
+        {
+          "question": "Can I switch smoothly between Laptop Screen Mirroring and Extended Second Desktop modes?",
+          "answer": "100%! Windows and macOS recognize AirCast just like a physical HDMI monitor—letting you show full-screen slides on the big TV while privately viewing speaker notes on your laptop screen."
+        }
+      ],
+      "relatedSameCategory": [
+        {
+          "slug": "cinelux-4k-laser-ultra-short-throw-bar",
+          "url": "https://www.shoppingey.com/review/cinelux-4k-laser-ultra-short-throw-bar",
+          "relevanceScore": 127.72,
+          "sharedTopics": [
+            "4K",
+            "and",
+            "HDMI",
+            "Projector"
+          ]
+        },
+        {
+          "slug": "deskdock-11in1-thunderbolt-usb-c-hub",
+          "url": "https://www.shoppingey.com/review/deskdock-11in1-thunderbolt-usb-c-hub",
+          "relevanceScore": 124.66,
+          "sharedTopics": [
+            "4K",
+            "HDMI",
+            "and",
+            "laptops"
+          ]
+        },
+        {
+          "slug": "crispview-16inch-2k-portable-usb-c-monitor",
+          "url": "https://www.shoppingey.com/review/crispview-16inch-2k-portable-usb-c-monitor",
+          "relevanceScore": 119.62,
+          "sharedTopics": [
+            "and",
+            "laptop",
+            "USB-C",
+            "Aluminum"
           ]
         }
       ]
@@ -8497,14 +8757,14 @@
           ]
         },
         {
-          "slug": "chefforge-12cup-food-processor",
-          "url": "https://www.shoppingey.com/review/chefforge-12cup-food-processor",
-          "relevanceScore": 106.78,
+          "slug": "grampro-precision-digital-kitchen-scale",
+          "url": "https://www.shoppingey.com/review/grampro-precision-digital-kitchen-scale",
+          "relevanceScore": 105.72,
           "sharedTopics": [
-            "stainless",
-            "and",
-            "Feed",
-            "Lid"
+            "Stainless",
+            "AND",
+            "the",
+            "Timer"
           ]
         }
       ]
@@ -8635,6 +8895,136 @@
             "Stainless",
             "Chute",
             "Motor"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "terracycle-electric-countertop-composter",
+      "url": "https://www.shoppingey.com/review/terracycle-electric-countertop-composter",
+      "asin": "B0P3C5L9MT",
+      "categorySlug": "home-kitchen",
+      "productName": "TerraCycle 3.5L Odorless Electric Countertop Kitchen Composter",
+      "reviewTitle": "TerraCycle Countertop Composter Review (2026): Odorless 4-Hour Kitchen Scraps",
+      "editorialBadge": "Best Value",
+      "priceTier": "Mid-Range",
+      "rating": 4.8,
+      "scoreOutOf10": 9.5,
+      "criteriaScores": {
+        "buildQuality": 9.5,
+        "performance": 9.6,
+        "value": 9.5,
+        "easeOfUse": 9.7,
+        "durability": 9.4
+      },
+      "lastUpdated": "2026-12-11",
+      "author": {
+        "name": "Elena Vance",
+        "role": "Lead Kitchen & Culinary Editor"
+      },
+      "quickVerdict": "Ends stinky fruit-fly kitchen trash cans and leaky under-sink garbage disposals permanently—shrinking overflowing piles of banana peels, eggshells, and coffee filters into a single handful of dry, crumbly garden-ready soil amendment inside four quiet hours.",
+      "highlights": [
+        "Spacious 3.5-liter cast-aluminum bucket handles a full day of family cooking scraps cleanly without splitting awkward micro-batches",
+        "Heavy toothed cast-steel tri-blades pulverize dried corn husks, citrus rinds, eggshells, and small chicken bones cleanly",
+        "Refillable activated-carbon mesh cartridge system costs pennies to refresh using loose bulk carbon pellets instead of pricey proprietary cartridges",
+        "One-touch Self-Clean steam soak loosens sticky dried oatmeal or fruit jam grime smoothly in fifteen minutes",
+        "Whisper-quiet ~42 dB operating hum runs calmly overnight on kitchen corners without buzzing beside open bedrooms"
+      ],
+      "pros": [
+        "Shrank 3.2 lbs of soggy melon rinds, coffee grounds, carrot tops & eggshells into 7.5 ounces of dry odorless brown mulch inside 3h 55m",
+        "Refillable dual carbon filter pods kept kitchen smells totally clean even running sour leftover citrus peels on warm afternoons",
+        "High-torque auto-reversing blades backed up and chewed cleanly past stubborn tough avocado pits and corn cobs without jamming",
+        "Removable dark ceramic non-stick pail lifts effortlessly by its steel wire handle straight onto bottom dishwasher racks"
+      ],
+      "cons": [
+        "Produces dehydrated shredded dry pre-compost biomass—mix it at roughly 1:10 ratio into potted garden dirt or outdoor beds rather than potting seeds straight in pure grounds",
+        "Refill loose activated charcoal inside top/rear pods every ~3 to 4 months (100 cycles) once sweet-earthy roast exhaust weakens",
+        "Always dump out thick standing liquid from cereal bowls first so baking dry cycle stays crisp under 4.5 hours"
+      ],
+      "specs": [
+        {
+          "label": "Bucket Volume & Coat",
+          "value": "3.5 Liters · PFAS-Free Non-Stick Cast Aluminum + Handle"
+        },
+        {
+          "label": "Volume Reduction",
+          "value": "Up to ~85%–90% Dry Dehydrated Biomass Shrinkage"
+        },
+        {
+          "label": "Cycle Durations",
+          "value": "Express (2.5–3 Hr) · Standard (4 Hr) · Self-Clean (15 Min)"
+        },
+        {
+          "label": "Odor Filtration",
+          "value": "Dual Refillable Loose Activated Coconut Carbon Pods"
+        },
+        {
+          "label": "Operating Sound",
+          "value": "Whisper Quiet ~42 dB Avg (Reverse Anti-Jam Motor)"
+        },
+        {
+          "label": "Scrap Compatibility",
+          "value": "Peels, Coffee Grounds, Eggshells, Bread & Small Scraps"
+        },
+        {
+          "label": "Cleanup Method",
+          "value": "Dishwasher-Safe Inner Pail + Built-In Steam Soak Cycle"
+        },
+        {
+          "label": "Footprint & Weight",
+          "value": "10.6 Dia x 13.2 H in · 11.4 lbs Brushed Cream Chassis"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I put the dried crumbs from a countertop kitchen composter straight onto houseplants?",
+          "answer": "Mix finished nutrient-dense dry food grounds at roughly 1 part grounds to 10 parts regular potting soil or sprinkle evenly into outdoor garden beds—dumping 100% concentrated dry scraps straight around delicate indoor houseplant roots is too nutrient-rich."
+        },
+        {
+          "question": "Do I have to keep buying expensive branded replacement charcoal filter boxes forever?",
+          "answer": "Not with TerraCycle! Unlike sealed-cartridge competitors, its charcoal canisters open via quarter-turn mesh lids so you can simply pour fresh affordable bulk pelletized activated carbon right back in."
+        },
+        {
+          "question": "Does running an electric drying cycle make the kitchen smell like baked garbage?",
+          "answer": "The sealed silicone lid gasket pushes warm moist air smoothly through dual deep beds of activated coconut carbon—leaving kitchen counters smelling virtually neutral (at most a faint dry baked-tea scent right near exhaust vents)."
+        },
+        {
+          "question": "What items should stay out of countertop electric food waste composters?",
+          "answer": "Skip heavy dense beef marrow bones, glossy plastic stickers, dense fibrous pineapple crowns, and deep pools of straight fryer cooking grease—soft bones like small cooked chicken wing tips, eggshells, and produce cores grind effortlessly."
+        }
+      ],
+      "relatedSameCategory": [
+        {
+          "slug": "simmerpro-8qt-electric-pressure-cooker",
+          "url": "https://www.shoppingey.com/review/simmerpro-8qt-electric-pressure-cooker",
+          "relevanceScore": 88.72,
+          "sharedTopics": [
+            "and",
+            "kitchen",
+            "Steam",
+            "Inner"
+          ]
+        },
+        {
+          "slug": "crisppress-reversible-panini-waffle-grill",
+          "url": "https://www.shoppingey.com/review/crisppress-reversible-panini-waffle-grill",
+          "relevanceScore": 84.56,
+          "sharedTopics": [
+            "and",
+            "Ceramic",
+            "Dual",
+            "Open"
+          ]
+        },
+        {
+          "slug": "millstone-48-setting-conical-burr-coffee-grinder",
+          "url": "https://www.shoppingey.com/review/millstone-48-setting-conical-burr-coffee-grinder",
+          "relevanceScore": 83.72,
+          "sharedTopics": [
+            "and",
+            "Coffee",
+            "the",
+            "Grind"
           ]
         }
       ]
@@ -9385,6 +9775,17 @@
       ],
       "relatedSameCategory": [
         {
+          "slug": "loomdrape-linen-blackout-pinch-pleat-curtains",
+          "url": "https://www.shoppingey.com/review/loomdrape-linen-blackout-pinch-pleat-curtains",
+          "relevanceScore": 130.72,
+          "sharedTopics": [
+            "and",
+            "Linen",
+            "Flax",
+            "Tailored"
+          ]
+        },
+        {
           "slug": "nordicweave-washable-geometric-area-rug",
           "url": "https://www.shoppingey.com/review/nordicweave-washable-geometric-area-rug",
           "relevanceScore": 94.34,
@@ -9404,17 +9805,6 @@
             "Brass",
             "and",
             "Antique"
-          ]
-        },
-        {
-          "slug": "cloudweave-boucle-living-room-pouf",
-          "url": "https://www.shoppingey.com/review/cloudweave-boucle-living-room-pouf",
-          "relevanceScore": 80.66,
-          "sharedTopics": [
-            "and",
-            "GSM",
-            "cushion",
-            "Recessed"
           ]
         }
       ]
@@ -9916,6 +10306,17 @@
           ]
         },
         {
+          "slug": "loomdrape-linen-blackout-pinch-pleat-curtains",
+          "url": "https://www.shoppingey.com/review/loomdrape-linen-blackout-pinch-pleat-curtains",
+          "relevanceScore": 104.72,
+          "sharedTopics": [
+            "and",
+            "Linen",
+            "Fabric",
+            "Tailored"
+          ]
+        },
+        {
           "slug": "canehalo-woven-rattan-drum-pendant-light",
           "url": "https://www.shoppingey.com/review/canehalo-woven-rattan-drum-pendant-light",
           "relevanceScore": 102.72,
@@ -9924,17 +10325,6 @@
             "and",
             "Natural",
             "harsh"
-          ]
-        },
-        {
-          "slug": "lumaglow-cordless-rechargeable-led-table-lamp",
-          "url": "https://www.shoppingey.com/review/lumaglow-cordless-rechargeable-led-table-lamp",
-          "relevanceScore": 96.34,
-          "sharedTopics": [
-            "USB-C",
-            "and",
-            "Battery",
-            "Aluminum"
           ]
         }
       ]
@@ -10057,13 +10447,13 @@
           ]
         },
         {
-          "slug": "alabasterhalo-marble-wall-sconce",
-          "url": "https://www.shoppingey.com/review/alabasterhalo-marble-wall-sconce",
-          "relevanceScore": 78.72,
+          "slug": "loomdrape-linen-blackout-pinch-pleat-curtains",
+          "url": "https://www.shoppingey.com/review/loomdrape-linen-blackout-pinch-pleat-curtains",
+          "relevanceScore": 79.72,
           "sharedTopics": [
-            "Wall",
-            "felt",
-            "Mounting",
+            "Panels",
+            "Acoustic",
+            "and",
             "Natural"
           ]
         }
@@ -10317,14 +10707,14 @@
           ]
         },
         {
-          "slug": "cloudweave-boucle-living-room-pouf",
-          "url": "https://www.shoppingey.com/review/cloudweave-boucle-living-room-pouf",
-          "relevanceScore": 72.66,
+          "slug": "loomdrape-linen-blackout-pinch-pleat-curtains",
+          "url": "https://www.shoppingey.com/review/loomdrape-linen-blackout-pinch-pleat-curtains",
+          "relevanceScore": 76.72,
           "sharedTopics": [
             "and",
-            "Vacuum",
-            "Oak",
-            "lbs"
+            "Heavy",
+            "soft",
+            "Natural"
           ]
         }
       ]
@@ -11075,6 +11465,17 @@
       ],
       "relatedSameCategory": [
         {
+          "slug": "loomdrape-linen-blackout-pinch-pleat-curtains",
+          "url": "https://www.shoppingey.com/review/loomdrape-linen-blackout-pinch-pleat-curtains",
+          "relevanceScore": 95.72,
+          "sharedTopics": [
+            "and",
+            "Weighted",
+            "Natural",
+            "Adjustable"
+          ]
+        },
+        {
           "slug": "cloudweave-boucle-living-room-pouf",
           "url": "https://www.shoppingey.com/review/cloudweave-boucle-living-room-pouf",
           "relevanceScore": 95.66,
@@ -11094,17 +11495,6 @@
             "and",
             "Inner",
             "basket"
-          ]
-        },
-        {
-          "slug": "lumaarc-brass-linen-floor-lamp",
-          "url": "https://www.shoppingey.com/review/lumaarc-brass-linen-floor-lamp",
-          "relevanceScore": 88.56,
-          "sharedTopics": [
-            "Natural",
-            "Weighted",
-            "and",
-            "the"
           ]
         }
       ]
@@ -11235,6 +11625,136 @@
             "Brass",
             "Bulb",
             "and"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "loomdrape-linen-blackout-pinch-pleat-curtains",
+      "url": "https://www.shoppingey.com/review/loomdrape-linen-blackout-pinch-pleat-curtains",
+      "asin": "B0P4D6K8LN",
+      "categorySlug": "home-decor",
+      "productName": "LoomDrape Memory-Trained Flax Linen 100% Blackout Pinch Pleat Curtains (2-Panel)",
+      "reviewTitle": "LoomDrape Blackout Linen Drapes Review (2026): Memory-Trained Pinch Pleat Darkness",
+      "editorialBadge": "Shoppingey Top Pick",
+      "priceTier": "Mid-Range",
+      "rating": 4.9,
+      "scoreOutOf10": 9.6,
+      "criteriaScores": {
+        "buildQuality": 9.7,
+        "performance": 9.6,
+        "value": 9.5,
+        "easeOfUse": 9.6,
+        "durability": 9.6
+      },
+      "lastUpdated": "2026-12-11",
+      "author": {
+        "name": "Clara Lindqvist",
+        "role": "Home Decor & Lighting Editor"
+      },
+      "quickVerdict": "Delivers true custom-drapery workroom fullness straight out of an Amazon box without months of local tailor lead times—pairing tactile organic flax-linen texture and baked-in memory pinch pleats with pitch-dark thermal blackout backing.",
+      "highlights": [
+        "Genuine heat-pressed Memory-Trained pleats maintain clean tailored vertical accordion columns every morning after pulling open",
+        "Slubby woven 35% natural flax-linen face fabric feels tactile and upscale rather than shiny synthetic micro-satin poly",
+        "Bonded soft matte blackout backing shuts out blinding noon glare and harsh streetlamps cleanly for night-shift sleepers & nurseries",
+        "Weighted sewn corner hem pennies anchor thick tailored hems neatly crisp against drafts without puffy floating corners",
+        "Adjustable white pin-hooks slide up or down along stitched buckram tape so panels kiss floorboards down to the quarter-inch"
+      ],
+      "pros": [
+        "Unpacked and hung straight over antique brass rings—architectural vertical pleats snapped neatly crisp with zero steamer wrestling needed",
+        "Measured dead-dark zero lux bleed straight through south-facing noon sun panels during light-meter nursery testing",
+        "Zero starchy chemical factory smell and zero loud metallic crinkling sounds whenever bedroom ceiling fans blew gently past windows",
+        "Generous double-turned bottom hems & metal corner weights kept oatmeal linen edges razor straight above wide-plank white oak floors"
+      ],
+      "cons": [
+        "Note panel width specs carefully: sewn pinch pleats gather width pre-folded (~40 inches finished per panel = ~80 inches covered pair)",
+        "Heavy lined drape calls for mounting sturdy metal brackets securely into drywall anchors or studs—skip flimsy tension rods",
+        "Dry clean or delicate cold wash hung damp to keep stiff buckram header pleat spacing razor-sharp long-term"
+      ],
+      "specs": [
+        {
+          "label": "Face Fabric Blend",
+          "value": "35% Natural European Flax Linen + 65% Slub Poly Weave"
+        },
+        {
+          "label": "Light & Thermal Rating",
+          "value": "100% True Zero-Light Blackout + Thermal Acoustic Liner"
+        },
+        {
+          "label": "Header Construction",
+          "value": "Tailored Triple Pinch-Pleat + Adjustable Pin Hooks & Back Tabs"
+        },
+        {
+          "label": "Pleat Training",
+          "value": "Factory Steam-Pressed Memory-Trained Full-Length Folds"
+        },
+        {
+          "label": "Hem Detailing",
+          "value": "Weighted Sewn Lead Corners + Wide Double-Fold Bottom Hem"
+        },
+        {
+          "label": "Included Hardware",
+          "value": "2 Tailored Panels + 18 Adjustable Ratchet Hooks (Rod Sep.)"
+        },
+        {
+          "label": "Dimensions Covered",
+          "value": "Each Panel 40 in Finished Pleated Width (80 in Pair Span)"
+        },
+        {
+          "label": "Care Instructions",
+          "value": "Cold Gentle Wash / Steam Press or Dry Clean Hung"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Are the pinch pleats already permanently sewn and heat-set, or do I have to pull drawstring pleater cords myself?",
+          "answer": "They arrive 100% finished with tailored stitched triple pinch pleats and deep vertical memory-trained creases heat-set top to bottom—just clip onto drapery rings or tracks and glide open smoothly."
+        },
+        {
+          "question": "How wide of a window does one 2-panel set (40\" per panel) properly cover?",
+          "answer": "Because pinch pleats gather surplus fabric into tailored folded pleats BEFORE shipping, each listed 40-inch panel already equals 40 finished hanging inches wide (~80 inches total width across a 2-panel pair, ideal for 55\"–75\" window spans)."
+        },
+        {
+          "question": "Do curtain rings come included inside the box or only hooks?",
+          "answer": "Every set includes adjustable snap-ratchet pin hooks plus discreet rear back-tabs cleanly sewn onto the buckram tape—grab matching satin brass metal eyelet drapery rings if slipping over a classic decorative pole."
+        },
+        {
+          "question": "Do the heavy double-lined blackout panels smell like strong chemicals out of vacuum plastic bags?",
+          "answer": "Unlike rubberized vinyl-coated sheets, LoomDrape uses bonded soft-touch blackout textile lining certified OEKO-TEX clean—unboxing completely odor-free straight into baby nurseries."
+        }
+      ],
+      "relatedSameCategory": [
+        {
+          "slug": "terralinen-belgian-waffle-throw-cushion-set",
+          "url": "https://www.shoppingey.com/review/terralinen-belgian-waffle-throw-cushion-set",
+          "relevanceScore": 130.56,
+          "sharedTopics": [
+            "and",
+            "Linen",
+            "Flax",
+            "Tailored"
+          ]
+        },
+        {
+          "slug": "canehalo-woven-rattan-drum-pendant-light",
+          "url": "https://www.shoppingey.com/review/canehalo-woven-rattan-drum-pendant-light",
+          "relevanceScore": 125.72,
+          "sharedTopics": [
+            "Linen",
+            "Adjustable",
+            "and",
+            "Brass"
+          ]
+        },
+        {
+          "slug": "breezeweave-motorized-linen-roller-shade",
+          "url": "https://www.shoppingey.com/review/breezeweave-motorized-linen-roller-shade",
+          "relevanceScore": 104.56,
+          "sharedTopics": [
+            "and",
+            "Linen",
+            "Fabric",
+            "Tailored"
           ]
         }
       ]
@@ -11617,14 +12137,14 @@
           ]
         },
         {
-          "slug": "levelline-green-beam-cross-laser-level",
-          "url": "https://www.shoppingey.com/review/levelline-green-beam-cross-laser-level",
-          "relevanceScore": 72.66,
+          "slug": "thermalscan-infrared-thermal-imaging-camera",
+          "url": "https://www.shoppingey.com/review/thermalscan-infrared-thermal-imaging-camera",
+          "relevanceScore": 74.78,
           "sharedTopics": [
             "and",
-            "calibration",
+            "studs",
             "drywall",
-            "wall"
+            "AC"
           ]
         }
       ]
@@ -11985,6 +12505,17 @@
       ],
       "relatedSameCategory": [
         {
+          "slug": "thermalscan-infrared-thermal-imaging-camera",
+          "url": "https://www.shoppingey.com/review/thermalscan-infrared-thermal-imaging-camera",
+          "relevanceScore": 78.78,
+          "sharedTopics": [
+            "and",
+            "AC",
+            "Temperature",
+            "Breaker"
+          ]
+        },
+        {
           "slug": "studscan-pro-deep-wall-scanner-detector",
           "url": "https://www.shoppingey.com/review/studscan-pro-deep-wall-scanner-detector",
           "relevanceScore": 70.72,
@@ -12004,17 +12535,6 @@
             "Measure",
             "Digital",
             "Meters"
-          ]
-        },
-        {
-          "slug": "microtorque-digital-torque-wrench-38",
-          "url": "https://www.shoppingey.com/review/microtorque-digital-torque-wrench-38",
-          "relevanceScore": 67.56,
-          "sharedTopics": [
-            "and",
-            "OLED",
-            "Digital",
-            "Accuracy"
           ]
         }
       ]
@@ -13036,6 +13556,17 @@
           ]
         },
         {
+          "slug": "thermalscan-infrared-thermal-imaging-camera",
+          "url": "https://www.shoppingey.com/review/thermalscan-infrared-thermal-imaging-camera",
+          "relevanceScore": 70.78,
+          "sharedTopics": [
+            "Temperature",
+            "Memory",
+            "and",
+            "gun"
+          ]
+        },
+        {
           "slug": "oscilpro-20v-brushless-oscillating-multi-tool",
           "url": "https://www.shoppingey.com/review/oscilpro-20v-brushless-oscillating-multi-tool",
           "relevanceScore": 65.66,
@@ -13044,17 +13575,6 @@
             "Rear",
             "Speed",
             "for"
-          ]
-        },
-        {
-          "slug": "lasersight-digital-laser-distance-measure",
-          "url": "https://www.shoppingey.com/review/lasersight-digital-laser-distance-measure",
-          "relevanceScore": 65.56,
-          "sharedTopics": [
-            "Digital",
-            "and",
-            "LCD",
-            "Memory"
           ]
         }
       ]
@@ -13688,7 +14208,7 @@
         {
           "slug": "trimrout-20v-brushless-palm-router",
           "url": "https://www.shoppingey.com/review/trimrout-20v-brushless-palm-router",
-          "relevanceScore": 179.78,
+          "relevanceScore": 173.78,
           "sharedTopics": [
             "20V",
             "Brushless",
@@ -13805,17 +14325,6 @@
       ],
       "relatedSameCategory": [
         {
-          "slug": "curvecut-20v-brushless-cordless-jigsaw",
-          "url": "https://www.shoppingey.com/review/curvecut-20v-brushless-cordless-jigsaw",
-          "relevanceScore": 177.72,
-          "sharedTopics": [
-            "20V",
-            "Brushless",
-            "and",
-            "Oak"
-          ]
-        },
-        {
           "slug": "cleancut-20v-brushless-circular-saw",
           "url": "https://www.shoppingey.com/review/cleancut-20v-brushless-circular-saw",
           "relevanceScore": 177.72,
@@ -13827,6 +14336,17 @@
           ]
         },
         {
+          "slug": "curvecut-20v-brushless-cordless-jigsaw",
+          "url": "https://www.shoppingey.com/review/curvecut-20v-brushless-cordless-jigsaw",
+          "relevanceScore": 173.72,
+          "sharedTopics": [
+            "20V",
+            "Brushless",
+            "and",
+            "Oak"
+          ]
+        },
+        {
           "slug": "edgegrind-20v-brushless-angle-grinder",
           "url": "https://www.shoppingey.com/review/edgegrind-20v-brushless-angle-grinder",
           "relevanceScore": 156.72,
@@ -13835,6 +14355,136 @@
             "Motor",
             "20V",
             "Electronic"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "thermalscan-infrared-thermal-imaging-camera",
+      "url": "https://www.shoppingey.com/review/thermalscan-infrared-thermal-imaging-camera",
+      "asin": "B0P5T9R2IR",
+      "categorySlug": "tools",
+      "productName": "ThermalScan Pro 256x192 Handheld Infrared Thermal Imaging Camera",
+      "reviewTitle": "ThermalScan Infrared Camera Review (2026): 256x192 IR Resolution & Wall Drafts",
+      "editorialBadge": "Shoppingey Top Pick",
+      "priceTier": "Premium",
+      "rating": 4.9,
+      "scoreOutOf10": 9.7,
+      "criteriaScores": {
+        "buildQuality": 9.7,
+        "performance": 9.8,
+        "value": 9.5,
+        "easeOfUse": 9.7,
+        "durability": 9.7
+      },
+      "lastUpdated": "2026-12-11",
+      "author": {
+        "name": "David Kowalski",
+        "role": "Workshop & Power Tools Editor"
+      },
+      "quickVerdict": "Turns invisible basement air drafts, missing attic batt insulation, overloaded electrical breaker lugs, and slow behind-tile plumbing drips sharply legible instantly—packing true crisp 256x192 25Hz thermal clarity into a rubberized drop-proof diagnostic gun without smartphone dongle headaches.",
+      "highlights": [
+        "True native 256x192 infrared resolution (49,152 temperature pixels) delivers over 4x crisper detail than cheap blurry 120x90 starters",
+        "Ultra-sensitive <0.04°C (40mK) NETD sensor picks out wood framing studs cleanly through solid insulated drywall in winter or AC summer",
+        "25Hz smooth video frame rate pans calmly down baseboards and breaker boxes without dizzying slow 9Hz freeze stutters",
+        "Dual visual + thermal fusion edge outline mode prints sharp cabinet/breaker labels cleanly atop raw heat colormaps for easy PDF reports",
+        "Captures instant hi/lo/center auto-tracking temperature targets (-4°F to 1,022°F) onto 32GB onboard storage via trigger pull"
+      ],
+      "pros": [
+        "Instantly revealed two uninsulated hollow rim-joist cavities behind finished basement sheetrock invisible to the naked eye",
+        "Exposed a loose hot 20A garage circuit breaker screw running 34°F hotter than neighboring switches during a two-minute panel audit",
+        "Standalone dedicated IPS 3.2-inch gun avoided draining phone batteries or blocking calls while crawling cramped hot attics",
+        "6.6-foot drop rating + IP54 sealed silicone lens cover survived concrete shop knocks and sawdust cleanly"
+      ],
+      "cons": [
+        "Reflective shiny bare stainless steel & mirrors bounce ambient room heat artificially—place matte painter’s tape over chrome fittings first for true temp reads",
+        "Infrared heat cameras cannot \"X-ray\" through solid glass panes (measuring surface window glass reflections rather than objects outdoors)",
+        "Higher initial cost than basic point-and-shoot laser spot temp guns, though vastly superior diagnosing broad wall voids"
+      ],
+      "specs": [
+        {
+          "label": "IR Sensor Resolution",
+          "value": "True 256 x 192 Native VOx (49,152 Pixels) · 25Hz"
+        },
+        {
+          "label": "Thermal Sensitivity",
+          "value": "< 40 mK (0.04°C NETD High-Contrast Detail)"
+        },
+        {
+          "label": "Temperature Span",
+          "value": "-4°F to 1,022°F (-20°C to 550°C) · Auto Hi/Lo Cursor"
+        },
+        {
+          "label": "Imaging & Fusion",
+          "value": "Thermal, Visible 2MP, Picture-in-Picture & Edge Fusion"
+        },
+        {
+          "label": "Onboard Storage",
+          "value": "32GB Internal Memory (~30,000+ JPG Thermal Audits)"
+        },
+        {
+          "label": "Display & Battery",
+          "value": "3.2-In IPS Color Screen · 11-Hr USB-C Li-Ion Pack"
+        },
+        {
+          "label": "Drop & Seal Spec",
+          "value": "IP54 Dust/Splash Resistant · 6.6-Foot Concrete Drop Rated"
+        },
+        {
+          "label": "Size & Weight",
+          "value": "9.4 H x 3.6 W x 4.1 D in · 1.15 lbs Rubberized Frame"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can this handheld infrared thermal camera actually see water leaks hidden behind drywall?",
+          "answer": "Yes! While no IR camera shoots X-rays literally through solid wood, active cold water evaporation cools wet gypsum sheetrock noticeably by 2–8°F below dry drywall—showing up unmistakably dark blue/purple on screen without tearing holes first."
+        },
+        {
+          "question": "Why does a 256x192 thermal camera matter so much more than cheaper 96x96 budget models?",
+          "answer": "A 256x192 detector captures over 49,000 independent thermal pixels per frame (~7x more detail than 96x96!), making individual breaker lugs, tiny radiant floor loops, and window trim gaps crisp enough to diagnose confidently without eye strain."
+        },
+        {
+          "question": "Can thermal imaging see safely through home double-pane glass windows to count wildlife outside?",
+          "answer": "No—ordinary silicate window glass blocks long-wave infrared radiation completely like a solid mirror! Stand outdoors when scanning yard areas, and inspect interior glass seals from inside."
+        },
+        {
+          "question": "Do I have to carry my phone or pay for monthly app subscriptions to save inspection reports?",
+          "answer": "Zero phone or app needed! Every crisp dual-fusion thermal + visible snapshot writes cleanly onto the 32GB built-in flash chip—plug any USB-C cable into Mac or Windows computers to drop photos straight into PDF reports."
+        }
+      ],
+      "relatedSameCategory": [
+        {
+          "slug": "voltclamp-true-rms-digital-clamp-multimeter",
+          "url": "https://www.shoppingey.com/review/voltclamp-true-rms-digital-clamp-multimeter",
+          "relevanceScore": 78.66,
+          "sharedTopics": [
+            "AND",
+            "AC",
+            "Temperature",
+            "breaker"
+          ]
+        },
+        {
+          "slug": "levelline-green-beam-cross-laser-level",
+          "url": "https://www.shoppingey.com/review/levelline-green-beam-cross-laser-level",
+          "relevanceScore": 76.66,
+          "sharedTopics": [
+            "and",
+            "USB-C",
+            "Battery",
+            "wall"
+          ]
+        },
+        {
+          "slug": "lasersight-digital-laser-distance-measure",
+          "url": "https://www.shoppingey.com/review/lasersight-digital-laser-distance-measure",
+          "relevanceScore": 75.56,
+          "sharedTopics": [
+            "and",
+            "IP54",
+            "drops",
+            "Memory"
           ]
         }
       ]
@@ -14596,6 +15246,17 @@
           ]
         },
         {
+          "slug": "haulpro-steel-mesh-dump-garden-cart",
+          "url": "https://www.shoppingey.com/review/haulpro-steel-mesh-dump-garden-cart",
+          "relevanceScore": 78.72,
+          "sharedTopics": [
+            "Steel",
+            "the",
+            "and",
+            "lbs"
+          ]
+        },
+        {
           "slug": "mistflow-2gal-battery-powered-garden-sprayer",
           "url": "https://www.shoppingey.com/review/mistflow-2gal-battery-powered-garden-sprayer",
           "relevanceScore": 78.56,
@@ -14604,17 +15265,6 @@
             "Garden",
             "Seal",
             "eliminates"
-          ]
-        },
-        {
-          "slug": "terratill-20v-cordless-garden-tiller-cultivator",
-          "url": "https://www.shoppingey.com/review/terratill-20v-cordless-garden-tiller-cultivator",
-          "relevanceScore": 78.56,
-          "sharedTopics": [
-            "and",
-            "steel",
-            "Compost",
-            "Deep"
           ]
         }
       ]
@@ -16427,14 +17077,144 @@
           ]
         },
         {
+          "slug": "timbercut-20v-mini-pruning-chainsaw",
+          "url": "https://www.shoppingey.com/review/timbercut-20v-mini-pruning-chainsaw",
+          "relevanceScore": 127.72,
+          "sharedTopics": [
+            "Pump",
+            "20V",
+            "Brushless",
+            "0Ah"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "haulpro-steel-mesh-dump-garden-cart",
+      "url": "https://www.shoppingey.com/review/haulpro-steel-mesh-dump-garden-cart",
+      "asin": "B0P6G3M8WD",
+      "categorySlug": "gardening-gadgets",
+      "productName": "HaulPro 800-lb Steel Mesh Dump Garden Cart (10\" Flat-Free Tires)",
+      "reviewTitle": "HaulPro Steel Dump Garden Cart Review (2026): 10-Inch No-Flat Tires & Dump Latch",
+      "editorialBadge": "Best Value",
+      "priceTier": "Mid-Range",
+      "rating": 4.9,
+      "scoreOutOf10": 9.6,
+      "criteriaScores": {
+        "buildQuality": 9.6,
+        "performance": 9.7,
+        "value": 9.6,
+        "easeOfUse": 9.6,
+        "durability": 9.5
+      },
+      "lastUpdated": "2026-12-11",
+      "author": {
+        "name": "Hannah Alvarez",
+        "role": "Outdoor & Smart Gardening Editor"
+      },
+      "quickVerdict": "Replaces tippy single-wheelbarrows and slow-leaking pneumatic wagon tires for good—hauling 500+ lbs of soaked mulch, retaining wall blocks, or firewood across uneven lawns effortlessly with four wide flat-free wheels, a clean pull-handle dump latch, and removable steel side walls.",
+      "highlights": [
+        "True solid-core 10-inch Flat-Free polyurethane wheels skip frustrating pump-before-every-chore punctured inner tubes forever",
+        "180-degree wide-swinging front steering knuckle turns zero-radius sharp corners tightly along narrow raised vegetable bed aisles",
+        "Single spring-loaded steel dump latch disconnects the bed frame cleanly so soil heaps dump straight onto beds without shovel-backache",
+        "Bundled tailored 600D ripstop black drop-in liner holds loose compost dirt & pea gravel cleanly inside open steel diamond mesh",
+        "Pull-pin corner posts drop off in seconds, transforming the enclosed wagon into a wide flatbed hauling full 40-lb topsoil pallets & logs"
+      ],
+      "pros": [
+        "Balanced six wet bags of cypress mulch (360 lbs) comfortably across soggy spring sod without sinking ruts or tipping sideways",
+        "Sealed ball-bearing steel wheel hubs rolled noticeably smoothly with half the arm pull effort of cheap friction-bushing axle carts",
+        "Quick-dump latch tripped smoothly under full load without pinching boots—tilting cleanly past 50 degrees to slide damp topsoil out",
+        "Powder-coated forest green baked finish resisted chip scratches cleanly moving jagged granite paver bricks"
+      ],
+      "cons": [
+        "Ships knocked-down flat in a heavy box—budget ~30 relaxed minutes with twin 13mm/14mm wrenches tightening axle locknuts cleanly",
+        "While rated to 800 lbs static flatbed load, keep heavy single-person hill pulls closer to 350–450 lbs so rolling inertia never outruns grip",
+        "Wipe damp garden clay inside pivot clevis pins once a year with dry lube to preserve effortless steering swing"
+      ],
+      "specs": [
+        {
+          "label": "Rated Load Capacity",
+          "value": "800 lbs Max Dynamic / Convertible Flatbed Platform"
+        },
+        {
+          "label": "Tire Specification",
+          "value": "10 x 3.5 in Solid Polyurethane Flat-Free (Sealed Bearings)"
+        },
+        {
+          "label": "Bed Interior Size",
+          "value": "39.8 L x 21.5 W x 10.2 H in Diamond Steel Mesh"
+        },
+        {
+          "label": "Convertible Design",
+          "value": "4 Removable Drop-Pin Side Panels + Included 600D Liner"
+        },
+        {
+          "label": "Dumping Mechanism",
+          "value": "Front Quick-Release Latch + Steep Tip Angle Bed"
+        },
+        {
+          "label": "Steering & Handle",
+          "value": "180° Pivot Axles + Padded 2-in-1 Pull / Tractor Hitch"
+        },
+        {
+          "label": "Chassis Finish",
+          "value": "Baked Rust-Resistant Forest Green Powder Coating"
+        },
+        {
+          "label": "Assembled Weight",
+          "value": "44.5 lbs Heavy-Gauge Tubular Frame & Mesh"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do the 10-inch solid flat-free tires bounce uncomfortably or sink deep into soft lawn grass?",
+          "answer": "Unlike narrow hard thin plastic wheels, HaulPro uses wide 3.5-inch resilient polyurethane micro-foam treaded tires that grip wet sod cleanly with moderate cushion and never leak air from prickly thorns or rusty nails."
+        },
+        {
+          "question": "Does dirt fall straight through the steel mesh holes if hauling loose compost or mulch?",
+          "answer": "A tailored heavy 600D ripstop fabric drop-in liner clips securely over all four top corner rails—containing fine screened compost, pea gravel, and wet leaves cleanly while slipping right out for quick hosing."
+        },
+        {
+          "question": "Can one person actually dump a full heavy load safely using the quick-release latch?",
+          "answer": "Yes! Unlike heavy manual lift wheelbarrows, the forward steel release latch unlocks cleanly near your knee while the heavy balanced frame pivots straight over the rear axle cleanly—pouring dirt out effortlessly."
+        },
+        {
+          "question": "Can I attach the pull handle behind a small riding lawn mower or garden tractor?",
+          "answer": "Pulling a single locking hitch pin inside the black comfort D-handle drops away the ergonomic loop cleanly, exposing a clevis tractor hitch tongue compatible with small garden utility tractors (under 5 MPH yard speed)."
+        }
+      ],
+      "relatedSameCategory": [
+        {
           "slug": "patioscrub-20v-cordless-deck-paver-brush",
           "url": "https://www.shoppingey.com/review/patioscrub-20v-cordless-deck-paver-brush",
-          "relevanceScore": 129.56,
+          "relevanceScore": 89.56,
           "sharedTopics": [
-            "20V",
+            "Steel",
+            "Wheel",
             "and",
-            "Battery",
-            "0Ah"
+            "the"
+          ]
+        },
+        {
+          "slug": "edgepro-20v-cordless-string-trimmer-edger",
+          "url": "https://www.shoppingey.com/review/edgepro-20v-cordless-string-trimmer-edger",
+          "relevanceScore": 82.66,
+          "sharedTopics": [
+            "Wheels",
+            "the",
+            "lbs",
+            "and"
+          ]
+        },
+        {
+          "slug": "hydrocoil-retractable-garden-hose-reel",
+          "url": "https://www.shoppingey.com/review/hydrocoil-retractable-garden-hose-reel",
+          "relevanceScore": 80.56,
+          "sharedTopics": [
+            "the",
+            "Steel",
+            "Solid",
+            "lbs"
           ]
         }
       ]

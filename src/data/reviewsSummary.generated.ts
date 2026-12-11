@@ -1278,6 +1278,57 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
     "searchTokens": "editor tested mid-range b0n1b4s7km crisp hidden-until-lit white led matrix shines cleanly through matte obsidian glass and turns 100% invisible when idle usb-c rechargeable internal lithium battery delivers ~180 days of daily morning weigh-ins without eating aaa batteries wi-fi auto-sync quietly logged weights straight into apple health inside six seconds even with phones left in the kitchen dedicated athlete, baby/pet-hold & pregnancy zero-current modes protected safe household weighing cleanly health integrations apple health, health connect, garmin, strava & csv export user & safety modes up to 8 auto-recognized profiles + zero-current pregnancy power supply built-in usb-c lithium battery (~6 months per charge) footprint & weight 12.6 w x 12.6 d x 0.88 h in · 4.4 lbs slim glass deck"
   },
   {
+    "slug": "valvelock-smart-water-shutoff-valve",
+    "categorySlug": "home-tech",
+    "asin": "B0P1W4N7KT",
+    "productName": "ValveLock Pro Smart Wi-Fi Automatic Main Water Shutoff Valve Actuator",
+    "reviewTitle": "ValveLock Smart Water Shutoff Review (2026): Clamp-On Automatic Ball Valve Leak Stop",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Marcus Halvorsen",
+      "role": "Senior Home Tech Editor"
+    },
+    "lastUpdated": "2026-12-11",
+    "image": "/src/assets/images/smart_shutoff_valve_1796999031687.jpg",
+    "imageAlt": "ValveLock Pro matte slate and brushed stainless steel smart Wi-Fi clamp-on automatic water main shutoff actuator mounted over a 3/4-inch brass quarter-turn copper pipe ball valve",
+    "quickVerdict": "Turns any standard basement quarter-turn main shutoff lever into an automatic whole-home flood guard in ten minutes without calling a plumber—delivering crisp brushless gear torque, Matter-native leak automation, and instant smartphone shutoff from anywhere.",
+    "highlights": [
+      "No pipe cutting, soldering, or municipal water shutoff required—heavy 304 stainless dual clamps cinch tight around existing copper or PEX mains",
+      "Delivers 65 kg-cm peak rotational torque, smoothly closing stubborn older brass quarter-turn ball valves without stripping nylon teeth",
+      "Local-LAN Matter compatibility pairs directly with under-sink leak pucks so water mains close automatically inside five seconds of a drip alert"
+    ],
+    "pros": [
+      "Installed cleanly over a 3/4-inch copper main line in nine minutes using just a regular Phillips screwdriver and included slotted pipe saddle",
+      "Maintained rock-steady closure force closing an aged four-year-old brass main valve cleanly inside 4.2 seconds across 50 test cycles"
+    ],
+    "cons": [
+      "Built strictly for quarter-turn lever ball valves (older multi-spin round gate wheel valves must be swapped to modern ball valves first)",
+      "Verify 4.5 inches clearance straight above the copper valve stem before clamping inside cramped recessed drywall access boxes"
+    ],
+    "specs": [
+      {
+        "label": "Pipe Fitment",
+        "value": "1/2\", 3/4\" & 1\" Copper, PEX or PVC Quarter-Turn Ball Valves"
+      },
+      {
+        "label": "Actuator Output Torque",
+        "value": "65 kg-cm Hardened Metal Worm-Gear · 4.2s 90° Swing"
+      },
+      {
+        "label": "Smart Connectivity",
+        "value": "Matter 1.3 + 2.4GHz Wi-Fi (Apple Home, Alexa, Google)"
+      },
+      {
+        "label": "Clamp Hardware",
+        "value": "Heavy 304 Stainless Steel U-Clamps + Non-Slip Pads"
+      }
+    ],
+    "searchTokens": "shoppingey top pick mid-range b0p1w4n7kt onboard manual pull-ring clutch pin pops loose smoothly so homeowners can still twist the brass lever by hand during dead-power maintenance ip66 gasketed motor housing shrugs off damp basement crawlspace condensation, utility closet splashes, and mechanical water-heater drips local matter automation closed the water supply in under six seconds after wetting a laundry-room smart leak sensor even with cloud internet unplugged built-in 24-hour lifepo4 reserve cell finished scheduled shutoff commands reliably even when main basement breaker circuits tripped outage battery backup built-in lifepo4 cell (24-hr emergency close reserve) manual override bottom quick-pull clutch ring + top open/close button enclosure rating ip66 waterproof sealed chassis (-4°f to 140°f) dimensions & weight 4.8 w x 3.6 d x 5.1 h in · 2.15 lbs installed"
+  },
+  {
     "slug": "soundpulse-dolby-atmos-soundbar-subwoofer",
     "categorySlug": "home-electronics",
     "asin": "B09SL7KP4M",
@@ -2349,6 +2400,57 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
     "searchTokens": "shoppingey top pick mid-range b0n2m6l4wp machined 2.4ghz wireless rotary desk dial smoothly tunes stepless brightness (10–100%) and color temp (2700k–6500k) auto-dimming ambient desk sensor samples room light calmly so late-night transitions never blow out dark mode eyesight weighted knurled aluminum wireless dial spun like luxury hi-fi stereo knobs—lasting ~10 months per twin aaa cell set integrated subtle rear-facing wall bias led halo softened stark bright-monitor vs dark-wall nighttime eye fatigue dramatically monitor compatibility flat & curved monitors (0.25 in to 2.4 in top edge) power input 5v/1.5a usb-c w/ right-angle 6ft braided cord auto sensor integrated photodiode auto-dimming desk calibration bar span & weight 20.1 w x 3.6 d x 1.5 h in · 1.62 lbs anodized alloy"
   },
   {
+    "slug": "aircast-wireless-hdmi-transmitter-receiver",
+    "categorySlug": "home-electronics",
+    "asin": "B0P2H8V3KR",
+    "productName": "AirCast 4K Wireless HDMI Transmitter & Receiver Kit (165ft Dual-Band)",
+    "reviewTitle": "AirCast 4K Wireless HDMI Kit Review (2026): Low-Latency 165ft Wall Pass-Through",
+    "editorialBadge": "Editor Tested",
+    "priceTier": "Mid-Range",
+    "rating": 4.8,
+    "scoreOutOf10": 9.5,
+    "author": {
+      "name": "Elena Vance",
+      "role": "Senior Home Tech Editor"
+    },
+    "lastUpdated": "2026-12-11",
+    "image": "/src/assets/images/wireless_hdmi_kit_1796999031761.jpg",
+    "imageAlt": "AirCast matched pair of matte charcoal anodized aluminum 4K wireless HDMI transmitter and receiver pucks with gold-plated HDMI connectors and twin fold-up Wi-Fi antennas on white surface",
+    "quickVerdict": "Deletes ugly drywall HDMI cable trenches and twenty-foot living room tripping cords effortlessly—beaming crystal-clear 4K video up to 165 feet between laptops, cable boxes, and ceiling projectors out of the box with zero Wi-Fi passwords or annoying app installs.",
+    "highlights": [
+      "Factory pre-paired point-to-point 5GHz hardware bridge syncs within 8 seconds flat—simply plug TX into laptops and RX into TVs",
+      "Passes reliably through standard living-room sheetrock partition walls up to 45 feet without stuttering Blu-ray film playback",
+      "Works seamlessly with MacBooks, Windows laptops, DSLR cameras, streaming boxes, and ceiling-mounted laser projectors cleanly"
+    ],
+    "pros": [
+      "Connected a laptop on a kitchen bar straight to a ceiling projector across a 38-foot family room in eight seconds with zero software bloat",
+      "Tracked fluid ~45ms wireless audio-video lip-sync cleanly watching sports broadcasts, YouTube 4K tutorials, and Netflix movies"
+    ],
+    "cons": [
+      "Requires connecting both small pucks via included USB-C power cables to a nearby 5V/1A TV USB port or charger brick for stable throughput",
+      "Engineered for movies, slides, live camera feeds, and casual single-player games (~45ms lag is fine for cinema, skip for competitive FPS gaming)"
+    ],
+    "specs": [
+      {
+        "label": "Input & Display Resolution",
+        "value": "Up to 4K@30Hz UHD & Ultra-Fluid 1080p@60Hz Output"
+      },
+      {
+        "label": "Transmission Link",
+        "value": "Dedicated Private Dual-Band 5GHz Hardware Bridge"
+      },
+      {
+        "label": "Line-of-Sight Range",
+        "value": "Up to 165 ft Clear / ~45 ft Through One Interior Wall"
+      },
+      {
+        "label": "Measured Latency",
+        "value": "~45ms Cinema & Presentation Grade (Zero App Required)"
+      }
+    ],
+    "searchTokens": "editor tested mid-range b0p2h8v3kr supports full extended dual-monitor desktop spaces alongside mirror presentation mode for crisp spreadsheets and cinema cnc anodized charcoal aluminum shells vent converter heat safely without cheap whistling cooling fans audible near couches direct hdcp-compliant handshake streamed encrypted netflix and prime video tabs reliably without dark blocked drm screens fold-flat dual antennas drop pocket-tiny inside travel presentation pouches beside conference usb-c hubs drm compliance full hdcp 1.4 support (netflix, prime video, disney+) power requirement 5v/1a usb-c (twin braided cords included in kit) display modes mirror screen or extended dual-display desktop + one-tap privacy mute module weight & size 2.9 dia x 0.85 h in · 0.28 lbs total matched pair"
+  },
+  {
     "slug": "brewcraft-precision-gooseneck-electric-kettle",
     "categorySlug": "home-kitchen",
     "asin": "B07T1CH2HH",
@@ -3367,6 +3469,57 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       }
     ],
     "searchTokens": "shoppingey top pick premium b0n3f8p2kr variable 1-to-24 slice thickness micro-dial adjusts exact cucumber carpaccio to chunky potato gratin chips cleanly without blade swaps complete accessories tuck inside a compact latched storage caddy rather than rattling dangerously loose across kitchen drawers true leakproof silicone lid gasket held 7 cups of piping hot butternut squash soup smoothly with zero splatter spray wide oval feed chute swallowed whole russet potatoes and tomatoes without tedious quartering first controls & timer high, low, pulse + digital count-up / auto-stop oled dial feed chute geometry 5.2-inch dual-pusher extra-wide safety feed tube storage case latched compact blade storage box + grid clean tool footprint & weight 8.8 w x 10.6 d x 16.9 h in · 17.4 lbs brushed die-cast"
+  },
+  {
+    "slug": "terracycle-electric-countertop-composter",
+    "categorySlug": "home-kitchen",
+    "asin": "B0P3C5L9MT",
+    "productName": "TerraCycle 3.5L Odorless Electric Countertop Kitchen Composter",
+    "reviewTitle": "TerraCycle Countertop Composter Review (2026): Odorless 4-Hour Kitchen Scraps",
+    "editorialBadge": "Best Value",
+    "priceTier": "Mid-Range",
+    "rating": 4.8,
+    "scoreOutOf10": 9.5,
+    "author": {
+      "name": "Elena Vance",
+      "role": "Lead Kitchen & Culinary Editor"
+    },
+    "lastUpdated": "2026-12-11",
+    "image": "/src/assets/images/kitchen_food_composter_1796999032277.jpg",
+    "imageAlt": "TerraCycle cylindrical matte cream and brushed stainless steel 3.5-liter electric countertop kitchen composter with soft-touch charcoal lid and removable non-stick dark bucket",
+    "quickVerdict": "Ends stinky fruit-fly kitchen trash cans and leaky under-sink garbage disposals permanently—shrinking overflowing piles of banana peels, eggshells, and coffee filters into a single handful of dry, crumbly garden-ready soil amendment inside four quiet hours.",
+    "highlights": [
+      "Spacious 3.5-liter cast-aluminum bucket handles a full day of family cooking scraps cleanly without splitting awkward micro-batches",
+      "Heavy toothed cast-steel tri-blades pulverize dried corn husks, citrus rinds, eggshells, and small chicken bones cleanly",
+      "Refillable activated-carbon mesh cartridge system costs pennies to refresh using loose bulk carbon pellets instead of pricey proprietary cartridges"
+    ],
+    "pros": [
+      "Shrank 3.2 lbs of soggy melon rinds, coffee grounds, carrot tops & eggshells into 7.5 ounces of dry odorless brown mulch inside 3h 55m",
+      "Refillable dual carbon filter pods kept kitchen smells totally clean even running sour leftover citrus peels on warm afternoons"
+    ],
+    "cons": [
+      "Produces dehydrated shredded dry pre-compost biomass—mix it at roughly 1:10 ratio into potted garden dirt or outdoor beds rather than potting seeds straight in pure grounds",
+      "Refill loose activated charcoal inside top/rear pods every ~3 to 4 months (100 cycles) once sweet-earthy roast exhaust weakens"
+    ],
+    "specs": [
+      {
+        "label": "Bucket Volume & Coat",
+        "value": "3.5 Liters · PFAS-Free Non-Stick Cast Aluminum + Handle"
+      },
+      {
+        "label": "Volume Reduction",
+        "value": "Up to ~85%–90% Dry Dehydrated Biomass Shrinkage"
+      },
+      {
+        "label": "Cycle Durations",
+        "value": "Express (2.5–3 Hr) · Standard (4 Hr) · Self-Clean (15 Min)"
+      },
+      {
+        "label": "Odor Filtration",
+        "value": "Dual Refillable Loose Activated Coconut Carbon Pods"
+      }
+    ],
+    "searchTokens": "best value mid-range b0p3c5l9mt one-touch self-clean steam soak loosens sticky dried oatmeal or fruit jam grime smoothly in fifteen minutes whisper-quiet ~42 db operating hum runs calmly overnight on kitchen corners without buzzing beside open bedrooms high-torque auto-reversing blades backed up and chewed cleanly past stubborn tough avocado pits and corn cobs without jamming removable dark ceramic non-stick pail lifts effortlessly by its steel wire handle straight onto bottom dishwasher racks operating sound whisper quiet ~42 db avg (reverse anti-jam motor) scrap compatibility peels, coffee grounds, eggshells, bread & small scraps cleanup method dishwasher-safe inner pail + built-in steam soak cycle footprint & weight 10.6 dia x 13.2 h in · 11.4 lbs brushed cream chassis"
   },
   {
     "slug": "oakridge-floating-walnut-wall-shelves-set",
@@ -4389,6 +4542,57 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
     "searchTokens": "best value budget-friendly b0n4c9m3pl solid kiln-dried black walnut round base features a subtle routed center groove keeping glass candle tumblers neatly centered tactile inline cord dial offers 4 stepless warmth glow levels plus automatic 2-hr, 4-hr, and 8-hr bedtime shutoff timers bundled two crisp 50w gu10 warm 2800k bulbs right inside the carton plus velvety felt under-pad dialing brightness down to 50% cast gentle pleated light waves through fluted glass ideal for cozy bedroom ambient glow heating bulb included 2x warm 2800k 50w gu10 halogen heating bulbs dimmer & auto-off 4 brightness levels + 2h / 4h / 8h auto timer switch safety under-pad full black non-slip velvet furniture pad dimensions & weight 6.3 dia x 14.4 max h in · 2.95 lbs weighted base"
   },
   {
+    "slug": "loomdrape-linen-blackout-pinch-pleat-curtains",
+    "categorySlug": "home-decor",
+    "asin": "B0P4D6K8LN",
+    "productName": "LoomDrape Memory-Trained Flax Linen 100% Blackout Pinch Pleat Curtains (2-Panel)",
+    "reviewTitle": "LoomDrape Blackout Linen Drapes Review (2026): Memory-Trained Pinch Pleat Darkness",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Clara Lindqvist",
+      "role": "Home Decor & Lighting Editor"
+    },
+    "lastUpdated": "2026-12-11",
+    "image": "/src/assets/images/blackout_linen_drapes_1796999034980.jpg",
+    "imageAlt": "LoomDrape tailored pair of natural oatmeal flax linen pinch-pleat 100% blackout bedroom curtains hanging softly from a brushed brass rod with uniform sculpted pleats",
+    "quickVerdict": "Delivers true custom-drapery workroom fullness straight out of an Amazon box without months of local tailor lead times—pairing tactile organic flax-linen texture and baked-in memory pinch pleats with pitch-dark thermal blackout backing.",
+    "highlights": [
+      "Genuine heat-pressed Memory-Trained pleats maintain clean tailored vertical accordion columns every morning after pulling open",
+      "Slubby woven 35% natural flax-linen face fabric feels tactile and upscale rather than shiny synthetic micro-satin poly",
+      "Bonded soft matte blackout backing shuts out blinding noon glare and harsh streetlamps cleanly for night-shift sleepers & nurseries"
+    ],
+    "pros": [
+      "Unpacked and hung straight over antique brass rings—architectural vertical pleats snapped neatly crisp with zero steamer wrestling needed",
+      "Measured dead-dark zero lux bleed straight through south-facing noon sun panels during light-meter nursery testing"
+    ],
+    "cons": [
+      "Note panel width specs carefully: sewn pinch pleats gather width pre-folded (~40 inches finished per panel = ~80 inches covered pair)",
+      "Heavy lined drape calls for mounting sturdy metal brackets securely into drywall anchors or studs—skip flimsy tension rods"
+    ],
+    "specs": [
+      {
+        "label": "Face Fabric Blend",
+        "value": "35% Natural European Flax Linen + 65% Slub Poly Weave"
+      },
+      {
+        "label": "Light & Thermal Rating",
+        "value": "100% True Zero-Light Blackout + Thermal Acoustic Liner"
+      },
+      {
+        "label": "Header Construction",
+        "value": "Tailored Triple Pinch-Pleat + Adjustable Pin Hooks & Back Tabs"
+      },
+      {
+        "label": "Pleat Training",
+        "value": "Factory Steam-Pressed Memory-Trained Full-Length Folds"
+      }
+    ],
+    "searchTokens": "shoppingey top pick mid-range b0p4d6k8ln weighted sewn corner hem pennies anchor thick tailored hems neatly crisp against drafts without puffy floating corners adjustable white pin-hooks slide up or down along stitched buckram tape so panels kiss floorboards down to the quarter-inch zero starchy chemical factory smell and zero loud metallic crinkling sounds whenever bedroom ceiling fans blew gently past windows generous double-turned bottom hems & metal corner weights kept oatmeal linen edges razor straight above wide-plank white oak floors hem detailing weighted sewn lead corners + wide double-fold bottom hem included hardware 2 tailored panels + 18 adjustable ratchet hooks (rod sep.) dimensions covered each panel 40 in finished pleated width (80 in pair span) care instructions cold gentle wash / steam press or dry clean hung"
+  },
+  {
     "slug": "lasersight-digital-laser-distance-measure",
     "categorySlug": "tools",
     "asin": "B076C3TB8P",
@@ -5409,6 +5613,57 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
     "searchTokens": "shoppingey top pick mid-range b0n5r7t3km positive quick-release aluminum cam lever locks motor barrels dead rock-tight without shifting elevation mid-cut twin bright collar leds flood clear polycarbonate baseplates right around spinning 1/4-inch carbide bits electronic fast shaft brake halted spinning sharp carbide cutters in ~1.2 seconds when releasing thumb toggle includes solid steel straight edge guide, clear chip deflector hood, wrench, and crisp dust-vac attachment in kit bag sightline & base crystal clear polycarbonate base + twin shaft leds dust & guidance clip-on clear vac shroud + all-steel straight edge guide battery kit 20v 2.0ah li-ion (~140 ft edge cuts) + fast charger dimensions & weight 3.5 w x 4.6 d x 7.9 h in · 3.4 lbs ultra-balanced"
   },
   {
+    "slug": "thermalscan-infrared-thermal-imaging-camera",
+    "categorySlug": "tools",
+    "asin": "B0P5T9R2IR",
+    "productName": "ThermalScan Pro 256x192 Handheld Infrared Thermal Imaging Camera",
+    "reviewTitle": "ThermalScan Infrared Camera Review (2026): 256x192 IR Resolution & Wall Drafts",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Premium",
+    "rating": 4.9,
+    "scoreOutOf10": 9.7,
+    "author": {
+      "name": "David Kowalski",
+      "role": "Workshop & Power Tools Editor"
+    },
+    "lastUpdated": "2026-12-11",
+    "image": "/src/assets/images/thermal_imaging_camera_1796999033513.jpg",
+    "imageAlt": "ThermalScan Pro rugged matte charcoal and burnt-orange handheld pistol-grip 256x192 infrared thermal imaging camera displaying live orange-blue hot pipe heat signatures on LCD screen",
+    "quickVerdict": "Turns invisible basement air drafts, missing attic batt insulation, overloaded electrical breaker lugs, and slow behind-tile plumbing drips sharply legible instantly—packing true crisp 256x192 25Hz thermal clarity into a rubberized drop-proof diagnostic gun without smartphone dongle headaches.",
+    "highlights": [
+      "True native 256x192 infrared resolution (49,152 temperature pixels) delivers over 4x crisper detail than cheap blurry 120x90 starters",
+      "Ultra-sensitive <0.04°C (40mK) NETD sensor picks out wood framing studs cleanly through solid insulated drywall in winter or AC summer",
+      "25Hz smooth video frame rate pans calmly down baseboards and breaker boxes without dizzying slow 9Hz freeze stutters"
+    ],
+    "pros": [
+      "Instantly revealed two uninsulated hollow rim-joist cavities behind finished basement sheetrock invisible to the naked eye",
+      "Exposed a loose hot 20A garage circuit breaker screw running 34°F hotter than neighboring switches during a two-minute panel audit"
+    ],
+    "cons": [
+      "Reflective shiny bare stainless steel & mirrors bounce ambient room heat artificially—place matte painter’s tape over chrome fittings first for true temp reads",
+      "Infrared heat cameras cannot \"X-ray\" through solid glass panes (measuring surface window glass reflections rather than objects outdoors)"
+    ],
+    "specs": [
+      {
+        "label": "IR Sensor Resolution",
+        "value": "True 256 x 192 Native VOx (49,152 Pixels) · 25Hz"
+      },
+      {
+        "label": "Thermal Sensitivity",
+        "value": "< 40 mK (0.04°C NETD High-Contrast Detail)"
+      },
+      {
+        "label": "Temperature Span",
+        "value": "-4°F to 1,022°F (-20°C to 550°C) · Auto Hi/Lo Cursor"
+      },
+      {
+        "label": "Imaging & Fusion",
+        "value": "Thermal, Visible 2MP, Picture-in-Picture & Edge Fusion"
+      }
+    ],
+    "searchTokens": "shoppingey top pick premium b0p5t9r2ir dual visual + thermal fusion edge outline mode prints sharp cabinet/breaker labels cleanly atop raw heat colormaps for easy pdf reports captures instant hi/lo/center auto-tracking temperature targets (-4°f to 1,022°f) onto 32gb onboard storage via trigger pull standalone dedicated ips 3.2-inch gun avoided draining phone batteries or blocking calls while crawling cramped hot attics 6.6-foot drop rating + ip54 sealed silicone lens cover survived concrete shop knocks and sawdust cleanly onboard storage 32gb internal memory (~30,000+ jpg thermal audits) display & battery 3.2-in ips color screen · 11-hr usb-c li-ion pack drop & seal spec ip54 dust/splash resistant · 6.6-foot concrete drop rated size & weight 9.4 h x 3.6 w x 4.1 d in · 1.15 lbs rubberized frame"
+  },
+  {
     "slug": "terraprobe-4in1-digital-soil-moisture-meter",
     "categorySlug": "gardening-gadgets",
     "asin": "B0H1BLGRX1",
@@ -6427,5 +6682,56 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       }
     ],
     "searchTokens": "best value mid-range b0n6j4r9mp bundled 20-foot reinforced intake hose wears an inline weighted mesh basket keeping fallen leaves out of pump seals includes high-output 4.0ah waterproof-booted battery (~28 min runtime) plus clip-on car/patio soap cannon bottle quick-twist brass 6-in-1 nozzle snapped crisp detents between tight 15° brick rinse, broad 40° soap sweep, and gentle plant shower snap-on detergent cannon frothed rich thick suds cleanly over car doors and grimy grill hoods in seconds detergent accessory included 400ml snap-on rich suds foam bottle motor & protection sealed 20v brushless pump + ipx5 battery splash boot battery kit 20v 4.0ah li-ion (~28 min high / 42 min eco) + charger length & weight 31.5 l x 3.6 w x 9.8 h in · 5.1 lbs w/ 4.0ah battery"
+  },
+  {
+    "slug": "haulpro-steel-mesh-dump-garden-cart",
+    "categorySlug": "gardening-gadgets",
+    "asin": "B0P6G3M8WD",
+    "productName": "HaulPro 800-lb Steel Mesh Dump Garden Cart (10\" Flat-Free Tires)",
+    "reviewTitle": "HaulPro Steel Dump Garden Cart Review (2026): 10-Inch No-Flat Tires & Dump Latch",
+    "editorialBadge": "Best Value",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Hannah Alvarez",
+      "role": "Outdoor & Smart Gardening Editor"
+    },
+    "lastUpdated": "2026-12-11",
+    "image": "/src/assets/images/steel_dump_cart_1796999034004.jpg",
+    "imageAlt": "HaulPro forest-green powder-coated heavy steel mesh 4-wheel dump garden wagon cart with black fabric liner, padded D-handle pull bar, and 10-inch flat-free treaded tires",
+    "quickVerdict": "Replaces tippy single-wheelbarrows and slow-leaking pneumatic wagon tires for good—hauling 500+ lbs of soaked mulch, retaining wall blocks, or firewood across uneven lawns effortlessly with four wide flat-free wheels, a clean pull-handle dump latch, and removable steel side walls.",
+    "highlights": [
+      "True solid-core 10-inch Flat-Free polyurethane wheels skip frustrating pump-before-every-chore punctured inner tubes forever",
+      "180-degree wide-swinging front steering knuckle turns zero-radius sharp corners tightly along narrow raised vegetable bed aisles",
+      "Single spring-loaded steel dump latch disconnects the bed frame cleanly so soil heaps dump straight onto beds without shovel-backache"
+    ],
+    "pros": [
+      "Balanced six wet bags of cypress mulch (360 lbs) comfortably across soggy spring sod without sinking ruts or tipping sideways",
+      "Sealed ball-bearing steel wheel hubs rolled noticeably smoothly with half the arm pull effort of cheap friction-bushing axle carts"
+    ],
+    "cons": [
+      "Ships knocked-down flat in a heavy box—budget ~30 relaxed minutes with twin 13mm/14mm wrenches tightening axle locknuts cleanly",
+      "While rated to 800 lbs static flatbed load, keep heavy single-person hill pulls closer to 350–450 lbs so rolling inertia never outruns grip"
+    ],
+    "specs": [
+      {
+        "label": "Rated Load Capacity",
+        "value": "800 lbs Max Dynamic / Convertible Flatbed Platform"
+      },
+      {
+        "label": "Tire Specification",
+        "value": "10 x 3.5 in Solid Polyurethane Flat-Free (Sealed Bearings)"
+      },
+      {
+        "label": "Bed Interior Size",
+        "value": "39.8 L x 21.5 W x 10.2 H in Diamond Steel Mesh"
+      },
+      {
+        "label": "Convertible Design",
+        "value": "4 Removable Drop-Pin Side Panels + Included 600D Liner"
+      }
+    ],
+    "searchTokens": "best value mid-range b0p6g3m8wd bundled tailored 600d ripstop black drop-in liner holds loose compost dirt & pea gravel cleanly inside open steel diamond mesh pull-pin corner posts drop off in seconds, transforming the enclosed wagon into a wide flatbed hauling full 40-lb topsoil pallets & logs quick-dump latch tripped smoothly under full load without pinching boots—tilting cleanly past 50 degrees to slide damp topsoil out powder-coated forest green baked finish resisted chip scratches cleanly moving jagged granite paver bricks dumping mechanism front quick-release latch + steep tip angle bed steering & handle 180° pivot axles + padded 2-in-1 pull / tractor hitch chassis finish baked rust-resistant forest green powder coating assembled weight 44.5 lbs heavy-gauge tubular frame & mesh"
   }
 ];

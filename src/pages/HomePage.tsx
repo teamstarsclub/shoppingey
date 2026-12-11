@@ -32,7 +32,7 @@ import {
 } from '../utils/catalogCore';
 import { AdSlot } from '../components/AdSlot';
 import { Link } from '../components/Link';
-import { resolveAssetUrl } from '../utils/router';
+import { ResponsivePicture } from '../components/ResponsivePicture';
 import { ReviewCard } from '../components/ReviewCard';
 import { SchemaMarkup } from '../components/SchemaMarkup';
 import { SEOHead } from '../components/SEOHead';
@@ -245,15 +245,15 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
                   className="group bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg overflow-hidden flex flex-col transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md hover:border-[#D1D5DB] dark:hover:border-[#3A4A5C]"
                 >
                   <div className="aspect-[4/3] w-full bg-[#F8F9FA] dark:bg-[#F3F4F6] border-b border-[#F3F4F6] dark:border-[#283442] flex items-center justify-center p-3 overflow-hidden">
-                    <img
-                      src={resolveAssetUrl(category.featuredImage)}
+                    <ResponsivePicture
+                      src={category.featuredImage}
                       alt={`${category.name} featured product`}
                       width={400}
                       height={300}
+                      sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 420px"
                       loading={isAboveFold ? 'eager' : 'lazy'}
                       decoding={isAboveFold ? 'sync' : 'async'}
                       fetchPriority={idx === 0 ? 'high' : 'auto'}
-                      referrerPolicy="no-referrer"
                       className="w-full h-full object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105"
                     />
                   </div>

@@ -6,6 +6,7 @@ import { getCategoryBySlug, searchReviews } from '../utils/catalogCore';
 import { navigateTo, resolveAssetUrl } from '../utils/router';
 import { useTheme } from '../utils/theme';
 import { Link } from './Link';
+import { ResponsivePicture } from './ResponsivePicture';
 import { StarRating } from './StarRating';
 
 export interface HeaderProps {
@@ -205,12 +206,12 @@ export const Header: React.FC<HeaderProps> = ({ activePath }) => {
                               onClick={() => handleSelectResult(review.slug)}
                               className="w-full px-3.5 py-2.5 flex items-center gap-3 text-left hover:bg-[#F9FAFB] dark:hover:bg-[#18222D] transition-colors cursor-pointer"
                             >
-                              <img
-                                src={resolveAssetUrl(review.image)}
+                              <ResponsivePicture
+                                src={review.image}
                                 alt={review.productName}
                                 width={56}
                                 height={42}
-                                referrerPolicy="no-referrer"
+                                sizes="56px"
                                 className="w-14 h-11 object-contain bg-white border border-[#E5E7EB] dark:border-[#283442] rounded p-0.5 shrink-0"
                               />
                               <div className="min-w-0 flex-1">

@@ -28,7 +28,13 @@ import {
   searchReviews,
   sortReviews,
 } from './catalog';
-import { parsePathname, resolveAssetUrl, stripBasePath, withBasePath } from './router';
+import {
+  getResponsiveImageVariants,
+  parsePathname,
+  resolveAssetUrl,
+  stripBasePath,
+  withBasePath,
+} from './router';
 import {
   THEME_STORAGE_KEY,
   getStoredTheme,
@@ -36,23 +42,23 @@ import {
   resolveInitialTheme,
 } from './theme';
 
-test('catalog has exactly 6 required categories and 21 reviews per category (126 total)', () => {
+test('catalog has exactly 6 required categories and 22 reviews per category (132 total)', () => {
   assert.equal(CATEGORIES.length, 6);
   assert.deepEqual(
     CATEGORIES.map((c) => c.slug),
     ['home-tech', 'home-electronics', 'home-kitchen', 'home-decor', 'tools', 'gardening-gadgets']
   );
   assert.equal(getCategoryBySlug('homeElectronics')?.slug, 'home-electronics');
-  assert.equal(REVIEWS.length, 126);
-  assert.equal(new Set(REVIEWS.map((r) => r.slug)).size, 126, 'All 126 review slugs must be unique');
-  assert.equal(new Set(REVIEWS.map((r) => r.asin)).size, 126, 'All 126 Amazon ASINs must be unique');
-  assert.equal(new Set(REVIEWS.map((r) => r.image)).size, 126, 'All 126 product images must be unique');
+  assert.equal(REVIEWS.length, 132);
+  assert.equal(new Set(REVIEWS.map((r) => r.slug)).size, 132, 'All 132 review slugs must be unique');
+  assert.equal(new Set(REVIEWS.map((r) => r.asin)).size, 132, 'All 132 Amazon ASINs must be unique');
+  assert.equal(new Set(REVIEWS.map((r) => r.image)).size, 132, 'All 132 product images must be unique');
 
   for (const cat of CATEGORIES) {
     assert.equal(
       getCategoryReviewCount(cat.slug, REVIEWS),
-      21,
-      `Expected exactly 21 reviews in ${cat.slug}`
+      22,
+      `Expected exactly 22 reviews in ${cat.slug}`
     );
   }
 });
@@ -320,7 +326,7 @@ test('JSON-LD schema builders emit valid Home CollectionPage, Product, Review, P
   assert.equal(categorySchema['@type'], 'CollectionPage');
   assert.equal(categorySchema.primaryImageOfPage['@type'], 'ImageObject');
   assert.equal(categorySchema.mainEntity['@type'], 'ItemList');
-  assert.equal(categorySchema.mainEntity.numberOfItems, 21);
+  assert.equal(categorySchema.mainEntity.numberOfItems, 22);
 
   const breadcrumbs = buildBreadcrumbJsonLd([
     { name: 'Home', path: '/' },
@@ -379,18 +385,18 @@ test('GitHub Pages subpath routing and asset resolution work across / and /repo/
   );
 });
 
-test('Technical SEO: sitemap includes ONLY the 135 indexable URLs and excludes noindex legal/utility pages', async () => {
+test('Technical SEO: sitemap includes ONLY the 141 indexable URLs and excludes noindex legal/utility pages', async () => {
   const { buildAllSeoRoutes, buildSitemapRoutes, generateSitemapXml } = await import(
     '../../scripts/generate-seo'
   );
   const allRoutes = buildAllSeoRoutes();
-  assert.equal(allRoutes.length, 139, 'Expected 139 total pre-rendered routes');
+  assert.equal(allRoutes.length, 145, 'Expected 145 total pre-rendered routes');
 
   const indexableRoutes = buildSitemapRoutes();
   assert.equal(
     indexableRoutes.length,
-    135,
-    'Expected 135 indexable sitemap routes (1 home + 2 E-E-A-T editorial + 6 categories + 126 reviews)'
+    141,
+    'Expected 141 indexable sitemap routes (1 home + 2 E-E-A-T editorial + 6 categories + 132 reviews)'
   );
 
   const nonIndexablePaths = ['/affiliate-disclosure', '/privacy-policy', '/terms', '/contact'];
@@ -403,8 +409,8 @@ test('Technical SEO: sitemap includes ONLY the 135 indexable URLs and excludes n
 
   const xml = generateSitemapXml();
   const locs = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
-  assert.equal(locs.length, 135);
-  assert.equal(new Set(locs).size, 135, 'Sitemap must have zero duplicate URLs');
+  assert.equal(locs.length, 141);
+  assert.equal(new Set(locs).size, 141, 'Sitemap must have zero duplicate URLs');
 
   for (const hiddenPath of nonIndexablePaths) {
     assert.equal(
@@ -433,7 +439,7 @@ test('Technical SEO: sitemap includes ONLY the 135 indexable URLs and excludes n
   assert.equal(xml.includes('<changefreq>'), false, 'Google ignores <changefreq>; keep sitemap lean');
   assert.equal(xml.includes('<priority>'), false, 'Google ignores <priority>; keep sitemap lean');
   const lastmods = [...xml.matchAll(/<lastmod>(.*?)<\/lastmod>/g)].map((m) => m[1]);
-  assert.equal(lastmods.length, 135, 'Every <url> must include an accurate ISO <lastmod>');
+  assert.equal(lastmods.length, 141, 'Every <url> must include an accurate ISO <lastmod>');
   for (const d of lastmods) {
     assert.match(d, /^\d{4}-\d{2}-\d{2}$/, `Invalid ISO lastmod format: ${d}`);
   }
@@ -453,7 +459,7 @@ test('Technical SEO: sitemap includes ONLY the 135 indexable URLs and excludes n
     'Department hubs must follow homepage before individual articles'
   );
   const imageLocs = [...xml.matchAll(/<image:loc>(.*?)<\/image:loc>/g)].map((m) => m[1]);
-  assert.equal(imageLocs.length, 133, 'Expected Image Sitemap tags for home + 6 categories + 126 reviews');
+  assert.equal(imageLocs.length, 139, 'Expected Image Sitemap tags for home + 6 categories + 132 reviews');
   assert.ok(
     fs.existsSync(path.resolve(process.cwd(), 'public/sitemap.xsl')),
     'public/sitemap.xsl must exist for browser stylesheet rendering'
@@ -599,7 +605,7 @@ test('Googlebot & AI readiness: robots.txt, llms.txt, llms-full.txt, ai-catalog.
   const parsedAi = JSON.parse(aiJson);
 
   assert.equal(parsedAi.categories.length, 6);
-  assert.equal(parsedAi.reviews.length, 126);
+  assert.equal(parsedAi.reviews.length, 132);
   for (const rev of parsedAi.reviews) {
     assert.ok(
       Array.isArray(rev.relatedSameCategory) && rev.relatedSameCategory.length >= 3,
@@ -716,7 +722,7 @@ test('automatic same-category cross-linking guarantees >= 3 high-relevance clust
   );
 });
 
-test('Social head configuration: all 126 review pages emit comprehensive dynamic Open Graph & Twitter Card tags', async () => {
+test('Social head configuration: all 132 review pages emit comprehensive dynamic Open Graph & Twitter Card tags', async () => {
   const fs = await import('node:fs');
   const path = await import('node:path');
   const { buildAllSeoRoutes, renderRouteHtml } = await import('../../scripts/generate-seo');
@@ -745,7 +751,7 @@ test('Social head configuration: all 126 review pages emit comprehensive dynamic
 
   const allRoutes = buildAllSeoRoutes();
   const reviewRoutes = allRoutes.filter((r) => r.path.startsWith('/review/'));
-  assert.equal(reviewRoutes.length, 126);
+  assert.equal(reviewRoutes.length, 132);
 
   for (const review of REVIEWS) {
     const category = getCategoryBySlug(review.categorySlug);
@@ -1329,7 +1335,20 @@ test('Code-split REVIEW_SUMMARIES and dynamic categoryChunkLoaders match full RE
   }
 
   // Search parity between lightweight summary index and full catalog
-  for (const q of ['brushless drill', 'air fryer', 'brass', 'doorbell', 'body fat', 'wifi']) {
+  for (const q of [
+    'brushless drill',
+    'air fryer',
+    'brass',
+    'doorbell',
+    'body fat',
+    'wifi',
+    'water shutoff',
+    'wireless hdmi',
+    'composter',
+    'blackout curtains',
+    'thermal camera',
+    'dump cart',
+  ]) {
     const fullSlugs = searchReviews(REVIEWS, q, 'all').map((r) => r.slug);
     const summarySlugs = searchCore(REVIEW_SUMMARIES, q, 'all').map((r) => r.slug);
     assert.deepEqual(
@@ -1339,16 +1358,127 @@ test('Code-split REVIEW_SUMMARIES and dynamic categoryChunkLoaders match full RE
     );
   }
 
-  // Dynamic category chunk loaders return all 21 reviews per category and populate sync cache
+  // Dynamic category chunk loaders return all 22 reviews per category and populate sync cache
   for (const cat of CATEGORIES) {
     const loaded = await loadCategoryReviews(cat.slug);
     const expected = getReviewsByCategory(cat.slug, REVIEWS);
-    assert.equal(loaded.length, 21, `Expected 21 loaded reviews in ${cat.slug}`);
+    assert.equal(loaded.length, 22, `Expected 22 loaded reviews in ${cat.slug}`);
     assert.deepEqual(
       loaded.map((r) => r.slug),
       expected.map((r) => r.slug),
       `Chunk loader slugs mismatch for ${cat.slug}`
     );
-    assert.equal(getCachedCategoryReviews(cat.slug)?.length, 21);
+    assert.equal(getCachedCategoryReviews(cat.slug)?.length, 22);
+  }
+});
+
+test('Core Web Vitals media pipeline: all 132 catalog assets have compact WebP 480w/800w variants, <picture> markup, lazy CategoryPage loading, and WebP LCP preload', async () => {
+  const { ProductImage } = await import('../components/ProductImage');
+  const { ComparisonTable } = await import('../components/ComparisonTable');
+  const { HomePage } = await import('../pages/HomePage');
+  const { CategoryPage } = await import('../pages/CategoryPage');
+  const { ReviewPage } = await import('../pages/ReviewPage');
+  const { buildAllSeoRoutes, renderRouteHtml } = await import('../../scripts/generate-seo');
+
+  // Verify helper behavior across root, subpath, and external/SVG URLs
+  const sampleVariants = getResponsiveImageVariants(
+    '/src/assets/images/product_dual_basket_air_fryer_1795195713278.jpg',
+    '/shoppingey/'
+  );
+  assert.deepEqual(sampleVariants, {
+    fallbackSrc: '/shoppingey/src/assets/images/product_dual_basket_air_fryer_1795195713278.jpg',
+    webp480: '/shoppingey/src/assets/images/product_dual_basket_air_fryer_1795195713278-480w.webp',
+    webp800: '/shoppingey/src/assets/images/product_dual_basket_air_fryer_1795195713278-800w.webp',
+    webpSrcSet:
+      '/shoppingey/src/assets/images/product_dual_basket_air_fryer_1795195713278-480w.webp 480w, /shoppingey/src/assets/images/product_dual_basket_air_fryer_1795195713278-800w.webp 800w',
+  });
+  assert.equal(getResponsiveImageVariants('/favicon.svg'), null);
+  assert.equal(getResponsiveImageVariants('https://g.top4top.io/p_390434fjf1.png'), null);
+
+  // Verify every review & category image has 480w and 800w WebP files on disk smaller than originals
+  const allAssetPaths = new Set([
+    ...REVIEWS.map((r) => r.image),
+    ...CATEGORIES.map((c) => c.featuredImage),
+  ]);
+  for (const relAsset of allAssetPaths) {
+    const variants = getResponsiveImageVariants(relAsset, '/');
+    assert.ok(variants, `Expected responsive WebP variants for ${relAsset}`);
+    const origAbs = path.resolve(process.cwd(), relAsset.replace(/^\/+/, ''));
+    const w480Abs = path.resolve(process.cwd(), variants.webp480.replace(/^\/+/, ''));
+    const w800Abs = path.resolve(process.cwd(), variants.webp800.replace(/^\/+/, ''));
+
+    assert.ok(fs.existsSync(origAbs), `Original missing: ${relAsset}`);
+    assert.ok(fs.existsSync(w480Abs), `Missing 480w WebP: ${variants.webp480}`);
+    assert.ok(fs.existsSync(w800Abs), `Missing 800w WebP: ${variants.webp800}`);
+
+    const origBytes = fs.statSync(origAbs).size;
+    const w480Bytes = fs.statSync(w480Abs).size;
+    const w800Bytes = fs.statSync(w800Abs).size;
+    assert.ok(w480Bytes > 1000 && w480Bytes < origBytes * 0.4, `Unexpected 480w size for ${relAsset}`);
+    assert.ok(w800Bytes > 1000 && w800Bytes < origBytes * 0.5, `Unexpected 800w size for ${relAsset}`);
+  }
+
+  // Verify ProductImage & ComparisonTable emit <picture> + WebP <source>
+  const heroImgHtml = renderToStaticMarkup(
+    React.createElement(ProductImage, {
+      src: REVIEWS[0].image,
+      alt: REVIEWS[0].imageAlt,
+      priority: true,
+    })
+  );
+  assert.ok(heroImgHtml.includes('<picture class="contents"><source type="image/webp" srcSet="'));
+  assert.ok(heroImgHtml.includes('-480w.webp 480w'));
+  assert.ok(heroImgHtml.includes('-800w.webp 800w'));
+  assert.ok(heroImgHtml.includes('loading="eager"'));
+  assert.ok(heroImgHtml.includes('fetchPriority="high"'));
+
+  const tableHtml = renderToStaticMarkup(
+    React.createElement(ComparisonTable, {
+      title: 'Top Picks',
+      items: REVIEWS.slice(0, 4),
+    })
+  );
+  assert.ok(tableHtml.includes('<picture class="contents"><source type="image/webp"'));
+  assert.ok(tableHtml.includes('sizes="64px"'));
+
+  // Verify HomePage & ReviewPage render WebP <picture> sources
+  const homeHtml = renderToStaticMarkup(React.createElement(HomePage, {}));
+  assert.ok(homeHtml.includes('<picture class="contents"><source type="image/webp"'));
+
+  const reviewHtml = renderToStaticMarkup(
+    React.createElement(ReviewPage, { slug: REVIEWS[0].slug })
+  );
+  assert.ok(reviewHtml.includes('<picture class="contents"><source type="image/webp"'));
+
+  // Verify CategoryPage sets ONLY the first review card to eager/high priority and lazy-loads the remaining 21 cards
+  const catHtml = renderToStaticMarkup(React.createElement(CategoryPage, { slug: 'home-tech' }));
+  const eagerMatches = catHtml.match(/loading="eager"[^>]*fetchPriority="high"|fetchPriority="high"[^>]*loading="eager"/g) ?? [];
+  assert.equal(
+    eagerMatches.length,
+    1,
+    `CategoryPage must only mark the 1st product card as eager/high-priority LCP (found ${eagerMatches.length})`
+  );
+
+  // Verify pre-rendered HTML emits WebP LCP preload with imagesrcset while preserving JPEG/PNG og:image
+  const indexTemplate = fs.readFileSync(path.resolve(process.cwd(), 'index.html'), 'utf8');
+  const allRoutes = buildAllSeoRoutes();
+  const homeRoute = allRoutes.find((r) => r.path === '/')!;
+  const reviewRoute = allRoutes.find((r) => r.path === `/review/${REVIEWS[0].slug}`)!;
+
+  for (const route of [homeRoute, reviewRoute]) {
+    const html = renderRouteHtml(indexTemplate, route);
+    const headHtml = html.slice(0, html.indexOf('</head>'));
+    assert.ok(
+      headHtml.includes('rel="preload" as="image" type="image/webp"'),
+      `Route ${route.path} <head> must preload WebP LCP image`
+    );
+    assert.ok(
+      headHtml.includes('imagesrcset="') && headHtml.includes('-800w.webp 800w"'),
+      `Route ${route.path} preload must include responsive WebP imagesrcset`
+    );
+    assert.ok(
+      headHtml.includes(`property="og:image" content="${route.image}"`),
+      `Route ${route.path} og:image must remain standard raster format for social crawlers`
+    );
   }
 });

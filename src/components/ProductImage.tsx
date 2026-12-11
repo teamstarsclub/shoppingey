@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
 import { Package } from 'lucide-react';
-import { resolveAssetUrl } from '../utils/router';
+import { ResponsivePicture } from './ResponsivePicture';
 
 export interface ProductImageProps {
   src: string;
   alt: string;
   priority?: boolean;
+  sizes?: string;
   zoomed?: boolean;
   zoomOrigin?: string;
   className?: string;
@@ -14,18 +15,25 @@ export interface ProductImageProps {
 
 /**
  * CLS-safe 4:3 product image container with explicit dimensions,
- * eager/high-priority LCP mode for review heroes, and styled fallback.
+ * WebP responsive srcset, eager/high-priority LCP mode for review heroes,
+ * and styled fallback.
  */
 export const ProductImage: React.FC<ProductImageProps> = ({
   src,
   alt,
   priority = false,
+  sizes,
   zoomed = false,
   zoomOrigin = '50% 50%',
   className = '',
   containerClassName = '',
 }) => {
   const [hasError, setHasError] = useState(false);
+  const resolvedSizes =
+    sizes ??
+    (priority
+      ? '(max-width: 1024px) 92vw, 520px'
+      : '(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 440px');
 
   return (
     <div
@@ -37,15 +45,13 @@ export const ProductImage: React.FC<ProductImageProps> = ({
           <span className="text-xs font-medium max-w-[200px] leading-snug">{alt}</span>
         </div>
       ) : (
-        <img
-          src={resolveAssetUrl(src)}
+        <ResponsivePicture
+          src={src}
           alt={alt}
           width={800}
           height={600}
-          loading={priority ? 'eager' : 'lazy'}
-          decoding={priority ? 'sync' : 'async'}
-          fetchPriority={priority ? 'high' : 'auto'}
-          referrerPolicy="no-referrer"
+          sizes={resolvedSizes}
+          priority={priority}
           onError={() => setHasError(true)}
           style={
             zoomed

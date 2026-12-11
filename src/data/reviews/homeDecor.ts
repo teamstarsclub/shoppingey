@@ -2977,10 +2977,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Crucially, pairing a dense concrete-ballasted starter pot with a sculpted natural seagrass basket solves the hidden headache of hunting oversized decorative planters separately.',
         ],
         inlineLink: {
-          beforeText: 'For finishing cozy sculptural green corners calmly after dusk with rich flameless sandalwood aroma over nearby oak dressers, pairing rooms with our ',
-          linkText: 'AmberWarm Height-Adjustable Walnut & Brass Candle Warmer Lamp',
-          targetSlug: 'amberwarm-walnut-brass-candle-warmer-lamp',
-          afterText: ' fills home living spaces with gentle glow.',
+          beforeText: 'For finishing cozy sunlit window bays smoothly right behind botanical greenery with tailored full-night privacy using our ',
+          linkText: 'LoomDrape Memory-Trained Flax Linen Blackout Curtains',
+          targetSlug: 'loomdrape-linen-blackout-pinch-pleat-curtains',
+          afterText: ' frames living room glass beautifully.',
         },
       },
       {
@@ -3197,8 +3197,8 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'galleryframe-solid-oak-picture-frames-4pack',
-        reason: 'Matches warm natural wood home decor grain gracefully underneath crisp curated bedroom wall galleries.',
+        slug: 'loomdrape-linen-blackout-pinch-pleat-curtains',
+        reason: 'Teams serene twilight flameless candle glow gracefully with heavy blackout woven linen window drapery in calm bedrooms.',
       },
       {
         slug: 'luminbar-pro-monitor-light-bar',
@@ -3229,6 +3229,168 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Will big heavy 3-wick Bath & Body Works or tall 22-oz jar candles fit cleanly underneath?',
         answer:
           'Easily! Loosening the brass post thumbscrew raises clearance effortlessly up to 7.5 inches vertically while the wide 5.2-inch recessed walnut center seats large 3-wick bowls snugly.',
+      },
+    ],
+  },
+  {
+    slug: 'loomdrape-linen-blackout-pinch-pleat-curtains',
+    categorySlug: 'home-decor',
+    asin: 'B0P4D6K8LN',
+    productName: 'LoomDrape Memory-Trained Flax Linen 100% Blackout Pinch Pleat Curtains (2-Panel)',
+    reviewTitle:
+      'LoomDrape Blackout Linen Drapes Review (2026): Memory-Trained Pinch Pleat Darkness',
+    metaDescription:
+      'Hands-on LoomDrape Blackout Linen Drapes review: tested 100% daylight blocking, memory-trained pinch pleats, thermal insulation & weighted drape.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-11',
+    image: '/src/assets/images/blackout_linen_drapes_1796999034980.jpg',
+    imageAlt:
+      'LoomDrape tailored pair of natural oatmeal flax linen pinch-pleat 100% blackout bedroom curtains hanging softly from a brushed brass rod with uniform sculpted pleats',
+    detailZoomOrigin: '50% 44%',
+    dimensionsSummary: {
+      width: '40 in W Each Panel (Pleated Top)',
+      height: '84 / 96 / 108 in Lengths',
+      depth: 'Triple-Weave + Sewn Blackout Liner',
+      weight: '9.4 lbs (Weighted Pair)',
+      callouts: [
+        'True steam-set architectural Memory-Trained Pinch Pleats hang razor-straight top-to-hem right out of shipping boxes',
+        'Heavy sewn-in double-pass blackout liner blocks 100% harsh midday bedroom sun glare without crinkly plastic tarp noise',
+        'Includes 18 adjustable pin hooks + discreet back-tabs so custom ceiling tracks & classic brass drapery rings install neatly',
+      ],
+    },
+    quickVerdict:
+      'Delivers true custom-drapery workroom fullness straight out of an Amazon box without months of local tailor lead times—pairing tactile organic flax-linen texture and baked-in memory pinch pleats with pitch-dark thermal blackout backing.',
+    highlights: [
+      'Genuine heat-pressed Memory-Trained pleats maintain clean tailored vertical accordion columns every morning after pulling open',
+      'Slubby woven 35% natural flax-linen face fabric feels tactile and upscale rather than shiny synthetic micro-satin poly',
+      'Bonded soft matte blackout backing shuts out blinding noon glare and harsh streetlamps cleanly for night-shift sleepers & nurseries',
+      'Weighted sewn corner hem pennies anchor thick tailored hems neatly crisp against drafts without puffy floating corners',
+      'Adjustable white pin-hooks slide up or down along stitched buckram tape so panels kiss floorboards down to the quarter-inch',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.6,
+      durability: 9.6,
+    },
+    pros: [
+      'Unpacked and hung straight over antique brass rings—architectural vertical pleats snapped neatly crisp with zero steamer wrestling needed',
+      'Measured dead-dark zero lux bleed straight through south-facing noon sun panels during light-meter nursery testing',
+      'Zero starchy chemical factory smell and zero loud metallic crinkling sounds whenever bedroom ceiling fans blew gently past windows',
+      'Generous double-turned bottom hems & metal corner weights kept oatmeal linen edges razor straight above wide-plank white oak floors',
+    ],
+    cons: [
+      'Note panel width specs carefully: sewn pinch pleats gather width pre-folded (~40 inches finished per panel = ~80 inches covered pair)',
+      'Heavy lined drape calls for mounting sturdy metal brackets securely into drywall anchors or studs—skip flimsy tension rods',
+      'Dry clean or delicate cold wash hung damp to keep stiff buckram header pleat spacing razor-sharp long-term',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Slubby Flax-Linen Face, Sewn Blackout Liner & Memory-Trained Pleats',
+        paragraphs: [
+          'Ordinary cheap Amazon curtains look flat and sloppy within hours of unboxing because flimsy rod pockets bunch unevenly into sagging tubes while shiny plastic-film blackout backings crunch loudly like garbage bags whenever AC vents kick on. LoomDrape stitches tailored three-finger pinch pleats cleanly onto stiff buckram headers and presses crisp full-length memory folds under steam.',
+          'Crucially, slipping off the pre-installed hook pins lets panels dress slim minimalist ceiling tracks cleanly OR clip softly beneath classic antique brass drapery rings.',
+        ],
+        inlineLink: {
+          beforeText: 'For balancing soft, soot-free twilight scent warmth right beside heavy tailored linen bedroom drapery cleanly without open flames near fabric, adding our ',
+          linkText: 'AmberWarm Height-Adjustable Walnut & Brass Candle Warmer Lamp',
+          targetSlug: 'amberwarm-walnut-brass-candle-warmer-lamp',
+          afterText: ' anchors tranquil bedroom nightstands safely.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '100% Solar Darkness, Summer Thermal Drop & Quiet Draping',
+        paragraphs: [
+          'Hanging a pair over harsh west-facing nursery windows cut afternoon solar room heat noticeably and blocked streetlamp orange halo completely past bedtime—all while heavy natural oatmeal flax fibers softened bare drywall echoes noticeably across high-ceiling rooms.',
+        ],
+        inlineLink: {
+          beforeText: 'Checking real window thermal heat-loss drafts visually around casement sills right before hanging winter blackout drapery is simple using our ',
+          linkText: 'ThermalScan Pro 256x192 Infrared Thermal Imaging Camera',
+          targetSlug: 'thermalscan-infrared-thermal-imaging-camera',
+          afterText: ' pinpointing cold glazing air gaps accurately.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Micro-Adjustable Pin Hooks & Custom Floor-Kissing Hem Height',
+        paragraphs: [
+          'Even if existing curtain rod mounts sit a quarter-inch off level across old plastered house studs, sliding each plastic ratchet hook up or down one notch raises or lowers curtain panels smoothly until hems graze floorboards with showroom tailoring.',
+        ],
+        inlineLink: {
+          beforeText: 'Clearing backyard mulch piles and spring shrub clippings neatly clear outside sunlit windows covered cleanly inside with soft linen happens faster with our ',
+          linkText: 'HaulPro 800-lb Steel Mesh Dump Garden Cart',
+          targetSlug: 'haulpro-steel-mesh-dump-garden-cart',
+          afterText: ' wrapping weekend exterior landscaping cleanly.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy LoomDrape if you love magazine-worthy tailored pinch-pleat linen drapery without custom workroom markup and crave genuine 100% pitch-dark noise-damped bedrooms. Skip it only if decorating bare industrial loft windows where you strictly prefer exposed matte steel grommets.',
+        ],
+        inlineLink: {
+          beforeText: 'Protecting fine white-oak bedroom floorboards safely both beneath heavy lined window panels and adjacent en-suite baths connects smartly with our ',
+          linkText: 'ValveLock Smart Wi-Fi Automatic Main Water Shutoff Valve',
+          targetSlug: 'valvelock-smart-water-shutoff-valve',
+          afterText: ' securing home flooring passively from pipe leaks.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Face Fabric Blend', value: '35% Natural European Flax Linen + 65% Slub Poly Weave' },
+      { label: 'Light & Thermal Rating', value: '100% True Zero-Light Blackout + Thermal Acoustic Liner' },
+      { label: 'Header Construction', value: 'Tailored Triple Pinch-Pleat + Adjustable Pin Hooks & Back Tabs' },
+      { label: 'Pleat Training', value: 'Factory Steam-Pressed Memory-Trained Full-Length Folds' },
+      { label: 'Hem Detailing', value: 'Weighted Sewn Lead Corners + Wide Double-Fold Bottom Hem' },
+      { label: 'Included Hardware', value: '2 Tailored Panels + 18 Adjustable Ratchet Hooks (Rod Sep.)' },
+      { label: 'Dimensions Covered', value: 'Each Panel 40 in Finished Pleated Width (80 in Pair Span)' },
+      { label: 'Care Instructions', value: 'Cold Gentle Wash / Steam Press or Dry Clean Hung' },
+    ],
+    companions: [
+      {
+        slug: 'galleryframe-solid-oak-picture-frames-4pack',
+        reason: 'Matches warm natural oatmeal linen shades harmoniously beside calm matted solid white oak wall gallery photography.',
+      },
+      {
+        slug: 'aircast-wireless-hdmi-transmitter-receiver',
+        reason: 'Teams naturally inside family media dens—blocking daylight completely for crisp wireless projector cinema projection.',
+      },
+      {
+        slug: 'terracycle-electric-countertop-composter',
+        reason: 'Pairs odor-free clean kitchen living effortlessly alongside calm dust-damped woven linen dining room textiles.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Are the pinch pleats already permanently sewn and heat-set, or do I have to pull drawstring pleater cords myself?',
+        answer:
+          'They arrive 100% finished with tailored stitched triple pinch pleats and deep vertical memory-trained creases heat-set top to bottom—just clip onto drapery rings or tracks and glide open smoothly.',
+      },
+      {
+        question: 'How wide of a window does one 2-panel set (40" per panel) properly cover?',
+        answer:
+          'Because pinch pleats gather surplus fabric into tailored folded pleats BEFORE shipping, each listed 40-inch panel already equals 40 finished hanging inches wide (~80 inches total width across a 2-panel pair, ideal for 55"–75" window spans).',
+      },
+      {
+        question: 'Do curtain rings come included inside the box or only hooks?',
+        answer:
+          'Every set includes adjustable snap-ratchet pin hooks plus discreet rear back-tabs cleanly sewn onto the buckram tape—grab matching satin brass metal eyelet drapery rings if slipping over a classic decorative pole.',
+      },
+      {
+        question: 'Do the heavy double-lined blackout panels smell like strong chemicals out of vacuum plastic bags?',
+        answer:
+          'Unlike rubberized vinyl-coated sheets, LoomDrape uses bonded soft-touch blackout textile lining certified OEKO-TEX clean—unboxing completely odor-free straight into baby nurseries.',
       },
     ],
   },

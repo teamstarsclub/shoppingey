@@ -31,8 +31,8 @@ import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { ComparisonTable } from '../components/ComparisonTable';
 import { Link } from '../components/Link';
-import { resolveAssetUrl } from '../utils/router';
 import { ProductImage } from '../components/ProductImage';
+import { ResponsivePicture } from '../components/ResponsivePicture';
 import { SchemaMarkup } from '../components/SchemaMarkup';
 import { SEOHead } from '../components/SEOHead';
 import { StarRating } from '../components/StarRating';
@@ -272,12 +272,13 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
                     : 'border-[#E5E7EB] dark:border-[#283442] bg-white dark:bg-[#18222D] hover:border-[#D1D5DB] dark:hover:border-[#3A4A5C]'
                 }`}
               >
-                <img
-                  src={resolveAssetUrl(review.image)}
+                <ResponsivePicture
+                  src={review.image}
                   alt=""
                   width={48}
                   height={36}
-                  referrerPolicy="no-referrer"
+                  sizes="48px"
+                  priority={true}
                   className="w-10 h-8 object-contain shrink-0 bg-white dark:bg-[#F3F4F6] rounded"
                 />
                 <span className="text-xs font-semibold text-[#111827] dark:text-[#F3F4F6] leading-tight">
@@ -683,13 +684,12 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
                         className="w-full aspect-[4/3] bg-white dark:bg-[#F3F4F6] border border-[#E5E7EB] dark:border-[#283442] rounded p-2 flex items-center justify-center overflow-hidden"
                         aria-label={`Read review of ${compReview.productName}`}
                       >
-                        <img
-                          src={resolveAssetUrl(compReview.image)}
+                        <ResponsivePicture
+                          src={compReview.image}
                           alt={compReview.productName}
                           width={240}
                           height={180}
-                          loading="lazy"
-                          referrerPolicy="no-referrer"
+                          sizes="(max-width: 768px) 90vw, 240px"
                           className="w-full h-full object-contain"
                         />
                       </Link>
@@ -829,14 +829,12 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
                       className="group border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-3.5 bg-[#FAFAFA] dark:bg-[#18222D] hover:bg-white dark:hover:bg-[#1F2937] hover:border-[#D1D5DB] dark:hover:border-[#3A4A5C] hover:shadow-sm transition-all flex flex-col"
                     >
                       <div className="aspect-[4/3] w-full bg-white dark:bg-[#F3F4F6] border border-[#F3F4F6] dark:border-[#283442] rounded p-2 flex items-center justify-center overflow-hidden">
-                        <img
-                          src={resolveAssetUrl(sibling.image)}
+                        <ResponsivePicture
+                          src={sibling.image}
                           alt={sibling.productName}
                           width={240}
                           height={180}
-                          loading="lazy"
-                          decoding="async"
-                          referrerPolicy="no-referrer"
+                          sizes="(max-width: 640px) 90vw, 280px"
                           className="w-full h-full object-contain transition-transform duration-300 group-hover:scale-105"
                         />
                       </div>

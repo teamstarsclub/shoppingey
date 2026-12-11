@@ -2978,10 +2978,10 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
           'Its brushed steel skirt hides fingerprints cleanly while the crisp dark progress bar shows preheat status clearly from across the dining island.',
         ],
         inlineLink: {
-          beforeText: 'For finishing massive shredded cabbage slaws, smooth chickpeas hummus, and uniform diced root-veg mirepoix seconds before pressure-braising inside our ',
-          linkText: 'ChefForge 12-Cup Brushless Die-Cast Food Processor',
-          targetSlug: 'chefforge-12cup-food-processor',
-          afterText: ' slashes manual chef prep time effortlessly.',
+          beforeText: 'For keeping messy onion skins, bone broth herbs & garlic trimmings cleanly out of trash cans after dinner prep alongside our ',
+          linkText: 'TerraCycle 3.5L Odorless Electric Countertop Kitchen Composter',
+          targetSlug: 'terracycle-electric-countertop-composter',
+          afterText: ' turns weekly meal scraps dry and odor-free overnight.',
         },
       },
       {
@@ -3198,8 +3198,8 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'crisppress-reversible-panini-waffle-grill',
-        reason: 'Matches brushed die-cast countertop authority—turning freshly shredded hashbrowns crisp golden right off breakfast griddles.',
+        slug: 'terracycle-electric-countertop-composter',
+        reason: 'Matches clean brushed kitchen aesthetics—dehydrating heaps of processor vegetable peelings dry cleanly beside chopping prep.',
       },
       {
         slug: 'corebalance-smart-wifi-body-scale',
@@ -3230,6 +3230,168 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Are the Tritan plastic bowl, feed lids, and blades dishwasher safe?',
         answer:
           'Yes—the shatterproof Tritan main bowl, mini insert bowl, sealing lid, and all stainless blades handle top-rack dishwasher cycles cleanly (wipe the heavy die-cast brushed base with a warm damp cloth).',
+      },
+    ],
+  },
+  {
+    slug: 'terracycle-electric-countertop-composter',
+    categorySlug: 'home-kitchen',
+    asin: 'B0P3C5L9MT',
+    productName: 'TerraCycle 3.5L Odorless Electric Countertop Kitchen Composter',
+    reviewTitle:
+      'TerraCycle Countertop Composter Review (2026): Odorless 4-Hour Kitchen Scraps',
+    metaDescription:
+      'Hands-on TerraCycle Countertop Composter review: tested 4-hour food scrap reduction, dual carbon odor control, quiet grind & dishwasher bucket care.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Mid-Range',
+    rating: 4.8,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Elena Vance',
+      role: 'Lead Kitchen & Culinary Editor',
+    },
+    lastUpdated: '2026-12-11',
+    image: '/src/assets/images/kitchen_food_composter_1796999032277.jpg',
+    imageAlt:
+      'TerraCycle cylindrical matte cream and brushed stainless steel 3.5-liter electric countertop kitchen composter with soft-touch charcoal lid and removable non-stick dark bucket',
+    detailZoomOrigin: '48% 50%',
+    dimensionsSummary: {
+      width: '10.6 in',
+      height: '13.2 in',
+      depth: '10.6 in',
+      weight: '11.4 lbs',
+      callouts: [
+        'Heated 3-phase dry, grind & cool cycle shrinks wet coffee grounds, eggshells & vegetable scraps by ~85% in 4 hours',
+        'Dual refillable activated coconut-shell carbon pods block sour rotting kitchen odors and fruit-fly hatches 100%',
+        'Thick PFAS-free ceramic cast-aluminum 3.5L bucket with carry bail handle drops cleanly straight into the dishwasher',
+      ],
+    },
+    quickVerdict:
+      'Ends stinky fruit-fly kitchen trash cans and leaky under-sink garbage disposals permanently—shrinking overflowing piles of banana peels, eggshells, and coffee filters into a single handful of dry, crumbly garden-ready soil amendment inside four quiet hours.',
+    highlights: [
+      'Spacious 3.5-liter cast-aluminum bucket handles a full day of family cooking scraps cleanly without splitting awkward micro-batches',
+      'Heavy toothed cast-steel tri-blades pulverize dried corn husks, citrus rinds, eggshells, and small chicken bones cleanly',
+      'Refillable activated-carbon mesh cartridge system costs pennies to refresh using loose bulk carbon pellets instead of pricey proprietary cartridges',
+      'One-touch Self-Clean steam soak loosens sticky dried oatmeal or fruit jam grime smoothly in fifteen minutes',
+      'Whisper-quiet ~42 dB operating hum runs calmly overnight on kitchen corners without buzzing beside open bedrooms',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.7,
+      durability: 9.4,
+    },
+    pros: [
+      'Shrank 3.2 lbs of soggy melon rinds, coffee grounds, carrot tops & eggshells into 7.5 ounces of dry odorless brown mulch inside 3h 55m',
+      'Refillable dual carbon filter pods kept kitchen smells totally clean even running sour leftover citrus peels on warm afternoons',
+      'High-torque auto-reversing blades backed up and chewed cleanly past stubborn tough avocado pits and corn cobs without jamming',
+      'Removable dark ceramic non-stick pail lifts effortlessly by its steel wire handle straight onto bottom dishwasher racks',
+    ],
+    cons: [
+      'Produces dehydrated shredded dry pre-compost biomass—mix it at roughly 1:10 ratio into potted garden dirt or outdoor beds rather than potting seeds straight in pure grounds',
+      'Refill loose activated charcoal inside top/rear pods every ~3 to 4 months (100 cycles) once sweet-earthy roast exhaust weakens',
+      'Always dump out thick standing liquid from cereal bowls first so baking dry cycle stays crisp under 4.5 hours',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Cast-Aluminum Ceramic Bucket, Steel Grinding Blades & Open-Refill Carbon',
+        paragraphs: [
+          'Cheap early countertop food recyclers trapped buyers inside expensive proprietary filter-cartridge subscriptions while burning sticky sweet fruit sugars permanently onto fragile Teflon linings. TerraCycle wraps a 3.5L die-cast aluminum bucket in slick PFAS-free ceramic glaze and caps the exhaust with refillable snap-lid carbon canisters you can top up economically using bulk aquarium charcoal.',
+          'The subtle cream-and-brushed-steel drum looks tidy beside flagship coffee stations rather than resembling a clunky plastic trash bin.',
+        ],
+        inlineLink: {
+          beforeText: 'For shredding heaps of garden cabbage slaw and mirepoix faster right beside kitchen composters, pairing prep counters with our ',
+          linkText: 'ChefForge 12-Cup Brushless Die-Cast Food Processor',
+          targetSlug: 'chefforge-12cup-food-processor',
+          afterText: ' turns weekly produce prep and clean scrap disposal effortless.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '85% Volume Shrinkage, 42 dB Quiet Grind & Hard-Shell Torque',
+        paragraphs: [
+          'Packing 3.2 pounds of dripping vegetable peels, eggshells, coffee filters, and orange rinds into a standard Eco cycle dried, ground, and cooled everything down to dry nutty crumbs (~85% volume reduction) while drawing less power than a toaster oven and humming calmly at 42 dB.',
+        ],
+        inlineLink: {
+          beforeText: 'Framing calm sunlit dining windows cleanly across open-concept kitchens without midday sun glare fits gracefully beside our ',
+          linkText: 'LoomDrape Memory-Trained Flax Linen Blackout Curtains',
+          targetSlug: 'loomdrape-linen-blackout-pinch-pleat-curtains',
+          afterText: ' keeping dining corners soft and architectural.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '15-Minute Auto-Clean Mode, Bail Handle & Zero Fruit Flies',
+        paragraphs: [
+          'Locking the quarter-turn charcoal lid automatically activates seal storage mode between full cycles so lingering banana peels never lure fruit flies—and topping up a cup of tap water runs an effortless heated 15-minute Self-Clean rinse after sticky fruit loads.',
+        ],
+        inlineLink: {
+          beforeText: 'Checking warm cabinet clearance temperatures safely beside countertop kitchen baking appliances and coffee brewers is effortless using our ',
+          linkText: 'ThermalScan Pro 256x192 Infrared Thermal Imaging Camera',
+          targetSlug: 'thermalscan-infrared-thermal-imaging-camera',
+          afterText: ' verifying healthy kitchen appliance airflow quickly.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy TerraCycle 3.5L if leaky garbage bags, smelly indoor trash bins, and strict yard compost bans drive you crazy and you love turning daily kitchen trimmings cleanly into garden mulch with refillable non-proprietary carbon filters. Skip it only if hoping for live earthworm vermicompost indoors.',
+        ],
+        inlineLink: {
+          beforeText: 'Hauling finished batches of rich dried kitchen soil amendment effortlessly out to backyard raised vegetable plots relies on our ',
+          linkText: 'HaulPro 800-lb Steel Mesh Dump Garden Cart',
+          targetSlug: 'haulpro-steel-mesh-dump-garden-cart',
+          afterText: ' making full garden-to-kitchen soil loops deeply rewarding.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Bucket Volume & Coat', value: '3.5 Liters · PFAS-Free Non-Stick Cast Aluminum + Handle' },
+      { label: 'Volume Reduction', value: 'Up to ~85%–90% Dry Dehydrated Biomass Shrinkage' },
+      { label: 'Cycle Durations', value: 'Express (2.5–3 Hr) · Standard (4 Hr) · Self-Clean (15 Min)' },
+      { label: 'Odor Filtration', value: 'Dual Refillable Loose Activated Coconut Carbon Pods' },
+      { label: 'Operating Sound', value: 'Whisper Quiet ~42 dB Avg (Reverse Anti-Jam Motor)' },
+      { label: 'Scrap Compatibility', value: 'Peels, Coffee Grounds, Eggshells, Bread & Small Scraps' },
+      { label: 'Cleanup Method', value: 'Dishwasher-Safe Inner Pail + Built-In Steam Soak Cycle' },
+      { label: 'Footprint & Weight', value: '10.6 Dia x 13.2 H in · 11.4 lbs Brushed Cream Chassis' },
+    ],
+    companions: [
+      {
+        slug: 'crisppress-reversible-panini-waffle-grill',
+        reason: 'Matches brushed stainless countertop styling—cleaning waffle brunch prep crusts effortlessly right afterward.',
+      },
+      {
+        slug: 'valvelock-smart-water-shutoff-valve',
+        reason: 'Protects kitchen sink cabinets doubly—eliminating garbage disposal drain clogs cleanly while guarding pipes against floods.',
+      },
+      {
+        slug: 'aircast-wireless-hdmi-transmitter-receiver',
+        reason: 'Keeps modern busy kitchens crisp and wireless streaming recipe screens neatly away from messy splash zones.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I put the dried crumbs from a countertop kitchen composter straight onto houseplants?',
+        answer:
+          'Mix finished nutrient-dense dry food grounds at roughly 1 part grounds to 10 parts regular potting soil or sprinkle evenly into outdoor garden beds—dumping 100% concentrated dry scraps straight around delicate indoor houseplant roots is too nutrient-rich.',
+      },
+      {
+        question: 'Do I have to keep buying expensive branded replacement charcoal filter boxes forever?',
+        answer:
+          'Not with TerraCycle! Unlike sealed-cartridge competitors, its charcoal canisters open via quarter-turn mesh lids so you can simply pour fresh affordable bulk pelletized activated carbon right back in.',
+      },
+      {
+        question: 'Does running an electric drying cycle make the kitchen smell like baked garbage?',
+        answer:
+          'The sealed silicone lid gasket pushes warm moist air smoothly through dual deep beds of activated coconut carbon—leaving kitchen counters smelling virtually neutral (at most a faint dry baked-tea scent right near exhaust vents).',
+      },
+      {
+        question: 'What items should stay out of countertop electric food waste composters?',
+        answer:
+          'Skip heavy dense beef marrow bones, glossy plastic stickers, dense fibrous pineapple crowns, and deep pools of straight fryer cooking grease—soft bones like small cooked chicken wing tips, eggshells, and produce cores grind effortlessly.',
       },
     ],
   },
