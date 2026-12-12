@@ -9,12 +9,14 @@ import {
   buildCategorySeoTitle,
   buildUpdatedFilterSearch,
   formatDisplayDate,
+  getBuyingSubGuidesByCategory,
   getCategoryBuyingGuide,
   getCategoryBySlug,
   getCategoryReviewCountFrom,
   getCategoryTierCounts,
   getReviewsByCategoryFrom,
   parseCatalogFilterParams,
+  resolveCatalogRobotsDirective,
   selectCategoryWinners,
   sortReviews,
   type SortOption,
@@ -90,6 +92,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
   }
 
   const allCategoryReviews = getReviewsByCategoryFrom(category.slug, REVIEW_SUMMARIES);
+  const categorySubGuides = getBuyingSubGuidesByCategory(category.slug);
   const categoryWinners = selectCategoryWinners(allCategoryReviews);
   const buyingGuide = getCategoryBuyingGuide(category.slug);
   const categoryFaqSchema = buildCategoryFaqJsonLd(category);
@@ -120,6 +123,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
         ogType="website"
         image={category.featuredImage}
         imageAlt={`Top tested ${category.name} Amazon picks on Shoppingey.com`}
+        robots={resolveCatalogRobotsDirective({ tier: tierFilter, sort: sortBy })}
       />
       <SchemaMarkup id={`category-${category.slug}`} schemas={schemas} />
 
@@ -140,6 +144,46 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
             {category.seoIntro}
           </p>
         </section>
+
+        {/* Focused Niche Buying Sub-Guides in This Department */}
+        {categorySubGuides.length > 0 && (
+          <section
+            data-testid="category-subguides"
+            aria-labelledby="category-subguides-heading"
+            className="mb-8"
+          >
+            <div className="flex items-center justify-between gap-2 mb-3">
+              <h2
+                id="category-subguides-heading"
+                className="text-sm font-bold uppercase tracking-wider text-[#4B5563] dark:text-[#9CA3AF]"
+              >
+                Focused {category.name} Buying Guides
+              </h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {categorySubGuides.map((subGuide) => (
+                <Link
+                  key={subGuide.slug}
+                  to={`/guide/${subGuide.slug}`}
+                  className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-5 hover:border-[#F59E0B] dark:hover:border-[#F59E0B] hover:shadow-sm transition-all flex items-center justify-between gap-4 group"
+                >
+                  <div className="min-w-0">
+                    <p className="text-xs font-semibold text-[#B45309] dark:text-[#F59E0B]">
+                      Buying Guide · {subGuide.reviewSlugs.length} Tested Picks
+                    </p>
+                    <h3 className="mt-1 text-base font-bold text-[#111827] dark:text-[#F3F4F6] group-hover:text-[#B45309] dark:group-hover:text-[#F59E0B] transition-colors">
+                      {subGuide.h1}
+                    </h3>
+                    <p className="mt-1 text-xs text-[#4B5563] dark:text-[#9CA3AF] line-clamp-2">
+                      {subGuide.metaDescription}
+                    </p>
+                  </div>
+                  <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#B45309] dark:group-hover:text-[#F59E0B] shrink-0" aria-hidden="true" />
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Above-the-Fold Top-3 Winner Showcase (Best Overall, Best Value, Premium Pick) */}
         <CategoryWinnersGrid

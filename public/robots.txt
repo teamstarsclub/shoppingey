@@ -5,6 +5,12 @@
 User-agent: Googlebot
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 User-agent: Googlebot-Image
@@ -22,71 +28,155 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 User-agent: GoogleOther
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 User-agent: GPTBot
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 User-agent: Claude-Web
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 User-agent: anthropic-ai
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 User-agent: Perplexity-User
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 User-agent: Applebot
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 User-agent: bingbot
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 User-agent: *
 Allow: /
 Disallow: /*?q=
+Disallow: /*?tier=
+Disallow: /*?sort=
+Disallow: /*?dept=
+Disallow: /*&tier=
+Disallow: /*&sort=
+Disallow: /*&dept=
 Disallow: /*?/
 
 Sitemap: https://www.shoppingey.com/sitemap.xml

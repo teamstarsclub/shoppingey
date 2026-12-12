@@ -450,15 +450,6 @@ export const Header: React.FC<HeaderProps> = ({ activePath }) => {
               >
                 <Link
                   to="/#featured-reviews"
-                  onClick={(e) => {
-                    if (activePath !== '/') {
-                      e.preventDefault();
-                      navigateTo('/');
-                      setTimeout(() => {
-                        document.getElementById('featured-reviews')?.scrollIntoView({ behavior: 'smooth' });
-                      }, 80);
-                    }
-                  }}
                   className="hover:text-[#F59E0B] transition-colors whitespace-nowrap shrink-0"
                 >
                   Reviews

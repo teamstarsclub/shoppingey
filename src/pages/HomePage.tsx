@@ -32,6 +32,7 @@ import {
   HOME_META_DESCRIPTION,
   HOME_SEO_TITLE,
   parseCatalogFilterParams,
+  resolveCatalogRobotsDirective,
   searchReviews,
   sortReviews,
   type SortOption,
@@ -506,11 +507,12 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
         ogType="website"
         image={REVIEW_SUMMARIES[1]?.image ?? REVIEW_SUMMARIES[0].image}
         imageAlt="Shoppingey.com independent Amazon product reviews and buying guides"
-        robots={
-          initialQuery
-            ? 'noindex, follow'
-            : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
-        }
+        robots={resolveCatalogRobotsDirective({
+          query: initialQuery,
+          tier: tierFilter,
+          sort: sortBy,
+          dept: selectedDepartment,
+        })}
       />
       <SchemaMarkup
         id={initialQuery ? 'home-search' : 'home'}

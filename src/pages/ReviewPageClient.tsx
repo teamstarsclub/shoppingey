@@ -13,11 +13,14 @@ import { REVIEW_SUMMARIES } from '../data/reviewsSummary.generated';
 import {
   buildReviewSeoTitle,
   formatDisplayDate,
+  getAuthorFragmentId,
   getCategoryBySlug,
   getReviewBySlugFrom,
 } from '../utils/catalogCore';
 import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
 import { Breadcrumbs } from '../components/Breadcrumbs';
+import { CompareToggleButton } from '../components/CompareTray';
+import { Link } from '../components/Link';
 import { ProductImage } from '../components/ProductImage';
 import { SEOHead } from '../components/SEOHead';
 import { StarRating } from '../components/StarRating';
@@ -116,7 +119,13 @@ export const ReviewPageClient: React.FC<ReviewPageClientProps> = ({ slug }) => {
             </h1>
             <div className="mt-3 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-[#4B5563] dark:text-[#9CA3AF]">
               <span>
-                By <strong className="font-semibold text-[#111827] dark:text-[#F3F4F6]">{summary.author.name}</strong>
+                By{' '}
+                <Link
+                  to={`/about#${getAuthorFragmentId(summary.author.name)}`}
+                  className="font-semibold text-[#111827] dark:text-[#F3F4F6] hover:text-[#B45309] dark:hover:text-[#F59E0B] underline"
+                >
+                  {summary.author.name}
+                </Link>
               </span>
               <span aria-hidden="true">·</span>
               <span>Updated {formatDisplayDate(summary.lastUpdated)}</span>
@@ -137,8 +146,9 @@ export const ReviewPageClient: React.FC<ReviewPageClientProps> = ({ slug }) => {
                 </li>
               ))}
             </ul>
-            <div className="mt-6 pt-5 border-t border-[#E5E7EB] dark:border-[#283442]">
+            <div className="mt-6 pt-5 border-t border-[#E5E7EB] dark:border-[#283442] flex flex-wrap items-center justify-between gap-4">
               <AmazonAffiliateButton asin={summary.asin} productName={summary.productName} align="left" />
+              <CompareToggleButton slug={summary.slug} productName={summary.productName} size="sm" />
             </div>
           </div>
         </section>

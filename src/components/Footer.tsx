@@ -55,7 +55,7 @@ export const Footer: React.FC = () => {
             </p>
           </div>
 
-          {/* Column 2: All 5 Departments */}
+          {/* Column 2: All 6 Departments */}
           <div>
             <h2 className="text-sm font-bold text-white tracking-tight mb-3.5">
               Shop by Department
@@ -74,7 +74,7 @@ export const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Column 3: Top Pick Per Department (5 Balanced Flagship Links) */}
+          {/* Column 3: Top Pick Per Department (6 Balanced Flagship Links) */}
           <div>
             <h2 className="text-sm font-bold text-white tracking-tight mb-3.5">
               Top Rated Picks

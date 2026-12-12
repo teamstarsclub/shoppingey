@@ -33,15 +33,20 @@ import {
   getEditorialTeamProfiles,
   getReviewsByCategory,
   getSameCategoryCrossLinks,
+  hasActiveCatalogFilters,
   parseCatalogFilterParams,
+  resolveCatalogRobotsDirective,
   searchReviews,
   selectCategoryWinners,
   sortReviews,
+  suggestReviewsForMissingPath,
 } from './catalog';
 import {
+  extractPrefetchTarget,
   getResponsiveImageVariants,
   parsePathname,
   resolveAssetUrl,
+  splitPathSearchHash,
   stripBasePath,
   withBasePath,
 } from './router';
@@ -98,7 +103,7 @@ test('Amazon affiliate URL and rendered button HTML emit working Amazon search l
     const escapedHref = expectedUrl.replace(/&/g, '&amp;');
     const expectedAnchor =
       `<a href="${escapedHref}" class="amazon-affiliate-button" rel="sponsored nofollow noopener noreferrer" target="_blank">` +
-      `<img src="https://g.top4top.io/p_390434fjf1.png" alt="Buy On Amazon" width="780" height="241" loading="lazy" decoding="async" style="max-width:240px;width:100%;height:auto"/>` +
+      `<img src="/buy-on-amazon.png" alt="Buy On Amazon" width="780" height="241" loading="lazy" decoding="async" style="max-width:240px;width:100%;height:auto"/>` +
       `</a>`;
     assert.ok(
       html.includes(expectedAnchor),
@@ -395,18 +400,18 @@ test('GitHub Pages subpath routing and asset resolution work across / and /repo/
   );
 });
 
-test('Technical SEO: sitemap includes ONLY the 141 indexable URLs and excludes noindex legal/utility pages', async () => {
+test('Technical SEO: sitemap includes ONLY the 153 indexable URLs and excludes noindex legal/utility pages', async () => {
   const { buildAllSeoRoutes, buildSitemapRoutes, generateSitemapXml } = await import(
     '../../scripts/generate-seo'
   );
   const allRoutes = buildAllSeoRoutes();
-  assert.equal(allRoutes.length, 145, 'Expected 145 total pre-rendered routes');
+  assert.equal(allRoutes.length, 157, 'Expected 157 total pre-rendered routes');
 
   const indexableRoutes = buildSitemapRoutes();
   assert.equal(
     indexableRoutes.length,
-    141,
-    'Expected 141 indexable sitemap routes (1 home + 2 E-E-A-T editorial + 6 categories + 132 reviews)'
+    153,
+    'Expected 153 indexable sitemap routes (1 home + 2 E-E-A-T editorial + 6 categories + 12 buying guides + 132 reviews)'
   );
 
   const nonIndexablePaths = ['/affiliate-disclosure', '/privacy-policy', '/terms', '/contact'];
@@ -419,8 +424,8 @@ test('Technical SEO: sitemap includes ONLY the 141 indexable URLs and excludes n
 
   const xml = generateSitemapXml();
   const locs = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
-  assert.equal(locs.length, 141);
-  assert.equal(new Set(locs).size, 141, 'Sitemap must have zero duplicate URLs');
+  assert.equal(locs.length, 153);
+  assert.equal(new Set(locs).size, 153, 'Sitemap must have zero duplicate URLs');
 
   for (const hiddenPath of nonIndexablePaths) {
     assert.equal(
@@ -449,7 +454,7 @@ test('Technical SEO: sitemap includes ONLY the 141 indexable URLs and excludes n
   assert.equal(xml.includes('<changefreq>'), false, 'Google ignores <changefreq>; keep sitemap lean');
   assert.equal(xml.includes('<priority>'), false, 'Google ignores <priority>; keep sitemap lean');
   const lastmods = [...xml.matchAll(/<lastmod>(.*?)<\/lastmod>/g)].map((m) => m[1]);
-  assert.equal(lastmods.length, 141, 'Every <url> must include an accurate ISO <lastmod>');
+  assert.equal(lastmods.length, 153, 'Every <url> must include an accurate ISO <lastmod>');
   for (const d of lastmods) {
     assert.match(d, /^\d{4}-\d{2}-\d{2}$/, `Invalid ISO lastmod format: ${d}`);
   }
@@ -469,7 +474,11 @@ test('Technical SEO: sitemap includes ONLY the 141 indexable URLs and excludes n
     'Department hubs must follow homepage before individual articles'
   );
   const imageLocs = [...xml.matchAll(/<image:loc>(.*?)<\/image:loc>/g)].map((m) => m[1]);
-  assert.equal(imageLocs.length, 139, 'Expected Image Sitemap tags for home + 6 categories + 132 reviews');
+  assert.equal(
+    imageLocs.length,
+    151,
+    'Expected Image Sitemap tags for home + 6 categories + 12 buying guides + 132 reviews'
+  );
   assert.ok(
     fs.existsSync(path.resolve(process.cwd(), 'public/sitemap.xsl')),
     'public/sitemap.xsl must exist for browser stylesheet rendering'
@@ -1782,6 +1791,305 @@ test('CategoryPage buying guides, FAQPage JSON-LD, pre-rendered schemas, and win
   }
 });
 
+test('Router hash fragment splitting, intent prefetch filtering, and review category chunk preloading work cleanly', async () => {
+  const { preloadClientRoute, resetPrefetchCacheForTests } = await import('./routePrefetch');
+  const { getCachedCategoryReviews } = await import('../data/categoryChunkLoaders');
 
+  assert.deepEqual(splitPathSearchHash('/about#marcus-vance'), {
+    pathname: '/about',
+    search: '',
+    hash: '#marcus-vance',
+  });
+  assert.deepEqual(splitPathSearchHash('/?q=air+fryer#featured-reviews'), {
+    pathname: '/',
+    search: '?q=air+fryer',
+    hash: '#featured-reviews',
+  });
+  assert.deepEqual(splitPathSearchHash('/category/tools'), {
+    pathname: '/category/tools',
+    search: '',
+    hash: '',
+  });
+
+  assert.deepEqual(extractPrefetchTarget('/review/torqpro-20v-brushless-cordless-drill-kit'), {
+    pathname: '/review/torqpro-20v-brushless-cordless-drill-kit',
+    search: '',
+  });
+  assert.deepEqual(extractPrefetchTarget('/about#editorial-team'), {
+    pathname: '/about',
+    search: '',
+  });
+  assert.equal(extractPrefetchTarget('#featured-reviews'), null);
+  assert.equal(extractPrefetchTarget('https://www.amazon.com/s?k=drill'), null);
+  assert.equal(extractPrefetchTarget('mailto:contact@shoppingey.com'), null);
+
+  resetPrefetchCacheForTests();
+  const sampleReview = REVIEWS[0];
+  await preloadClientRoute(`/review/${sampleReview.slug}`);
+  const warmed = getCachedCategoryReviews(sampleReview.categorySlug);
+  assert.ok(
+    warmed && warmed.some((rev) => rev.slug === sampleReview.slug),
+    'preloadClientRoute on a review route must warm its category review chunk in cache'
+  );
+});
+
+test('Smart 404 product recovery helper, NotFoundPage suggestions, and Category Hub WebP LCP preloads work cleanly', async () => {
+  const { REVIEW_SUMMARIES } = await import('../data/reviewsSummary.generated');
+  const { NotFoundPage } = await import('../pages/NotFoundPage');
+  const { buildAllSeoRoutes, renderRouteHtml } = await import('../../scripts/generate-seo');
+
+  const drillRecovery = suggestReviewsForMissingPath(
+    '/review/cordless-drill-kit-v2',
+    REVIEW_SUMMARIES,
+    3
+  );
+  assert.equal(drillRecovery.suggestions.length, 3);
+  assert.ok(
+    drillRecovery.suggestions[0].productName.toLowerCase().includes('drill'),
+    'First 404 recovery suggestion for /review/cordless-drill-kit-v2 must be a drill review'
+  );
+  assert.ok(drillRecovery.extractedQuery.length > 0);
+  assert.ok(
+    searchReviews(REVIEW_SUMMARIES, drillRecovery.extractedQuery, 'all').length >= 1,
+    'Extracted 404 search recovery query must match catalog reviews'
+  );
+
+  const emptyRecovery = suggestReviewsForMissingPath(
+    '/review/zzzunknownxyz',
+    REVIEW_SUMMARIES,
+    3
+  );
+  assert.equal(emptyRecovery.suggestions.length, 0);
+  assert.equal(emptyRecovery.extractedQuery, '');
+
+  const airFryer404Html = renderToStaticMarkup(
+    React.createElement(NotFoundPage, { path: '/review/air-fryer-pro' })
+  );
+  assert.ok(airFryer404Html.includes('data-testid="not-found-suggestions"'));
+  assert.ok(airFryer404Html.includes('data-testid="not-found-search-recovery"'));
+  assert.ok(airFryer404Html.includes('Air Fryer'));
+  assert.equal(containsStaticDollarPrice(airFryer404Html), false);
+
+  const blank404Html = renderToStaticMarkup(
+    React.createElement(NotFoundPage, { path: '/review/zzzunknownxyz' })
+  );
+  assert.ok(!blank404Html.includes('data-testid="not-found-suggestions"'));
+  assert.ok(!blank404Html.includes('data-testid="not-found-search-recovery"'));
+  for (const cat of CATEGORIES) {
+    assert.ok(blank404Html.includes(`href="/category/${cat.slug}"`));
+  }
+
+  const indexTemplate = fs.readFileSync(path.resolve(process.cwd(), 'index.html'), 'utf8');
+  const seoRoutes = buildAllSeoRoutes();
+  for (const cat of CATEGORIES) {
+    const catRoute = seoRoutes.find((r) => r.path === `/category/${cat.slug}`);
+    assert.ok(catRoute, `Missing SEO route for /category/${cat.slug}`);
+
+    const winners = selectCategoryWinners(getReviewsByCategory(cat.slug, REVIEWS));
+    const expectedVariants = getResponsiveImageVariants(winners[0].review.image, '/');
+    assert.ok(expectedVariants);
+
+    const renderedHtml = renderRouteHtml(indexTemplate, catRoute);
+    assert.ok(
+      renderedHtml.includes(
+        `<link rel="preload" as="image" type="image/webp" href="${expectedVariants.webp800}"`
+      ),
+      `/category/${cat.slug} HTML must preload #1 Best Overall winner WebP LCP image`
+    );
+    assert.ok(renderedHtml.includes('imagesizes="(max-width: 768px) 92vw, 410px"'));
+    assert.ok(renderedHtml.includes('data-lcp-preload="true"'));
+  }
+});
+
+test('Technical SEO cleanup: zero remote affiliate button errors, no orphan screenshots, 6-dept metadata, and filter crawl controls', () => {
+  assert.equal(
+    fs.existsSync(path.resolve(process.cwd(), 'public/assets/aistudio/Screenshot_2026-12-06_155841_fa48f655.png')),
+    false,
+    'Orphan screenshot asset must be deleted from public/'
+  );
+  assert.ok(
+    fs.existsSync(path.resolve(process.cwd(), 'public/buy-on-amazon.png')),
+    'Local /buy-on-amazon.png asset must exist in public/'
+  );
+
+  const buttonSource = fs.readFileSync(
+    path.resolve(process.cwd(), 'src/components/AmazonAffiliateButton.tsx'),
+    'utf8'
+  );
+  assert.equal(
+    buttonSource.includes('g.top4top.io'),
+    false,
+    'AmazonAffiliateButton must serve local /buy-on-amazon.png without requesting expired third-party hosts'
+  );
+
+  const metadata = JSON.parse(
+    fs.readFileSync(path.resolve(process.cwd(), 'metadata.json'), 'utf8')
+  ) as { description: string };
+  assert.ok(
+    metadata.description.includes('Home Electronics'),
+    'metadata.json description must include all 6 departments'
+  );
+
+  const robotsTxt = fs.readFileSync(path.resolve(process.cwd(), 'public/robots.txt'), 'utf8');
+  for (const rule of [
+    'Disallow: /*?q=',
+    'Disallow: /*?tier=',
+    'Disallow: /*?sort=',
+    'Disallow: /*?dept=',
+    'Disallow: /*&tier=',
+    'Disallow: /*&sort=',
+    'Disallow: /*&dept=',
+  ]) {
+    assert.ok(robotsTxt.includes(rule), `robots.txt must include ${rule}`);
+  }
+
+  assert.equal(hasActiveCatalogFilters({}), false);
+  assert.equal(
+    resolveCatalogRobotsDirective({}),
+    'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+  );
+  assert.equal(resolveCatalogRobotsDirective({ query: 'air fryer' }), 'noindex, follow');
+  assert.equal(resolveCatalogRobotsDirective({ tier: 'Budget-Friendly' }), 'noindex, follow');
+  assert.equal(resolveCatalogRobotsDirective({ sort: 'newest' }), 'noindex, follow');
+  assert.equal(resolveCatalogRobotsDirective({ dept: 'tools' }), 'noindex, follow');
+});
+
+test('Keyword-targeted buying sub-guides (/guide/<slug>): data integrity, JSON-LD, SSR, hub links, and WebP LCP preloads', async () => {
+  const {
+    BUYING_SUBGUIDES,
+    buildBuyingGuideCollectionJsonLd,
+    buildBuyingGuideFaqJsonLd,
+    getBuyingSubGuideBySlug,
+    getBuyingSubGuidesByCategory,
+    getBuyingSubGuidesForReview,
+    resolveSubGuideReviews,
+  } = await import('./catalog');
+  const { GuidePage } = await import('../pages/GuidePage');
+  const { CategoryPage } = await import('../pages/CategoryPage');
+  const { ReviewPageView } = await import('../pages/ReviewPageView');
+  const { buildAllSeoRoutes, generateLlmsTxt, generateAiCatalogJson, renderRouteHtml } =
+    await import('../../scripts/generate-seo');
+
+  assert.equal(BUYING_SUBGUIDES.length, 12, 'Expected 12 buying sub-guides (2 per department)');
+  assert.equal(
+    new Set(BUYING_SUBGUIDES.map((g) => g.slug)).size,
+    12,
+    'Every buying sub-guide slug must be unique'
+  );
+
+  for (const cat of CATEGORIES) {
+    const deptGuides = getBuyingSubGuidesByCategory(cat.slug);
+    assert.equal(deptGuides.length, 2, `Expected 2 sub-guides in department ${cat.slug}`);
+  }
+
+  for (const guide of BUYING_SUBGUIDES) {
+    assert.ok(
+      guide.seoTitle.length >= 30 && guide.seoTitle.length <= 60,
+      `Sub-guide ${guide.slug} seoTitle length (${guide.seoTitle.length}) must stay in 30-60 chars`
+    );
+    assert.ok(
+      guide.metaDescription.length >= 120 && guide.metaDescription.length <= 160,
+      `Sub-guide ${guide.slug} metaDescription length (${guide.metaDescription.length}) must stay in 120-160 chars`
+    );
+    assert.ok(guide.reviewSlugs.length >= 6, `Expected >= 6 reviews in guide ${guide.slug}`);
+
+    const resolved = resolveSubGuideReviews(guide, REVIEWS);
+    assert.equal(
+      resolved.length,
+      guide.reviewSlugs.length,
+      `Every slug in ${guide.slug} must resolve cleanly against REVIEWS`
+    );
+    for (const item of resolved) {
+      assert.equal(
+        item.categorySlug,
+        guide.categorySlug,
+        `Review ${item.slug} inside guide ${guide.slug} must match department ${guide.categorySlug}`
+      );
+    }
+
+    const joinedCopy = [
+      guide.h1,
+      guide.seoTitle,
+      guide.metaDescription,
+      guide.intro,
+      ...guide.checklistTips.map((t) => `${t.title} ${t.detail}`),
+      ...guide.faqs.map((f) => `${f.question} ${f.answer}`),
+    ].join(' ');
+    assert.equal(
+      containsStaticDollarPrice(joinedCopy),
+      false,
+      `Buying sub-guide ${guide.slug} must never contain static $ price quotes`
+    );
+
+    const cat = getCategoryBySlug(guide.categorySlug);
+    const colLd = buildBuyingGuideCollectionJsonLd(guide, cat, resolved) as Record<string, any>;
+    assert.equal(colLd['@type'], 'CollectionPage');
+    assert.equal(colLd.mainEntity.numberOfItems, resolved.length);
+
+    const faqLd = buildBuyingGuideFaqJsonLd(guide) as Record<string, any>;
+    assert.equal(faqLd['@type'], 'FAQPage');
+    assert.equal(faqLd.mainEntity.length, guide.faqs.length);
+  }
+
+  assert.deepEqual(parsePathname('/guide/coffee-espresso-and-pour-over-gear'), {
+    type: 'guide',
+    slug: 'coffee-espresso-and-pour-over-gear',
+  });
+
+  const sampleGuide = getBuyingSubGuideBySlug('smart-home-security-cameras-and-locks');
+  assert.ok(sampleGuide);
+  const guideHtml = renderToStaticMarkup(
+    React.createElement(GuidePage, { slug: sampleGuide.slug })
+  );
+  assert.ok(guideHtml.replace(/&amp;/g, '&').includes(sampleGuide.h1));
+  assert.ok(guideHtml.includes('id="guide-comparison"'));
+  assert.ok(guideHtml.includes('id="guide-checklist"'));
+  assert.ok(guideHtml.includes('id="guide-faqs"'));
+  assert.equal(containsStaticDollarPrice(guideHtml), false);
+
+  const catHtml = renderToStaticMarkup(
+    React.createElement(CategoryPage, { slug: 'home-tech' })
+  );
+  assert.ok(catHtml.includes('data-testid="category-subguides"'));
+  assert.ok(catHtml.includes('/guide/smart-home-security-cameras-and-locks'));
+  assert.ok(catHtml.includes('/guide/smart-home-air-water-and-automation'));
+
+  const targetReview = REVIEWS.find(
+    (r) => r.slug === 'auravision-2k-smart-wifi-video-doorbell'
+  );
+  assert.ok(targetReview);
+  assert.equal(getBuyingSubGuidesForReview(targetReview.slug).length >= 1, true);
+  const reviewHtml = renderToStaticMarkup(
+    React.createElement(ReviewPageView, {
+      review: targetReview,
+      sameCategoryReviews: getReviewsByCategory(targetReview.categorySlug),
+      allCatalogSummaries: REVIEWS,
+    })
+  );
+  assert.ok(reviewHtml.includes('data-testid="review-subguide-links"'));
+  assert.ok(reviewHtml.includes('/guide/smart-home-security-cameras-and-locks'));
+
+  const indexTemplate = fs.readFileSync(path.resolve(process.cwd(), 'index.html'), 'utf8');
+  const guideRoute = buildAllSeoRoutes().find(
+    (r) => r.path === `/guide/${sampleGuide.slug}`
+  );
+  assert.ok(guideRoute);
+  assert.ok(guideRoute.lcpImage);
+  const expectedVariants = getResponsiveImageVariants(guideRoute.lcpImage, '/');
+  assert.ok(expectedVariants);
+  const prerenderedGuideHtml = renderRouteHtml(indexTemplate, guideRoute);
+  assert.ok(
+    prerenderedGuideHtml.includes(
+      `<link rel="preload" as="image" type="image/webp" href="${expectedVariants.webp800}"`
+    )
+  );
+
+  const llmsTxt = generateLlmsTxt();
+  const aiCatalog = JSON.parse(generateAiCatalogJson());
+  assert.equal(aiCatalog.buyingGuides.length, 12);
+  for (const guide of BUYING_SUBGUIDES) {
+    assert.ok(llmsTxt.includes(`https://www.shoppingey.com/guide/${guide.slug}`));
+  }
+});
 
 

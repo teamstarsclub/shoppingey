@@ -23,6 +23,7 @@ import {
   buildReviewSocialMeta,
   formatDisplayDate,
   getAuthorFragmentId,
+  getBuyingSubGuidesForReview,
   getCategoryBySlug,
   getCompanionReviewsFrom,
   getSameCategoryCrossLinksFrom,
@@ -196,6 +197,7 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
   }, [review.slug]);
 
   const category = getCategoryBySlug(review.categorySlug, CATEGORIES);
+  const matchingSubGuides = getBuyingSubGuidesForReview(review.slug);
   const authorProfilePath = `/about#${getAuthorFragmentId(review.author.name)}`;
   const companions = getCompanionReviewsFrom(review, allCatalogSummaries, CATEGORIES);
   const sameCategoryCrossLinks = getSameCategoryCrossLinksFrom(review, sameCategoryReviews, {
@@ -950,6 +952,29 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
                     <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                   </Link>
                 </div>
+
+                {matchingSubGuides.length > 0 && (
+                  <div
+                    data-testid="review-subguide-links"
+                    className="mb-5 p-3.5 rounded-md bg-[#FAFAFA] dark:bg-[#18222D] border border-[#E5E7EB] dark:border-[#283442] flex flex-wrap items-center justify-between gap-2 text-xs"
+                  >
+                    <span className="font-semibold text-[#4B5563] dark:text-[#9CA3AF]">
+                      Included in our buying guide:
+                    </span>
+                    <div className="flex flex-wrap items-center gap-3">
+                      {matchingSubGuides.map((subGuide) => (
+                        <Link
+                          key={subGuide.slug}
+                          to={`/guide/${subGuide.slug}`}
+                          className="inline-flex items-center gap-1 font-bold text-[#B45309] dark:text-[#F59E0B] hover:underline"
+                        >
+                          <span>{subGuide.h1}</span>
+                          <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                )}
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                   {sameCategoryCrossLinks.map(({ review: sibling, reason }) => (

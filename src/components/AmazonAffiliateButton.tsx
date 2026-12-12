@@ -11,14 +11,11 @@ export interface AmazonAffiliateButtonProps {
   className?: string;
 }
 
-const REMOTE_BUTTON_IMAGE = 'https://g.top4top.io/p_390434fjf1.png';
-
 /**
  * Reusable Amazon Associates Affiliate CTA Button.
  * Links cleanly to live Amazon search results for the reviewed product type with
- * the site's official affiliate tag so shoppers never hit discontinued/404 ASIN pages.
- * If the external host (g.top4top.io) fails to load (e.g., expired SSL certificate),
- * seamlessly falls back to the identical local copy of the same 780x241 button PNG.
+ * the site's official affiliate tag so shoppers never hit discontinued/404 ASIN pages,
+ * and serves the local 780x241 button PNG directly for zero third-party SSL/latency failures.
  */
 export const AmazonAffiliateButton: React.FC<AmazonAffiliateButtonProps> = ({
   asin,
@@ -47,20 +44,13 @@ export const AmazonAffiliateButton: React.FC<AmazonAffiliateButtonProps> = ({
           target="_blank"
         >
           <img
-            src={REMOTE_BUTTON_IMAGE}
+            src={resolveAssetUrl('/buy-on-amazon.png')}
             alt="Buy On Amazon"
             width={780}
             height={241}
             loading="lazy"
             decoding="async"
             style={{ maxWidth: '240px', width: '100%', height: 'auto' }}
-            onError={(event) => {
-              const img = event.currentTarget;
-              if (!img.dataset.localFallback) {
-                img.dataset.localFallback = '1';
-                img.src = resolveAssetUrl('/buy-on-amazon.png');
-              }
-            }}
           />
         </a>
       </div>

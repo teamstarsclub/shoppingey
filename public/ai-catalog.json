@@ -53,6 +53,201 @@
       "reviewCount": 22
     }
   ],
+  "buyingGuides": [
+    {
+      "slug": "smart-home-security-cameras-and-locks",
+      "categorySlug": "home-tech",
+      "title": "Best Smart Home Security Cameras & Door Locks (2026)",
+      "targetKeyword": "best smart home security cameras and door locks",
+      "url": "https://www.shoppingey.com/guide/smart-home-security-cameras-and-locks",
+      "description": "Lab-tested 2K video doorbells, solar floodlight cameras, biometric smart locks, and Wi-Fi garage controllers compared without monthly cloud fee traps.",
+      "reviewSlugs": [
+        "auravision-2k-smart-wifi-video-doorbell",
+        "keyvault-biometric-smart-deadbolt-lock",
+        "lumiblind-solar-floodlight-camera-2k",
+        "clearview-pan-tilt-2k-indoor-pet-cam",
+        "keypaddock-smart-bluetooth-key-lockbox",
+        "safegrid-smart-garage-door-controller"
+      ]
+    },
+    {
+      "slug": "smart-home-air-water-and-automation",
+      "categorySlug": "home-tech",
+      "title": "Best Smart Air Purifiers, Leak Sensors & Matter Gear (2026)",
+      "targetKeyword": "best smart air purifiers water leak detectors and matter switches",
+      "url": "https://www.shoppingey.com/guide/smart-home-air-water-and-automation",
+      "description": "Independent reviews of HEPA smart air purifiers, Matter dimmers, water leak detectors, shutoff valves, and Wi-Fi air quality monitors tested at home.",
+      "reviewSlugs": [
+        "aeropure-smart-hepa-air-purifier",
+        "mistopure-smart-wifi-humidifier-6l",
+        "airsense-smart-wifi-air-quality-monitor",
+        "aquaguard-smart-wifi-water-leak-detector-kit",
+        "valvelock-smart-water-shutoff-valve",
+        "lumenbridge-matter-smart-dimmer-switch-kit"
+      ]
+    },
+    {
+      "slug": "home-theater-soundbars-and-4k-projectors",
+      "categorySlug": "home-electronics",
+      "title": "Best Dolby Atmos Soundbars & 4K Projectors (2026)",
+      "targetKeyword": "best dolby atmos soundbar and 4k home theater projectors",
+      "url": "https://www.shoppingey.com/guide/home-theater-soundbars-and-4k-projectors",
+      "description": "Hands-on tests of Dolby Atmos soundbars, 4K laser projectors, powered studio monitors, and wireless HDMI extenders for bright living room home theaters.",
+      "reviewSlugs": [
+        "soundpulse-dolby-atmos-soundbar-subwoofer",
+        "cinelux-4k-laser-ultra-short-throw-bar",
+        "lumebeam-1080p-portable-smart-projector",
+        "cinecast-4k-streaming-media-player-box",
+        "basscore-bookshelf-powered-studio-monitors",
+        "aircast-wireless-hdmi-transmitter-receiver"
+      ]
+    },
+    {
+      "slug": "home-office-usbc-docks-chargers-and-desk-gear",
+      "categorySlug": "home-electronics",
+      "title": "Best USB-C Docks, GaN Chargers & Desk Gear (2026)",
+      "targetKeyword": "best usb c docking stations gan chargers and home office desk gear",
+      "url": "https://www.shoppingey.com/guide/home-office-usbc-docks-chargers-and-desk-gear",
+      "description": "Lab-bench reviews of 11-in-1 Thunderbolt USB-C docks, 100W GaN stations, 140W laptop power banks, portable 2K monitors, and wireless mechanical keyboards.",
+      "reviewSlugs": [
+        "deskdock-11in1-thunderbolt-usb-c-hub",
+        "crispview-16inch-2k-portable-usb-c-monitor",
+        "keycraft-wireless-mechanical-keyboard-75",
+        "luminbar-pro-monitor-light-bar",
+        "juicevault-140w-usbc-laptop-power-bank",
+        "voltbank-100w-gan-desktop-charging-station",
+        "deskcast-dual-gas-spring-monitor-arm"
+      ]
+    },
+    {
+      "slug": "coffee-espresso-and-pour-over-gear",
+      "categorySlug": "home-kitchen",
+      "title": "Best Espresso Machines, Grinders & Coffee Gear (2026)",
+      "targetKeyword": "best home espresso machines burr coffee grinders and pour over kettles",
+      "url": "https://www.shoppingey.com/guide/coffee-espresso-and-pour-over-gear",
+      "description": "Tested 15-bar espresso machines, conical burr coffee grinders, gooseneck kettles, thermal brewers, nugget ice makers, and 0.1g digital coffee scales.",
+      "reviewSlugs": [
+        "cremapro-15-bar-espresso-machine-grinder",
+        "millstone-48-setting-conical-burr-coffee-grinder",
+        "steepcraft-thermal-carafe-coffee-maker",
+        "brewcraft-precision-gooseneck-electric-kettle",
+        "grampro-precision-digital-kitchen-scale",
+        "frostcube-countertop-nugget-ice-maker"
+      ]
+    },
+    {
+      "slug": "air-fryers-cookers-and-kitchen-appliances",
+      "categorySlug": "home-kitchen",
+      "title": "Best Dual Air Fryers, Ovens & Multi-Cookers (2026)",
+      "targetKeyword": "best dual basket air fryers countertop ovens and pressure cookers",
+      "url": "https://www.shoppingey.com/guide/air-fryers-cookers-and-kitchen-appliances",
+      "description": "Real-kitchen reviews of dual-basket air fryers, smart convection toaster ovens, 8qt pressure cookers, sous vide precision circulators, and cast iron.",
+      "reviewSlugs": [
+        "aerovanc-crispduo-8qt-dual-basket-air-fryer",
+        "crispbake-smart-countertop-toaster-oven",
+        "simmerpro-8qt-electric-pressure-cooker",
+        "precisionchef-sous-vide-immersion-circulator",
+        "chefforge-12cup-food-processor",
+        "hearthcast-6qt-enameled-cast-iron-dutch-oven"
+      ]
+    },
+    {
+      "slug": "cordless-lamps-sconces-and-ambient-lighting",
+      "categorySlug": "home-decor",
+      "title": "Best Cordless Lamps, Sconces & Ambient Lighting (2026)",
+      "targetKeyword": "best cordless rechargeable lamps marble sconces and ambient lighting",
+      "url": "https://www.shoppingey.com/guide/cordless-lamps-sconces-and-ambient-lighting",
+      "description": "Warm-dimming cordless brass lamps, alabaster marble sconces, travertine table lamps, picture lights, and candle warmers tested for real CRI and runtime.",
+      "reviewSlugs": [
+        "lumaglow-cordless-rechargeable-led-table-lamp",
+        "lumaarc-brass-linen-floor-lamp",
+        "alabasterhalo-marble-wall-sconce",
+        "velvetglow-rechargeable-picture-wall-light",
+        "tierrastone-travertine-linen-table-lamp",
+        "amberwarm-walnut-brass-candle-warmer-lamp"
+      ]
+    },
+    {
+      "slug": "washable-rugs-blackout-curtains-and-wall-accents",
+      "categorySlug": "home-decor",
+      "title": "Best Washable Rugs, Blackout Curtains & Wall Panels (2026)",
+      "targetKeyword": "best machine washable area rugs blackout curtains and acoustic wood slat panels",
+      "url": "https://www.shoppingey.com/guide/washable-rugs-blackout-curtains-and-wall-accents",
+      "description": "Hands-on living room reviews of machine-washable rugs, motorized linen shades, blackout pinch-pleat curtains, acoustic wood slat panels, and oak shelves.",
+      "reviewSlugs": [
+        "nordicweave-washable-geometric-area-rug",
+        "loftweave-braided-jute-cotton-runner-rug",
+        "loomdrape-linen-blackout-pinch-pleat-curtains",
+        "breezeweave-motorized-linen-roller-shade",
+        "driftwood-acoustic-wood-slat-wall-panels",
+        "oakridge-floating-walnut-wall-shelves-set"
+      ]
+    },
+    {
+      "slug": "20v-brushless-drills-saws-and-power-tools",
+      "categorySlug": "tools",
+      "title": "Best 20V Brushless Drills, Impact Drivers & Saws (2026)",
+      "targetKeyword": "best 20v brushless cordless drill driver impact and saw kits",
+      "url": "https://www.shoppingey.com/guide/20v-brushless-drills-saws-and-power-tools",
+      "description": "Shop-bench reviews of 20V brushless drill kits, high-torque impact drivers, circular saws, reciprocating saws, jigsaws, and cordless palm wood routers.",
+      "reviewSlugs": [
+        "torqpro-20v-brushless-cordless-drill-kit",
+        "torqimpact-20v-brushless-impact-driver",
+        "cleancut-20v-brushless-circular-saw",
+        "snapcut-20v-brushless-reciprocating-saw",
+        "curvecut-20v-brushless-cordless-jigsaw",
+        "trimrout-20v-brushless-palm-router"
+      ]
+    },
+    {
+      "slug": "laser-levels-stud-finders-and-diagnostics",
+      "categorySlug": "tools",
+      "title": "Best Laser Levels, Stud Finders & Diagnostics (2026)",
+      "targetKeyword": "best green laser level stud finder thermal camera and multimeter",
+      "url": "https://www.shoppingey.com/guide/laser-levels-stud-finders-and-diagnostics",
+      "description": "Accuracy-tested green cross-line laser levels, deep stud scanners, infrared thermal imaging cameras, clamp multimeters, and digital torque wrenches.",
+      "reviewSlugs": [
+        "levelline-green-beam-cross-laser-level",
+        "studscan-pro-deep-wall-scanner-detector",
+        "lasersight-digital-laser-distance-measure",
+        "thermalscan-infrared-thermal-imaging-camera",
+        "voltclamp-true-rms-digital-clamp-multimeter",
+        "microtorque-digital-torque-wrench-38"
+      ]
+    },
+    {
+      "slug": "smart-irrigation-hose-reels-and-soil-care",
+      "categorySlug": "gardening-gadgets",
+      "title": "Best Smart Hose Timers, Irrigation & Soil Tools (2026)",
+      "targetKeyword": "best smart wifi hose timer retractable hose reel and solar drip irrigation",
+      "url": "https://www.shoppingey.com/guide/smart-irrigation-hose-reels-and-soil-care",
+      "description": "Weather-tested smart Wi-Fi hose timers, solar drip irrigation kits, retractable hose reels, 4-in-1 soil meters, rain sensors, and rainwater barrels.",
+      "reviewSlugs": [
+        "hydroflow-smart-wifi-hose-watering-timer",
+        "sunharvester-solar-drip-irrigation-kit",
+        "hydrocoil-retractable-garden-hose-reel",
+        "terraprobe-4in1-digital-soil-moisture-meter",
+        "frostshield-smart-outdoor-rain-freeze-sensor",
+        "raincatch-50gal-rainwater-barrel-system"
+      ]
+    },
+    {
+      "slug": "cordless-pruners-trimmers-and-yard-power-tools",
+      "categorySlug": "gardening-gadgets",
+      "title": "Best Cordless Pruners, Blowers & Yard Tools (2026)",
+      "targetKeyword": "best cordless electric pruning shears mini chainsaw and leaf blower",
+      "url": "https://www.shoppingey.com/guide/cordless-pruners-trimmers-and-yard-power-tools",
+      "description": "Backyard reviews of electric pruning shears, 20V mini chainsaws, brushless leaf blowers, string trimmers, pole hedge trimmers, and steel dump carts.",
+      "reviewSlugs": [
+        "shearpro-cordless-electric-pruning-shears",
+        "timbercut-20v-mini-pruning-chainsaw",
+        "galeforce-20v-cordless-leaf-blower",
+        "edgepro-20v-cordless-string-trimmer-edger",
+        "volttrim-20v-telescoping-pole-hedge-trimmer",
+        "haulpro-steel-mesh-dump-garden-cart"
+      ]
+    }
+  ],
   "reviews": [
     {
       "slug": "auravision-2k-smart-wifi-video-doorbell",

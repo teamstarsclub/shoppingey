@@ -2,6 +2,7 @@ import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { SchemaMarkup } from './components/SchemaMarkup';
 import { CategoryPage } from './pages/CategoryPage';
+import { GuidePage } from './pages/GuidePage';
 import { HomePage } from './pages/HomePage';
 import { LegalPages } from './pages/LegalPages';
 import { NotFoundPage } from './pages/NotFoundPage';
@@ -29,6 +30,7 @@ export function SsrApp({ initialPathname }: SsrAppProps) {
       <main className="flex-1">
         {route.type === 'home' && <HomePage initialQuery={route.query} />}
         {route.type === 'category' && <CategoryPage slug={route.slug} />}
+        {route.type === 'guide' && <GuidePage slug={route.slug} />}
         {route.type === 'review' && <ReviewPage slug={route.slug} />}
         {route.type === 'legal' && <LegalPages page={route.page} />}
         {route.type === 'not-found' && <NotFoundPage path={route.path} />}

@@ -462,6 +462,35 @@ export function buildUpdatedFilterSearch(
   return qs ? `?${qs}` : '';
 }
 
+export const INDEX_ROBOTS_DIRECTIVE =
+  'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+export const NOINDEX_FOLLOW_DIRECTIVE = 'noindex, follow';
+
+export function hasActiveCatalogFilters(state: {
+  query?: string;
+  tier?: TierFilter;
+  sort?: SortOption;
+  dept?: 'all' | CategorySlug;
+}): boolean {
+  return Boolean(
+    state.query?.trim() ||
+      (state.tier && state.tier !== 'all') ||
+      (state.sort && state.sort !== 'rating') ||
+      (state.dept && state.dept !== 'all')
+  );
+}
+
+export function resolveCatalogRobotsDirective(state: {
+  query?: string;
+  tier?: TierFilter;
+  sort?: SortOption;
+  dept?: 'all' | CategorySlug;
+}): string {
+  return hasActiveCatalogFilters(state)
+    ? NOINDEX_FOLLOW_DIRECTIVE
+    : INDEX_ROBOTS_DIRECTIVE;
+}
+
 export interface BuyerFitSummary {
   strongestMetricLabel: string;
   strongestMetricScore: number;
@@ -1892,3 +1921,976 @@ export function buildReviewSocialMeta(
 export function containsStaticDollarPrice(text: string): boolean {
   return /\$\s*\d+(?:,\d{3})*(?:\.\d{1,2})?/.test(text);
 }
+
+const MISSING_PATH_NOISE_TOKENS = new Set([
+  'review',
+  'reviews',
+  'category',
+  'categories',
+  'department',
+  'departments',
+  'product',
+  'products',
+  'item',
+  'items',
+  'page',
+  'pages',
+  'index',
+  'html',
+  'htm',
+  'php',
+  'asp',
+  'aspx',
+  'json',
+  'xml',
+  'missing',
+  'old',
+  'archive',
+  'archived',
+  'redirect',
+  'www',
+  'amp',
+]);
+
+export interface MissingPathRecoveryResult<T extends CatalogReviewLike = CatalogReviewLike> {
+  extractedQuery: string;
+  suggestions: T[];
+}
+
+function hasBoundedToken(haystack: string, token: string): boolean {
+  const escaped = token.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`(?:^|[^a-z0-9])${escaped}(?:$|[^a-z0-9])`).test(haystack);
+}
+
+/**
+ * Extracts meaningful product/category keywords from a broken 404 URL path and
+ * returns top matching reviewed products plus a guaranteed-match search query.
+ */
+export function suggestReviewsForMissingPath<T extends CatalogReviewLike>(
+  missingPath: string,
+  catalog: readonly T[],
+  limit = 3
+): MissingPathRecoveryResult<T> {
+  const rawPathname = (missingPath || '').split(/[?#]/)[0];
+  let decodedPath = rawPathname;
+  try {
+    decodedPath = decodeURIComponent(rawPathname);
+  } catch {
+    decodedPath = rawPathname;
+  }
+
+  const rawTokens = decodedPath.toLowerCase().split(/[^a-z0-9]+/);
+  const tokens: string[] = [];
+  const seenTokens = new Set<string>();
+
+  for (const raw of rawTokens) {
+    if (!raw || raw.length < 2) continue;
+    if (/^\d+$/.test(raw)) continue;
+    if (MISSING_PATH_NOISE_TOKENS.has(raw) || STOP_WORDS.has(raw)) continue;
+    if (seenTokens.has(raw)) continue;
+    seenTokens.add(raw);
+    tokens.push(raw);
+  }
+
+  if (tokens.length === 0 || catalog.length === 0 || limit <= 0) {
+    return { extractedQuery: '', suggestions: [] };
+  }
+
+  const scored: Array<{
+    item: T;
+    matchedTokens: string[];
+    score: number;
+  }> = [];
+
+  for (const item of catalog) {
+    const category = getCategoryBySlug(item.categorySlug, CATEGORIES);
+    const titleHaystack = item.productName.toLowerCase();
+    const categoryHaystack = `${item.categorySlug.replace(/-/g, ' ')} ${category?.name ?? ''}`.toLowerCase();
+    const richHaystack = [
+      item.reviewTitle,
+      item.highlights.join(' '),
+      'searchTokens' in item && item.searchTokens ? item.searchTokens : '',
+    ]
+      .join(' ')
+      .toLowerCase();
+    const bodyHaystack = [
+      item.quickVerdict,
+      item.pros.join(' '),
+      item.specs.map((s) => `${s.label} ${s.value}`).join(' '),
+    ]
+      .join(' ')
+      .toLowerCase();
+
+    const matchedTokens: string[] = [];
+    let tokenScore = 0;
+
+    for (const token of tokens) {
+      let hitWeight = 0;
+
+      if (hasBoundedToken(titleHaystack, token)) {
+        hitWeight = Math.max(hitWeight, 6);
+      } else if (token.length >= 3 && titleHaystack.includes(token)) {
+        hitWeight = Math.max(hitWeight, 4);
+      }
+
+      if (hasBoundedToken(richHaystack, token)) {
+        hitWeight = Math.max(hitWeight, 3.5);
+      } else if (token.length >= 3 && richHaystack.includes(token)) {
+        hitWeight = Math.max(hitWeight, 2.5);
+      }
+
+      if (hasBoundedToken(bodyHaystack, token)) {
+        hitWeight = Math.max(hitWeight, 2);
+      }
+
+      if (hasBoundedToken(categoryHaystack, token)) {
+        hitWeight = Math.max(hitWeight, 1.5);
+      }
+
+      if (hitWeight > 0) {
+        matchedTokens.push(token);
+        tokenScore += hitWeight;
+      }
+    }
+
+    if (matchedTokens.length === 0) continue;
+
+    const fullScore =
+      matchedTokens.length * 5 +
+      tokenScore +
+      item.scoreOutOf10 * 0.25 +
+      item.rating * 0.1;
+
+    scored.push({
+      item,
+      matchedTokens,
+      score: fullScore,
+    });
+  }
+
+  if (scored.length === 0) {
+    return { extractedQuery: '', suggestions: [] };
+  }
+
+  scored.sort(
+    (a, b) =>
+      b.matchedTokens.length - a.matchedTokens.length ||
+      b.score - a.score ||
+      b.item.scoreOutOf10 - a.item.scoreOutOf10 ||
+      b.item.rating - a.item.rating
+  );
+
+  const topEntries = scored.slice(0, limit);
+  const suggestions = topEntries.map((entry) => entry.item);
+
+  // Build a guaranteed-match search query from tokens that hit the top pick
+  const topMatchedTokens = topEntries[0].matchedTokens.slice(0, 3);
+  let extractedQuery = topMatchedTokens.join(' ');
+  if (extractedQuery && searchReviews(catalog, extractedQuery, 'all').length === 0) {
+    extractedQuery =
+      topMatchedTokens.find((token) => searchReviews(catalog, token, 'all').length > 0) ?? '';
+  }
+
+  return {
+    extractedQuery,
+    suggestions,
+  };
+}
+
+// ============================================================================
+// KEYWORD-TARGETED BUYING SUB-GUIDES (/guide/<slug>)
+// ============================================================================
+
+export interface BuyingSubGuide {
+  slug: string;
+  categorySlug: CategorySlug;
+  shortLabel: string;
+  targetKeyword: string;
+  h1: string;
+  seoTitle: string;
+  metaDescription: string;
+  intro: string;
+  reviewSlugs: readonly string[];
+  checklistTips: readonly CategoryBuyingTip[];
+  faqs: readonly ProductFaq[];
+}
+
+export const BUYING_SUBGUIDES: readonly BuyingSubGuide[] = [
+  // 1. Home & Tech
+  {
+    slug: 'smart-home-security-cameras-and-locks',
+    categorySlug: 'home-tech',
+    shortLabel: 'Security Cameras & Smart Locks',
+    targetKeyword: 'best smart home security cameras and door locks',
+    h1: 'Best Smart Home Security Cameras & Door Locks (2026)',
+    seoTitle: 'Best Smart Security Cameras & Locks (2026) | Shoppingey',
+    metaDescription:
+      'Lab-tested 2K video doorbells, solar floodlight cameras, biometric smart locks, and Wi-Fi garage controllers compared without monthly cloud fee traps.',
+    intro:
+      'Front-door and perimeter security hardware should not lock core motion alerts behind mandatory monthly subscriptions. We bench-tested these video doorbells, solar floodlight cameras, indoor pan-tilt cams, smart deadbolts, and garage controllers for local microSD recording, Wi-Fi reconnect speed, and weather durability.',
+    reviewSlugs: [
+      'auravision-2k-smart-wifi-video-doorbell',
+      'keyvault-biometric-smart-deadbolt-lock',
+      'lumiblind-solar-floodlight-camera-2k',
+      'clearview-pan-tilt-2k-indoor-pet-cam',
+      'keypaddock-smart-bluetooth-key-lockbox',
+      'safegrid-smart-garage-door-controller',
+    ],
+    checklistTips: [
+      {
+        title: 'Demand Local Storage or No-Fee Person Alerts',
+        detail:
+          'Verify onboard microSD recording or local chime hubs so core playback and package notifications keep working without recurring subscription plans.',
+      },
+      {
+        title: 'Check Low-Temp Battery & Hardwired Backup',
+        detail:
+          'Exterior cameras and biometric deadbolts face winter voltage drops—prioritize solar panels, keyed override cylinders, or external USB-C emergency ports.',
+      },
+      {
+        title: 'Test Real Wi-Fi Attenuation at Exterior Walls',
+        detail:
+          'Brick and stucco weaken 2.4GHz and 5GHz signals; confirm chime repeaters or nearby mesh nodes sit within clean line-of-sight of the threshold.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which tested security cameras work without monthly cloud fees?',
+        answer:
+          'The AuraVision 2K Video Doorbell, LumiBlind Solar Floodlight Camera, and ClearView 2K Indoor Pet Cam all support local storage playback alongside instant mobile alerts without required monthly subscriptions.',
+      },
+      {
+        question: 'What happens if a biometric smart deadbolt runs out of battery?',
+        answer:
+          'Every recommended smart deadbolt in this guide retains a physical ANSI-grade key cylinder plus an exterior emergency USB-C jump port on the bottom bezel.',
+      },
+      {
+        question: 'Can a smart garage door controller work alongside a video doorbell?',
+        answer:
+          'Yes—pairing an interior garage tilt sensor controller with a front-door 2K doorbell lets you verify deliveries live and trigger remote closes from anywhere.',
+      },
+    ],
+  },
+  {
+    slug: 'smart-home-air-water-and-automation',
+    categorySlug: 'home-tech',
+    shortLabel: 'Air Purifiers, Leak Sensors & Matter',
+    targetKeyword: 'best smart air purifiers water leak detectors and matter switches',
+    h1: 'Best Smart Air Purifiers, Leak Sensors & Matter Gear (2026)',
+    seoTitle: 'Best Smart Air Purifiers & Matter Gear (2026) | Shoppingey',
+    metaDescription:
+      'Independent reviews of HEPA smart air purifiers, Matter dimmers, water leak detectors, shutoff valves, and Wi-Fi air quality monitors tested at home.',
+    intro:
+      'Beyond cameras, reliable indoor automation safeguards air quality, lighting comfort, and plumbing peace of mind. We evaluated H13 HEPA purifiers, calibrated PM2.5 and CO2 monitors, Matter-over-Thread wall dimmers, ultrasonic humidifiers, and automatic water shutoff hardware side by side.',
+    reviewSlugs: [
+      'aeropure-smart-hepa-air-purifier',
+      'mistopure-smart-wifi-humidifier-6l',
+      'airsense-smart-wifi-air-quality-monitor',
+      'aquaguard-smart-wifi-water-leak-detector-kit',
+      'valvelock-smart-water-shutoff-valve',
+      'lumenbridge-matter-smart-dimmer-switch-kit',
+    ],
+    checklistTips: [
+      {
+        title: 'Look for True H13 HEPA & Washable Pre-Filters',
+        detail:
+          'Large washable mesh pre-filters capture pet hair early so replacement H13 cartridges last longer at consistent CADR airflow.',
+      },
+      {
+        title: 'Pair Leak Pucks With an Automatic Main Shutoff',
+        detail:
+          'Smart leak pucks warn your phone early, while a clamp-on motorized shutoff valve stops basement water damage when you are away.',
+      },
+      {
+        title: 'Standardize Switches on Matter Over Local Thread',
+        detail:
+          'Matter dimmer kits keep Apple Home, Google Home, and Alexa synchronized without juggling brand-locked bridge apps.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do smart leak detectors require an automatic shutoff valve to be useful?',
+        answer:
+          'Leak pucks work great on their own for audible 100dB alarms and phone alerts, though pairing them with a clamp-on valve like the ValveLock adds hands-off emergency shutoff.',
+      },
+      {
+        question: 'Is a separate CO2 and PM2.5 monitor better than an air purifier built-in sensor?',
+        answer:
+          'Yes—dedicated desk monitors sit across the room rather than next to the intake grille, giving far cleaner readings for ventilation and purifier fan curves.',
+      },
+      {
+        question: 'Why pick Matter dimmer switches instead of standard Wi-Fi smart bulbs?',
+        answer:
+          'Smart wall dimmers keep physical wall paddles working naturally for guests while controlling entire multi-bulb ceiling fixtures cleanly.',
+      },
+    ],
+  },
+
+  // 2. Home Electronics
+  {
+    slug: 'home-theater-soundbars-and-4k-projectors',
+    categorySlug: 'home-electronics',
+    shortLabel: 'Soundbars, Projectors & Home Audio',
+    targetKeyword: 'best dolby atmos soundbar and 4k home theater projectors',
+    h1: 'Best Dolby Atmos Soundbars & 4K Projectors (2026)',
+    seoTitle: 'Best Soundbars & 4K Projectors (2026) | Shoppingey',
+    metaDescription:
+      'Hands-on tests of Dolby Atmos soundbars, 4K laser projectors, powered studio monitors, and wireless HDMI extenders for bright living room home theaters.',
+    intro:
+      'Living-room theater upgrades fail when marketing brightness or peak wattage specs fall flat on real screens and dialogue tracks. We tested Dolby Atmos soundbars, ultra-short-throw laser projectors, portable 1080p projectors, 4K Dolby Vision streamers, powered monitors, and zero-lag wireless HDMI links.',
+    reviewSlugs: [
+      'soundpulse-dolby-atmos-soundbar-subwoofer',
+      'cinelux-4k-laser-ultra-short-throw-bar',
+      'lumebeam-1080p-portable-smart-projector',
+      'cinecast-4k-streaming-media-player-box',
+      'basscore-bookshelf-powered-studio-monitors',
+      'aircast-wireless-hdmi-transmitter-receiver',
+    ],
+    checklistTips: [
+      {
+        title: 'Insist on HDMI eARC for Lossless Atmos Pass-Through',
+        detail:
+          'Optical cables compress modern spatial audio—dedicated HDMI eARC keeps dialogue crisp and Lip-Sync locked across streaming apps.',
+      },
+      {
+        title: 'Compare ANSI Lumens Over Inflated Lux Numbers',
+        detail:
+          'Laser ultra-short-throw units handle ambient afternoon glare smoothly, whereas compact portable LED projectors shine brightest after dusk.',
+      },
+      {
+        title: 'Consider Powered Bookshelf Speakers for Music First',
+        detail:
+          'If stereo clarity matters as much as movie rumble, active optical bookshelf speakers outperform slim budget soundbars on vocals.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can a 4K ultra-short-throw laser projector replace a living room TV?',
+        answer:
+          'Paired with an ambient-light-rejecting screen or matte wall, the CineLux 4K laser bar delivers sharp 100-inch+ images from inches away without ceiling mounts.',
+      },
+      {
+        question: 'Do I need a dedicated streaming box if my smart TV already has built-in apps?',
+        answer:
+          'Dedicated Dolby Vision streaming boxes launch heavier 4K HDR streams faster and avoid sluggish built-in TV chipsets after a couple years.',
+      },
+      {
+        question: 'Do wireless HDMI kits add noticeable audio-video delay for movies?',
+        answer:
+          'Point-to-point 60GHz/5GHz HDMI extenders keep latency negligible for movies and presentations without pulling long cables across floorboards.',
+      },
+    ],
+  },
+  {
+    slug: 'home-office-usbc-docks-chargers-and-desk-gear',
+    categorySlug: 'home-electronics',
+    shortLabel: 'USB-C Docks, GaN Chargers & Desk Gear',
+    targetKeyword: 'best usb c docking stations gan chargers and home office desk gear',
+    h1: 'Best USB-C Docks, GaN Chargers & Desk Gear (2026)',
+    seoTitle: 'Best USB-C Docks, GaN Chargers & Desk Gear (2026)',
+    metaDescription:
+      'Lab-bench reviews of 11-in-1 Thunderbolt USB-C docks, 100W GaN stations, 140W laptop power banks, portable 2K monitors, and wireless mechanical keyboards.',
+    intro:
+      'A clean single-cable desk setup depends on sustained USB-C Power Delivery without thermal throttling. We benchmarked 11-in-1 dual-display docks, portable 2K travel screens, aluminum mechanical keyboards, asymmetric monitor light bars, 140W PD 3.1 power banks, GaN charging hubs, and dual gas-spring arms.',
+    reviewSlugs: [
+      'deskdock-11in1-thunderbolt-usb-c-hub',
+      'crispview-16inch-2k-portable-usb-c-monitor',
+      'keycraft-wireless-mechanical-keyboard-75',
+      'luminbar-pro-monitor-light-bar',
+      'juicevault-140w-usbc-laptop-power-bank',
+      'voltbank-100w-gan-desktop-charging-station',
+      'deskcast-dual-gas-spring-monitor-arm',
+    ],
+    checklistTips: [
+      {
+        title: 'Check Sustained Multi-Port Wattage Splits',
+        detail:
+          'Verify how a 100W GaN hub splits power across two laptops simultaneously rather than relying on single-port peak ratings.',
+      },
+      {
+        title: 'Verify Asymmetric Optics on Monitor Light Bars',
+        detail:
+          'True asymmetric beam lenses illuminate your keyboard and notebooks evenly while leaving zero washed-out glare on matte or glossy panels.',
+      },
+      {
+        title: 'Balance Gas-Spring Monitor Arms Before Tightening',
+        detail:
+          'Match arm payload range to ultra-wide and 27-inch monitors so screens glide smoothly without sagging forward.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can a 140W PD 3.1 USB-C power bank fly in cabin carry-on luggage?',
+        answer:
+          'At 27,000mAh (99.9Wh), the JuiceVault 140W power bank sits cleanly beneath the 100Wh FAA/TSA airline carry-on threshold.',
+      },
+      {
+        question: 'Will a single USB-C dock drive dual external 4K displays on laptops?',
+        answer:
+          'Check whether your laptop supports dual-stream DisplayPort MST over Thunderbolt/USB4; Apple Silicon base models may require DisplayLink or single extended streams.',
+      },
+      {
+        question: 'Do portable 16-inch USB-C monitors need a separate wall brick?',
+        answer:
+          'A single USB-C cable from a capable laptop carries both 2.5K video and power cleanly, reserving external USB-C power for top brightness.',
+      },
+    ],
+  },
+
+  // 3. Home & Kitchen
+  {
+    slug: 'coffee-espresso-and-pour-over-gear',
+    categorySlug: 'home-kitchen',
+    shortLabel: 'Espresso, Grinders & Coffee Gear',
+    targetKeyword: 'best home espresso machines burr coffee grinders and pour over kettles',
+    h1: 'Best Espresso Machines, Grinders & Coffee Gear (2026)',
+    seoTitle: 'Best Espresso Machines & Coffee Gear (2026) | Shoppingey',
+    metaDescription:
+      'Tested 15-bar espresso machines, conical burr coffee grinders, gooseneck kettles, thermal brewers, nugget ice makers, and 0.1g digital coffee scales.',
+    intro:
+      'Great home coffee comes down to grind uniformity, brew temperature stability, and repeatable ratios rather than oversized chrome housings. We pulled shots, measured brew bed temperatures, and clocked ice production across our top kitchen coffee-bar picks.',
+    reviewSlugs: [
+      'cremapro-15-bar-espresso-machine-grinder',
+      'millstone-48-setting-conical-burr-coffee-grinder',
+      'steepcraft-thermal-carafe-coffee-maker',
+      'brewcraft-precision-gooseneck-electric-kettle',
+      'grampro-precision-digital-kitchen-scale',
+      'frostcube-countertop-nugget-ice-maker',
+    ],
+    checklistTips: [
+      {
+        title: 'Prioritize Conical Burrs Over Blade Choppers',
+        detail:
+          'Stepped conical burrs with 40+ settings eliminate bitter fines and channel-prone boulders across espresso, AeroPress, and pour-over.',
+      },
+      {
+        title: 'Choose Double-Wall Thermal Carafes Over Hot Plates',
+        detail:
+          'Insulated stainless carafes hold drip coffee hot for hours without scorching delicate roasts on a glass burner plate.',
+      },
+      {
+        title: 'Measure Beans & Yield on a 0.1g Timer Scale',
+        detail:
+          'Built-in tare timers turn inconsistent morning pours into repeatable espresso shots and iced lattes every day.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I still need a separate grinder if I buy an espresso machine?',
+        answer:
+          'Freshly ground beans dialed on a 48-setting conical burr grinder noticeably boost crema density and shot balance over pre-ground coffee.',
+      },
+      {
+        question: 'Is a gooseneck variable-temperature kettle worth it beyond pour-over coffee?',
+        answer:
+          'Yes—exact degree presets prevent scalding delicate green teas and allow fast one-handed pours for oatmeal, French press, and pour-over cones.',
+      },
+      {
+        question: 'How often does a countertop nugget ice maker need descaling?',
+        answer:
+          'Running the built-in self-clean rinse every two weeks with filtered water keeps chewable ice clear and quiet.',
+      },
+    ],
+  },
+  {
+    slug: 'air-fryers-cookers-and-kitchen-appliances',
+    categorySlug: 'home-kitchen',
+    shortLabel: 'Air Fryers, Cookers & Appliances',
+    targetKeyword: 'best dual basket air fryers countertop ovens and pressure cookers',
+    h1: 'Best Dual Air Fryers, Ovens & Multi-Cookers (2026)',
+    seoTitle: 'Best Dual Air Fryers & Cookers (2026) | Shoppingey',
+    metaDescription:
+      'Real-kitchen reviews of dual-basket air fryers, smart convection toaster ovens, 8qt pressure cookers, sous vide precision circulators, and cast iron.',
+    intro:
+      'Weeknight countertop appliances earn permanent counter space only when they cook faster and clean up effortlessly compared to a full-size wall oven. We seared steaks, crisped wings, pressure-cooked stews, and tested edge-to-edge convection heat across our top kitchen workhorses.',
+    reviewSlugs: [
+      'aerovanc-crispduo-8qt-dual-basket-air-fryer',
+      'crispbake-smart-countertop-toaster-oven',
+      'simmerpro-8qt-electric-pressure-cooker',
+      'precisionchef-sous-vide-immersion-circulator',
+      'chefforge-12cup-food-processor',
+      'hearthcast-6qt-enameled-cast-iron-dutch-oven',
+    ],
+    checklistTips: [
+      {
+        title: 'Look for Sync-Finish Dual Baskets for Full Dinners',
+        detail:
+          'Independent zones let protein and roasted vegetables cook at separate temperatures while finishing together hot.',
+      },
+      {
+        title: 'Choose Stainless Inner Pots & Dishwasher-Safe Plates',
+        detail:
+          'Heavy stainless pressure cooker pots and cleanable convection trays hold up cleanly after years of weeknight sauces.',
+      },
+      {
+        title: 'Pair Precision Countertop Heat With Cast Iron Retaining Power',
+        detail:
+          'Sous vide circulators deliver edge-to-edge medium-rare precision before a fast sear inside a heavy enameled Dutch oven.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Should I buy a dual-basket air fryer or a convection countertop toaster oven?',
+        answer:
+          'Pick a dual-basket air fryer for maximum crisping speed on wings, fries, and two-zone dinners; pick a smart toaster oven if you bake sourdough, roast whole chickens, or toast four slices regularly.',
+      },
+      {
+        question: 'Is an 8-quart electric pressure cooker too big for two people?',
+        answer:
+          'An 8-quart bowl still pressure-cooks small weeknight batches quickly while leaving headroom for Sunday stock, chili, or meal prep.',
+      },
+      {
+        question: 'What wattage makes a waterproof sous vide circulator heat quickly?',
+        answer:
+          'Look for 1100W immersion heaters with quiet impeller circulation so 12-quart water baths reach sear prep temperature swiftly.',
+      },
+    ],
+  },
+
+  // 4. Home Decor
+  {
+    slug: 'cordless-lamps-sconces-and-ambient-lighting',
+    categorySlug: 'home-decor',
+    shortLabel: 'Cordless Lamps, Sconces & Lighting',
+    targetKeyword: 'best cordless rechargeable lamps marble sconces and ambient lighting',
+    h1: 'Best Cordless Lamps, Sconces & Ambient Lighting (2026)',
+    seoTitle: 'Best Cordless Lamps & Wall Sconces (2026) | Shoppingey',
+    metaDescription:
+      'Warm-dimming cordless brass lamps, alabaster marble sconces, travertine table lamps, picture lights, and candle warmers tested for real CRI and runtime.',
+    intro:
+      'Great residential lighting transforms flat rooms without tearing open drywall for hardwired junction boxes. We measured color warmth, stepless dimming smoothness, weighted brass bases, natural stone veining, and battery runtime across our favorite cordless and plug-in ambient fixtures.',
+    reviewSlugs: [
+      'lumaglow-cordless-rechargeable-led-table-lamp',
+      'lumaarc-brass-linen-floor-lamp',
+      'alabasterhalo-marble-wall-sconce',
+      'velvetglow-rechargeable-picture-wall-light',
+      'tierrastone-travertine-linen-table-lamp',
+      'amberwarm-walnut-brass-candle-warmer-lamp',
+    ],
+    checklistTips: [
+      {
+        title: 'Target 2700K Warm White & Stepless Touch Dimming',
+        detail:
+          'Warm-spectrum LEDs flatter wood, stone, and fabric palettes while touch-hold dimmers dial down smoothly for evening wind-down.',
+      },
+      {
+        title: 'Inspect Base Weight & Natural Stone Variation',
+        detail:
+          'Weighted brushed-brass cordless bases and genuine honed travertine or alabaster resist tipping on narrow side tables and mantels.',
+      },
+      {
+        title: 'Use Magnetic Charging Bars for Artwork Picture Lights',
+        detail:
+          'Detachable battery packs and remote timers let picture lights run cleanly above framed prints with zero dangling wires.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How long do cordless rechargeable brass table lamps last per USB-C charge?',
+        answer:
+          'At warm evening reading levels, high-capacity 5000mAh cordless lamps comfortably run multiple evenings—up to 24+ hours on low ambient settings.',
+      },
+      {
+        question: 'Can plug-in alabaster sconces hide unsightly power cords?',
+        answer:
+          'Yes—many design-forward wall sconces include matching cord covers or can be mounted beside credenzas and bed frames cleanly, or hardwired by an electrician.',
+      },
+      {
+        question: 'Why use a top-down halogen candle warmer lamp instead of lighting wicks?',
+        answer:
+          'Top-down candle warmers release even fragrance throws with zero soot, smoke, or open flame, doubling jar candle lifespan noticeably.',
+      },
+    ],
+  },
+  {
+    slug: 'washable-rugs-blackout-curtains-and-wall-accents',
+    categorySlug: 'home-decor',
+    shortLabel: 'Washable Rugs, Curtains & Wall Accents',
+    targetKeyword: 'best machine washable area rugs blackout curtains and acoustic wood slat panels',
+    h1: 'Best Washable Rugs, Blackout Curtains & Wall Panels (2026)',
+    seoTitle: 'Best Washable Rugs & Blackout Curtains (2026) | Shoppingey',
+    metaDescription:
+      'Hands-on living room reviews of machine-washable rugs, motorized linen shades, blackout pinch-pleat curtains, acoustic wood slat panels, and oak shelves.',
+    intro:
+      'Soft furnishings and wall millwork anchor room acoustics, sleep darkness, and everyday traffic durability. We wash-tested low-pile rugs, checked light bleed along blackout curtains and motorized roller shades, and installed acoustic wood slat panels and solid walnut floating shelves.',
+    reviewSlugs: [
+      'nordicweave-washable-geometric-area-rug',
+      'loftweave-braided-jute-cotton-runner-rug',
+      'loomdrape-linen-blackout-pinch-pleat-curtains',
+      'breezeweave-motorized-linen-roller-shade',
+      'driftwood-acoustic-wood-slat-wall-panels',
+      'oakridge-floating-walnut-wall-shelves-set',
+    ],
+    checklistTips: [
+      {
+        title: 'Confirm Machine Drum Fit Before Ordering Large Rugs',
+        detail:
+          'One-piece TPR-backed washable 8x10 rugs lie flat without slipping on hardwood and fit high-capacity front-load residential washers.',
+      },
+      {
+        title: 'Choose Memory-Trained Pinch Pleats for Tailored Drapery',
+        detail:
+          'Steamed memory-trained pleats hang with crisp architectural folds straight out of the box and block early sunrise glare cleanly.',
+      },
+      {
+        title: 'Check Hidden Steel Brackets on Floating Wood Shelves',
+        detail:
+          'Heavy solid-hardwood shelves require thick steel mounting rods anchored into studs so books and ceramics stay completely level.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do machine-washable area rugs curl up at the corners over time?',
+        answer:
+          'Weighted TPR rubberized backings grip hardwood and tile cleanly without requiring separate thin rug pads that bunch up.',
+      },
+      {
+        question: 'Do acoustic wood slat wall panels actually cut living-room echo?',
+        answer:
+          'Yes—high-density felt backing paired with oak veneer slats noticeably softens mid-to-high-frequency slap echo in TV and office spaces.',
+      },
+      {
+        question: 'How often do rechargeable motorized linen roller shades need charging?',
+        answer:
+          'Two daily open/close schedules typically run four to six months between quick USB-C top-offs.',
+      },
+    ],
+  },
+
+  // 5. Tools
+  {
+    slug: '20v-brushless-drills-saws-and-power-tools',
+    categorySlug: 'tools',
+    shortLabel: '20V Brushless Drills & Saws',
+    targetKeyword: 'best 20v brushless cordless drill driver impact and saw kits',
+    h1: 'Best 20V Brushless Drills, Impact Drivers & Saws (2026)',
+    seoTitle: 'Best 20V Brushless Drills & Saws (2026) | Shoppingey',
+    metaDescription:
+      'Shop-bench reviews of 20V brushless drill kits, high-torque impact drivers, circular saws, reciprocating saws, jigsaws, and cordless palm wood routers.',
+    intro:
+      'Brushless 20V motors pack higher torque, cooler winding temperatures, and far longer battery runtime than legacy brushed shop kits. We drove structural lag bolts, ripped framing lumber, cut plywood curves, and routed clean edge chamfers across our top cordless power tools.',
+    reviewSlugs: [
+      'torqpro-20v-brushless-cordless-drill-kit',
+      'torqimpact-20v-brushless-impact-driver',
+      'cleancut-20v-brushless-circular-saw',
+      'snapcut-20v-brushless-reciprocating-saw',
+      'curvecut-20v-brushless-cordless-jigsaw',
+      'trimrout-20v-brushless-palm-router',
+    ],
+    checklistTips: [
+      {
+        title: 'Choose All-Metal Ratcheting Chucks Over Plastic Collars',
+        detail:
+          'A 1/2-inch steel chuck resists slippage when boring spade bits or driving heavy carriage hardware into dense hardwoods.',
+      },
+      {
+        title: 'Pair 4.0Ah+ Packs With Brushless Saws & Routers',
+        detail:
+          'High-draw circular saws and palm routers sustain full RPM through thick oak without voltage sag when powered by 4.0Ah+ packs.',
+      },
+      {
+        title: 'Check Tool-Free Shoe Bevels & Orbital Controls',
+        detail:
+          'Positive detents at 45 degrees and clean dust blowers let cordless jigsaws and circular saws track crisp pencil lines.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Should a DIYer buy a brushless hammer drill or an impact driver first?',
+        answer:
+          'Start with a compact 20V brushless drill/driver for precise hole boring and clutch control, then add a 1/4-inch hex impact driver for fast deck screws and lags.',
+      },
+      {
+        question: 'Can a 6.5-inch cordless circular saw cut 2x framing lumber in one pass?',
+        answer:
+          'Yes—a 6.5-inch blade clears over two inches at 90 degrees with lighter one-handed handling than heavier 7.25-inch saws.',
+      },
+      {
+        question: 'Why upgrade to a brushless palm router instead of a full corded plunge router?',
+        answer:
+          'Cordless trim routers cut edge round-overs, flush laminate trims, and hinge mortises without fighting stiff power cords over workpieces.',
+      },
+    ],
+  },
+  {
+    slug: 'laser-levels-stud-finders-and-diagnostics',
+    categorySlug: 'tools',
+    shortLabel: 'Laser Levels, Stud Finders & Diagnostics',
+    targetKeyword: 'best green laser level stud finder thermal camera and multimeter',
+    h1: 'Best Laser Levels, Stud Finders & Diagnostics (2026)',
+    seoTitle: 'Best Laser Levels & Stud Finders (2026) | Shoppingey',
+    metaDescription:
+      'Accuracy-tested green cross-line laser levels, deep stud scanners, infrared thermal imaging cameras, clamp multimeters, and digital torque wrenches.',
+    intro:
+      'Measuring twice saves cabinets, drywall, breakers, and alloy fasteners from costly mistakes. We verified self-leveling tolerance, deep stud AC detection, thermal resolution, True-RMS clamp readings, and calibrated click-torque accuracy across six essential diagnostic tools.',
+    reviewSlugs: [
+      'levelline-green-beam-cross-laser-level',
+      'studscan-pro-deep-wall-scanner-detector',
+      'lasersight-digital-laser-distance-measure',
+      'thermalscan-infrared-thermal-imaging-camera',
+      'voltclamp-true-rms-digital-clamp-multimeter',
+      'microtorque-digital-torque-wrench-38',
+    ],
+    checklistTips: [
+      {
+        title: 'Pick High-Visibility 520nm Green Lasers Over Red Beams',
+        detail:
+          'Green cross-line diodes stay dramatically easier to track across sunny kitchens and drywall walls without squinting.',
+      },
+      {
+        title: 'Insist on Live AC Wire Warnings Inside Stud Scanners',
+        detail:
+          'Deep-scan center-finding sensors paired with dedicated copper and live AC detection prevent costly plumbing or electrical strikes.',
+      },
+      {
+        title: 'Verify True-RMS Ratings on Clamp Multimeters',
+        detail:
+          'Modern inverter appliances and variable-speed HVAC drives require True-RMS sensing for accurate residential amp readings.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can an infrared thermal camera see behind finished drywall?',
+        answer:
+          'Thermal cameras reveal surface temperature differences caused by missing insulation, air drafts, radiant heat pipes, and hot electrical breakers without cutting holes.',
+      },
+      {
+        question: 'Why use a digital 3/8-inch torque wrench instead of a mechanical click wrench?',
+        answer:
+          'Digital LED and buzzer cues warn you cleanly as you approach target spec and avoid storing internal calibration springs under tension.',
+      },
+      {
+        question: 'How accurate are handheld laser distance measures compared to tape measures?',
+        answer:
+          'Quality digital laser measures hold within +/- 1/16 inch across long rooms and eliminate sag errors on tall ceilings.',
+      },
+    ],
+  },
+
+  // 6. Gardening Gadgets
+  {
+    slug: 'smart-irrigation-hose-reels-and-soil-care',
+    categorySlug: 'gardening-gadgets',
+    shortLabel: 'Smart Irrigation, Hose Reels & Soil Care',
+    targetKeyword: 'best smart wifi hose timer retractable hose reel and solar drip irrigation',
+    h1: 'Best Smart Hose Timers, Irrigation & Soil Tools (2026)',
+    seoTitle: 'Best Smart Hose Timers & Irrigation (2026) | Shoppingey',
+    metaDescription:
+      'Weather-tested smart Wi-Fi hose timers, solar drip irrigation kits, retractable hose reels, 4-in-1 soil meters, rain sensors, and rainwater barrels.',
+    intro:
+      'Consistent moisture—not guesswork soaking—keeps raised vegetable beds, lawns, and patio containers thriving through summer heatwaves. We pressure-tested brass-inlet smart timers, solar balcony drip kits, wall-mounted retractable reels, soil probes, freeze sensors, and rain barrels.',
+    reviewSlugs: [
+      'hydroflow-smart-wifi-hose-watering-timer',
+      'sunharvester-solar-drip-irrigation-kit',
+      'hydrocoil-retractable-garden-hose-reel',
+      'terraprobe-4in1-digital-soil-moisture-meter',
+      'frostshield-smart-outdoor-rain-freeze-sensor',
+      'raincatch-50gal-rainwater-barrel-system',
+    ],
+    checklistTips: [
+      {
+        title: 'Always Check Brass Spigot Couplings at the Faucet',
+        detail:
+          'Machined brass swivel threads resist stripping and UV cracking under continuous 60–80 PSI static residential water pressure.',
+      },
+      {
+        title: 'Use Solar Drip Kits Where Outdoor Spigots Are Missing',
+        detail:
+          'Balconies and remote raised beds stay hydrated automatically from a covered five-gallon bucket without trenching pipes.',
+      },
+      {
+        title: 'Test Root-Zone Moisture Before Extending Watering Cycles',
+        detail:
+          'Digital soil meters sample four inches below crusty topsoil so shallow roots do not stay waterlogged.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do smart Wi-Fi hose timers still run schedules if internet drops temporarily?',
+        answer:
+          'Yes—once schedules sync to the timer hub, baseline watering intervals run locally even during brief Wi-Fi dropouts.',
+      },
+      {
+        question: 'How safely do wall-mounted retractable hose reels lock and rewind?',
+        answer:
+          'Positive ratchet locks hold any pulled hose length in place, while controlled slow-return springs wind hose evenly without whipping fittings.',
+      },
+      {
+        question: 'Are collapsible 50-gallon rain barrels stable in heavy downpours?',
+        answer:
+          'Multi-rod perimeter frames, mesh leaf screens, and dual brass overflow ports keep filled barrels stable beside downspout diverters.',
+      },
+    ],
+  },
+  {
+    slug: 'cordless-pruners-trimmers-and-yard-power-tools',
+    categorySlug: 'gardening-gadgets',
+    shortLabel: 'Cordless Pruners, Blowers & Yard Tools',
+    targetKeyword: 'best cordless electric pruning shears mini chainsaw and leaf blower',
+    h1: 'Best Cordless Pruners, Blowers & Yard Tools (2026)',
+    seoTitle: 'Best Cordless Pruners & Yard Tools (2026) | Shoppingey',
+    metaDescription:
+      'Backyard reviews of electric pruning shears, 20V mini chainsaws, brushless leaf blowers, string trimmers, pole hedge trimmers, and steel dump carts.',
+    intro:
+      'Battery yard equipment now tackles spring pruning, dense hedge shaping, wet leaf cleanups, and heavy mulch hauling without carburetors or pull cords. We clocked cut speeds, CFM airflow, blade safety interlocks, and flat-free cart handling across six top-rated outdoor workhorses.',
+    reviewSlugs: [
+      'shearpro-cordless-electric-pruning-shears',
+      'timbercut-20v-mini-pruning-chainsaw',
+      'galeforce-20v-cordless-leaf-blower',
+      'edgepro-20v-cordless-string-trimmer-edger',
+      'volttrim-20v-telescoping-pole-hedge-trimmer',
+      'haulpro-steel-mesh-dump-garden-cart',
+    ],
+    checklistTips: [
+      {
+        title: 'Demand Dual-Trigger Safety & Auto Oilers on Mini Saws',
+        detail:
+          'Compact 8-inch pruning chainsaws work cleanly one-handed only when equipped with top bar guards, chain brakes, and automatic lubrication.',
+      },
+      {
+        title: 'Choose Brushless 550+ CFM Blowers for Damp Autumn Leaves',
+        detail:
+          'Variable-speed axial brushless blowers peel matted wet foliage off turf without roaring like two-stroke gas engines.',
+      },
+      {
+        title: 'Upgrade Yard Carts to Flat-Free Tires & Quick-Release Dump Beds',
+        detail:
+          'Zero-flat polyurethane tires roll smoothly under 800lb firewood or compost loads without ever needing an air compressor.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What branch thickness suits electric pruning shears versus a mini chainsaw?',
+        answer:
+          'Cordless pruning shears cleanly slice live canes and branches up to ~1.2 inches without wrist strain; step up to an 8-inch mini chainsaw for thicker 3–6 inch limbs.',
+      },
+      {
+        question: 'How high can a 20V telescoping pole hedge trimmer reach safely?',
+        answer:
+          'Extending aluminum shafts typically give ground-standing reach past 10–12 feet with pivoting heads to level flat shrub tops without wobbling on step ladders.',
+      },
+      {
+        question: 'Are cordless string trimmers heavy enough to double as sidewalk edgers?',
+        answer:
+          'Rotating bevel heads with foldable edge-guide wheels transition seamlessly from grass trimming to crisp concrete edging in seconds.',
+      },
+    ],
+  },
+];
+
+export function getBuyingSubGuideBySlug(
+  slug: string,
+  guides: readonly BuyingSubGuide[] = BUYING_SUBGUIDES
+): BuyingSubGuide | undefined {
+  return guides.find((guide) => guide.slug === slug);
+}
+
+export function getBuyingSubGuidesByCategory(
+  categorySlug: CategorySlug | string,
+  guides: readonly BuyingSubGuide[] = BUYING_SUBGUIDES
+): BuyingSubGuide[] {
+  return guides.filter((guide) => guide.categorySlug === categorySlug);
+}
+
+export function getBuyingSubGuidesForReview(
+  reviewSlug: string,
+  guides: readonly BuyingSubGuide[] = BUYING_SUBGUIDES
+): BuyingSubGuide[] {
+  return guides.filter((guide) => guide.reviewSlugs.includes(reviewSlug));
+}
+
+export function resolveSubGuideReviews<T extends CatalogReviewLike>(
+  guide: BuyingSubGuide,
+  catalog: readonly T[]
+): T[] {
+  const bySlug = new Map(catalog.map((item) => [item.slug, item]));
+  return guide.reviewSlugs
+    .map((slug) => bySlug.get(slug))
+    .filter((item): item is T => item !== undefined);
+}
+
+export function buildBuyingGuideCollectionJsonLd(
+  guide: BuyingSubGuide,
+  category: Category | undefined,
+  guideReviews: readonly CatalogReviewLike[]
+): Record<string, unknown> {
+  const guideUrl = `${SITE_CONFIG.domain}/guide/${guide.slug}`;
+  const leadImage = guideReviews[0]?.image ?? category?.featuredImage ?? '/logo-512.png';
+  const leadImageUrl = leadImage.startsWith('http')
+    ? leadImage
+    : `${SITE_CONFIG.domain}${leadImage.startsWith('/') ? '' : '/'}${leadImage}`;
+  const lastMod = getLatestReviewIsoDateFrom(guideReviews);
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    '@id': `${guideUrl}#webpage`,
+    name: guide.h1,
+    description: guide.metaDescription,
+    url: guideUrl,
+    dateModified: lastMod,
+    inLanguage: 'en-US',
+    primaryImageOfPage: {
+      '@type': 'ImageObject',
+      url: leadImageUrl,
+    },
+    isPartOf: {
+      '@id': `${SITE_CONFIG.domain}/#website`,
+    },
+    about: category
+      ? {
+          '@type': 'Thing',
+          name: `${category.name}: ${guide.shortLabel}`,
+          url: `${SITE_CONFIG.domain}/category/${category.slug}`,
+        }
+      : undefined,
+    breadcrumb: {
+      '@id': `${guideUrl}#breadcrumb`,
+    },
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: ['h1', '#guide-intro', '#guide-checklist'],
+    },
+    mainEntity: {
+      '@type': 'ItemList',
+      name: guide.h1,
+      numberOfItems: guideReviews.length,
+      itemListElement: guideReviews.map((review, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        url: `${SITE_CONFIG.domain}/review/${review.slug}`,
+        name: review.productName,
+        image: review.image.startsWith('http')
+          ? review.image
+          : `${SITE_CONFIG.domain}${review.image}`,
+      })),
+    },
+  };
+}
+
+export function buildBuyingGuideFaqJsonLd(
+  guide: BuyingSubGuide
+): Record<string, unknown> | null {
+  if (guide.faqs.length === 0) return null;
+
+  const guideUrl = `${SITE_CONFIG.domain}/guide/${guide.slug}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    '@id': `${guideUrl}#faq`,
+    url: guideUrl,
+    mainEntityOfPage: {
+      '@id': `${guideUrl}#webpage`,
+    },
+    mainEntity: guide.faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer,
+      },
+    })),
+  };
+}
+
+

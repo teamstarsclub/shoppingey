@@ -21,6 +21,8 @@ import { getResponsiveImageVariants } from '../src/utils/router';
 import {
   buildAboutTeamJsonLd,
   buildBreadcrumbJsonLd,
+  buildBuyingGuideCollectionJsonLd,
+  buildBuyingGuideFaqJsonLd,
   buildCategoryCollectionJsonLd,
   buildCategoryFaqJsonLd,
   buildCategorySeoTitle,
@@ -32,13 +34,17 @@ import {
   buildSchemaGraphJsonLd,
   buildSitewideJsonLd,
   buildWebPageJsonLd,
+  BUYING_SUBGUIDES,
   getCategoryBySlug,
   getLatestReviewIsoDate,
   getReviewsByCategory,
   getSameCategoryCrossLinks,
   HOME_META_DESCRIPTION,
   HOME_SEO_TITLE,
+  resolveSubGuideReviews,
+  selectCategoryWinners,
   serializeJsonLd,
+  sortReviews,
 } from '../src/utils/catalog';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -69,6 +75,8 @@ export interface StaticRouteSpec {
   imageType?: string;
   imageWidth?: number;
   imageHeight?: number;
+  lcpImage?: string;
+  lcpSizes?: string;
   changefreq: 'daily' | 'weekly' | 'monthly' | 'yearly';
   priority: string;
   lastmod: string;
@@ -251,6 +259,8 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
 
   const categoryRoutes: StaticRouteSpec[] = CATEGORIES.map((category) => {
     const categoryReviews = getReviewsByCategory(category.slug, REVIEWS);
+    const categoryWinners = selectCategoryWinners(categoryReviews);
+    const lcpWinnerImage = categoryWinners[0]?.review.image ?? category.featuredImage;
     const categoryFaqSchema = buildCategoryFaqJsonLd(category);
     const catLastMod =
       categoryReviews
@@ -264,6 +274,8 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
       ogType: 'website',
       image: toAbsoluteUrl(category.featuredImage),
       imageAlt: `Top tested ${category.name} Amazon picks on Shoppingey.com`,
+      lcpImage: lcpWinnerImage,
+      lcpSizes: '(max-width: 768px) 92vw, 410px',
       changefreq: 'weekly',
       priority: '0.85',
       lastmod: catLastMod,
@@ -277,6 +289,56 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
           { name: category.name, path: `/category/${category.slug}` },
         ]),
         ...(categoryFaqSchema ? [categoryFaqSchema] : []),
+      ],
+    };
+  });
+
+  const guideRoutes: StaticRouteSpec[] = BUYING_SUBGUIDES.map((guide) => {
+    const category = getCategoryBySlug(guide.categorySlug, CATEGORIES);
+    const guideReviews = sortReviews(resolveSubGuideReviews(guide, REVIEWS), 'rating');
+    const guideWinners = selectCategoryWinners(guideReviews);
+    const leadWinner = guideWinners[0]?.review ?? guideReviews[0];
+    const leadImage = leadWinner?.image ?? category?.featuredImage ?? DEFAULT_OG_IMAGE;
+    const guideFaqSchema = buildBuyingGuideFaqJsonLd(guide);
+    const guideLastMod = getLatestReviewIsoDate(guideReviews);
+    const breadcrumbs = [
+      { name: 'Home', path: '/' },
+      ...(category ? [{ name: category.name, path: `/category/${category.slug}` }] : []),
+      { name: guide.shortLabel, path: `/guide/${guide.slug}` },
+    ];
+
+    return {
+      path: `/guide/${guide.slug}`,
+      title: guide.seoTitle,
+      description: guide.metaDescription,
+      socialTitle: guide.h1,
+      socialDescription: guide.metaDescription,
+      ogType: 'article',
+      image: toAbsoluteUrl(leadImage),
+      imageAlt: `${guide.h1} — top tested picks on Shoppingey.com`,
+      lcpImage: leadWinner?.image,
+      lcpSizes: '(max-width: 768px) 92vw, 410px',
+      changefreq: 'weekly',
+      priority: '0.85',
+      lastmod: guideLastMod,
+      indexable: true,
+      robots: INDEX_ROBOTS,
+      schemaGroupId: `guide-${guide.slug}`,
+      schemas: [
+        buildBuyingGuideCollectionJsonLd(guide, category, guideReviews),
+        ...(guideFaqSchema ? [guideFaqSchema] : []),
+        buildBreadcrumbJsonLd(breadcrumbs),
+      ],
+      articleMeta: {
+        publishedTime: `${guideLastMod}T08:00:00Z`,
+        modifiedTime: `${guideLastMod}T08:00:00Z`,
+        authorName: 'Shoppingey.com Editorial Team',
+        section: category?.name ?? guide.categorySlug,
+        tags: [guide.shortLabel, category?.name ?? guide.categorySlug, 'Buying Guide'],
+      },
+      twitterLabels: [
+        { label: 'Department', data: category?.name ?? guide.categorySlug },
+        { label: 'Tested Picks', data: `${guideReviews.length} Verified Models` },
       ],
     };
   });
@@ -324,14 +386,15 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
     };
   });
 
-  return [homeRoute, ...editorialRoutes, ...categoryRoutes, ...reviewRoutes];
+  return [homeRoute, ...editorialRoutes, ...categoryRoutes, ...guideRoutes, ...reviewRoutes];
 }
 
 function routeSitemapOrderWeight(routePath: string): number {
   if (routePath === '/') return 0;
   if (routePath.startsWith('/category/')) return 1;
-  if (routePath.startsWith('/review/')) return 2;
-  return 3;
+  if (routePath.startsWith('/guide/')) return 2;
+  if (routePath.startsWith('/review/')) return 3;
+  return 4;
 }
 
 export function buildSitemapRoutes(): StaticRouteSpec[] {
@@ -370,7 +433,8 @@ export function generateSitemapXml(): string {
     const includeImageTag =
       route.path === '/' ||
       route.path.startsWith('/review/') ||
-      route.path.startsWith('/category/');
+      route.path.startsWith('/category/') ||
+      route.path.startsWith('/guide/');
     if (includeImageTag && route.image.startsWith(SITE_CONFIG.domain)) {
       const localImageRel = route.image.slice(SITE_CONFIG.domain.length).replace(/^\/+/, '');
       const localImageAbs = path.join(ROOT_DIR, localImageRel);
@@ -419,6 +483,13 @@ export function generateLlmsTxt(): string {
     const count = getReviewsByCategory(cat.slug, REVIEWS).length;
     lines.push(
       `- [${cat.name}](${SITE_CONFIG.domain}/category/${cat.slug}): ${count} tested reviews — ${cat.metaDescription}`
+    );
+  }
+
+  lines.push('', '## Focused Buying Guides');
+  for (const guide of BUYING_SUBGUIDES) {
+    lines.push(
+      `- [${guide.h1}](${SITE_CONFIG.domain}/guide/${guide.slug}): ${guide.reviewSlugs.length} tested picks — ${guide.metaDescription}`
     );
   }
 
@@ -497,6 +568,15 @@ export function generateAiCatalogJson(): string {
       url: `${SITE_CONFIG.domain}/category/${cat.slug}`,
       description: cat.metaDescription,
       reviewCount: getReviewsByCategory(cat.slug, REVIEWS).length,
+    })),
+    buyingGuides: BUYING_SUBGUIDES.map((guide) => ({
+      slug: guide.slug,
+      categorySlug: guide.categorySlug,
+      title: guide.h1,
+      targetKeyword: guide.targetKeyword,
+      url: `${SITE_CONFIG.domain}/guide/${guide.slug}`,
+      description: guide.metaDescription,
+      reviewSlugs: guide.reviewSlugs,
     })),
     reviews: REVIEWS.map((rev) => ({
       slug: rev.slug,
@@ -637,21 +717,37 @@ export function renderRouteHtml(baseTemplate: string, route: StaticRouteSpec): s
     html = html.replace('</head>', `    ${dynamicSocialTags.join('\n    ')}\n  </head>`);
   }
 
-  // Remove any previous hero preload links and add high-priority WebP LCP preload on homepage & review pages
+  // Remove any previous hero preload links and add high-priority WebP LCP preload on homepage, category hubs & review pages
   html = html.replace(/\s*<link\s+rel=["']preload["'][^>]*data-lcp-preload=["']true["'][^>]*>/gi, '');
-  if (route.path === '/' || route.path.startsWith('/review/')) {
-    const lcpAssetPath =
-      route.path === '/'
-        ? CATEGORIES[0].featuredImage
-        : route.image.replace(SITE_CONFIG.domain, '');
+  const resolvedLcpAssetPath = route.lcpImage
+    ? route.lcpImage.replace(SITE_CONFIG.domain, '')
+    : route.path === '/'
+      ? CATEGORIES[0].featuredImage
+      : route.path.startsWith('/review/')
+        ? route.image.replace(SITE_CONFIG.domain, '')
+        : route.path.startsWith('/category/')
+          ? (() => {
+              const catSlug = route.path.slice('/category/'.length);
+              const catReviews = getReviewsByCategory(catSlug, REVIEWS);
+              return (
+                selectCategoryWinners(catReviews)[0]?.review.image ??
+                route.image.replace(SITE_CONFIG.domain, '')
+              );
+            })()
+          : null;
+
+  if (resolvedLcpAssetPath) {
     const lcpSizes =
-      route.path === '/'
+      route.lcpSizes ??
+      (route.path === '/'
         ? '(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 420px'
-        : '(max-width: 1024px) 92vw, 520px';
-    const webpVariants = getResponsiveImageVariants(lcpAssetPath, '/');
+        : route.path.startsWith('/category/') || route.path.startsWith('/guide/')
+          ? '(max-width: 768px) 92vw, 410px'
+          : '(max-width: 1024px) 92vw, 520px');
+    const webpVariants = getResponsiveImageVariants(resolvedLcpAssetPath, '/');
     const preloadTag = webpVariants
       ? `<link rel="preload" as="image" type="image/webp" href="${escapeHtml(webpVariants.webp800)}" imagesrcset="${escapeHtml(webpVariants.webpSrcSet)}" imagesizes="${escapeHtml(lcpSizes)}" fetchpriority="high" data-lcp-preload="true" />`
-      : `<link rel="preload" as="image" href="${escapeHtml(lcpAssetPath)}" fetchpriority="high" data-lcp-preload="true" />`;
+      : `<link rel="preload" as="image" href="${escapeHtml(resolvedLcpAssetPath)}" fetchpriority="high" data-lcp-preload="true" />`;
     html = html.replace('</head>', `    ${preloadTag}\n  </head>`);
   }
 

@@ -3,6 +3,7 @@ import { useEffect, useState, useCallback } from 'react';
 export type AppRoute =
   | { type: 'home'; query?: string }
   | { type: 'category'; slug: string }
+  | { type: 'guide'; slug: string }
   | { type: 'review'; slug: string }
   | {
       type: 'legal';
@@ -144,6 +145,10 @@ export function parsePathname(pathname: string, search = '', basePath = getBaseP
     return { type: 'category', slug: decodeURIComponent(segments[1]) };
   }
 
+  if (segments.length === 2 && segments[0] === 'guide') {
+    return { type: 'guide', slug: decodeURIComponent(segments[1]) };
+  }
+
   if (segments.length === 2 && segments[0] === 'review') {
     return { type: 'review', slug: decodeURIComponent(segments[1]) };
   }
@@ -164,17 +169,136 @@ export function parsePathname(pathname: string, search = '', basePath = getBaseP
   return { type: 'not-found', path: cleanPath };
 }
 
+export interface ParsedPathParts {
+  pathname: string;
+  search: string;
+  hash: string;
+}
+
+/**
+ * Splits an internal URL or relative path into clean pathname, search (?...), and hash (#...).
+ */
+export function splitPathSearchHash(to: string): ParsedPathParts {
+  const hashIdx = to.indexOf('#');
+  const hash = hashIdx >= 0 ? to.slice(hashIdx) : '';
+  const withoutHash = hashIdx >= 0 ? to.slice(0, hashIdx) : to;
+
+  const searchIdx = withoutHash.indexOf('?');
+  const search = searchIdx >= 0 ? withoutHash.slice(searchIdx) : '';
+  const rawPathname = searchIdx >= 0 ? withoutHash.slice(0, searchIdx) : withoutHash;
+
+  return {
+    pathname: rawPathname || '/',
+    search,
+    hash,
+  };
+}
+
+/**
+ * Extracts a prefetchable { pathname, search } pair for internal app routes,
+ * returning null for external links or in-page #hash jumps.
+ */
+export function extractPrefetchTarget(
+  to: string
+): { pathname: string; search: string } | null {
+  if (
+    !to ||
+    to.startsWith('#') ||
+    to.startsWith('http://') ||
+    to.startsWith('https://') ||
+    to.startsWith('mailto:') ||
+    to.startsWith('tel:')
+  ) {
+    return null;
+  }
+  const { pathname, search } = splitPathSearchHash(to);
+  return { pathname, search };
+}
+
+let activeHashScrollCancel: (() => void) | null = null;
+
+/**
+ * Smoothly scrolls to a target #id fragment, retrying briefly if a lazy-loaded
+ * route chunk is still mounting into the DOM.
+ */
+export function scrollToTargetHash(hash: string, maxAttempts = 24): void {
+  if (typeof window === 'undefined' || typeof document === 'undefined') return;
+  if (activeHashScrollCancel) {
+    activeHashScrollCancel();
+    activeHashScrollCancel = null;
+  }
+
+  const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+  if (!rawId) return;
+
+  let targetId = rawId;
+  try {
+    targetId = decodeURIComponent(rawId);
+  } catch {
+    targetId = rawId;
+  }
+
+  let cancelled = false;
+  let timerId: number | undefined;
+
+  activeHashScrollCancel = () => {
+    cancelled = true;
+    if (timerId !== undefined) {
+      window.clearTimeout(timerId);
+    }
+  };
+
+  let attempts = 0;
+  const tryScroll = () => {
+    if (cancelled) return;
+    const targetEl = document.getElementById(targetId);
+    if (targetEl) {
+      activeHashScrollCancel = null;
+      targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
+    attempts += 1;
+    if (attempts < maxAttempts) {
+      timerId = window.setTimeout(tryScroll, 50);
+    } else {
+      activeHashScrollCancel = null;
+    }
+  };
+
+  window.requestAnimationFrame(tryScroll);
+}
+
 export function navigateTo(to: string): void {
   if (typeof window === 'undefined') return;
   const resolved = withBasePath(to);
-  const current = window.location.pathname + window.location.search;
+  const targetParts = splitPathSearchHash(resolved);
+  const current = window.location.pathname + window.location.search + window.location.hash;
+
   if (current === resolved) {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (targetParts.hash) {
+      scrollToTargetHash(targetParts.hash);
+    } else {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
     return;
   }
+
+  const sameDocument =
+    window.location.pathname + window.location.search ===
+    targetParts.pathname + targetParts.search;
+
   window.history.pushState({}, '', resolved);
   window.dispatchEvent(new PopStateEvent('popstate'));
-  window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+
+  if (targetParts.hash) {
+    scrollToTargetHash(targetParts.hash);
+  } else if (!sameDocument) {
+    if (activeHashScrollCancel) {
+      activeHashScrollCancel();
+      activeHashScrollCancel = null;
+    }
+    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+  }
 }
 
 export function useRouter(initialPathname?: string) {
@@ -191,18 +315,29 @@ export function useRouter(initialPathname?: string) {
         : typeof window !== 'undefined'
           ? window.location.search
           : '',
+    hash:
+      initialPathname !== undefined
+        ? ''
+        : typeof window !== 'undefined'
+          ? window.location.hash
+          : '',
   }));
 
   useEffect(() => {
-    const handlePopState = () => {
+    const handleLocationChange = () => {
       setLocationState({
         pathname: window.location.pathname,
         search: window.location.search,
+        hash: window.location.hash,
       });
     };
 
-    window.addEventListener('popstate', handlePopState);
-    return () => window.removeEventListener('popstate', handlePopState);
+    window.addEventListener('popstate', handleLocationChange);
+    window.addEventListener('hashchange', handleLocationChange);
+    return () => {
+      window.removeEventListener('popstate', handleLocationChange);
+      window.removeEventListener('hashchange', handleLocationChange);
+    };
   }, []);
 
   const navigate = useCallback((to: string) => {
@@ -215,6 +350,7 @@ export function useRouter(initialPathname?: string) {
   return {
     pathname: appPathname,
     search: locationState.search,
+    hash: locationState.hash,
     route,
     navigate,
   };
