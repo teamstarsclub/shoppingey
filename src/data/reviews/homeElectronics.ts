@@ -1965,7 +1965,7 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
       role: 'Senior Home Tech Editor',
     },
     lastUpdated: '2026-12-07',
-    image: '/src/assets/images/product_dual_monitor_arm.png',
+    image: '/src/assets/images/dual_monitor_arm_1797366549560.jpg',
     imageAlt:
       'DeskCast matte black aerospace aluminum dual-monitor articulating gas-spring desk mount arm with sleek VESA plates and C-clamp base',
     detailZoomOrigin: '50% 44%',
@@ -2289,7 +2289,7 @@ export const HOME_ELECTRONICS_REVIEWS: ProductReview[] = [
       role: 'Senior Home Tech Editor',
     },
     lastUpdated: '2026-12-08',
-    image: '/src/assets/images/product_usbc_podcast_mic.png',
+    image: '/src/assets/images/usbc_podcast_mic_1797366675099.jpg',
     imageAlt:
       'ClearCast matte obsidian cardioid USB-C condenser podcast microphone on heavy weighted round desk base with top capacitive mute LED ring',
     detailZoomOrigin: '50% 45%',

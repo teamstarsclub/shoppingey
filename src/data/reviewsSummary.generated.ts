@@ -935,7 +935,7 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       "role": "Senior Home Tech Editor"
     },
     "lastUpdated": "2026-12-08",
-    "image": "/src/assets/images/product_smart_key_lockbox.png",
+    "image": "/src/assets/images/smart_key_lockbox_1797366548381.jpg",
     "imageAlt": "KeyPadDock matte obsidian weather-sealed smart fingerprint, backlit keypad, and NFC key safe lockbox with removable steel shackle",
     "quickVerdict": "Replaces flimsy spinning dial realtor boxes with an armor-plated, weather-sealed smart key vault—letting dog walkers, house guests, and teen kids tap open in half a second using fingerprints, NFC tags, or expiring one-time PIN codes generated from anywhere.",
     "highlights": [
@@ -986,7 +986,7 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       "role": "Senior Home Tech Editor"
     },
     "lastUpdated": "2026-12-08",
-    "image": "/src/assets/images/product_matter_light_strip.png",
+    "image": "/src/assets/images/matter_light_strip_1797366673776.jpg",
     "imageAlt": "GlowStrip 16.4-foot Matter-certified addressable RGBIC smart LED light strip coiled softly with compact inline white controller",
     "quickVerdict": "Bridges the frustrating divide between garish cheap gamer LED tape and dull single-color white strips—uniting smooth 50-zone RGBIC gradients, genuinely clean CRI 92 warm white task illumination, and effortless local Matter voice control in one diffused silicone ribbon.",
     "highlights": [
@@ -1955,7 +1955,7 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       "role": "Senior Home Tech Editor"
     },
     "lastUpdated": "2026-12-07",
-    "image": "/src/assets/images/product_dual_monitor_arm.png",
+    "image": "/src/assets/images/dual_monitor_arm_1797366549560.jpg",
     "imageAlt": "DeskCast matte black aerospace aluminum dual-monitor articulating gas-spring desk mount arm with sleek VESA plates and C-clamp base",
     "quickVerdict": "Reclaims an astonishing amount of standing-desk real estate while holding even heavy twin 32-inch and 34-inch monitors dead steady without bouncy typing wobble—adding quick-release VESA heads and tidy internal cable channels at a fraction of boutique studio-arm pricing.",
     "highlights": [
@@ -2057,7 +2057,7 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       "role": "Senior Home Tech Editor"
     },
     "lastUpdated": "2026-12-08",
-    "image": "/src/assets/images/product_usbc_podcast_mic.png",
+    "image": "/src/assets/images/usbc_podcast_mic_1797366675099.jpg",
     "imageAlt": "ClearCast matte obsidian cardioid USB-C condenser podcast microphone on heavy weighted round desk base with top capacitive mute LED ring",
     "quickVerdict": "Elevates muddy laptop Zoom meetings, Twitch livestreams, and narrative voiceovers into warm NPR-grade vocal clarity in thirty seconds flat—delivering silent tap-to-mute control, real hardware gain dials, and zero driver clutter at half the price of studio XLR rigs.",
     "highlights": [
@@ -3026,7 +3026,7 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       "role": "Lead Kitchen & Culinary Editor"
     },
     "lastUpdated": "2026-12-07",
-    "image": "/src/assets/images/product_portable_induction_cooktop.png",
+    "image": "/src/assets/images/portable_induction_cooktop_1797366674558.jpg",
     "imageAlt": "RapidHeat slim brushed-aluminum and black ceramic-glass 1800W portable countertop induction cooktop burner with crisp amber digital readout",
     "quickVerdict": "An astonishingly responsive portable burner that outperforms bulky gas stoves at both delicate 100°F butter melting and blistering 1,800W cast-iron steak sears—turning tiny dorm kitchens, RV countertops, or backyard patios into pro-grade stations.",
     "highlights": [
@@ -3179,7 +3179,7 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       "role": "Lead Kitchen & Culinary Editor"
     },
     "lastUpdated": "2026-12-08",
-    "image": "/src/assets/images/product_panini_waffle_grill.png",
+    "image": "/src/assets/images/panini_waffle_grill_1797366550251.jpg",
     "imageAlt": "CrispPress brushed stainless steel reversible digital panini press, Belgian waffle maker, and flat indoor contact grill with LED controls",
     "quickVerdict": "Replaces three bulky single-purpose cupboard hogs at once—presses café-crisp sourdough melts under a level floating hinge, flips open 180 degrees for sizzling Sunday bacon-and-pancake spreads, and snaps in deep Belgian waffle plates that clean effortless inside the dishwasher.",
     "highlights": [
@@ -3944,7 +3944,7 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       "role": "Home Decor & Lighting Editor"
     },
     "lastUpdated": "2026-12-06",
-    "image": "/src/assets/images/product_ceramic_fluted_vases.png",
+    "image": "/src/assets/images/ceramic_fluted_vases_1797366675172.jpg",
     "imageAlt": "StoneCraft three-piece set of hand-turned fluted matte bone-white and travertine stoneware ceramic vases on warm neutral studio pedestal",
     "quickVerdict": "A gallery-curated trio of genuinely heavyweight fluted stoneware vases—offering crisp travertine-matte exterior tactility alongside sealed waterproof interiors ready for fresh stems or dried eucalyptus.",
     "highlights": [
@@ -4097,7 +4097,7 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       "role": "Home Decor & Lighting Editor"
     },
     "lastUpdated": "2026-12-07",
-    "image": "/src/assets/images/product_brass_hurricane_lantern.png",
+    "image": "/src/assets/images/brass_hurricane_lantern_1797366549396.jpg",
     "imageAlt": "HearthAura matched nesting pair of tall and medium brushed brass metal hurricane candle lanterns with clear cylindrical borosilicate glass chimneys",
     "quickVerdict": "An understated designer staple that looks twice its budget-friendly price—combining chunky brushed brass trays with thick crystal-clear glass chimneys that protect real wax pillars or LED flameless candles cleanly on mantels and breezy porches.",
     "highlights": [
@@ -5066,7 +5066,7 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       "role": "Workshop & Power Tools Editor"
     },
     "lastUpdated": "2026-12-06",
-    "image": "/src/assets/images/product_cordless_shop_vac.png",
+    "image": "/src/assets/images/cordless_shop_vac_1797366675717.jpg",
     "imageAlt": "FlexVac rugged toolbox-style matte slate and amber 20V cordless 2.5-gallon wet/dry HEPA workshop vacuum with onboard flexible hose",
     "quickVerdict": "The easiest grab-and-go cordless shop vacuum for cars, drywall patching, and router tables—packing serious 42 CFM suction, rinseable true HEPA dust filtration, and neat toolbox hose storage with zero tripping extension cords.",
     "highlights": [
@@ -5270,7 +5270,7 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       "role": "Workshop & Power Tools Editor"
     },
     "lastUpdated": "2026-12-08",
-    "image": "/src/assets/images/product_digital_heat_gun.png",
+    "image": "/src/assets/images/digital_heat_gun_1797366550261.jpg",
     "imageAlt": "HeatWavePro 1800W matte black and slate digital LCD variable-temperature heat gun kit with stainless steel concentrator nozzles",
     "quickVerdict": "Replaces blind two-switch High/Low blister guns with surgical digital temperature control—protecting delicate auto vinyl wraps and smartphone adhesives at 220°F while stripping century-old lead-free trim paint swiftly at 950°F without charring solid oak underneath.",
     "highlights": [
@@ -6086,7 +6086,7 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       "role": "Outdoor & Smart Gardening Editor"
     },
     "lastUpdated": "2026-12-06",
-    "image": "/src/assets/images/product_cordless_hedge_shear.png",
+    "image": "/src/assets/images/cordless_hedge_shear_1797366550346.jpg",
     "imageAlt": "VoltTrim ergonomic matte charcoal and forest green 20V cordless 2-in-1 handheld hedge trimmer and grass shear with SK5 steel dual blades",
     "quickVerdict": "An agile, blister-free sculpting tool for clean boxwoods, crisp flower-bed borders, and tight walkway edges—swapping from handheld topiary shears to a stand-up rolling grass edger in five seconds flat.",
     "highlights": [
@@ -6392,7 +6392,7 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       "role": "Outdoor & Smart Gardening Editor"
     },
     "lastUpdated": "2026-12-08",
-    "image": "/src/assets/images/product_solar_mosquito_zapper.png",
+    "image": "/src/assets/images/solar_mosquito_zapper_1797366675841.jpg",
     "imageAlt": "BugZap cylindrical matte charcoal IPX5 solar and UV-LED outdoor mosquito zapper and warm camping lantern with steel hanging handle",
     "quickVerdict": "Brings chemical-free, smoky-citronella-free relief back to backyard decks, firepits, and campsite picnic tables—combining genuine dual-wavelength UV bug trapping, IPX5 garden-hose washability, top solar recharging, and a soft 3000K camp lantern ring.",
     "highlights": [

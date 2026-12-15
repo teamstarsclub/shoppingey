@@ -1306,7 +1306,7 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Home Decor & Lighting Editor',
     },
     lastUpdated: '2026-12-06',
-    image: '/src/assets/images/product_ceramic_fluted_vases.png',
+    image: '/src/assets/images/ceramic_fluted_vases_1797366675172.jpg',
     imageAlt:
       'StoneCraft three-piece set of hand-turned fluted matte bone-white and travertine stoneware ceramic vases on warm neutral studio pedestal',
     detailZoomOrigin: '50% 50%',
@@ -1792,7 +1792,7 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Home Decor & Lighting Editor',
     },
     lastUpdated: '2026-12-07',
-    image: '/src/assets/images/product_brass_hurricane_lantern.png',
+    image: '/src/assets/images/brass_hurricane_lantern_1797366549396.jpg',
     imageAlt:
       'HearthAura matched nesting pair of tall and medium brushed brass metal hurricane candle lanterns with clear cylindrical borosilicate glass chimneys',
     detailZoomOrigin: '50% 48%',

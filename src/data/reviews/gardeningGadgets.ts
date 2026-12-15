@@ -1307,7 +1307,7 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Outdoor & Smart Gardening Editor',
     },
     lastUpdated: '2026-12-06',
-    image: '/src/assets/images/product_cordless_hedge_shear.png',
+    image: '/src/assets/images/cordless_hedge_shear_1797366550346.jpg',
     imageAlt:
       'VoltTrim ergonomic matte charcoal and forest green 20V cordless 2-in-1 handheld hedge trimmer and grass shear with SK5 steel dual blades',
     detailZoomOrigin: '45% 48%',
@@ -2279,7 +2279,7 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Outdoor & Smart Gardening Editor',
     },
     lastUpdated: '2026-12-08',
-    image: '/src/assets/images/product_solar_mosquito_zapper.png',
+    image: '/src/assets/images/solar_mosquito_zapper_1797366675841.jpg',
     imageAlt:
       'BugZap cylindrical matte charcoal IPX5 solar and UV-LED outdoor mosquito zapper and warm camping lantern with steel hanging handle',
     detailZoomOrigin: '50% 45%',

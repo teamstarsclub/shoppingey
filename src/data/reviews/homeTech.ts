@@ -2117,7 +2117,7 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Senior Home Tech Editor',
     },
     lastUpdated: '2026-12-08',
-    image: '/src/assets/images/product_smart_key_lockbox.png',
+    image: '/src/assets/images/smart_key_lockbox_1797366548381.jpg',
     imageAlt:
       'KeyPadDock matte obsidian weather-sealed smart fingerprint, backlit keypad, and NFC key safe lockbox with removable steel shackle',
     detailZoomOrigin: '50% 45%',
@@ -2279,7 +2279,7 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Senior Home Tech Editor',
     },
     lastUpdated: '2026-12-08',
-    image: '/src/assets/images/product_matter_light_strip.png',
+    image: '/src/assets/images/matter_light_strip_1797366673776.jpg',
     imageAlt:
       'GlowStrip 16.4-foot Matter-certified addressable RGBIC smart LED light strip coiled softly with compact inline white controller',
     detailZoomOrigin: '50% 48%',

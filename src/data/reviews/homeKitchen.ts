@@ -1793,7 +1793,7 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Lead Kitchen & Culinary Editor',
     },
     lastUpdated: '2026-12-07',
-    image: '/src/assets/images/product_portable_induction_cooktop.png',
+    image: '/src/assets/images/portable_induction_cooktop_1797366674558.jpg',
     imageAlt:
       'RapidHeat slim brushed-aluminum and black ceramic-glass 1800W portable countertop induction cooktop burner with crisp amber digital readout',
     detailZoomOrigin: '50% 48%',
@@ -2279,7 +2279,7 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Lead Kitchen & Culinary Editor',
     },
     lastUpdated: '2026-12-08',
-    image: '/src/assets/images/product_panini_waffle_grill.png',
+    image: '/src/assets/images/panini_waffle_grill_1797366550251.jpg',
     imageAlt:
       'CrispPress brushed stainless steel reversible digital panini press, Belgian waffle maker, and flat indoor contact grill with LED controls',
     detailZoomOrigin: '50% 45%',

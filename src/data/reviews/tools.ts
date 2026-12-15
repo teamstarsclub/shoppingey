@@ -1469,7 +1469,7 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Workshop & Power Tools Editor',
     },
     lastUpdated: '2026-12-06',
-    image: '/src/assets/images/product_cordless_shop_vac.png',
+    image: '/src/assets/images/cordless_shop_vac_1797366675717.jpg',
     imageAlt:
       'FlexVac rugged toolbox-style matte slate and amber 20V cordless 2.5-gallon wet/dry HEPA workshop vacuum with onboard flexible hose',
     detailZoomOrigin: '50% 48%',
@@ -2117,7 +2117,7 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
       role: 'Workshop & Power Tools Editor',
     },
     lastUpdated: '2026-12-08',
-    image: '/src/assets/images/product_digital_heat_gun.png',
+    image: '/src/assets/images/digital_heat_gun_1797366550261.jpg',
     imageAlt:
       'HeatWavePro 1800W matte black and slate digital LCD variable-temperature heat gun kit with stainless steel concentrator nozzles',
     detailZoomOrigin: '50% 45%',
