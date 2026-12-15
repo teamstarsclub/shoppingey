@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowRight, Check } from 'lucide-react';
 import type { ProductReview, ReviewSummary } from '../data/catalogMeta';
-import { getCategoryBySlug } from '../utils/catalogCore';
+import { getCategoryBySlug, resolveBestForLabel } from '../utils/catalogCore';
 import { AmazonAffiliateButton } from './AmazonAffiliateButton';
 import { CompareToggleButton } from './CompareTray';
 import { Link } from './Link';
@@ -66,6 +66,11 @@ export const ReviewCard: React.FC<ReviewCardProps> = ({ review }) => {
         <div className="mt-2">
           <StarRating rating={review.rating} scoreOutOf10={review.scoreOutOf10} />
         </div>
+
+        {/* Plain-text Use-Case Highlight */}
+        <p className="mt-2 text-xs font-semibold text-[#B45309] dark:text-[#F59E0B]">
+          {resolveBestForLabel(review)}
+        </p>
 
         {/* 3 Quick Scannable Highlights */}
         <ul className="mt-3.5 space-y-1.5 text-[13px] leading-snug text-[#374151] dark:text-[#D1D5DB] flex-1">

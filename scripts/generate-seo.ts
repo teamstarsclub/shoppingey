@@ -33,10 +33,14 @@ import {
   buildReviewSocialMeta,
   buildSchemaGraphJsonLd,
   buildSitewideJsonLd,
+  buildVersusFaqJsonLd,
+  buildVersusPageJsonLd,
   buildWebPageJsonLd,
   BUYING_SUBGUIDES,
   getCategoryBySlug,
   getLatestReviewIsoDate,
+  getLatestReviewIsoDateFrom,
+  getReviewBySlug,
   getReviewsByCategory,
   getSameCategoryCrossLinks,
   HOME_META_DESCRIPTION,
@@ -45,11 +49,13 @@ import {
   selectCategoryWinners,
   serializeJsonLd,
   sortReviews,
+  VERSUS_COMPARISONS,
 } from '../src/utils/catalog';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
 const PUBLIC_SITEMAP_PATH = path.join(ROOT_DIR, 'public', 'sitemap.xml');
+const PUBLIC_RSS_PATH = path.join(ROOT_DIR, 'public', 'rss.xml');
 const PUBLIC_LLMS_PATH = path.join(ROOT_DIR, 'public', 'llms.txt');
 const PUBLIC_LLMS_FULL_PATH = path.join(ROOT_DIR, 'public', 'llms-full.txt');
 const PUBLIC_AI_CATALOG_PATH = path.join(ROOT_DIR, 'public', 'ai-catalog.json');
@@ -343,6 +349,64 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
     };
   });
 
+  const versusRoutes: StaticRouteSpec[] = VERSUS_COMPARISONS.map((comparison) => {
+    const category = getCategoryBySlug(comparison.categorySlug, CATEGORIES);
+    const productA = getReviewBySlug(comparison.productASlug);
+    const productB = getReviewBySlug(comparison.productBSlug);
+    if (!productA || !productB) {
+      throw new Error(`Invalid product slug referenced in VERSUS_COMPARISONS: ${comparison.slug}`);
+    }
+
+    const leadProduct = productB.scoreOutOf10 > productA.scoreOutOf10 ? productB : productA;
+    const vsLastMod = getLatestReviewIsoDateFrom([productA, productB]);
+    const vsFaqSchema = buildVersusFaqJsonLd(comparison);
+    const breadcrumbs = [
+      { name: 'Home', path: '/' },
+      ...(category ? [{ name: category.name, path: `/category/${category.slug}` }] : []),
+      { name: comparison.shortTitle, path: `/vs/${comparison.slug}` },
+    ];
+
+    return {
+      path: `/vs/${comparison.slug}`,
+      title: comparison.seoTitle,
+      description: comparison.metaDescription,
+      socialTitle: comparison.h1,
+      socialDescription: comparison.metaDescription,
+      ogType: 'article',
+      image: toAbsoluteUrl(leadProduct.image),
+      imageAlt: `${comparison.h1} — side-by-side comparison on Shoppingey.com`,
+      lcpImage: productA.image,
+      lcpSizes: '(max-width: 768px) 92vw, 480px',
+      changefreq: 'weekly',
+      priority: '0.85',
+      lastmod: vsLastMod,
+      indexable: true,
+      robots: INDEX_ROBOTS,
+      schemaGroupId: `vs-${comparison.slug}`,
+      schemas: [
+        buildVersusPageJsonLd(comparison, category, productA, productB),
+        ...(vsFaqSchema ? [vsFaqSchema] : []),
+        buildBreadcrumbJsonLd(breadcrumbs),
+      ],
+      articleMeta: {
+        publishedTime: `${vsLastMod}T08:00:00Z`,
+        modifiedTime: `${vsLastMod}T08:00:00Z`,
+        authorName: 'Shoppingey.com Editorial Team',
+        section: category?.name ?? comparison.categorySlug,
+        tags: [
+          comparison.shortTitle,
+          productA.productName,
+          productB.productName,
+          'Head-to-Head Comparison',
+        ],
+      },
+      twitterLabels: [
+        { label: 'Department', data: category?.name ?? comparison.categorySlug },
+        { label: 'Matchup', data: comparison.shortTitle },
+      ],
+    };
+  });
+
   const reviewRoutes: StaticRouteSpec[] = REVIEWS.map((review) => {
     const category = getCategoryBySlug(review.categorySlug, CATEGORIES);
     const socialMeta = buildReviewSocialMeta(review, category);
@@ -386,15 +450,16 @@ export function buildAllSeoRoutes(): StaticRouteSpec[] {
     };
   });
 
-  return [homeRoute, ...editorialRoutes, ...categoryRoutes, ...guideRoutes, ...reviewRoutes];
+  return [homeRoute, ...editorialRoutes, ...categoryRoutes, ...guideRoutes, ...versusRoutes, ...reviewRoutes];
 }
 
 function routeSitemapOrderWeight(routePath: string): number {
   if (routePath === '/') return 0;
   if (routePath.startsWith('/category/')) return 1;
   if (routePath.startsWith('/guide/')) return 2;
-  if (routePath.startsWith('/review/')) return 3;
-  return 4;
+  if (routePath.startsWith('/vs/')) return 3;
+  if (routePath.startsWith('/review/')) return 4;
+  return 5;
 }
 
 export function buildSitemapRoutes(): StaticRouteSpec[] {
@@ -434,7 +499,8 @@ export function generateSitemapXml(): string {
       route.path === '/' ||
       route.path.startsWith('/review/') ||
       route.path.startsWith('/category/') ||
-      route.path.startsWith('/guide/');
+      route.path.startsWith('/guide/') ||
+      route.path.startsWith('/vs/');
     if (includeImageTag && route.image.startsWith(SITE_CONFIG.domain)) {
       const localImageRel = route.image.slice(SITE_CONFIG.domain.length).replace(/^\/+/, '');
       const localImageAbs = path.join(ROOT_DIR, localImageRel);
@@ -458,6 +524,108 @@ export function generateSitemapXml(): string {
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">',
     ...urlBlocks,
     '</urlset>',
+    '',
+  ].join('\n');
+}
+
+function toRfc822Date(isoDate: string): string {
+  const [year, month, day] = isoDate.split('-').map(Number);
+  if (!year || !month || !day) {
+    return new Date('2026-12-10T08:00:00Z').toUTCString();
+  }
+  return new Date(Date.UTC(year, month - 1, day, 8, 0, 0)).toUTCString();
+}
+
+export function generateRssXml(): string {
+  const latestIso = latestReviewDate();
+  const buildDate = toRfc822Date(latestIso);
+
+  const feedEntries: Array<{
+    title: string;
+    link: string;
+    description: string;
+    category: string;
+    isoDate: string;
+    imageUrl: string;
+  }> = [];
+
+  for (const guide of BUYING_SUBGUIDES) {
+    const cat = getCategoryBySlug(guide.categorySlug, CATEGORIES);
+    const guideReviews = resolveSubGuideReviews(guide, REVIEWS);
+    const leadImage = guideReviews[0]?.image ?? cat?.featuredImage ?? DEFAULT_OG_IMAGE;
+    feedEntries.push({
+      title: guide.h1,
+      link: `${SITE_CONFIG.domain}/guide/${guide.slug}`,
+      description: guide.metaDescription,
+      category: `${cat?.name ?? guide.categorySlug} Buying Guides`,
+      isoDate: getLatestReviewIsoDateFrom(guideReviews),
+      imageUrl: toAbsoluteUrl(leadImage),
+    });
+  }
+
+  for (const vsItem of VERSUS_COMPARISONS) {
+    const cat = getCategoryBySlug(vsItem.categorySlug, CATEGORIES);
+    const prodA = getReviewBySlug(vsItem.productASlug);
+    const prodB = getReviewBySlug(vsItem.productBSlug);
+    const vsDate = prodA && prodB ? getLatestReviewIsoDateFrom([prodA, prodB]) : latestIso;
+    feedEntries.push({
+      title: vsItem.h1,
+      link: `${SITE_CONFIG.domain}/vs/${vsItem.slug}`,
+      description: vsItem.metaDescription,
+      category: `${cat?.name ?? vsItem.categorySlug} Comparisons`,
+      isoDate: vsDate,
+      imageUrl: toAbsoluteUrl(prodA?.image ?? DEFAULT_OG_IMAGE),
+    });
+  }
+
+  const latestReviews = sortReviews(REVIEWS, 'newest').slice(0, 36);
+  for (const rev of latestReviews) {
+    const cat = getCategoryBySlug(rev.categorySlug, CATEGORIES);
+    feedEntries.push({
+      title: rev.reviewTitle,
+      link: `${SITE_CONFIG.domain}/review/${rev.slug}`,
+      description: rev.metaDescription,
+      category: cat?.name ?? rev.categorySlug,
+      isoDate: rev.lastUpdated,
+      imageUrl: toAbsoluteUrl(rev.image),
+    });
+  }
+
+  feedEntries.sort((a, b) => b.isoDate.localeCompare(a.isoDate) || a.link.localeCompare(b.link));
+
+  const itemsXml = feedEntries
+    .map((entry) => {
+      const lowerUrl = entry.imageUrl.toLowerCase();
+      const mimeType = lowerUrl.endsWith('.png')
+        ? 'image/png'
+        : lowerUrl.endsWith('.webp')
+          ? 'image/webp'
+          : 'image/jpeg';
+      return `    <item>
+      <title>${escapeXml(entry.title)}</title>
+      <link>${escapeXml(entry.link)}</link>
+      <guid isPermaLink="true">${escapeXml(entry.link)}</guid>
+      <pubDate>${escapeXml(toRfc822Date(entry.isoDate))}</pubDate>
+      <category>${escapeXml(entry.category)}</category>
+      <description>${escapeXml(entry.description)}</description>
+      <enclosure url="${escapeXml(entry.imageUrl)}" type="${mimeType}" length="0" />
+    </item>`;
+    })
+    .join('\n');
+
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+    '  <channel>',
+    `    <title>${escapeXml(`${SITE_CONFIG.name} — Independent Amazon Reviews & Buying Guides`)}</title>`,
+    `    <link>${escapeXml(`${SITE_CONFIG.domain}/`)}</link>`,
+    `    <atom:link href="${escapeXml(`${SITE_CONFIG.domain}/rss.xml`)}" rel="self" type="application/rss+xml" />`,
+    `    <description>${escapeXml(HOME_META_DESCRIPTION)}</description>`,
+    '    <language>en-us</language>',
+    `    <lastBuildDate>${escapeXml(buildDate)}</lastBuildDate>`,
+    itemsXml,
+    '  </channel>',
+    '</rss>',
     '',
   ].join('\n');
 }
@@ -490,6 +658,13 @@ export function generateLlmsTxt(): string {
   for (const guide of BUYING_SUBGUIDES) {
     lines.push(
       `- [${guide.h1}](${SITE_CONFIG.domain}/guide/${guide.slug}): ${guide.reviewSlugs.length} tested picks — ${guide.metaDescription}`
+    );
+  }
+
+  lines.push('', '## Head-to-Head Comparisons');
+  for (const vsItem of VERSUS_COMPARISONS) {
+    lines.push(
+      `- [${vsItem.h1}](${SITE_CONFIG.domain}/vs/${vsItem.slug}): ${vsItem.shortTitle} — ${vsItem.metaDescription}`
     );
   }
 
@@ -577,6 +752,16 @@ export function generateAiCatalogJson(): string {
       url: `${SITE_CONFIG.domain}/guide/${guide.slug}`,
       description: guide.metaDescription,
       reviewSlugs: guide.reviewSlugs,
+    })),
+    versusComparisons: VERSUS_COMPARISONS.map((vsItem) => ({
+      slug: vsItem.slug,
+      categorySlug: vsItem.categorySlug,
+      shortTitle: vsItem.shortTitle,
+      title: vsItem.h1,
+      url: `${SITE_CONFIG.domain}/vs/${vsItem.slug}`,
+      description: vsItem.metaDescription,
+      productASlug: vsItem.productASlug,
+      productBSlug: vsItem.productBSlug,
     })),
     reviews: REVIEWS.map((rev) => ({
       slug: rev.slug,
@@ -741,9 +926,11 @@ export function renderRouteHtml(baseTemplate: string, route: StaticRouteSpec): s
       route.lcpSizes ??
       (route.path === '/'
         ? '(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 420px'
-        : route.path.startsWith('/category/') || route.path.startsWith('/guide/')
-          ? '(max-width: 768px) 92vw, 410px'
-          : '(max-width: 1024px) 92vw, 520px');
+        : route.path.startsWith('/vs/')
+          ? '(max-width: 768px) 92vw, 480px'
+          : route.path.startsWith('/category/') || route.path.startsWith('/guide/')
+            ? '(max-width: 768px) 92vw, 410px'
+            : '(max-width: 1024px) 92vw, 520px');
     const webpVariants = getResponsiveImageVariants(resolvedLcpAssetPath, '/');
     const preloadTag = webpVariants
       ? `<link rel="preload" as="image" type="image/webp" href="${escapeHtml(webpVariants.webp800)}" imagesrcset="${escapeHtml(webpVariants.webpSrcSet)}" imagesizes="${escapeHtml(lcpSizes)}" fetchpriority="high" data-lcp-preload="true" />`
@@ -790,6 +977,7 @@ export function generateReviewSummariesModule(): string {
 
 function writeSitemap(): void {
   const xml = generateSitemapXml();
+  const rssXml = generateRssXml();
   const llmsTxt = generateLlmsTxt();
   const llmsFullTxt = generateLlmsFullTxt();
   const aiCatalogJson = generateAiCatalogJson();
@@ -798,6 +986,7 @@ function writeSitemap(): void {
 
   fs.mkdirSync(path.dirname(PUBLIC_SITEMAP_PATH), { recursive: true });
   fs.writeFileSync(PUBLIC_SITEMAP_PATH, xml, 'utf8');
+  fs.writeFileSync(PUBLIC_RSS_PATH, rssXml, 'utf8');
   fs.writeFileSync(PUBLIC_LLMS_PATH, llmsTxt, 'utf8');
   fs.writeFileSync(PUBLIC_LLMS_FULL_PATH, llmsFullTxt, 'utf8');
   fs.writeFileSync(PUBLIC_AI_CATALOG_PATH, aiCatalogJson, 'utf8');
@@ -806,6 +995,7 @@ function writeSitemap(): void {
 
   if (fs.existsSync(DIST_DIR)) {
     fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), xml, 'utf8');
+    fs.writeFileSync(path.join(DIST_DIR, 'rss.xml'), rssXml, 'utf8');
     fs.writeFileSync(path.join(DIST_DIR, 'llms.txt'), llmsTxt, 'utf8');
     fs.writeFileSync(path.join(DIST_DIR, 'llms-full.txt'), llmsFullTxt, 'utf8');
     fs.writeFileSync(path.join(DIST_DIR, 'ai-catalog.json'), aiCatalogJson, 'utf8');
@@ -813,7 +1003,7 @@ function writeSitemap(): void {
   }
   const indexableRoutes = buildSitemapRoutes();
   console.log(
-    `Generated sitemap.xml (${indexableRoutes.length} URLs), reviewsSummary.generated.ts (${REVIEWS.length} summaries), ads.txt, llms.txt, llms-full.txt, and ai-catalog.json (${CATEGORIES.length} categories, ${REVIEWS.length} reviews).`
+    `Generated sitemap.xml (${indexableRoutes.length} URLs), rss.xml, reviewsSummary.generated.ts (${REVIEWS.length} summaries), ads.txt, llms.txt, llms-full.txt, and ai-catalog.json (${CATEGORIES.length} categories, ${REVIEWS.length} reviews).`
   );
 }
 

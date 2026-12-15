@@ -400,18 +400,18 @@ test('GitHub Pages subpath routing and asset resolution work across / and /repo/
   );
 });
 
-test('Technical SEO: sitemap includes ONLY the 153 indexable URLs and excludes noindex legal/utility pages', async () => {
+test('Technical SEO: sitemap includes ONLY the 165 indexable URLs and excludes noindex legal/utility pages', async () => {
   const { buildAllSeoRoutes, buildSitemapRoutes, generateSitemapXml } = await import(
     '../../scripts/generate-seo'
   );
   const allRoutes = buildAllSeoRoutes();
-  assert.equal(allRoutes.length, 157, 'Expected 157 total pre-rendered routes');
+  assert.equal(allRoutes.length, 169, 'Expected 169 total pre-rendered routes');
 
   const indexableRoutes = buildSitemapRoutes();
   assert.equal(
     indexableRoutes.length,
-    153,
-    'Expected 153 indexable sitemap routes (1 home + 2 E-E-A-T editorial + 6 categories + 12 buying guides + 132 reviews)'
+    165,
+    'Expected 165 indexable sitemap routes (1 home + 2 E-E-A-T editorial + 6 categories + 12 buying guides + 12 versus + 132 reviews)'
   );
 
   const nonIndexablePaths = ['/affiliate-disclosure', '/privacy-policy', '/terms', '/contact'];
@@ -424,8 +424,8 @@ test('Technical SEO: sitemap includes ONLY the 153 indexable URLs and excludes n
 
   const xml = generateSitemapXml();
   const locs = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
-  assert.equal(locs.length, 153);
-  assert.equal(new Set(locs).size, 153, 'Sitemap must have zero duplicate URLs');
+  assert.equal(locs.length, 165);
+  assert.equal(new Set(locs).size, 165, 'Sitemap must have zero duplicate URLs');
 
   for (const hiddenPath of nonIndexablePaths) {
     assert.equal(
@@ -454,7 +454,7 @@ test('Technical SEO: sitemap includes ONLY the 153 indexable URLs and excludes n
   assert.equal(xml.includes('<changefreq>'), false, 'Google ignores <changefreq>; keep sitemap lean');
   assert.equal(xml.includes('<priority>'), false, 'Google ignores <priority>; keep sitemap lean');
   const lastmods = [...xml.matchAll(/<lastmod>(.*?)<\/lastmod>/g)].map((m) => m[1]);
-  assert.equal(lastmods.length, 153, 'Every <url> must include an accurate ISO <lastmod>');
+  assert.equal(lastmods.length, 165, 'Every <url> must include an accurate ISO <lastmod>');
   for (const d of lastmods) {
     assert.match(d, /^\d{4}-\d{2}-\d{2}$/, `Invalid ISO lastmod format: ${d}`);
   }
@@ -476,8 +476,8 @@ test('Technical SEO: sitemap includes ONLY the 153 indexable URLs and excludes n
   const imageLocs = [...xml.matchAll(/<image:loc>(.*?)<\/image:loc>/g)].map((m) => m[1]);
   assert.equal(
     imageLocs.length,
-    151,
-    'Expected Image Sitemap tags for home + 6 categories + 12 buying guides + 132 reviews'
+    163,
+    'Expected Image Sitemap tags for home + 6 categories + 12 buying guides + 12 versus + 132 reviews'
   );
   assert.ok(
     fs.existsSync(path.resolve(process.cwd(), 'public/sitemap.xsl')),
@@ -2091,5 +2091,279 @@ test('Keyword-targeted buying sub-guides (/guide/<slug>): data integrity, JSON-L
     assert.ok(llmsTxt.includes(`https://www.shoppingey.com/guide/${guide.slug}`));
   }
 });
+
+test('Structured Lab Test Benchmarks: cohort ranking, delta accuracy, verified telemetry, speakable schema, and ReviewPage SSR across all 132 reviews', async () => {
+  const { buildLabBenchmarkSummary, buildProductReviewJsonLd } = await import('./catalog');
+  const { LabBenchmarkCard } = await import('../components/LabBenchmarkCard');
+  const { ReviewPage } = await import('../pages/ReviewPage');
+
+  for (const review of REVIEWS) {
+    const deptReviews = getReviewsByCategory(review.categorySlug);
+    const cat = getCategoryBySlug(review.categorySlug);
+    const bench = buildLabBenchmarkSummary(review, deptReviews, cat);
+
+    assert.equal(bench.departmentTotal, deptReviews.length);
+    assert.ok(
+      bench.departmentRank >= 1 && bench.departmentRank <= bench.departmentTotal,
+      `Invalid department rank for ${review.slug}`
+    );
+    assert.equal(bench.criteriaBenchmarks.length, 5);
+    assert.ok(
+      bench.measuredObservations.length >= 2,
+      `Expected >= 2 measured telemetry observations for ${review.slug}`
+    );
+
+    const benchText = [
+      bench.protocolTitle,
+      bench.protocolFocus,
+      ...bench.measuredObservations.map((o) => `${o.source} ${o.metric}`),
+    ].join(' ');
+    assert.equal(
+      containsStaticDollarPrice(benchText),
+      false,
+      `Lab benchmark text must never contain static $ prices for ${review.slug}`
+    );
+  }
+
+  const flagship = REVIEWS[0];
+  const flagshipCat = getCategoryBySlug(flagship.categorySlug);
+  const flagshipDeptReviews = getReviewsByCategory(flagship.categorySlug);
+
+  const cardHtml = renderToStaticMarkup(
+    React.createElement(LabBenchmarkCard, {
+      review: flagship,
+      sameCategoryReviews: flagshipDeptReviews,
+      category: flagshipCat,
+    })
+  );
+  assert.ok(cardHtml.includes('id="lab-benchmarks"'));
+  assert.ok(cardHtml.includes('Verified Hardware Telemetry'));
+  assert.ok(cardHtml.includes('Test Criterion'));
+  assert.equal(containsStaticDollarPrice(cardHtml), false);
+
+  const reviewHtml = renderToStaticMarkup(
+    React.createElement(ReviewPage, { slug: flagship.slug })
+  );
+  assert.ok(reviewHtml.includes('id="lab-benchmarks"'));
+  assert.ok(reviewHtml.includes('href="#lab-benchmarks"'));
+  assert.equal(containsStaticDollarPrice(reviewHtml), false);
+
+  const schema = buildProductReviewJsonLd(flagship, flagshipCat) as Record<string, any>;
+  assert.ok(
+    schema.mainEntityOfPage.speakable.cssSelector.includes('#lab-benchmarks'),
+    'Product Review speakable JSON-LD must target #lab-benchmarks'
+  );
+});
+
+test('Head-to-Head Versus Guides & Best-For use-case labels: 12 valid pairs, SSR rendering, cross-links, WebP preloads, and feeds', async () => {
+  const {
+    VERSUS_COMPARISONS,
+    buildVersusPageJsonLd,
+    buildVersusFaqJsonLd,
+    getVersusComparisonBySlug,
+    getVersusComparisonsByCategory,
+    getVersusComparisonsForReview,
+    resolveBestForLabel,
+  } = await import('./catalog');
+  const { VersusPage } = await import('../pages/VersusPage');
+  const { CategoryPage } = await import('../pages/CategoryPage');
+  const { GuidePage } = await import('../pages/GuidePage');
+  const { ReviewPageView } = await import('../pages/ReviewPageView');
+  const { ReviewCard } = await import('../components/ReviewCard');
+  const { buildAllSeoRoutes, generateLlmsTxt, generateAiCatalogJson, renderRouteHtml } =
+    await import('../../scripts/generate-seo');
+
+  for (const rev of REVIEWS) {
+    const label = resolveBestForLabel(rev);
+    assert.ok(
+      label.startsWith('Best '),
+      `Expected "Best ..." label for ${rev.slug}, received "${label}"`
+    );
+    assert.equal(containsStaticDollarPrice(label), false);
+  }
+
+  assert.equal(VERSUS_COMPARISONS.length, 12, 'Expected 12 versus guides (2 per department)');
+  assert.equal(
+    new Set(VERSUS_COMPARISONS.map((v) => v.slug)).size,
+    12,
+    'Every versus guide slug must be unique'
+  );
+
+  for (const cat of CATEGORIES) {
+    assert.equal(
+      getVersusComparisonsByCategory(cat.slug).length,
+      2,
+      `Expected 2 versus comparisons in ${cat.slug}`
+    );
+  }
+
+  for (const vsItem of VERSUS_COMPARISONS) {
+    assert.ok(
+      vsItem.seoTitle.length >= 30 && vsItem.seoTitle.length <= 60,
+      `Versus ${vsItem.slug} seoTitle length (${vsItem.seoTitle.length}) outside 30-60 chars`
+    );
+    assert.ok(
+      vsItem.metaDescription.length >= 120 && vsItem.metaDescription.length <= 160,
+      `Versus ${vsItem.slug} metaDescription length (${vsItem.metaDescription.length}) outside 120-160 chars`
+    );
+    const prodA = REVIEWS.find((r) => r.slug === vsItem.productASlug);
+    const prodB = REVIEWS.find((r) => r.slug === vsItem.productBSlug);
+    assert.ok(prodA && prodB, `Missing product slugs for ${vsItem.slug}`);
+    assert.equal(prodA.categorySlug, vsItem.categorySlug);
+    assert.equal(prodB.categorySlug, vsItem.categorySlug);
+    assert.notEqual(prodA.slug, prodB.slug);
+
+    const vsCopy = [
+      vsItem.h1,
+      vsItem.seoTitle,
+      vsItem.metaDescription,
+      vsItem.verdictSummary,
+      vsItem.winnerReason,
+      ...vsItem.chooseAIf,
+      ...vsItem.chooseBIf,
+      ...vsItem.faqs.map((f) => `${f.question} ${f.answer}`),
+    ].join(' ');
+    assert.equal(containsStaticDollarPrice(vsCopy), false);
+
+    const cat = getCategoryBySlug(vsItem.categorySlug);
+    const colLd = buildVersusPageJsonLd(vsItem, cat, prodA, prodB) as Record<string, any>;
+    assert.equal(colLd['@type'], 'CollectionPage');
+    assert.equal(colLd.mainEntity.numberOfItems, 2);
+
+    const faqLd = buildVersusFaqJsonLd(vsItem) as Record<string, any>;
+    assert.equal(faqLd['@type'], 'FAQPage');
+    assert.equal(faqLd.mainEntity.length, vsItem.faqs.length);
+  }
+
+  assert.deepEqual(parsePathname('/vs/aerovanc-dual-air-fryer-vs-crispbake-toaster-oven'), {
+    type: 'versus',
+    slug: 'aerovanc-dual-air-fryer-vs-crispbake-toaster-oven',
+  });
+
+  const sampleVs = getVersusComparisonBySlug('aerovanc-dual-air-fryer-vs-crispbake-toaster-oven');
+  assert.ok(sampleVs);
+  const vsHtml = renderToStaticMarkup(React.createElement(VersusPage, { slug: sampleVs.slug }));
+  assert.ok(vsHtml.replace(/&amp;/g, '&').includes(sampleVs.h1));
+  assert.ok(vsHtml.includes('id="versus-verdict"'));
+  assert.ok(vsHtml.includes('id="score-duel"'));
+  assert.ok(vsHtml.includes('id="spec-comparison"'));
+  assert.ok(vsHtml.includes('id="versus-decision"'));
+  assert.ok(vsHtml.includes('id="versus-faqs"'));
+  assert.equal(containsStaticDollarPrice(vsHtml), false);
+
+  const kitchenCatHtml = renderToStaticMarkup(
+    React.createElement(CategoryPage, { slug: 'home-kitchen' })
+  );
+  assert.ok(kitchenCatHtml.includes('data-testid="category-versus"'));
+  assert.ok(kitchenCatHtml.includes('/vs/aerovanc-dual-air-fryer-vs-crispbake-toaster-oven'));
+
+  const kitchenGuideHtml = renderToStaticMarkup(
+    React.createElement(GuidePage, { slug: 'coffee-espresso-and-pour-over-gear' })
+  );
+  assert.ok(kitchenGuideHtml.includes('data-testid="guide-versus-links"'));
+  assert.ok(kitchenGuideHtml.includes('/vs/cremapro-espresso-machine-vs-steepcraft-coffee-maker'));
+
+  const fryerReview = REVIEWS.find((r) => r.slug === 'aerovanc-crispduo-8qt-dual-basket-air-fryer');
+  assert.ok(fryerReview);
+  assert.equal(getVersusComparisonsForReview(fryerReview.slug).length, 1);
+  const fryerReviewHtml = renderToStaticMarkup(
+    React.createElement(ReviewPageView, {
+      review: fryerReview,
+      sameCategoryReviews: getReviewsByCategory(fryerReview.categorySlug),
+      allCatalogSummaries: REVIEWS,
+    })
+  );
+  assert.ok(fryerReviewHtml.includes('data-testid="review-versus-links"'));
+  assert.ok(fryerReviewHtml.includes('/vs/aerovanc-dual-air-fryer-vs-crispbake-toaster-oven'));
+  assert.ok(fryerReviewHtml.includes(resolveBestForLabel(fryerReview).replace(/&/g, '&amp;')));
+
+  const cardHtml = renderToStaticMarkup(React.createElement(ReviewCard, { review: fryerReview }));
+  assert.ok(cardHtml.includes(resolveBestForLabel(fryerReview).replace(/&/g, '&amp;')));
+
+  const indexTemplate = fs.readFileSync(path.resolve(process.cwd(), 'index.html'), 'utf8');
+  const vsRoute = buildAllSeoRoutes().find((r) => r.path === `/vs/${sampleVs.slug}`);
+  assert.ok(vsRoute && vsRoute.lcpImage);
+  const webpVariants = getResponsiveImageVariants(vsRoute.lcpImage, '/');
+  assert.ok(webpVariants);
+  const prerenderedVsHtml = renderRouteHtml(indexTemplate, vsRoute);
+  assert.ok(
+    prerenderedVsHtml.includes(
+      `<link rel="preload" as="image" type="image/webp" href="${webpVariants.webp800}"`
+    )
+  );
+
+  const llmsTxt = generateLlmsTxt();
+  const aiCatalog = JSON.parse(generateAiCatalogJson());
+  assert.equal(aiCatalog.versusComparisons.length, 12);
+  for (const vsItem of VERSUS_COMPARISONS) {
+    assert.ok(llmsTxt.includes(`https://www.shoppingey.com/vs/${vsItem.slug}`));
+  }
+});
+
+test('Homepage Depth-1 Guides & Versus Hub, CollectionPage significantLink JSON-LD, Header/Footer links, and RSS 2.0 XML feed', async () => {
+  const { HomePage } = await import('../pages/HomePage');
+  const { Footer } = await import('../components/Footer');
+  const { BUYING_SUBGUIDES, VERSUS_COMPARISONS, buildHomePageJsonLd } = await import('./catalog');
+  const { generateRssXml } = await import('../../scripts/generate-seo');
+
+  const homeHtml = renderToStaticMarkup(React.createElement(HomePage, {}));
+  assert.ok(homeHtml.includes('id="guides-and-matchups"'));
+  assert.ok(homeHtml.includes('data-testid="home-buying-guides"'));
+  assert.ok(homeHtml.includes('data-testid="home-versus-guides"'));
+  for (const guide of BUYING_SUBGUIDES) {
+    assert.ok(
+      homeHtml.includes(`/guide/${guide.slug}`),
+      `Homepage must link directly to buying guide /guide/${guide.slug}`
+    );
+  }
+  for (const vsItem of VERSUS_COMPARISONS) {
+    assert.ok(
+      homeHtml.includes(`/vs/${vsItem.slug}`),
+      `Homepage must link directly to versus guide /vs/${vsItem.slug}`
+    );
+  }
+  assert.equal(containsStaticDollarPrice(homeHtml), false);
+
+  const homeLd = buildHomePageJsonLd() as Record<string, any>[];
+  assert.equal(homeLd[0]['@type'], 'CollectionPage');
+  assert.equal(
+    homeLd[0].significantLink.length,
+    BUYING_SUBGUIDES.length + VERSUS_COMPARISONS.length,
+    'Homepage CollectionPage significantLink must reference all 24 buying guides and versus duels'
+  );
+
+  const headerHtml = renderToStaticMarkup(React.createElement(Header, { activePath: '/' }));
+  assert.ok(headerHtml.includes('/#guides-and-matchups'), 'Header must link to homepage guides hub');
+
+  const footerHtml = renderToStaticMarkup(React.createElement(Footer));
+  assert.ok(footerHtml.includes('/rss.xml'), 'Footer must include RSS Feed discovery link');
+
+  const indexHtml = fs.readFileSync(path.resolve(process.cwd(), 'index.html'), 'utf8');
+  assert.ok(
+    indexHtml.includes('type="application/rss+xml"') &&
+      indexHtml.includes('https://www.shoppingey.com/rss.xml'),
+    'index.html must include RSS autodiscovery link tag'
+  );
+
+  const rssXml = generateRssXml();
+  assert.ok(rssXml.includes('<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">'));
+  assert.ok(rssXml.includes('href="https://www.shoppingey.com/rss.xml" rel="self"'));
+  const rssItems = rssXml.match(/<item>/g) ?? [];
+  assert.equal(
+    rssItems.length,
+    60,
+    'RSS feed must emit 60 recent items (12 guides + 12 versus + 36 newest reviews)'
+  );
+  for (const guide of BUYING_SUBGUIDES) {
+    assert.ok(rssXml.includes(`https://www.shoppingey.com/guide/${guide.slug}`));
+  }
+  for (const vsItem of VERSUS_COMPARISONS) {
+    assert.ok(rssXml.includes(`https://www.shoppingey.com/vs/${vsItem.slug}`));
+  }
+  assert.equal(containsStaticDollarPrice(rssXml), false, 'RSS feed must never quote static $ prices');
+});
+
+
+
 
 

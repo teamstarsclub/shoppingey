@@ -18,6 +18,9 @@ const CategoryPage = lazy(() =>
 const GuidePage = lazy(() =>
   import('./pages/GuidePage').then((m) => ({ default: m.GuidePage }))
 );
+const VersusPageClient = lazy(() =>
+  import('./pages/VersusPageClient').then((m) => ({ default: m.VersusPageClient }))
+);
 const ReviewPageClient = lazy(() =>
   import('./pages/ReviewPageClient').then((m) => ({ default: m.ReviewPageClient }))
 );
@@ -50,6 +53,7 @@ export default function App({ initialPathname }: AppProps) {
             {route.type === 'home' && <HomePage initialQuery={route.query} />}
             {route.type === 'category' && <CategoryPage slug={route.slug} />}
             {route.type === 'guide' && <GuidePage slug={route.slug} />}
+            {route.type === 'versus' && <VersusPageClient slug={route.slug} />}
             {route.type === 'review' && <ReviewPageClient slug={route.slug} />}
             {route.type === 'legal' && <LegalPages page={route.page} />}
             {route.type === 'not-found' && <NotFoundPage path={route.path} />}

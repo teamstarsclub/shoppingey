@@ -24,7 +24,9 @@ import { REVIEW_SUMMARIES } from '../data/reviewsSummary.generated';
 import {
   buildHomePageJsonLdFrom,
   buildUpdatedFilterSearch,
+  BUYING_SUBGUIDES,
   formatMonthYear,
+  getCategoryBySlug,
   getCategoryReviewCountFrom,
   getCategoryTierCounts,
   getLatestReviewIsoDateFrom,
@@ -35,6 +37,7 @@ import {
   resolveCatalogRobotsDirective,
   searchReviews,
   sortReviews,
+  VERSUS_COMPARISONS,
   type SortOption,
   type TierFilter,
 } from '../utils/catalogCore';
@@ -657,6 +660,98 @@ export const HomePage: React.FC<HomePageProps> = ({ initialQuery }) => {
               slotNumber={3}
               routeKey={`${selectedDepartment}-${tierFilter}-${sortBy}`}
             />
+
+            {/* Section 2b: Buying Guides & Head-to-Head Matchups Directory (Depth-1 Crawlability) */}
+            <section
+              id="guides-and-matchups"
+              aria-labelledby="guides-and-matchups-heading"
+              className="scroll-mt-24 bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-6 sm:p-8"
+            >
+              <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-5 border-b border-[#E5E7EB] dark:border-[#283442]">
+                <div>
+                  <p className="text-xs font-semibold text-[#B45309] dark:text-[#F59E0B]">
+                    Curated Research &amp; Side-by-Side Comparisons
+                  </p>
+                  <h2
+                    id="guides-and-matchups-heading"
+                    className="text-xl sm:text-2xl font-bold tracking-tight text-[#111827] dark:text-[#F3F4F6] mt-0.5"
+                  >
+                    Focused Buying Guides &amp; Head-to-Head Matchups
+                  </h2>
+                </div>
+                <p className="text-xs text-[#4B5563] dark:text-[#9CA3AF] tabular-nums">
+                  {BUYING_SUBGUIDES.length} Buying Guides · {VERSUS_COMPARISONS.length} Head-to-Head Duels
+                </p>
+              </div>
+
+              <div className="mt-6 grid grid-cols-1 lg:grid-cols-2 gap-8">
+                {/* Left Column: 12 Focused Buying Guides */}
+                <div data-testid="home-buying-guides">
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-[#4B5563] dark:text-[#9CA3AF] mb-3">
+                    Buying Sub-Guides ({BUYING_SUBGUIDES.length})
+                  </h3>
+                  <ul className="divide-y divide-[#F3F4F6] dark:divide-[#283442] border-t border-b border-[#F3F4F6] dark:border-[#283442]">
+                    {BUYING_SUBGUIDES.map((guide) => {
+                      const cat = getCategoryBySlug(guide.categorySlug, CATEGORIES);
+                      return (
+                        <li key={guide.slug}>
+                          <Link
+                            to={`/guide/${guide.slug}`}
+                            className="py-2.5 flex items-center justify-between gap-3 group"
+                          >
+                            <div className="min-w-0">
+                              <p className="text-sm font-semibold text-[#111827] dark:text-[#F3F4F6] group-hover:text-[#B45309] dark:group-hover:text-[#F59E0B] transition-colors truncate">
+                                {guide.shortLabel}
+                              </p>
+                              <p className="text-[11px] text-[#6B7280] dark:text-[#9CA3AF]">
+                                {cat?.name} · {guide.reviewSlugs.length} Tested Picks
+                              </p>
+                            </div>
+                            <ArrowRight
+                              className="w-3.5 h-3.5 text-[#9CA3AF] group-hover:text-[#B45309] dark:group-hover:text-[#F59E0B] shrink-0 transition-colors"
+                              aria-hidden="true"
+                            />
+                          </Link>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+
+                {/* Right Column: 12 Head-to-Head Versus Matchups */}
+                <div data-testid="home-versus-guides">
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-[#4B5563] dark:text-[#9CA3AF] mb-3">
+                    Head-to-Head Matchups ({VERSUS_COMPARISONS.length})
+                  </h3>
+                  <ul className="divide-y divide-[#F3F4F6] dark:divide-[#283442] border-t border-b border-[#F3F4F6] dark:border-[#283442]">
+                    {VERSUS_COMPARISONS.map((vsItem) => {
+                      const cat = getCategoryBySlug(vsItem.categorySlug, CATEGORIES);
+                      return (
+                        <li key={vsItem.slug}>
+                          <Link
+                            to={`/vs/${vsItem.slug}`}
+                            className="py-2.5 flex items-center justify-between gap-3 group"
+                          >
+                            <div className="min-w-0">
+                              <p className="text-sm font-semibold text-[#111827] dark:text-[#F3F4F6] group-hover:text-[#B45309] dark:group-hover:text-[#F59E0B] transition-colors truncate">
+                                {vsItem.shortTitle}
+                              </p>
+                              <p className="text-[11px] text-[#6B7280] dark:text-[#9CA3AF]">
+                                {cat?.name} · Lab Score Duel
+                              </p>
+                            </div>
+                            <ArrowRight
+                              className="w-3.5 h-3.5 text-[#9CA3AF] group-hover:text-[#B45309] dark:group-hover:text-[#F59E0B] shrink-0 transition-colors"
+                              aria-hidden="true"
+                            />
+                          </Link>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+              </div>
+            </section>
           </>
         )}
 

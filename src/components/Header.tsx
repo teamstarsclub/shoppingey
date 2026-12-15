@@ -455,6 +455,12 @@ export const Header: React.FC<HeaderProps> = ({ activePath }) => {
                   Reviews
                 </Link>
                 <Link
+                  to="/#guides-and-matchups"
+                  className="hidden sm:inline-block hover:text-[#F59E0B] transition-colors whitespace-nowrap shrink-0"
+                >
+                  Guides
+                </Link>
+                <Link
                   to="/how-we-review"
                   className={`hover:text-[#F59E0B] transition-colors whitespace-nowrap shrink-0 ${
                     activePath === '/how-we-review' ? 'text-[#F59E0B]' : ''

@@ -1,6 +1,6 @@
 import { loadCategoryReviews } from '../data/categoryChunkLoaders';
 import { REVIEW_SUMMARIES } from '../data/reviewsSummary.generated';
-import { getReviewBySlugFrom } from './catalogCore';
+import { getReviewBySlugFrom, getVersusComparisonBySlug } from './catalogCore';
 import { extractPrefetchTarget, parsePathname, stripBasePath } from './router';
 
 const prefetchedRouteKeys = new Set<string>();
@@ -21,6 +21,14 @@ export async function preloadClientRoute(pathname: string, search = ''): Promise
     case 'guide':
       await import('../pages/GuidePage');
       break;
+    case 'versus': {
+      const comparison = getVersusComparisonBySlug(route.slug);
+      await Promise.all([
+        import('../pages/VersusPageClient'),
+        comparison ? loadCategoryReviews(comparison.categorySlug) : Promise.resolve(),
+      ]);
+      break;
+    }
     case 'review': {
       const summary = getReviewBySlugFrom(route.slug, REVIEW_SUMMARIES);
       await Promise.all([

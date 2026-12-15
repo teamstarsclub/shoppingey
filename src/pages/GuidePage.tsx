@@ -11,6 +11,7 @@ import {
   getBuyingSubGuidesByCategory,
   getCategoryBySlug,
   getLatestReviewIsoDateFrom,
+  getVersusComparisonsByCategory,
   resolveSubGuideReviews,
   selectCategoryWinners,
   sortReviews,
@@ -46,6 +47,11 @@ export const GuidePage: React.FC<GuidePageProps> = ({ slug }) => {
   const leadWinner = guideWinners[0]?.review ?? resolvedReviews[0];
   const siblingGuides = getBuyingSubGuidesByCategory(guide.categorySlug).filter(
     (item) => item.slug !== guide.slug
+  );
+  const matchingVersus = getVersusComparisonsByCategory(guide.categorySlug).filter(
+    (item) =>
+      guide.reviewSlugs.includes(item.productASlug) ||
+      guide.reviewSlugs.includes(item.productBSlug)
   );
   const faqSchema = buildBuyingGuideFaqJsonLd(guide);
 
@@ -317,6 +323,28 @@ export const GuidePage: React.FC<GuidePageProps> = ({ slug }) => {
                     </p>
                   </div>
                   <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#111827] dark:group-hover:text-[#F3F4F6] shrink-0" aria-hidden="true" />
+                </Link>
+              ))}
+
+              {matchingVersus.map((vsItem) => (
+                <Link
+                  key={vsItem.slug}
+                  data-testid="guide-versus-links"
+                  to={`/vs/${vsItem.slug}`}
+                  className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-5 hover:border-[#F59E0B] dark:hover:border-[#F59E0B] hover:shadow-sm transition-all flex items-center justify-between gap-4 group"
+                >
+                  <div className="min-w-0">
+                    <p className="text-xs font-semibold text-[#B45309] dark:text-[#F59E0B]">
+                      Head-to-Head Comparison
+                    </p>
+                    <p className="mt-1 text-base font-bold text-[#111827] dark:text-[#F3F4F6] group-hover:text-[#B45309] dark:group-hover:text-[#F59E0B] transition-colors">
+                      {vsItem.h1}
+                    </p>
+                    <p className="mt-1 text-xs text-[#4B5563] dark:text-[#9CA3AF] line-clamp-2">
+                      {vsItem.metaDescription}
+                    </p>
+                  </div>
+                  <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#B45309] dark:group-hover:text-[#F59E0B] shrink-0" aria-hidden="true" />
                 </Link>
               ))}
 

@@ -15,7 +15,9 @@ import {
   getCategoryReviewCountFrom,
   getCategoryTierCounts,
   getReviewsByCategoryFrom,
+  getVersusComparisonsByCategory,
   parseCatalogFilterParams,
+  resolveBestForLabel,
   resolveCatalogRobotsDirective,
   selectCategoryWinners,
   sortReviews,
@@ -93,6 +95,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
 
   const allCategoryReviews = getReviewsByCategoryFrom(category.slug, REVIEW_SUMMARIES);
   const categorySubGuides = getBuyingSubGuidesByCategory(category.slug);
+  const categoryVersus = getVersusComparisonsByCategory(category.slug);
   const categoryWinners = selectCategoryWinners(allCategoryReviews);
   const buyingGuide = getCategoryBuyingGuide(category.slug);
   const categoryFaqSchema = buildCategoryFaqJsonLd(category);
@@ -176,6 +179,46 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                     </h3>
                     <p className="mt-1 text-xs text-[#4B5563] dark:text-[#9CA3AF] line-clamp-2">
                       {subGuide.metaDescription}
+                    </p>
+                  </div>
+                  <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#B45309] dark:group-hover:text-[#F59E0B] shrink-0" aria-hidden="true" />
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* Head-to-Head Matchup Comparisons in This Department */}
+        {categoryVersus.length > 0 && (
+          <section
+            data-testid="category-versus"
+            aria-labelledby="category-versus-heading"
+            className="mb-8"
+          >
+            <div className="flex items-center justify-between gap-2 mb-3">
+              <h2
+                id="category-versus-heading"
+                className="text-sm font-bold uppercase tracking-wider text-[#4B5563] dark:text-[#9CA3AF]"
+              >
+                Head-to-Head {category.name} Comparisons
+              </h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {categoryVersus.map((vsItem) => (
+                <Link
+                  key={vsItem.slug}
+                  to={`/vs/${vsItem.slug}`}
+                  className="bg-white dark:bg-[#131B24] border border-[#E5E7EB] dark:border-[#283442] rounded-lg p-5 hover:border-[#F59E0B] dark:hover:border-[#F59E0B] hover:shadow-sm transition-all flex items-center justify-between gap-4 group"
+                >
+                  <div className="min-w-0">
+                    <p className="text-xs font-semibold text-[#B45309] dark:text-[#F59E0B]">
+                      Head-to-Head Duel
+                    </p>
+                    <h3 className="mt-1 text-base font-bold text-[#111827] dark:text-[#F3F4F6] group-hover:text-[#B45309] dark:group-hover:text-[#F59E0B] transition-colors">
+                      {vsItem.h1}
+                    </h3>
+                    <p className="mt-1 text-xs text-[#4B5563] dark:text-[#9CA3AF] line-clamp-2">
+                      {vsItem.metaDescription}
                     </p>
                   </div>
                   <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#B45309] dark:group-hover:text-[#F59E0B] shrink-0" aria-hidden="true" />
@@ -323,6 +366,8 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ slug }) => {
                       <span>{category.name}</span>
                       <span aria-hidden="true">·</span>
                       <span className="font-medium text-[#111827] dark:text-[#F3F4F6]">{review.priceTier}</span>
+                      <span aria-hidden="true">·</span>
+                      <span className="font-semibold text-[#B45309] dark:text-[#F59E0B]">{resolveBestForLabel(review)}</span>
                     </div>
 
                     <h2 className="mt-1.5 text-xl font-bold text-[#111827] dark:text-[#F3F4F6] leading-snug">

@@ -27,6 +27,8 @@ import {
   getCategoryBySlug,
   getCompanionReviewsFrom,
   getSameCategoryCrossLinksFrom,
+  getVersusComparisonsForReview,
+  resolveBestForLabel,
 } from '../utils/catalogCore';
 import { AdSlot } from '../components/AdSlot';
 import { AmazonAffiliateButton } from '../components/AmazonAffiliateButton';
@@ -34,6 +36,7 @@ import { Breadcrumbs } from '../components/Breadcrumbs';
 import { BuyerFitCard } from '../components/BuyerFitCard';
 import { CompareToggleButton } from '../components/CompareTray';
 import { ComparisonTable } from '../components/ComparisonTable';
+import { LabBenchmarkCard } from '../components/LabBenchmarkCard';
 import { Link } from '../components/Link';
 import { ProductImage } from '../components/ProductImage';
 import { ResponsivePicture } from '../components/ResponsivePicture';
@@ -51,6 +54,7 @@ type GalleryView = 'studio' | 'detail' | 'specs';
 
 const TOC_ITEMS = [
   { id: 'verdict-scores', label: 'Verdict & Lab Scores' },
+  { id: 'lab-benchmarks', label: 'Lab Test Benchmarks' },
   { id: 'pros-cons', label: 'Pros & Cons' },
   { id: 'buyer-fit', label: 'Buy or Skip Check' },
   { id: 'review-body', label: 'Key Features & Performance' },
@@ -198,6 +202,8 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
 
   const category = getCategoryBySlug(review.categorySlug, CATEGORIES);
   const matchingSubGuides = getBuyingSubGuidesForReview(review.slug);
+  const matchingVersus = getVersusComparisonsForReview(review.slug);
+  const bestForLabel = resolveBestForLabel(review);
   const authorProfilePath = `/about#${getAuthorFragmentId(review.author.name)}`;
   const companions = getCompanionReviewsFrom(review, allCatalogSummaries, CATEGORIES);
   const sameCategoryCrossLinks = getSameCategoryCrossLinksFrom(review, sameCategoryReviews, {
@@ -387,6 +393,10 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
               <span aria-hidden="true">·</span>
               <span>
                 Price Tier: <strong className="font-semibold text-[#111827] dark:text-[#F3F4F6]">{review.priceTier}</strong>
+              </span>
+              <span aria-hidden="true">·</span>
+              <span className="font-semibold text-[#B45309] dark:text-[#F59E0B]">
+                {bestForLabel}
               </span>
             </div>
 
@@ -586,6 +596,13 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
                 <CriteriaMeter label="Durability" score={review.criteriaScores.durability} />
               </div>
             </section>
+
+            {/* 1b. Hands-On Lab Test Benchmarks & Telemetry */}
+            <LabBenchmarkCard
+              review={review}
+              sameCategoryReviews={sameCategoryReviews}
+              category={category}
+            />
 
             {/* 2. Pros & Cons Split Card */}
             <section
@@ -953,26 +970,53 @@ export const ReviewPageView: React.FC<ReviewPageViewProps> = ({
                   </Link>
                 </div>
 
-                {matchingSubGuides.length > 0 && (
-                  <div
-                    data-testid="review-subguide-links"
-                    className="mb-5 p-3.5 rounded-md bg-[#FAFAFA] dark:bg-[#18222D] border border-[#E5E7EB] dark:border-[#283442] flex flex-wrap items-center justify-between gap-2 text-xs"
-                  >
-                    <span className="font-semibold text-[#4B5563] dark:text-[#9CA3AF]">
-                      Included in our buying guide:
-                    </span>
-                    <div className="flex flex-wrap items-center gap-3">
-                      {matchingSubGuides.map((subGuide) => (
-                        <Link
-                          key={subGuide.slug}
-                          to={`/guide/${subGuide.slug}`}
-                          className="inline-flex items-center gap-1 font-bold text-[#B45309] dark:text-[#F59E0B] hover:underline"
-                        >
-                          <span>{subGuide.h1}</span>
-                          <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-                        </Link>
-                      ))}
-                    </div>
+                {(matchingSubGuides.length > 0 || matchingVersus.length > 0) && (
+                  <div className="mb-5 space-y-2.5">
+                    {matchingSubGuides.length > 0 && (
+                      <div
+                        data-testid="review-subguide-links"
+                        className="p-3.5 rounded-md bg-[#FAFAFA] dark:bg-[#18222D] border border-[#E5E7EB] dark:border-[#283442] flex flex-wrap items-center justify-between gap-2 text-xs"
+                      >
+                        <span className="font-semibold text-[#4B5563] dark:text-[#9CA3AF]">
+                          Included in our buying guide:
+                        </span>
+                        <div className="flex flex-wrap items-center gap-3">
+                          {matchingSubGuides.map((subGuide) => (
+                            <Link
+                              key={subGuide.slug}
+                              to={`/guide/${subGuide.slug}`}
+                              className="inline-flex items-center gap-1 font-bold text-[#B45309] dark:text-[#F59E0B] hover:underline"
+                            >
+                              <span>{subGuide.h1}</span>
+                              <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {matchingVersus.length > 0 && (
+                      <div
+                        data-testid="review-versus-links"
+                        className="p-3.5 rounded-md bg-[#FFFBEB]/60 dark:bg-[#18222D] border border-[#FCD34D] dark:border-[#3A4A5C] flex flex-wrap items-center justify-between gap-2 text-xs"
+                      >
+                        <span className="font-semibold text-[#4B5563] dark:text-[#9CA3AF]">
+                          Head-to-head matchup:
+                        </span>
+                        <div className="flex flex-wrap items-center gap-3">
+                          {matchingVersus.map((vsItem) => (
+                            <Link
+                              key={vsItem.slug}
+                              to={`/vs/${vsItem.slug}`}
+                              className="inline-flex items-center gap-1 font-bold text-[#B45309] dark:text-[#F59E0B] hover:underline"
+                            >
+                              <span>{vsItem.h1}</span>
+                              <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+                    )}
                   </div>
                 )}
 

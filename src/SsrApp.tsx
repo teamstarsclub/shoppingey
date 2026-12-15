@@ -7,6 +7,7 @@ import { HomePage } from './pages/HomePage';
 import { LegalPages } from './pages/LegalPages';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { ReviewPage } from './pages/ReviewPage';
+import { VersusPage } from './pages/VersusPage';
 import { buildSitewideJsonLd } from './utils/catalogCore';
 import { useRouter } from './utils/router';
 
@@ -31,6 +32,7 @@ export function SsrApp({ initialPathname }: SsrAppProps) {
         {route.type === 'home' && <HomePage initialQuery={route.query} />}
         {route.type === 'category' && <CategoryPage slug={route.slug} />}
         {route.type === 'guide' && <GuidePage slug={route.slug} />}
+        {route.type === 'versus' && <VersusPage slug={route.slug} />}
         {route.type === 'review' && <ReviewPage slug={route.slug} />}
         {route.type === 'legal' && <LegalPages page={route.page} />}
         {route.type === 'not-found' && <NotFoundPage path={route.path} />}

@@ -180,6 +180,7 @@ Disallow: /*&dept=
 Disallow: /*?/
 
 Sitemap: https://www.shoppingey.com/sitemap.xml
+# RSS 2.0 Feed: https://www.shoppingey.com/rss.xml
 # AI Knowledge Index (llmstxt.org): https://www.shoppingey.com/llms.txt
 # Full AI Product Catalog (Markdown): https://www.shoppingey.com/llms-full.txt
 # Structured AI Catalog (JSON): https://www.shoppingey.com/ai-catalog.json

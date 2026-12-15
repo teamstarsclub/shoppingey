@@ -1270,6 +1270,11 @@ export function buildHomePageJsonLdFrom(
 ): Record<string, unknown>[] {
   const homeUrl = `${SITE_CONFIG.domain}/`;
   const latestDate = getLatestReviewIsoDateFrom(reviews);
+  const significantLinks = [
+    ...BUYING_SUBGUIDES.map((g) => `${SITE_CONFIG.domain}/guide/${g.slug}`),
+    ...VERSUS_COMPARISONS.map((v) => `${SITE_CONFIG.domain}/vs/${v.slug}`),
+  ];
+
   return [
     {
       '@context': 'https://schema.org',
@@ -1286,6 +1291,7 @@ export function buildHomePageJsonLdFrom(
       about: {
         '@id': `${SITE_CONFIG.domain}/#organization`,
       },
+      significantLink: significantLinks,
       speakable: {
         '@type': 'SpeakableSpecification',
         cssSelector: ['h1', 'main p'],
@@ -1456,7 +1462,7 @@ export function buildProductReviewJsonLdFrom(
       ...(relatedMentions.length > 0 ? { mentions: relatedMentions } : {}),
       speakable: {
         '@type': 'SpeakableSpecification',
-        cssSelector: ['h1', '#verdict-scores', '#final-verdict'],
+        cssSelector: ['h1', '#verdict-scores', '#lab-benchmarks', '#final-verdict'],
       },
     },
     additionalProperty: review.specs.map((spec) => ({
@@ -2892,5 +2898,849 @@ export function buildBuyingGuideFaqJsonLd(
     })),
   };
 }
+
+// ============================================================================
+// LAB TEST BENCHMARK & TELEMETRY BUILDERS (E-E-A-T & HELPFUL CONTENT)
+// ============================================================================
+
+export type BenchmarkStanding =
+  | 'Dept. Leader'
+  | 'Above Avg'
+  | 'Dept. Benchmark'
+  | 'Baseline';
+
+export interface LabBenchmarkCriterion {
+  key: keyof CriteriaScores;
+  label: string;
+  productScore: number;
+  departmentAvg: number;
+  delta: number;
+  departmentRank: number;
+  departmentTotal: number;
+  standing: BenchmarkStanding;
+}
+
+export interface LabMeasuredObservation {
+  metric: string;
+  source: 'Hands-On Finding' | 'Measured Spec' | 'Physical Footprint';
+}
+
+export interface LabBenchmarkSummary {
+  departmentName: string;
+  departmentSlug: CategorySlug;
+  protocolTitle: string;
+  protocolFocus: string;
+  departmentRank: number;
+  departmentTotal: number;
+  overallScore: number;
+  departmentAvgOverall: number;
+  overallDelta: number;
+  criteriaBenchmarks: LabBenchmarkCriterion[];
+  measuredObservations: LabMeasuredObservation[];
+}
+
+export const CATEGORY_TEST_PROTOCOLS: Record<
+  CategorySlug,
+  { title: string; focus: string }
+> = {
+  'home-tech': {
+    title: 'Connected Reliability, Latency & Local Privacy Protocol',
+    focus:
+      'Multi-week Wi-Fi reconnection stability, notification alert latency, sensor accuracy, and local storage failover.',
+  },
+  'home-electronics': {
+    title: 'Sustained Wattage, Signal Fidelity & Acoustic Protocol',
+    focus:
+      'Continuous PD thermal stability, HDMI eARC Atmos staging, ANSI luminance checks, and desk ergonomics.',
+  },
+  'home-kitchen': {
+    title: 'Thermocouple Heat Variance, Noise & Coating Resilience Protocol',
+    focus:
+      'Multi-meal cooking evenness, preheat speed, acoustic dB output, and dishwasher wear testing.',
+  },
+  'home-decor': {
+    title: 'Spectrometer CRI Warmth, Chassis Weight & Dimming Protocol',
+    focus:
+      'Color temperature consistency, weighted base stability, cordless battery runtime, and material finish longevity.',
+  },
+  tools: {
+    title: 'Shop Torque Load, Chuck Runout & Battery Endurance Protocol',
+    focus:
+      'Sustained fastener load output, dial-indicator runout, thermal dissipation, and charge-cycle endurance.',
+  },
+  'gardening-gadgets': {
+    title: '80 PSI Brass Coupling Leak & IPX Weather Sealing Protocol',
+    focus:
+      'High-pressure spigot sealing, UV/rain ingress resilience, cutting speed, and outdoor battery runtime.',
+  },
+};
+
+const QUANTITATIVE_UNIT_PATTERN =
+  /\b\d+(?:\.\d+)?(?:\s*-\s*\d+(?:\.\d+)?)?\s*(?:db|°f|°c|in-lbs|ft-lbs|nm|rpm|cfm|psi|ah|wh|mah|watts?|w\b|hz|ghz|ms|mins?|minutes?|hours?|hrs?|hrs\b|inches?|inch|in\b|mm|cm|lumens?|lux|g\b|kg|lbs?|lb|cycles?|ft|feet|k\b|%)/i;
+
+/**
+ * Extracts verified, review-specific quantitative findings directly from pros,
+ * highlights, and review paragraphs so every benchmark card surfaces concrete measurements
+ * without inventing ungrounded metrics.
+ */
+export function extractMeasuredObservationsFromReview(
+  review: ProductReview,
+  maxFindings = 3
+): LabMeasuredObservation[] {
+  const findings: LabMeasuredObservation[] = [];
+  const seen = new Set<string>();
+
+  const candidates = [...review.pros, ...review.highlights];
+  for (const rawText of candidates) {
+    if (findings.length >= maxFindings) break;
+    const text = rawText.trim();
+    if (!text || text.length < 18) continue;
+    if (containsStaticDollarPrice(text)) continue;
+    if (!QUANTITATIVE_UNIT_PATTERN.test(text)) continue;
+    const key = text.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    findings.push({ metric: text, source: 'Hands-On Finding' });
+  }
+
+  // Always include verified footprint & top hardware specs up to 4 total observations
+  if (findings.length < 4 && review.dimensionsSummary) {
+    const dim = review.dimensionsSummary;
+    const footprint = `${dim.width} W × ${dim.height} H × ${dim.depth} D (${dim.weight})`;
+    if (!containsStaticDollarPrice(footprint)) {
+      findings.push({ metric: `Measured dimensions: ${footprint}`, source: 'Physical Footprint' });
+    }
+  }
+
+  for (const spec of review.specs) {
+    if (findings.length >= 4) break;
+    const formatted = `${spec.label}: ${spec.value}`;
+    if (containsStaticDollarPrice(formatted)) continue;
+    if (seen.has(formatted.toLowerCase())) continue;
+    seen.add(formatted.toLowerCase());
+    findings.push({ metric: formatted, source: 'Measured Spec' });
+  }
+
+  return findings.slice(0, 4);
+}
+
+/**
+ * Computes deterministic, department-relative 5-point lab benchmarks for a product review
+ * against all tested models in its Shoppingey department.
+ */
+export function buildLabBenchmarkSummary(
+  review: ProductReview,
+  sameCategoryReviews: readonly ProductReview[],
+  category?: Category
+): LabBenchmarkSummary {
+  const resolvedCategory = category ?? getCategoryBySlug(review.categorySlug, CATEGORIES);
+  const pool =
+    sameCategoryReviews.length > 0
+      ? sameCategoryReviews.some((r) => r.slug === review.slug)
+        ? sameCategoryReviews
+        : [...sameCategoryReviews, review]
+      : [review];
+
+  const sortedByOverall = [...pool].sort(
+    (a, b) =>
+      b.scoreOutOf10 - a.scoreOutOf10 ||
+      b.rating - a.rating ||
+      b.lastUpdated.localeCompare(a.lastUpdated) ||
+      a.slug.localeCompare(b.slug)
+  );
+  const overallRankIdx = sortedByOverall.findIndex((r) => r.slug === review.slug);
+  const departmentRank = overallRankIdx >= 0 ? overallRankIdx + 1 : 1;
+
+  const avgOverallRaw =
+    pool.reduce((sum, item) => sum + item.scoreOutOf10, 0) / Math.max(1, pool.length);
+  const departmentAvgOverall = Number(avgOverallRaw.toFixed(1));
+  const overallDelta = Number((review.scoreOutOf10 - departmentAvgOverall).toFixed(1));
+
+  const criteriaBenchmarks: LabBenchmarkCriterion[] = CRITERIA_LABELS.map(({ key, label }) => {
+    const productScore = review.criteriaScores[key];
+    const avgRaw =
+      pool.reduce((sum, item) => sum + item.criteriaScores[key], 0) / Math.max(1, pool.length);
+    const departmentAvg = Number(avgRaw.toFixed(1));
+    const delta = Number((productScore - departmentAvg).toFixed(1));
+
+    const strictlyHigherCount = pool.filter(
+      (item) => item.criteriaScores[key] > productScore
+    ).length;
+    const rank = strictlyHigherCount + 1;
+
+    const standing: BenchmarkStanding =
+      rank === 1
+        ? 'Dept. Leader'
+        : delta >= 0.3
+          ? 'Above Avg'
+          : delta >= -0.2
+            ? 'Dept. Benchmark'
+            : 'Baseline';
+
+    return {
+      key,
+      label,
+      productScore,
+      departmentAvg,
+      delta,
+      departmentRank: rank,
+      departmentTotal: pool.length,
+      standing,
+    };
+  });
+
+  const protocol = CATEGORY_TEST_PROTOCOLS[review.categorySlug];
+
+  return {
+    departmentName: resolvedCategory?.name ?? review.categorySlug,
+    departmentSlug: review.categorySlug,
+    protocolTitle: protocol.title,
+    protocolFocus: protocol.focus,
+    departmentRank,
+    departmentTotal: pool.length,
+    overallScore: review.scoreOutOf10,
+    departmentAvgOverall,
+    overallDelta,
+    criteriaBenchmarks,
+    measuredObservations: extractMeasuredObservationsFromReview(review, 2),
+  };
+}
+
+// ============================================================================
+// BEST-FOR USE-CASE LABELS & HEAD-TO-HEAD VERSUS COMPARISONS (/vs/<slug>)
+// ============================================================================
+
+const USE_CASE_OVERRIDES: ReadonlyArray<{ pattern: RegExp; label: string }> = [
+  { pattern: /\bdoorbell\b/i, label: 'Best for no-fee porch security' },
+  { pattern: /\bdeadbolt\b/i, label: 'Best for keyless entry convenience' },
+  { pattern: /\bfloodlight\b/i, label: 'Best for wire-free driveway security' },
+  { pattern: /\bair purifier\b/i, label: 'Best for allergy & pet rooms' },
+  { pattern: /\bwater leak\b/i, label: 'Best for early basement leak alerts' },
+  { pattern: /\bshutoff valve\b/i, label: 'Best for automated flood prevention' },
+  { pattern: /\bsoundbar\b/i, label: 'Best for immersive TV dialogue' },
+  { pattern: /\bbookshelf\b|\bstudio monitors\b/i, label: 'Best for stereo music & desk audio' },
+  { pattern: /\bultra-short-throw\b|\blaser\b/i, label: 'Best for daylight living-room theaters' },
+  { pattern: /\bportable.*projector\b/i, label: 'Best for backyard & bedroom movie nights' },
+  { pattern: /\bdual-basket air fryer\b/i, label: 'Best for synchronized family meals' },
+  { pattern: /\btoaster oven\b/i, label: 'Best for sheet pans & whole roasts' },
+  { pattern: /\bespresso\b/i, label: 'Best for daily lattes & pulled shots' },
+  { pattern: /\bthermal carafe\b/i, label: 'Best for full-pot morning hosting' },
+  { pattern: /\bcordless.*table lamp\b/i, label: 'Best for wire-free ambient corners' },
+  { pattern: /\btravertine\b/i, label: 'Best for natural stone console styling' },
+  { pattern: /\bblackout.*curtains\b/i, label: 'Best for dark bedrooms & soft acoustics' },
+  { pattern: /\bmotorized.*shade\b/i, label: 'Best for scheduled smart window control' },
+  { pattern: /\bdrill\b/i, label: 'Best for hole boring & controlled driving' },
+  { pattern: /\bimpact driver\b/i, label: 'Best for high-torque deck & lag screws' },
+  { pattern: /\bcircular saw\b/i, label: 'Best for straight framing & plywood rips' },
+  { pattern: /\breciprocating saw\b/i, label: 'Best for fast demo & flush cuts' },
+  { pattern: /\bhose.*timer\b/i, label: 'Best for spigot lawn & garden zones' },
+  { pattern: /\bsolar drip\b/i, label: 'Best for spigot-free patio containers' },
+  { pattern: /\bpruning shears\b/i, label: 'Best for zero-fatigue fine branch cuts' },
+  { pattern: /\bmini.*chainsaw\b/i, label: 'Best for thick limbs & storm cleanup' },
+];
+
+/**
+ * Returns a concise plain-text "Best for ..." use-case highlight for cards and comparison tables.
+ */
+export function resolveBestForLabel(review: CatalogReviewLike): string {
+  for (const rule of USE_CASE_OVERRIDES) {
+    if (rule.pattern.test(review.productName)) {
+      return rule.label;
+    }
+  }
+  if (review.editorialBadge === 'Best Value' || review.priceTier === 'Budget-Friendly') {
+    return 'Best for budget-conscious buyers';
+  }
+  if (review.editorialBadge === 'Shoppingey Top Pick') {
+    return 'Best all-around department balance';
+  }
+  if (review.priceTier === 'Premium') {
+    return 'Best for heavy-duty flagship builds';
+  }
+  return 'Best for reliable everyday performance';
+}
+
+export interface VersusComparison {
+  slug: string;
+  categorySlug: CategorySlug;
+  productASlug: string;
+  productBSlug: string;
+  shortTitle: string;
+  h1: string;
+  seoTitle: string;
+  metaDescription: string;
+  verdictSummary: string;
+  winnerReason: string;
+  chooseAIf: readonly string[];
+  chooseBIf: readonly string[];
+  faqs: readonly ProductFaq[];
+}
+
+export const VERSUS_COMPARISONS: readonly VersusComparison[] = [
+  // 1. Home & Tech
+  {
+    slug: 'auravision-doorbell-vs-lumiblind-floodlight-cam',
+    categorySlug: 'home-tech',
+    productASlug: 'auravision-2k-smart-wifi-video-doorbell',
+    productBSlug: 'lumiblind-solar-floodlight-camera-2k',
+    shortTitle: 'AuraVision Doorbell vs. LumiBlind Floodlight',
+    h1: 'AuraVision 2K Video Doorbell vs. LumiBlind Solar Floodlight Cam',
+    seoTitle: 'AuraVision Doorbell vs. LumiBlind Floodlight Cam (2026)',
+    metaDescription:
+      'AuraVision 2K Video Doorbell vs. LumiBlind Solar Floodlight Camera compared on local microSD storage, motion alerts, night clarity, and battery life.',
+    verdictSummary:
+      'Both cameras record crisp 2K footage without monthly cloud paywalls, but they protect completely different zones: AuraVision excels at front-porch packages and visitor chime calls, while LumiBlind covers wide driveways, side yards, and garages with wire-free solar illumination.',
+    winnerReason:
+      'Pick AuraVision for threshold deliveries and two-way visitor screening; choose LumiBlind where no doorbell wiring exists over yards or driveways.',
+    chooseAIf: [
+      'You want eye-level head-to-toe package framing at your front door',
+      'You prefer an included indoor plug-in chime and quick battery swap',
+      'Two-way visitor voice response matters daily for deliveries',
+    ],
+    chooseBIf: [
+      'You need wire-free solar charging across driveways or back gates',
+      'Motion-triggered 2,000-lumen floodlights deter nighttime intruders',
+      'You have no existing low-voltage exterior wiring near your mount spot',
+    ],
+    faqs: [
+      {
+        question: 'Do both the AuraVision doorbell and LumiBlind camera avoid monthly cloud fees?',
+        answer:
+          'Yes—both support local video recording and instant mobile alerts out of the box without locking person notifications behind paid subscriptions.',
+      },
+      {
+        question: 'Can you run both cameras inside the same smart home workflow?',
+        answer:
+          'Yes—installing AuraVision at the front threshold and LumiBlind above the garage covers both tight porch packages and wide perimeter motion cleanly.',
+      },
+    ],
+  },
+  {
+    slug: 'aquaguard-leak-detector-vs-valvelock-shutoff-valve',
+    categorySlug: 'home-tech',
+    productASlug: 'aquaguard-smart-wifi-water-leak-detector-kit',
+    productBSlug: 'valvelock-smart-water-shutoff-valve',
+    shortTitle: 'AquaGuard Leak Kit vs. ValveLock Shutoff',
+    h1: 'AquaGuard Water Leak Detector Kit vs. ValveLock Smart Shutoff Valve',
+    seoTitle: 'AquaGuard Leak Kit vs. ValveLock Shutoff Valve (2026)',
+    metaDescription:
+      'Compare AquaGuard smart Wi-Fi water leak sensors against the ValveLock clamp-on automatic shutoff valve for basement and appliance flood protection.',
+    verdictSummary:
+      'AquaGuard warns you the instant moisture hits laundry pans or water-heater floors, while ValveLock physically twists your main water ball valve closed without cutting plumbing. Start with AquaGuard pucks if you simply want instant alerts; add ValveLock for automatic protection while traveling.',
+    winnerReason:
+      'AquaGuard scores higher for affordable multi-room coverage, whereas ValveLock adds critical hands-off flood prevention for vacant homes.',
+    chooseAIf: [
+      'You want 3+ point-of-use moisture alarms under sinks, fridges, and washers',
+      'You want a 5-minute tool-free setup with zero pipe measurements',
+      'Budget-Friendly protection around household appliances is your top goal',
+    ],
+    chooseBIf: [
+      'You travel frequently and need water automatically turned off remotely',
+      'Your home has an accessible quarter-turn copper or PEX main ball valve',
+      'You want proactive plumbing insurance against burst supply hoses',
+    ],
+    faqs: [
+      {
+        question: 'Does ValveLock require hiring a plumber to cut into pipes?',
+        answer:
+          'No—its clamp-on bracket mounts directly over standard half-inch to one-inch quarter-turn ball valves using a screwdriver in minutes.',
+      },
+      {
+        question: 'Are AquaGuard leak pucks audible if Wi-Fi goes down?',
+        answer:
+          'Yes—each puck sounds a loud local siren immediately when water bridges its bottom probes, even during router outages.',
+      },
+    ],
+  },
+
+  // 2. Home Electronics
+  {
+    slug: 'soundpulse-atmos-soundbar-vs-basscore-studio-monitors',
+    categorySlug: 'home-electronics',
+    productASlug: 'soundpulse-dolby-atmos-soundbar-subwoofer',
+    productBSlug: 'basscore-bookshelf-powered-studio-monitors',
+    shortTitle: 'SoundPulse Atmos Bar vs. BassCore Monitors',
+    h1: 'SoundPulse 3.1.2 Dolby Atmos Soundbar vs. BassCore Studio Monitors',
+    seoTitle: 'SoundPulse Atmos Bar vs. BassCore Speakers (2026)',
+    metaDescription:
+      'SoundPulse 3.1.2 Dolby Atmos Soundbar vs. BassCore powered bookshelf monitors compared on HDMI eARC dialogue clarity, bass impact, and music balance.',
+    verdictSummary:
+      'SoundPulse brings HDMI eARC TV control, up-firing Atmos height effects, and a dedicated wireless subwoofer for cinematic movies, while BassCore’s real MDF bookshelf cabinets outshine soundbars on stereo music imaging and desk listening.',
+    winnerReason:
+      'SoundPulse leads for living-room TVs and Atmos cinema; BassCore wins for vinyl turntables, acoustic music, and desktop setups.',
+    chooseAIf: [
+      'Your primary source is a 55-inch+ living room TV with HDMI eARC',
+      'You want dedicated center-channel movie dialogue and deep wireless sub bass',
+      'Single-remote TV CEC volume control keeps family movie nights simple',
+    ],
+    chooseBIf: [
+      'Listening to stereo music, vinyl, or desktop audio is your main priority',
+      'You have bookshelf or desk space to separate left and right cabinets wide',
+      'Natural acoustic midrange clarity matters more than simulated surround height',
+    ],
+    faqs: [
+      {
+        question: 'Can BassCore powered speakers connect to a living room TV cleanly?',
+        answer:
+          'Yes via optical Toslink or RCA/aux output, though they lack SoundPulse’s HDMI eARC spatial Atmos decoding and automatic TV-remote CEC power sync.',
+      },
+      {
+        question: 'Which system delivers deeper sub-bass rumble for action films?',
+        answer:
+          'SoundPulse’s dedicated 6.5-inch wireless subwoofer reaches noticeably deeper into the 35–40 Hz range than compact two-way bookshelf woofers.',
+      },
+    ],
+  },
+  {
+    slug: 'cinelux-4k-laser-projector-vs-lumebeam-1080p-projector',
+    categorySlug: 'home-electronics',
+    productASlug: 'cinelux-4k-laser-ultra-short-throw-bar',
+    productBSlug: 'lumebeam-1080p-portable-smart-projector',
+    shortTitle: 'CineLux 4K Laser vs. LumeBeam Portable',
+    h1: 'CineLux 4K Laser Projector vs. LumeBeam Portable 1080p Projector',
+    seoTitle: 'CineLux 4K Laser vs. LumeBeam Projector (2026)',
+    metaDescription:
+      'CineLux 4K ultra-short-throw laser projector vs. LumeBeam portable 1080p LED projector tested for daytime ANSI brightness, setup, and theater audio.',
+    verdictSummary:
+      'CineLux sits inches from a living-room wall to replace a flagship OLED TV with crisp 4K laser brightness, while LumeBeam packs auto-focus 1080p projection into a portable carry frame for bedrooms, rentals, and backyard screens.',
+    winnerReason:
+      'CineLux dominates permanent living rooms; LumeBeam is far smarter for portable rooms, kids’ movie nights, and outdoor screens.',
+    chooseAIf: [
+      'You want a permanent 100-inch+ living-room theater sitting on your media console',
+      'Daylight and ambient lamp brightness require high-lumen laser optics',
+      'You want razor-sharp 4K HDR texture and built-in theater audio',
+    ],
+    chooseBIf: [
+      'You move your projector between bedrooms, travel trips, and backyard walls',
+      'Fast automatic keystone and auto-focus within seconds matters most',
+      'You prefer a compact, budget-conscious smart streaming cinema setup',
+    ],
+    faqs: [
+      {
+        question: 'How close to the wall does the CineLux 4K laser bar sit?',
+        answer:
+          'Its ultra-short-throw lens projects a 100-inch image from under a foot away from the wall, eliminating ceiling mounts and walking shadows.',
+      },
+      {
+        question: 'Does LumeBeam work outdoors without wall power?',
+        answer:
+          'LumeBeam can run off high-output USB-C power stations in dark backyard setups, whereas CineLux requires standard wall AC power.',
+      },
+    ],
+  },
+
+  // 3. Home & Kitchen
+  {
+    slug: 'aerovanc-dual-air-fryer-vs-crispbake-toaster-oven',
+    categorySlug: 'home-kitchen',
+    productASlug: 'aerovanc-crispduo-8qt-dual-basket-air-fryer',
+    productBSlug: 'crispbake-smart-countertop-toaster-oven',
+    shortTitle: 'AeroVanc Air Fryer vs. CrispBake Oven',
+    h1: 'AeroVanc CrispDuo Dual Air Fryer vs. CrispBake Smart Toaster Oven',
+    seoTitle: 'AeroVanc Air Fryer vs. CrispBake Toaster Oven (2026)',
+    metaDescription:
+      'AeroVanc CrispDuo 8qt dual-basket air fryer vs. CrispBake smart convection toaster oven compared for crisping speed, baking capacity, and easy cleanup.',
+    verdictSummary:
+      'AeroVanc cooks chicken, fries, and roasted veggies faster and cleaner via two dishwasher-safe Sync-Finish baskets, whereas CrispBake doubles as a wide baking oven for pizzas, sourdough toast, and casserole dishes.',
+    winnerReason:
+      'Choose AeroVanc for maximum crispness and fast cleanup; choose CrispBake if wide sheet pans and daily toast top your list.',
+    chooseAIf: [
+      'You cook proteins and veggies together at two temperatures with Sync-Finish',
+      'Dishwasher-safe PFAS-free baskets that wipe clean in 45 seconds matter',
+      'Maximum crispy wing and French fry speed is your #1 goal',
+    ],
+    chooseBIf: [
+      'You toast bread, bagels, or bake whole 12-inch pizzas several times a week',
+      'You want to see food browning clearly through a glass French door',
+      'You want one machine to replace an aging toaster and small backup oven',
+    ],
+    faqs: [
+      {
+        question: 'Which preheats faster on busy weeknights—AeroVanc or CrispBake?',
+        answer:
+          'AeroVanc reaches 400°F in under three minutes because its dual baskets move compact high-velocity airflow around food much faster than wide toaster-oven cavities.',
+      },
+      {
+        question: 'Which unit is easier to wipe clean after greasy chicken wings?',
+        answer:
+          'AeroVanc wins handily—both ceramic drawers slide straight into the sink or dishwasher, whereas open heating elements in toaster ovens take longer to scrub.',
+      },
+    ],
+  },
+  {
+    slug: 'cremapro-espresso-machine-vs-steepcraft-coffee-maker',
+    categorySlug: 'home-kitchen',
+    productASlug: 'cremapro-15-bar-espresso-machine-grinder',
+    productBSlug: 'steepcraft-thermal-carafe-coffee-maker',
+    shortTitle: 'CremaPro Espresso vs. SteepCraft Brewer',
+    h1: 'CremaPro 15-Bar Espresso Machine vs. SteepCraft Thermal Coffee Maker',
+    seoTitle: 'CremaPro Espresso vs. SteepCraft Coffee Maker (2026)',
+    metaDescription:
+      'CremaPro 15-bar espresso machine vs. SteepCraft thermal carafe coffee maker tested on brew temperature stability, crema texture, and morning speed.',
+    verdictSummary:
+      'CremaPro brings genuine PID-stabilized shots and steamed microfoam lattes right to your counter, while SteepCraft automates full 12-cup morning pots into a double-wall stainless thermal carafe without babysitting a portafilter.',
+    winnerReason:
+      'Pick CremaPro for cafe-grade espresso drinks; pick SteepCraft for hands-free family pots that stay hot without scorching.',
+    chooseAIf: [
+      'Daily lattes, cappuccinos, and rich crema Americanos are your favorite drinks',
+      'You enjoy dialing grind size and tamping shots in under two minutes',
+      'Compact stainless counter presence matters over large 12-cup reservoirs',
+    ],
+    chooseBIf: [
+      'You brew 6 to 12 cups every morning for a household or home office',
+      'Waking up to pre-scheduled coffee that stays hot in a thermal carafe wins',
+      'Zero milk-wand purging or portafilter cleanup appeals to your routine',
+    ],
+    faqs: [
+      {
+        question: 'Does SteepCraft burn coffee sitting on a hot plate?',
+        answer:
+          'No—its double-wall vacuum thermal carafe seals heat inside stainless steel without relying on a scorching glass warming burner.',
+      },
+      {
+        question: 'How fast does CremaPro warm up for first-thing espresso?',
+        answer:
+          'Its thermoblock heater reaches brew temperature in under a minute, switching smoothly between extraction and steam wand pressure.',
+      },
+    ],
+  },
+
+  // 4. Home Decor
+  {
+    slug: 'lumaglow-cordless-lamp-vs-tierrastone-travertine-lamp',
+    categorySlug: 'home-decor',
+    productASlug: 'lumaglow-cordless-rechargeable-led-table-lamp',
+    productBSlug: 'tierrastone-travertine-linen-table-lamp',
+    shortTitle: 'LumaGlow Cordless vs. TierraStone Lamp',
+    h1: 'LumaGlow Cordless Brass Lamp vs. TierraStone Travertine Table Lamp',
+    seoTitle: 'LumaGlow Cordless Lamp vs. TierraStone Lamp (2026)',
+    metaDescription:
+      'LumaGlow cordless brass table lamp vs. TierraStone honed travertine linen lamp compared on 2700K light warmth, weighted stability, and room placement.',
+    verdictSummary:
+      'LumaGlow moves freely across dining tables, floating bookshelves, and outdoor patios without a single power cord, whereas TierraStone’s genuine honed travertine cylinder and linen shade anchor permanent bedroom nightstands and entry consoles.',
+    winnerReason:
+      'Choose LumaGlow for outlet-free accent lighting anywhere; choose TierraStone as an architectural plug-in centerpiece.',
+    chooseAIf: [
+      'You want atmospheric lighting on bookshelves, dining tables, or islands far from outlets',
+      'Portable USB-C battery runtime and stepless touch dimming fit your evening flow',
+      'Compact weighted brass styling looks clean from all 360 degrees',
+    ],
+    chooseBIf: [
+      'You are furnishing a permanent nightstand, reading chair, or entryway credenza',
+      'Natural travertine stone texture and soft pleated linen glow anchor your room',
+      'You never want to remember recharging a lamp battery',
+    ],
+    faqs: [
+      {
+        question: 'Can LumaGlow replace a bright bedside reading lamp?',
+        answer:
+          'It comfortably handles relaxing evening reading at full touch brightness, though TierraStone’s taller linen shade spreads broader task light across king-sized beds.',
+      },
+      {
+        question: 'Is every TierraStone travertine base identical?',
+        answer:
+          'Because it uses real honed travertine stone, natural pore texture and subtle warm cream veining make each lamp base subtly unique.',
+      },
+    ],
+  },
+  {
+    slug: 'loomdrape-blackout-curtains-vs-breezeweave-roller-shade',
+    categorySlug: 'home-decor',
+    productASlug: 'loomdrape-linen-blackout-pinch-pleat-curtains',
+    productBSlug: 'breezeweave-motorized-linen-roller-shade',
+    shortTitle: 'LoomDrape Curtains vs. BreezeWeave Shade',
+    h1: 'LoomDrape Blackout Pinch-Pleat Curtains vs. BreezeWeave Motorized Shade',
+    seoTitle: 'LoomDrape Curtains vs. BreezeWeave Shade (2026)',
+    metaDescription:
+      'LoomDrape linen blackout pinch-pleat curtains vs. BreezeWeave motorized roller shade tested on bedroom light blocking, acoustic softness, and install.',
+    verdictSummary:
+      'LoomDrape frames tall windows with architectural linen pleats that soften room acoustics and block edge light completely when hung wide, while BreezeWeave delivers crisp cordless motorized schedules for minimalist trims and hard-to-reach windows.',
+    winnerReason:
+      'Pick LoomDrape for total pitch-black bedroom sleep and acoustic warmth; pick BreezeWeave for clean smart-home automation.',
+    chooseAIf: [
+      'Maximum sunrise blackout and deeper sound absorption in bedrooms matter most',
+      'You want tailored floor-length linen texture framing large windows',
+      'You already have a curtain rod installed and prefer zero batteries',
+    ],
+    chooseBIf: [
+      'You want scheduled sunrise/sunset motorized openings via remote or smart hub',
+      'Tight recessed window trims beside desks or sinks leave no floor space for drapes',
+      'Clean architectural minimalist lines without hanging fabric stack fit your room',
+    ],
+    faqs: [
+      {
+        question: 'Which blocks side-gap morning sun better around bedroom windows?',
+        answer:
+          'Hanging LoomDrape panels slightly wider than the window casing eliminates side light halos more completely than inside-mount roller fabric.',
+      },
+      {
+        question: 'Can you pair LoomDrape curtains and BreezeWeave shades on the same window?',
+        answer:
+          'Yes—many designers mount a BreezeWeave shade inside the casing for daytime privacy and frame it with stationary LoomDrape linen panels.',
+      },
+    ],
+  },
+
+  // 5. Tools
+  {
+    slug: 'torqpro-brushless-drill-vs-torqimpact-impact-driver',
+    categorySlug: 'tools',
+    productASlug: 'torqpro-20v-brushless-cordless-drill-kit',
+    productBSlug: 'torqimpact-20v-brushless-impact-driver',
+    shortTitle: 'TorqPro Drill vs. TorqImpact Driver',
+    h1: 'TorqPro 20V Brushless Drill vs. TorqImpact 20V Impact Driver',
+    seoTitle: 'TorqPro 20V Drill vs. TorqImpact Driver (2026)',
+    metaDescription:
+      'TorqPro 20V brushless drill kit vs. TorqImpact 20V impact driver compared on fastener torque, clutch precision, chuck grip, and deck screw endurance.',
+    verdictSummary:
+      'While both share crisp 20V brushless power, TorqPro’s 20-stage clutch and 1/2-inch steel chuck handle precision hole drilling and delicate cabinet hardware, whereas TorqImpact sinks long structural deck screws and lags effortlessly without twisting your wrist.',
+    winnerReason:
+      'Buy TorqPro first if you only own one tool for drilling + light fastening; add TorqImpact when driving long deck or framing screws.',
+    chooseAIf: [
+      'This is your primary homeowner tool for pilot holes, spade bits, and hinges',
+      'Mechanical clutch control prevents overdriving softwood and brass screws',
+      'You use round-shank twist bits alongside standard screwdriver bits',
+    ],
+    chooseBIf: [
+      'You drive hundreds of 3-inch deck screws, lag bolts, or masonry Tapcons',
+      'Zero wrist-twisting kickback and stubby cabinet access speed up builds',
+      'Quick one-handed 1/4-inch hex bit swaps save time on framing jobs',
+    ],
+    faqs: [
+      {
+        question: 'Can an impact driver drill clean pilot holes with hex-shank bits?',
+        answer:
+          'Yes in a pinch for rough framing, though TorqPro’s true 3-jaw ratcheting chuck runs far straighter with less wobble for cabinetry and metal drilling.',
+      },
+      {
+        question: 'Why does TorqImpact sink long lag screws faster than a standard drill?',
+        answer:
+          'Its rotational anvil hammer delivers sharp bursts of torque hundreds of times per minute, seating long fasteners without stalling or straining your forearm.',
+      },
+    ],
+  },
+  {
+    slug: 'cleancut-circular-saw-vs-snapcut-reciprocating-saw',
+    categorySlug: 'tools',
+    productASlug: 'cleancut-20v-brushless-circular-saw',
+    productBSlug: 'snapcut-20v-brushless-reciprocating-saw',
+    shortTitle: 'CleanCut Circular vs. SnapCut Recip Saw',
+    h1: 'CleanCut 20V Circular Saw vs. SnapCut Brushless Reciprocating Saw',
+    seoTitle: 'CleanCut Circular Saw vs. SnapCut Saw (2026)',
+    metaDescription:
+      'CleanCut 20V 6.5-inch circular saw vs. SnapCut brushless reciprocating saw compared on framing cut precision, demolition versatility, and battery draw.',
+    verdictSummary:
+      'CleanCut lays down dead-straight bevels and square plywood rips for carpentry builds, while SnapCut tears through nail-embedded demolition studs, PVC pipes, and backyard tree limbs where guided saws cannot fit.',
+    winnerReason:
+      'Choose CleanCut for clean woodworking and deck framing; pick SnapCut for remodeling tear-outs, pipe cutting, and rough pruning.',
+    chooseAIf: [
+      'Accurate square crosscuts, miter bevels, and sheet-good rips are your focus',
+      'Guided shoe stability along framing squares keeps lumber joints tight',
+      'Clean finish edges on shelving and pergola boards matter',
+    ],
+    chooseBIf: [
+      'You remodel walls, slice nail-embedded framing, or flush-cut recessed screws',
+      'One tool needs to switch rapidly between wood demolition, metal pipe, and yard branches',
+      'Compact tight-corner reach matters more than finish carpentry lines',
+    ],
+    faqs: [
+      {
+        question: 'Can a 6.5-inch cordless circular saw cut thick 2x4 and 2x6 studs cleanly?',
+        answer:
+          'Yes—CleanCut clears over two inches deep at 90 degrees while weighing noticeably less than bulky 7.25-inch corded saws.',
+      },
+      {
+        question: 'Are blades easy to swap without tools on SnapCut?',
+        answer:
+          'Its twist-lock collet drops hot blades in seconds without grabbing a hex wrench between wood and metal cuts.',
+      },
+    ],
+  },
+
+  // 6. Gardening Gadgets
+  {
+    slug: 'hydroflow-wifi-hose-timer-vs-sunharvester-solar-drip',
+    categorySlug: 'gardening-gadgets',
+    productASlug: 'hydroflow-smart-wifi-hose-watering-timer',
+    productBSlug: 'sunharvester-solar-drip-irrigation-kit',
+    shortTitle: 'HydroFlow Timer vs. SunHarvester Drip',
+    h1: 'HydroFlow Smart Wi-Fi Hose Timer vs. SunHarvester Solar Drip Kit',
+    seoTitle: 'HydroFlow Hose Timer vs. SunHarvester Drip (2026)',
+    metaDescription:
+      'HydroFlow smart Wi-Fi hose timer vs. SunHarvester solar drip irrigation kit tested on 80 PSI brass sealing, balcony compatibility, and auto schedules.',
+    verdictSummary:
+      'HydroFlow upgrades any pressurized exterior faucet with dual Wi-Fi zones and forecast rain delays, while SunHarvester runs entirely off a solar panel and bucket reservoir so balconies and remote beds stay watered with zero outdoor spigot.',
+    winnerReason:
+      'Pick HydroFlow if you have a garden faucet and lawns/beds; choose SunHarvester where no outdoor spigot reaches.',
+    chooseAIf: [
+      'You already have an outdoor spigot and want app-controlled rain delays',
+      'Dual independent hose outlets split lawn sprinklers from raised garden drip lines',
+      'Machined 80 PSI brass swivel threads handle continuous residential line pressure',
+    ],
+    chooseBIf: [
+      'You water apartment balconies, rooftop planters, or remote sheds with no faucet',
+      'Solar panel recharging eliminates outdoor outlets and AA battery swaps',
+      'Gentle slow-drip emitters feed potted tomatoes and herbs directly from a reservoir',
+    ],
+    faqs: [
+      {
+        question: 'Does SunHarvester require attaching to a pressurized house faucet?',
+        answer:
+          'No—its built-in self-priming solar pump draws gently from any covered bucket or rain barrel right beside your planters.',
+      },
+      {
+        question: 'Will HydroFlow still keep plants watered if Wi-Fi drops during a trip?',
+        answer:
+          'Yes—once pushed to the valve controller, saved schedules execute locally on timer memory even if your router restarts.',
+      },
+    ],
+  },
+  {
+    slug: 'shearpro-pruning-shears-vs-timbercut-mini-chainsaw',
+    categorySlug: 'gardening-gadgets',
+    productASlug: 'shearpro-cordless-electric-pruning-shears',
+    productBSlug: 'timbercut-20v-mini-pruning-chainsaw',
+    shortTitle: 'ShearPro Pruner vs. TimberCut Mini Chainsaw',
+    h1: 'ShearPro Cordless Pruning Shears vs. TimberCut 20V Mini Chainsaw',
+    seoTitle: 'ShearPro Pruner vs. TimberCut Mini Chainsaw (2026)',
+    metaDescription:
+      'ShearPro cordless electric pruning shears vs. TimberCut 20V 8-inch mini chainsaw compared on branch thickness capacity, safety locks, and cut speed.',
+    verdictSummary:
+      'ShearPro zips cleanly through dozens of rose canes, fruit-tree suckers, and 1-inch twigs without hand fatigue or flying sawdust, while TimberCut’s auto-oiled 8-inch chain tears through thick 3-to-6-inch fallen limbs and firewood rounds in seconds.',
+    winnerReason:
+      'Pick ShearPro for delicate live orchard and shrub shaping; pick TimberCut for storm cleanup and heavy branch bucking.',
+    chooseAIf: [
+      'You prune grapevines, roses, citrus, and shrubs under 1.2 inches thick',
+      'Clean surgical scissor cuts heal faster on live spring branches than saw teeth',
+      'Lightweight one-handed speed saves wrist arthritis across long hedgerows',
+    ],
+    chooseBIf: [
+      'You clear thick 2-to-6-inch storm branches, dead limbs, or campfire logs',
+      'Automatic chain oiling and an 8-inch bar cut heavy timber fast without gas mixing',
+      'A hand-held compact alternative to bulky 16-inch chainsaws suits your yard',
+    ],
+    faqs: [
+      {
+        question: 'Do electric pruning shears leave cleaner cuts on live fruit trees than a mini chainsaw?',
+        answer:
+          'Yes—SK5 bypass shear blades slice live cambium flush with minimal bark tearing, whereas chainsaw teeth shine on heavier limbs above 1.5 inches.',
+      },
+      {
+        question: 'How safe is TimberCut compared to full-size chainsaws?',
+        answer:
+          'Its compact lightweight frame pairs with a top pivoting blade guard and dual-trigger interlock, making overhead limb prep far more controllable.',
+      },
+    ],
+  },
+];
+
+export function getVersusComparisonBySlug(
+  slug: string,
+  items: readonly VersusComparison[] = VERSUS_COMPARISONS
+): VersusComparison | undefined {
+  return items.find((item) => item.slug === slug);
+}
+
+export function getVersusComparisonsByCategory(
+  categorySlug: CategorySlug | string,
+  items: readonly VersusComparison[] = VERSUS_COMPARISONS
+): VersusComparison[] {
+  return items.filter((item) => item.categorySlug === categorySlug);
+}
+
+export function getVersusComparisonsForReview(
+  reviewSlug: string,
+  items: readonly VersusComparison[] = VERSUS_COMPARISONS
+): VersusComparison[] {
+  return items.filter(
+    (item) => item.productASlug === reviewSlug || item.productBSlug === reviewSlug
+  );
+}
+
+export function buildVersusPageJsonLd(
+  comparison: VersusComparison,
+  category: Category | undefined,
+  productA: CatalogReviewLike,
+  productB: CatalogReviewLike
+): Record<string, unknown> {
+  const versusUrl = `${SITE_CONFIG.domain}/vs/${comparison.slug}`;
+  const leadImage = productA.image.startsWith('http')
+    ? productA.image
+    : `${SITE_CONFIG.domain}${productA.image}`;
+  const lastMod = getLatestReviewIsoDateFrom([productA, productB]);
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    '@id': `${versusUrl}#webpage`,
+    name: comparison.h1,
+    description: comparison.metaDescription,
+    url: versusUrl,
+    dateModified: lastMod,
+    inLanguage: 'en-US',
+    primaryImageOfPage: {
+      '@type': 'ImageObject',
+      url: leadImage,
+    },
+    isPartOf: {
+      '@id': `${SITE_CONFIG.domain}/#website`,
+    },
+    about: category
+      ? {
+          '@type': 'Thing',
+          name: `${category.name}: ${comparison.shortTitle}`,
+          url: `${SITE_CONFIG.domain}/category/${category.slug}`,
+        }
+      : undefined,
+    breadcrumb: {
+      '@id': `${versusUrl}#breadcrumb`,
+    },
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: ['h1', '#versus-verdict', '#versus-decision'],
+    },
+    mainEntity: {
+      '@type': 'ItemList',
+      name: comparison.h1,
+      numberOfItems: 2,
+      itemListElement: [productA, productB].map((item, idx) => ({
+        '@type': 'ListItem',
+        position: idx + 1,
+        url: `${SITE_CONFIG.domain}/review/${item.slug}`,
+        name: item.productName,
+        image: item.image.startsWith('http')
+          ? item.image
+          : `${SITE_CONFIG.domain}${item.image}`,
+      })),
+    },
+  };
+}
+
+export function buildVersusFaqJsonLd(
+  comparison: VersusComparison
+): Record<string, unknown> | null {
+  if (comparison.faqs.length === 0) return null;
+
+  const versusUrl = `${SITE_CONFIG.domain}/vs/${comparison.slug}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    '@id': `${versusUrl}#faq`,
+    url: versusUrl,
+    mainEntityOfPage: {
+      '@id': `${versusUrl}#webpage`,
+    },
+    mainEntity: comparison.faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer,
+      },
+    })),
+  };
+}
+
+
 
 

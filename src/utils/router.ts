@@ -4,6 +4,7 @@ export type AppRoute =
   | { type: 'home'; query?: string }
   | { type: 'category'; slug: string }
   | { type: 'guide'; slug: string }
+  | { type: 'versus'; slug: string }
   | { type: 'review'; slug: string }
   | {
       type: 'legal';
@@ -147,6 +148,10 @@ export function parsePathname(pathname: string, search = '', basePath = getBaseP
 
   if (segments.length === 2 && segments[0] === 'guide') {
     return { type: 'guide', slug: decodeURIComponent(segments[1]) };
+  }
+
+  if (segments.length === 2 && segments[0] === 'vs') {
+    return { type: 'versus', slug: decodeURIComponent(segments[1]) };
   }
 
   if (segments.length === 2 && segments[0] === 'review') {

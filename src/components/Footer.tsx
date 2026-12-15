@@ -169,6 +169,14 @@ export const Footer: React.FC = () => {
                   XML Sitemap
                 </a>
               </li>
+              <li>
+                <a
+                  href={resolveAssetUrl('/rss.xml')}
+                  className="text-[#D1D5DB] hover:text-[#F59E0B] hover:underline transition-colors"
+                >
+                  RSS Feed
+                </a>
+              </li>
             </ul>
           </div>
         </div>
