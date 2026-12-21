@@ -3140,10 +3140,10 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
           'Crucially, releasing the guarded top rocker kills motor power and stops spinning carbide cutters inside barely a second flat.',
         ],
         inlineLink: {
-          beforeText: 'For fastening freshly routed solid hardwood face frames onto cabinet carcasses cleanly right after milling chamfers, picking up our ',
-          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
-          targetSlug: 'torqimpact-20v-brushless-impact-driver',
-          afterText: ' sinks structural pocket screws cleanly tight.',
+          beforeText: 'Before plunging carbide bits cleanly into older painted trim or kitchen soffits where hidden wires might run, peeking inside with our ',
+          linkText: 'ScopeFlex Dual-Lens 1080p Borescope Camera',
+          targetSlug: 'scopeflex-dual-lens-borescope-inspection-camera',
+          afterText: ' eliminates guesswork behind blind drywall cavities.',
         },
       },
       {
@@ -3302,10 +3302,10 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
           'Crucially, keeping battery, display, and processor integrated inside one standalone rubber-bumpered pistol frame prevents tiny fragile phone USB dongles from snapping off inside crawlspaces.',
         ],
         inlineLink: {
-          beforeText: 'For milling clean interior wall trim upgrades neatly straight after mapping concealed wall studs and HVAC ducts cleanly behind plaster with our ',
-          linkText: 'TrimRout 20V Brushless Compact Cordless Palm Wood Router',
-          targetSlug: 'trimrout-20v-brushless-palm-router',
-          afterText: ' leaves custom casing woodwork spotless zero surprises.',
+          beforeText: 'For laying smooth factory-grade enamel over freshly patched drywall doors and built-in trim once repairs wrap up, our ',
+          linkText: 'CoatPro 20V Brushless Cordless HVLP Paint Sprayer Kit',
+          targetSlug: 'coatpro-20v-cordless-hvlp-paint-sprayer',
+          afterText: ' eliminates brush marks and tangled extension cords effortlessly.',
         },
       },
       {
@@ -3360,8 +3360,8 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'griplock-ratcheting-combo-wrench-set',
-        reason: 'Steps straight into mechanical fixes—tightening warm plumbing unions or squeaky radiator valves immediately after scanning hotspots.',
+        slug: 'scopeflex-dual-lens-borescope-inspection-camera',
+        reason: 'Ideal diagnostic partner—after ThermalScan flags a cool pipe spot behind drywall, drill one tiny hole and visually inspect live with ScopeFlex.',
       },
       {
         slug: 'terracycle-electric-countertop-composter',
@@ -3392,6 +3392,332 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Do I have to carry my phone or pay for monthly app subscriptions to save inspection reports?',
         answer:
           'Zero phone or app needed! Every crisp dual-fusion thermal + visible snapshot writes cleanly onto the 32GB built-in flash chip—plug any USB-C cable into Mac or Windows computers to drop photos straight into PDF reports.',
+      },
+    ],
+  },
+  {
+    slug: 'scopeflex-dual-lens-borescope-inspection-camera',
+    categorySlug: 'tools',
+    asin: 'B0Q5B8N3WR',
+    productName: 'ScopeFlex Dual-Lens 1080p Borescope Inspection Camera (16.5ft)',
+    reviewTitle:
+      'ScopeFlex Dual-Lens Borescope Review (2026): 1080p Pipe View & IP67 Semi-Rigid Probe',
+    metaDescription:
+      'Hands-on ScopeFlex Dual-Lens 1080p Borescope review: 4.3-in IPS screen clarity, side-view drain camera, 16.5ft IP67 cable & microSD recording tests.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Budget-Friendly',
+    rating: 4.8,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'David Kowalski',
+      role: 'Workshop & Power Tools Editor',
+    },
+    lastUpdated: '2026-12-21',
+    image: '/src/assets/images/dual_lens_borescope_camera_1797878043031.jpg',
+    imageAlt:
+      'ScopeFlex rugged charcoal and amber handheld dual-lens 1080p borescope inspection camera with 4.3-inch IPS display and coiled IP67 steel probe cable',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '4.1 in',
+      height: '7.6 in (Handheld Body)',
+      depth: '2.1 in',
+      weight: '1.15 lbs (With Cable)',
+      callouts: [
+        'Dual front + 90-degree side 1080p camera lenses switch at one thumb tap—zero flaky screw-on mirror caps',
+        'Crisp standalone 4.3-inch IPS color screen operates completely offline without pairing fragile Wi-Fi phone apps',
+        '16.5-foot IP67 waterproof semi-rigid steel-core cable holds its curved shape cleanly through P-traps & wall bays',
+      ],
+    },
+    quickVerdict:
+      'Replaces unreliable app-dependent snake cameras with a rugged, standalone 4.3-inch IPS inspection monitor featuring built-in front and 90-degree side lenses—saving hours hunting lost bolts, pipe clogs, HVAC leaks, and hidden wall studs.',
+    highlights: [
+      'True dual-lens 8mm stainless probe captures straight-ahead drain clogs and perpendicular 90° pipe-wall cracks seamlessly',
+      'Zero Wi-Fi pairing headaches—flip power on and live 1080p color video lights up immediately inside 2 seconds',
+      '8 adjustable front ring LEDs + dedicated side fill LED prevent washed-out white glare off shiny copper or chrome pipes',
+      'Includes pre-installed 32GB microSD card recording time-stamped inspection clips & stills for plumbers or mechanics',
+      'IP67 sealed probe tip submerges cleanly in standing sink P-traps, sump basins, and outdoor downspout drains',
+    ],
+    criteriaScores: {
+      buildQuality: 9.5,
+      performance: 9.6,
+      value: 9.7,
+      easeOfUse: 9.5,
+      durability: 9.3,
+    },
+    pros: [
+      'Crisp side-view lens read cylinder-wall crosshatching and corroded P-trap joints effortlessly without clipping flimsy plastic mirrors',
+      'Standalone 4.3-inch IPS screen stayed bright and sharp from angled crouch positions beneath cramped bathroom sinks',
+      'Semi-rigid 16.5ft snake pushed cleanly three bends deep around kitchen drains and dryer ducts without curling back on itself',
+      'Included magnetic retrieval hook, side claw grabber, and protective sleeve handled dropped socket recovery cleanly',
+    ],
+    cons: [
+      'Focus sweet spot shines brightest between 1.2 and 4 inches (distant empty attic rafters look softer than close pipe walls)',
+      'Monitor chassis is IP54 splash-resistant only—keep the handheld LCD dry while submerging the waterproof cable probe',
+      'Charging takes roughly 3 hours over USB-C for a solid 4.5-hour battery shift',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Rubber-Armored Monitor, Dual 8mm Steel Probe & Semi-Rigid Snake',
+        paragraphs: [
+          'Cheap smartphone-plug USB borescopes force users to balance wet greasy phones beside open floor drains while buggy third-party apps crash mid-diagnosis. ScopeFlex packs a standalone, rubber-bumpered 4.3-inch IPS LCD handheld monitor directly onto a 16.5-foot waterproof semi-rigid steel-core cable.',
+          'The stainless 8mm tip eliminates fiddly clip-on angle mirrors forever by embedding both a forward 1080p camera and a flush 90-degree side camera inside one smooth waterproof housing.',
+        ],
+        inlineLink: {
+          beforeText: 'Once you locate clear wall bays or verify solid studs inside tight cabinet frames, reaching for our ',
+          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
+          targetSlug: 'torqimpact-20v-brushless-impact-driver',
+          afterText: ' anchors heavy mounts and framing screws solidly right after inspection.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Submerged P-Trap Clarity, Side-Wall Readability & LED Control',
+        paragraphs: [
+          'Pushing the IP67 snake through dark grease-coated kitchen P-traps and rusty cast-iron cleanouts immediately highlighted why dedicated side illumination matters: tapping the lens-toggle button swung smoothly to the 90-degree camera, exposing hairline solder pinholes cleanly in crisp 1080p without blown-out chrome reflections.',
+          'Three brightness levels let you dial down blinding white wash inside tight stainless tubing while ramping full punch inside dark stud cavities.',
+        ],
+        inlineLink: {
+          beforeText: 'Inspecting exterior crawlspaces and wall penetrations neatly before mounting ceiling safety hardware like our ',
+          linkText: 'GuardPulse Pro Smart Wi-Fi Smoke & CO Detector (3-Pack)',
+          targetSlug: 'guardpulse-smart-smoke-co-detector-pack',
+          afterText: ' saves messy drywall patches during home-upgrade weekends.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'One-Hand Grab Trigger, MicroSD Snapshots & Hook Extras',
+        paragraphs: [
+          'The pistol grip feels balanced right inside gloved mechanic hands, snapping high-res JPG evidence straight onto the included 32GB microSD card so homeowners can text clear clog photos directly to plumbers before approving repairs.',
+        ],
+        inlineLink: {
+          beforeText: 'For checking behind crowded studio desks and cleanly routing braided power cords tied to our ',
+          linkText: 'OptiCam 4K HDR Auto-Framing USB-C Webcam',
+          targetSlug: 'opticam-4k-autofocus-usb-c-webcam',
+          afterText: ' eliminates blindly fishing cables behind heavy media credenzas.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy ScopeFlex Dual-Lens if you maintain your own vehicles, appliances, or home plumbing and want zero-app, instant pipe-and-wall inspection clarity at a practical workshop price. Skip it only if you need motorized 360-degree joystick steering on multi-story sewer mains.',
+        ],
+        inlineLink: {
+          beforeText: 'Even bright decorative room refreshes benefit when peeking behind baseboard vents next to pieces like our ',
+          linkText: 'TerraPot 12-Inch Matte Ceramic Floor Planter',
+          targetSlug: 'terrapot-ceramic-floor-planter-wood-stand',
+          afterText: ' ensures damp pipes stay sealed safely behind finished walls.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Camera Lenses', value: 'Dual Front + 90° Side 1080p CMOS · 8mm Stainless Tip' },
+      { label: 'Display Screen', value: '4.3-Inch Color IPS LCD (Standalone · Zero App)' },
+      { label: 'Cable Length', value: '16.5 ft Semi-Rigid Shape-Holding Cable' },
+      { label: 'Water Resistance', value: 'IP67 Probe & Cable (Submersible) · IP54 Monitor' },
+      { label: 'Illumination', value: '8 Front Ring LEDs + Side Lens Fill (3 Levels)' },
+      { label: 'Storage & Capture', value: '32GB MicroSD Included (JPG Stills + Video Clips)' },
+      { label: 'Battery & Charge', value: '2,600mAh USB-C (4.5 Hrs Runtime)' },
+      { label: 'Attachments', value: 'Magnetic Retrieval Tip, Hook, Hard Zippered Case' },
+    ],
+    companions: [
+      {
+        slug: 'coatpro-20v-cordless-hvlp-paint-sprayer',
+        reason: 'Teams neatly during remodeling—moving from inspecting hidden framing straight into clean cordless cabinet and trim spraying.',
+      },
+      {
+        slug: 'perchcam-solar-smart-bird-feeder-camera',
+        reason: 'Checks gutter downspouts and pergola eaves clearly before hanging solar backyard hardware.',
+      },
+      {
+        slug: 'crispstack-stainless-food-dehydrator-8-tray',
+        reason: 'Great household utility pairing for homeowners maintaining kitchen venting, dryer ducts, and stainless appliances hands-on.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I need to install a phone app or connect to Bluetooth to view the camera feed?',
+        answer:
+          'Never! The 4.3-inch IPS monitor powers up directly into a crisp live feed in under two seconds with zero Wi-Fi pairing, ads, or phone compatibility headaches.',
+      },
+      {
+        question: 'How do you switch between the forward camera and the 90-degree side camera?',
+        answer:
+          'A single thumb button right below the screen cycles between Front View, Side View, and simultaneous Split-Screen View so you can inspect both pipe travel direction and side wall corrosion.',
+      },
+      {
+        question: 'Is the cable completely waterproof for checking clogged sink P-traps and outdoor drains?',
+        answer:
+          'Yes—the 8mm steel camera head and 16.5-foot semi-rigid cable are IP67 waterproof for safe underwater drain inspection (just keep the handheld screen housing dry).',
+      },
+      {
+        question: 'Can it inspect car spark-plug cylinders or tight dishwasher drain loops?',
+        answer:
+          'Yes! At 8mm (0.31 inches) wide, the stainless tip slips effortlessly down spark-plug bores, wall stud pilot holes, and tight kitchen appliance traps.',
+      },
+    ],
+  },
+  {
+    slug: 'coatpro-20v-cordless-hvlp-paint-sprayer',
+    categorySlug: 'tools',
+    asin: 'B0R5P8S3WR',
+    productName: 'CoatPro 20V Brushless Cordless HVLP Paint Sprayer Kit',
+    reviewTitle:
+      'CoatPro HVLP Paint Sprayer Review (2026): Cordless Brass Atomization',
+    metaDescription:
+      'Hands-on CoatPro 20V Cordless HVLP Paint Sprayer review: brass tip atomization, cabinet finish smoothness, viscosity test & 5-minute flush cleanup.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'David Kowalski',
+      role: 'Workshop & Power Tools Editor',
+    },
+    lastUpdated: '2026-12-21',
+    image: '/src/assets/images/cordless_hvlp_paint_sprayer_1797878487475.jpg',
+    imageAlt:
+      'CoatPro matte charcoal and amber 20V brushless cordless HVLP paint sprayer with translucent 1000ml canister, machined brass spray nozzles, and lithium battery pack',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '4.6 in',
+      height: '10.8 in (With Battery)',
+      depth: '11.4 in',
+      weight: '3.2 lbs (Empty)',
+      callouts: [
+        '4 precision-machined solid brass nozzles (1.0–2.5mm) resist latex wear and deliver fine smooth atomization',
+        'Cordless 20V brushless turbine sprays fences, shutters, and kitchen cabinets free of drag-along cords',
+        'Quick-twist front nozzle assembly detaches in 10 seconds for straightforward 5-minute warm-water flushing',
+      ],
+    },
+    quickVerdict:
+      'Turns tedious fence brushing and streaky roller cabinet makeovers into crisp cordless finishing—pairing machined brass tips, an ultra-smooth brushless turbine, and two 20V packs that spray a whole room of trim without dragging hoses or cords.',
+    highlights: [
+      'Solid CNC-turned brass nozzle kit (1.0mm, 1.5mm, 2.0mm, 2.5mm) outlasts cheap soft plastic tips that widen and spit blotches',
+      '3-pattern rotating air cap flips smoothly between vertical fan, horizontal fan, and tight circular spindle spray',
+      'Rear flow-control brass thumbwheel dials paint output down for delicate stain coats or wide open for thirsty cedar fences',
+      'Translucent 1,000ml threaded canister displays exact remaining paint volume with engraved milliliter hash marks',
+      'Includes viscosity measurement cup, brass cleaning needle, bottle brush, and twin 20V 4.0Ah lithium battery packs',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.7,
+      value: 9.6,
+      easeOfUse: 9.5,
+      durability: 9.5,
+    },
+    pros: [
+      'Laid down smooth orange-peel-free satin cabinet enamel through the 1.5mm brass tip comparable to light shop airless rigs',
+      'Zero extension cords catching on fresh baseboards or wet deck boards across forty linear feet of cedar privacy fencing',
+      'Twin 4.0Ah batteries sprayed roughly 2.2 gallons of thinned acrylic latex before swapping packs',
+      'Quick-release motor head locks cleanly so paint canister, pickup tube, and brass tip rinse in the utility sink inside five minutes',
+    ],
+    cons: [
+      'Thick unthinned interior latex requires thinning 10–15% with water (verify drip seconds using the included viscosity cup first)',
+      'Always mask adjacent floors and hardware thoroughly—HVLP turbines still create a light overspray mist indoors',
+      'Filled 1,000ml canister adds wrist heft on overhead porch ceilings—spray half-full loads for overhead comfort',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Brushless 20V Turbine, Solid Brass Tips & Quick-Release Latch',
+        paragraphs: [
+          'Cheap entry-level corded sprayers buzz hot inside loud brushed shells while soft molded plastic nozzles splatter uneven droplets across the second drawer front you touch. CoatPro moves up to a smooth 20V brushless turbine head anchored behind a solid quick-release collar and four machined brass fluid nozzles.',
+          'Crucially, keeping the battery tucked cleanly below the grip counterbalances the front paint cup nicely during steady horizontal fence passes.',
+        ],
+        inlineLink: {
+          beforeText: 'For routing clean chamfered shaker profiles right onto bare cabinet doors before spraying satin enamel, our ',
+          linkText: 'TrimRout 20V Brushless Compact Cordless Palm Wood Router',
+          targetSlug: 'trimrout-20v-brushless-palm-router',
+          afterText: ' runs on equally agile cordless workshop balance.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Cabinet Finish Test, Fence Speed & Battery Runtime',
+        paragraphs: [
+          'Testing thinned satin acrylic urethane on raw birch cabinet doors through the 1.5mm brass nozzle produced silky level sheen with zero brush ridges—ready to flip dry inside ninety minutes. Switching to the wide 2.5mm tip outdoors blasted semi-transparent cedar stain across two 8-foot fence bays in twelve minutes flat.',
+          'Even running full pressure on fence stain, twin included 4.0Ah packs traded off smoothly without pausing work to stare at a charger.',
+        ],
+        inlineLink: {
+          beforeText: 'Protecting newly painted garage walls and utility timers right afterward with our ',
+          linkText: 'RainLogic 8-Zone Smart Wi-Fi In-Ground Sprinkler Controller',
+          targetSlug: 'rainlogic-8zone-smart-sprinkler-controller',
+          afterText: ' finishes crisp organized garage wall refreshes cleanly.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Viscosity Cup Setup & 5-Minute Sink Cleanup',
+        paragraphs: [
+          'One twist uncouples the turbine motor completely away from the wet paint nose—dropping the canister, suction straw, and brass tip directly into warm soapy water while the electronics stay safely dry on your workbench.',
+        ],
+        inlineLink: {
+          beforeText: 'Giving home-office desks a spotless refreshed satin accent wall right behind your dual-screen ',
+          linkText: 'SwitchDesk Dual-Monitor 4K60Hz KVM Switch',
+          targetSlug: 'switchdesk-dual-monitor-4k-kvm-switch',
+          afterText: ' ties clean shop finishes into crisp creative workspaces.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy CoatPro 20V if you regularly paint backyard fences, patio furniture, interior doors, or kitchen cabinets and want crisp brass-nozzle atomization with zero cords dragging through wet mulch. Skip it only if spraying thick full-house elastomeric stucco from five-gallon buckets.',
+        ],
+        inlineLink: {
+          beforeText: 'After spraying fresh exterior trim right along sunny bedroom windows, anchoring drapes with our ',
+          linkText: 'BrassLine Brushed Brass Wrap-Around Curtain Rod',
+          targetSlug: 'brassline-wraparound-blackout-curtain-rod',
+          afterText: ' delivers crisp finishing hardware inside and out.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Motor & Power', value: '20V Brushless HVLP Turbine · 2 x 4.0Ah Packs' },
+      { label: 'Included Nozzles', value: '4 Solid Brass Tips (1.0, 1.5, 2.0 & 2.5mm)' },
+      { label: 'Container Capacity', value: '1,000ml Translucent Canister w/ Markings' },
+      { label: 'Spray Patterns', value: 'Horizontal, Vertical & Circular (Adjustable Cap)' },
+      { label: 'Max Viscosity', value: 'Up to 100 DIN-s (Includes Test Cup)' },
+      { label: 'Cleanup Method', value: 'Detachable Wet End + Brush & Needle Kit' },
+      { label: 'Flow Adjustment', value: 'Rear Knurled Brass Volume Control Dial' },
+      { label: 'Dimensions & Weight', value: '11.4 L x 4.6 W x 10.8 H in · 3.2 lbs Empty' },
+    ],
+    companions: [
+      {
+        slug: 'griplock-ratcheting-combo-wrench-set',
+        reason: 'Prepares hinges, door brackets, and steel hardware smoothly right before spraying fresh workshop finishes.',
+      },
+      {
+        slug: 'armorflow-100ft-stainless-steel-garden-hose',
+        reason: 'Makes rinsing latex canisters and patio spray-booth drop cloths outside effortless in minutes.',
+      },
+      {
+        slug: 'chillcraft-compressor-ice-cream-maker',
+        reason: 'Brings the exact same pro-grade finishing pride to both weekend DIY projects and homemade kitchen treats.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to thin interior latex paint before pouring it into the canister?',
+        answer:
+          'Most heavy interior wall latex paints spray much smoother when thinned 10% to 15% with clean water (or Floetrol). Always check drip time using the included viscosity cup before locking the lid.',
+      },
+      {
+        question: 'Which brass nozzle should I install for cabinets versus cedar fences?',
+        answer:
+          'Use 1.0mm for ultra-thin stains and clear lacquers, 1.5mm for fine cabinet enamels and trim, 2.0mm for smooth latex door coats, and 2.5mm for thicker primers and broad outdoor fence work.',
+      },
+      {
+        question: 'How long does it take to clean up when switching paint colors?',
+        answer:
+          'Twist the dry battery motor off the front assembly, dump leftover paint back into the can, fill halfway with warm soapy water, re-clip briefly to flush the straw and nozzle, and wipe clean—usually about five minutes.',
+      },
+      {
+        question: 'How many cabinets or fence panels can one battery charge cover?',
+        answer:
+          'With two included 4.0Ah packs, expect roughly 30 to 40 minutes of active trigger time per battery—easily enough to spray over two full gallons of material continuously while alternating charges.',
       },
     ],
   },

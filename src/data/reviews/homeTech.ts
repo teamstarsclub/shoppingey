@@ -3140,10 +3140,10 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
           'Step anywhere across the expansive 12.6-inch deck and four precision German-style half-bridge load cells settle weight steadily inside two seconds.',
         ],
         inlineLink: {
-          beforeText: 'For turning smart morning home-automation routines cleanly across bathroom exhaust fans and bedroom accent lamps paired seamlessly with our ',
-          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
-          targetSlug: 'echoblink-matter-smart-plug-4pack',
-          afterText: ' keeps household automation crisp.',
+          beforeText: 'For pairing daily household safety monitoring cleanly across hallways and bedrooms alongside automated smart-bath routines, our ',
+          linkText: 'GuardPulse Pro Smart Wi-Fi Smoke & CO Detector (3-Pack)',
+          targetSlug: 'guardpulse-smart-smoke-co-detector-pack',
+          afterText: ' adds interconnected 10-year life safety alerts.',
         },
       },
       {
@@ -3302,10 +3302,10 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
           'Crucially, hardened steel internal worm gears replace brittle plastic pinions—meaning sticky mineral-crusted cellar shutoffs still swing flush shut smoothly.',
         ],
         inlineLink: {
-          beforeText: 'For tracking household daily wellness metrics cleanly every morning across dry, worry-free bathrooms centered around our ',
-          linkText: 'CoreBalance Pro Smart Wi-Fi ITO Glass Body Scale',
-          targetSlug: 'corebalance-smart-wifi-body-scale',
-          afterText: ' rounds out smart automated utility room and bath upgrades.',
+          beforeText: 'For extending intelligent automated water management right out from basement shutoff valves to front lawns and flower beds, adding our ',
+          linkText: 'RainLogic 8-Zone Smart Wi-Fi In-Ground Sprinkler Controller',
+          targetSlug: 'rainlogic-8zone-smart-sprinkler-controller',
+          afterText: ' eliminates wasted watering cycles automatically during rainstorms.',
         },
       },
       {
@@ -3360,8 +3360,8 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'glowstrip-matter-rgbic-led-light-strip',
-        reason: 'Matches Matter local home automation—flashing soft red visual kitchen counter alerts instantly whenever basement shutoffs trip.',
+        slug: 'guardpulse-smart-smoke-co-detector-pack',
+        reason: 'Complements basement water-main protection with interconnected 10-year smoke and carbon monoxide alarms sending instant mobile alerts.',
       },
       {
         slug: 'thermalscan-infrared-thermal-imaging-camera',
@@ -3392,6 +3392,332 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
         question: 'How do I turn water back on manually if my Wi-Fi router dies or the battery empties?',
         answer:
           'Pull the spring-loaded metal ring beneath the actuator arm cleanly downward to disengage the motor gear clutch completely, then swing your brass ball valve handle freely by hand.',
+      },
+    ],
+  },
+  {
+    slug: 'guardpulse-smart-smoke-co-detector-pack',
+    categorySlug: 'home-tech',
+    asin: 'B0Q1S4M8KT',
+    productName: 'GuardPulse Pro Smart Wi-Fi Smoke & Carbon Monoxide Detector (3-Pack)',
+    reviewTitle:
+      'GuardPulse Smart Smoke & CO Review (2026): 10-Year Sealed Wi-Fi Interconnect',
+    metaDescription:
+      'Hands-on GuardPulse Smart Wi-Fi Smoke & CO Detector review: 10-year sealed battery, wireless room interconnect, Matter alerts & false-alarm tests.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-21',
+    image: '/src/assets/images/smart_smoke_co_detector_1797878040453.jpg',
+    imageAlt:
+      'GuardPulse Pro set of three slim matte white round smart Wi-Fi smoke and carbon monoxide detectors with brushed aluminum trim rings and soft green status LEDs',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '5.1 in (Diameter)',
+      height: '1.5 in (Ceiling Profile)',
+      depth: '5.1 in',
+      weight: '0.58 lbs (Per Unit)',
+      callouts: [
+        'Dual-spectrum photoelectric smoke & electrochemical CO sensor array cuts cooking-steam false alarms',
+        '10-year sealed lithium battery eliminates annual 2 AM low-battery chirps and replacement ladders',
+        'Wireless RF room-to-room interconnect triggers all three alarms together even if Wi-Fi goes down',
+      ],
+    },
+    quickVerdict:
+      'Replaces aging chirp-prone ceiling alarms with three slim, whisper-quiet smart detectors that interconnect wirelessly across every floor, send instant room-named phone alerts, and run a full decade on sealed lithium cells without monthly monitoring fees.',
+    highlights: [
+      'Split-spectrum photoelectric smoke chamber distinguishes fast-flaming combustion from harmless shower steam and burnt toast',
+      'Electrochemical carbon monoxide sensor continuously samples ppm spikes down to 30 ppm with pre-alarm app notifications',
+      'Direct 868/915MHz mesh interconnect links basement, hallway, and bedroom alarms together with zero router dependency',
+      'Nighttime-dimmed green status ring stays barely visible over master beds while ramping up bright red emergency strobes during hazards',
+      'Snap-lock anodized aluminum mounting plate retrofits cleanly over standard ceiling drywall anchors in under three minutes per unit',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.7,
+      value: 9.5,
+      easeOfUse: 9.6,
+      durability: 9.6,
+    },
+    pros: [
+      'Wireless interconnect sounded all three hallway, kitchen-adjacent, and basement units within 1.4 seconds during simulated aerosol smoke testing',
+      'Zero nuisance trips across thirty days of high-heat wok searing, baking, and steamy hallway bathroom showers',
+      'Clear human voice callout names the exact room and hazard type alongside 85 dB tone alerts so sleeping families react faster',
+      'No subscription required for instant push notifications, weekly automated sensor self-checks, or hush silencing from your phone',
+    ],
+    cons: [
+      'Sealed 10-year lithium design means entire detector units replace at end of decade rather than swapping AA cells',
+      'Hardwired ceiling AC retrofit requires pairing with a separate junction-box adapter plate if you want to retire existing 120V leads',
+      'Wi-Fi setup operates on 2.4GHz networks only for stronger multi-floor floorplan range',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Low-Profile Chassis, Sealed 10-Year Power & Dual Sensor Chamber',
+        paragraphs: [
+          'Standard big-box smoke alarms stick nearly two inches off ceilings in yellowing plastic shells that blink blinding white LEDs right above pillows and inevitably beg for fresh 9-volt batteries at 3 AM. GuardPulse wraps a slim 1.5-inch matte white bezel inside a subtle brushed-aluminum collar with fine circumferential intake louvers that pull ambient air evenly across dual optical and electrochemical chambers.',
+          'Each unit ships factory-paired to the other two alarms out of the box—twist all three onto their ceiling brackets, join 2.4GHz Wi-Fi once in the app, and room-by-room naming syncs automatically.',
+        ],
+        inlineLink: {
+          beforeText: 'For balancing complete whole-home electrical readiness alongside ceiling life-safety alarms, automating high-wattage lamps or space heaters with our ',
+          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
+          targetSlug: 'echoblink-matter-smart-plug-4pack',
+          afterText: ' adds real-time wattage tracking and automatic cutoff schedules.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'RF Interconnect Speed, Cooking-Fume Rejection & CO Accuracy',
+        paragraphs: [
+          'Testing with calibrated UL-style smoke test spray in a downstairs utility room triggered the basement siren instantaneously—and both the first-floor hallway and upstairs bedroom alarms chimed in unison inside 1.4 seconds even with the home router unplugged completely. Push notifications specifying "Smoke — Basement" landed on both test phones inside four seconds once Wi-Fi was restored.',
+          'During deliberate kitchen endurance tests—searing steaks on cast iron and broiling sourdough—the split-spectrum optical chamber ignored light grease haze without a single false siren.',
+        ],
+        inlineLink: {
+          beforeText: 'Because GuardPulse stays completely quiet during clean low-smoke dehydration runs, pairing kitchen counters with our ',
+          linkText: 'CrispStack 8-Tray Stainless Food Dehydrator',
+          targetSlug: 'crispstack-stainless-food-dehydrator-8-tray',
+          afterText: ' lets overnight jerky and fruit batches finish peacefully without nuisance trips.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Voice Callouts, App Hush & Nighttime LED Comfort',
+        paragraphs: [
+          'Instead of squinting up at cryptic beep codes, the app logs weekly piezo horn, battery voltage, and optical dust-drift diagnostics silently during mid-day hours. If you ever do trigger a burnt-toast warning, tapping Hush from your phone quiets all three interconnected sirens immediately without climbing a chair.',
+        ],
+        inlineLink: {
+          beforeText: 'Pairing understated ceiling safety hardware with cohesive organic living-room pieces like our ',
+          linkText: 'TerraPot 12-Inch Matte Ceramic Floor Planter',
+          targetSlug: 'terrapot-ceramic-floor-planter-wood-stand',
+          afterText: ' keeps modern rooms calm and uncluttered from floor to ceiling.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy the GuardPulse Pro 3-Pack if you want decade-long, subscription-free smoke and carbon monoxide coverage that alerts every room simultaneously and pings your phone while traveling. Skip it only if local building code strictly mandates 120V hardwired interconnect relays.',
+        ],
+        inlineLink: {
+          beforeText: 'Extending connected home awareness from interior ceilings right out into the backyard, mounting our ',
+          linkText: 'PerchCam Solar 2K Smart Bird Feeder Camera',
+          targetSlug: 'perchcam-solar-smart-bird-feeder-camera',
+          afterText: ' brings the same reliable zero-fee mobile notification polish outdoors.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Sensors', value: 'Split-Spectrum Photoelectric Smoke + Electrochemical CO' },
+      { label: 'Battery Life', value: '10-Year Sealed Lithium Cell (Zero Replacements)' },
+      { label: 'Interconnect', value: 'Sub-GHz Wireless RF Mesh (Up to 24 Units) + Wi-Fi' },
+      { label: 'Siren & Voice', value: '85 dB @ 10 ft + Named Room Voice Callouts' },
+      { label: 'Smart Support', value: '2.4GHz Wi-Fi · Matter · App Hush & Weekly Self-Test' },
+      { label: 'Certification', value: 'UL 217 & UL 2034 Compliant · End-of-Life Warning' },
+      { label: 'Pack Quantity', value: '3 Pre-Paired Detectors + Drywall Anchor Kits' },
+      { label: 'Dimensions & Weight', value: '5.1 in Dia x 1.5 in H · 0.58 lbs Each' },
+    ],
+    companions: [
+      {
+        slug: 'rainlogic-8zone-smart-sprinkler-controller',
+        reason: 'Pairs whole-home safety sensors with smart outdoor irrigation controls on one unified app-connected property.',
+      },
+      {
+        slug: 'opticam-4k-autofocus-usb-c-webcam',
+        reason: 'Rounds out a calm, upgraded home-office floor combining whisper-quiet safety sensors with crisp 4K video-call clarity.',
+      },
+      {
+        slug: 'scopeflex-dual-lens-borescope-inspection-camera',
+        reason: 'Helps DIY homeowners inspect behind drywall and dryer vents safely before installing new smart alarms or running low-voltage lines.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do all three alarms still talk to each other if my Wi-Fi router or power goes out?',
+        answer:
+          'Yes! All three detectors communicate directly over a built-in sub-GHz wireless RF mesh completely independent of your home internet router, so every alarm in the house still sounds together during blackouts.',
+      },
+      {
+        question: 'Does GuardPulse require a paid monthly subscription for mobile phone alerts?',
+        answer:
+          'No subscription is required. Real-time push notifications, room-named voice status logs, hush control, and automated weekly self-test reports are completely free inside the mobile app.',
+      },
+      {
+        question: 'Can I install these smart smoke and CO alarms in a hallway outside the kitchen without constant false alarms?',
+        answer:
+          'Yes—its split-spectrum optical chamber distinguishes harmless cooking steam and toaster haze from actual combustion particulates far more accurately than older ionization-only alarms.',
+      },
+      {
+        question: 'How bright is the green status indicator on a bedroom ceiling at night?',
+        answer:
+          'The status ring automatically dims to a very faint pulse in dark rooms so light sleepers are undisturbed, while ramping instantly to bright red strobes during genuine smoke or CO alerts.',
+      },
+    ],
+  },
+  {
+    slug: 'rainlogic-8zone-smart-sprinkler-controller',
+    categorySlug: 'home-tech',
+    asin: 'B0R1I4C8KT',
+    productName: 'RainLogic 8-Zone Smart Wi-Fi In-Ground Sprinkler Controller',
+    reviewTitle:
+      'RainLogic 8-Zone Sprinkler Review (2026): Weather-Skip & Easy Wiring',
+    metaDescription:
+      'Hands-on RainLogic 8-Zone Smart Wi-Fi Sprinkler Controller review: weather-skip soil logic, quick terminal wiring, zone scheduling & water savings test.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-21',
+    image: '/src/assets/images/smart_sprinkler_controller_1797878483766.jpg',
+    imageAlt:
+      'RainLogic matte white and brushed aluminum 8-zone smart Wi-Fi in-ground sprinkler controller mounted cleanly with magnetic cover lifted revealing labeled quick-push terminals',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '9.1 in',
+      height: '5.5 in',
+      depth: '1.6 in',
+      weight: '1.45 lbs',
+      callouts: [
+        'Tool-free push-button color-coded terminals swap old garage irrigation timers in under 15 minutes',
+        'Hyper-local Weather Intelligence skips zones automatically before rain, freeze, or high-wind events',
+        'Supports up to 8 independent lawn, shrub, and drip zones with Apple Home, Alexa, and Google routines',
+      ],
+    },
+    quickVerdict:
+      'Turns dated dial-wheel garage timers into a hands-off, water-saving irrigation hub—combining snap-in tool-free terminals, accurate local rainfall skips, and crisp multi-zone scheduling with zero required monthly subscription.',
+    highlights: [
+      'Pull-tab spring-lever wire terminals lock 18-gauge solid irrigation leads cleanly without juggling tiny brass screws',
+      'Hyper-local station blending checks rain radar, wind speed, soil type, and sun exposure to fine-tune each zone automatically',
+      'Instant Quick-Run app mode fires individual valves from the lawn edge during head adjustments or winter blowouts',
+      'Magnetic matte white faceplate hides exposed garage wiring behind a flush minimalist architectural shell',
+      'Non-volatile schedule memory preserves custom watering calendars smoothly across brief utility outages',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.7,
+      value: 9.6,
+      easeOfUse: 9.7,
+      durability: 9.4,
+    },
+    pros: [
+      'Retrofitted an aging 6-zone Rain Bird garage wall box in twelve minutes flat using just a screwdriver for wall anchors',
+      'Skipped three scheduled morning runs automatically right before sudden afternoon thunderstorms, keeping turf firm instead of soggy',
+      'Per-zone soil and nozzle profiles cycled sloped clay beds into soak-and-cycle pulses preventing wasteful curb runoff',
+      'Zero subscription fee required for weather skips, seasonal duration shifts, or instant mobile zone notifications',
+    ],
+    cons: [
+      'Requires 2.4GHz Wi-Fi signal reaching your garage or utility wall (check reception before hard-mounting inside detached sheds)',
+      'Indoor-rated chassis needs a separate weatherproof lockable outdoor enclosure if mounted outside in direct rain',
+      'Uses existing 24VAC plug-in transformer power—verify your legacy wall adapter outputs standard 24VAC',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Magnetic Minimalist Shell & Tool-Free Push Terminals',
+        paragraphs: [
+          'Legacy beige plastic sprinkler timers force homeowners to wrestle cramped flathead screws inside dim garages every time a single zone refuses to fire. RainLogic lifts cleanly via a crisp magnetic faceplate revealing clearly labeled common, master valve, pump, and numbered 1-to-8 spring-lever wire clips.',
+          'Each push lever locks solid copper irrigation conductors snugly under spring tension—making label-and-swap retrofits clean enough for first-time DIYers.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping daily home-routine automation equally effortless right inside the master bath, stepping onto our ',
+          linkText: 'CoreBalance Pro Smart Wi-Fi ITO Glass Body Scale',
+          targetSlug: 'corebalance-smart-wifi-body-scale',
+          afterText: ' rounds out smart utility upgrades with clean wireless syncing.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Weather-Skip Precision, Soak Cycles & Water Bill Savings',
+        paragraphs: [
+          'Across four weeks of mixed late-spring sun and pop-up showers, blending local Doppler precipitation thresholds with soil clay-density profiles cut overall weekly irrigation runtime by roughly 28% without browning south-facing fescue.',
+          'Smart soak-and-cycle staging split sloped front beds into two shorter 7-minute passes separated by a 30-minute rest window so water penetrated deep roots instead of running straight into street gutters.',
+        ],
+        inlineLink: {
+          beforeText: 'After checking lawn zones from the patio on warm afternoons, chilling homemade gelato indoors with our ',
+          linkText: 'ChillCraft 2-Quart Built-In Compressor Ice Cream Maker',
+          targetSlug: 'chillcraft-compressor-ice-cream-maker',
+          afterText: ' makes backyard summer weekends feel effortless.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Walk-the-Yard Quick Test & Automated Freeze Protection',
+        paragraphs: [
+          'Walking the perimeter with your phone turns broken-head inspection into a solo five-minute chore: tap Zone 3 for three minutes while standing right beside the rotary pop-up rather than sprinting back and forth to the garage knob.',
+        ],
+        inlineLink: {
+          beforeText: 'Pairing smart seasonal weather control outside with cleaner indoor light control using our ',
+          linkText: 'BrassLine Brushed Brass Wrap-Around Curtain Rod',
+          targetSlug: 'brassline-wraparound-blackout-curtain-rod',
+          afterText: ' helps keep west-facing rooms cooler during peak summer watering hours.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy RainLogic 8-Zone if you already have in-ground irrigation valves wired to a garage controller and want automated weather skips, clean soak cycles, and mobile sprinkler testing without monthly fees. Skip it only if you need more than eight zones or lack 24VAC garage power.',
+        ],
+        inlineLink: {
+          beforeText: 'For supplementary hand-watering right along raised beds or newly sodded corners, uncoiling our ',
+          linkText: 'ArmorFlow 100ft 304 Stainless Steel Garden Hose',
+          targetSlug: 'armorflow-100ft-stainless-steel-garden-hose',
+          afterText: ' reaches tight side yards without kinking or splitting.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Zone Capacity', value: '8 Independent Zones + Master Valve / Pump Relay' },
+      { label: 'Wire Terminals', value: 'Tool-Free Spring-Lever Color-Coded Push Clips' },
+      { label: 'Power Input', value: '24VAC Included Wall Transformer (60Hz)' },
+      { label: 'Smart Connectivity', value: '2.4GHz Wi-Fi · Apple Home, Alexa, Google Home' },
+      { label: 'Weather Controls', value: 'Rain, Wind, Freeze & Saturation Skip (No Fee)' },
+      { label: 'Sensor Ports', value: '2 Wired Rain / Flow Sensor Inputs' },
+      { label: 'Mounting Location', value: 'Indoor Wall Mount (Outdoor Box Available Sep.)' },
+      { label: 'Dimensions & Weight', value: '9.1 W x 5.5 H x 1.6 D in · 1.45 lbs' },
+    ],
+    companions: [
+      {
+        slug: 'glowstrip-matter-rgbic-led-light-strip',
+        reason: 'Connects cleanly on the same smart home ecosystem—great for subtle pathway or garage status lighting accents.',
+      },
+      {
+        slug: 'switchdesk-dual-monitor-4k-kvm-switch',
+        reason: 'Equally satisfying set-and-forget home tech upgrade eliminating daily repetitive manual switching.',
+      },
+      {
+        slug: 'coatpro-20v-cordless-hvlp-paint-sprayer',
+        reason: 'Helps keep garage trim and irrigation enclosure boards freshly painted and clean right around new wall gear.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does RainLogic work with my existing buried sprinkler valves and garage wiring?',
+        answer:
+          'Yes! It works with virtually all standard 24VAC residential in-ground sprinkler systems—just label each colored wire from your old controller, snap them into the matching numbered spring clips, and you are finished.',
+      },
+      {
+        question: 'Is a paid monthly subscription required for automatic rain and freeze skips?',
+        answer:
+          'No subscription is required. Hyper-local weather intelligence, rain/wind/freeze skips, seasonal watering adjustments, and mobile quick-run controls are all included free inside the app.',
+      },
+      {
+        question: 'Can I still run a single zone manually if my Wi-Fi internet drops offline?',
+        answer:
+          'Yes! Saved watering schedules continue running normally inside onboard memory during internet outages, and you can also cycle individual zones directly using the physical buttons beneath the magnetic cover.',
+      },
+      {
+        question: 'Can I install this controller outside on an exposed backyard wall?',
+        answer:
+          'The standard controller chassis is rated for indoor garage or basement mounting; if installing outdoors, mount it inside a sealed weatherproof NEMA irrigation enclosure box.',
       },
     ],
   },

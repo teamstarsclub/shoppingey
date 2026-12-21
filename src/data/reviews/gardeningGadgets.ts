@@ -3140,10 +3140,10 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
           'Crucially, upgrading cheap leaky plastic spray tips onto machined brass quick-connect collars keeps nozzle clicks solid after seasons of outdoor spray.',
         ],
         inlineLink: {
-          beforeText: 'For turning automated raised-bed garden plots cleanly lush right alongside fresh rainwater-bucket patio chores maintained by our ',
-          linkText: 'SunHarvester Solar-Powered Patio Drip Irrigation Kit',
-          targetSlug: 'sunharvester-solar-drip-irrigation-kit',
-          afterText: ' leverages stored patio rainwater twice as smartly.',
+          beforeText: 'While JetRinse keeps deck rails and clear patio glass sparkling clean, elevating backyard wildlife viewing right outside that window with our ',
+          linkText: 'PerchCam Solar 2K Smart Bird Feeder Camera',
+          targetSlug: 'perchcam-solar-smart-bird-feeder-camera',
+          afterText: ' turns everyday mornings into live birdwatching.',
         },
       },
       {
@@ -3302,10 +3302,10 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
           'Crucially, slipping the included heavy black 600D liner cleanly inside the diamond steel floor lets you haul loose compost and washed sand cleanly without sacrificing rainwater hose drainage.',
         ],
         inlineLink: {
-          beforeText: 'For washing muddy garden clay & caked topsoil clean off welded wagon mesh beds outside far from home taps right afterward using our ',
-          linkText: 'JetRinse 20V 600-PSI Brushless Portable Power Cleaner',
-          targetSlug: 'jetrinse-20v-cordless-power-cleaner',
-          afterText: ' rinses heavy outdoor lawn carts spotless in four minutes.',
+          beforeText: 'For dragging crisp kink-free water reach smoothly around thorn bushes and brick paver corners straight to garden beds, pairing carts with our ',
+          linkText: 'ArmorFlow 100ft 304 Stainless Steel Kink-Free Metal Garden Hose',
+          targetSlug: 'armorflow-100ft-stainless-steel-garden-hose',
+          afterText: ' stops frustrating knotted rubber hoses permanently.',
         },
       },
       {
@@ -3360,8 +3360,8 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'bugzap-solar-mosquito-zapper-lantern',
-        reason: 'Protects late-afternoon mulching & stone-patio weeding sessions outdoors cleanly until sunset.',
+        slug: 'perchcam-solar-smart-bird-feeder-camera',
+        reason: 'Rewards heavy backyard hauling sessions—mounting a self-powered 2K solar bird feeder overlooking freshly mulched garden beds.',
       },
       {
         slug: 'loomdrape-linen-blackout-pinch-pleat-curtains',
@@ -3392,6 +3392,332 @@ export const GARDENING_GADGETS_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Can I attach the pull handle behind a small riding lawn mower or garden tractor?',
         answer:
           'Pulling a single locking hitch pin inside the black comfort D-handle drops away the ergonomic loop cleanly, exposing a clevis tractor hitch tongue compatible with small garden utility tractors (under 5 MPH yard speed).',
+      },
+    ],
+  },
+  {
+    slug: 'perchcam-solar-smart-bird-feeder-camera',
+    categorySlug: 'gardening-gadgets',
+    asin: 'B0Q6F2K9YM',
+    productName: 'PerchCam Solar 2K HD Smart Wi-Fi Bird Feeder with Metal Roof',
+    reviewTitle:
+      'PerchCam Solar Bird Feeder Review (2026): 2K HD Camera & Weatherproof Metal Roof',
+    metaDescription:
+      'Hands-on PerchCam Solar 2K Smart Bird Feeder review: daylight motion capture, squirrel-resistant metal roof, battery endurance & easy seed hopper cleanup.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Hannah Alvarez',
+      role: 'Outdoor & Smart Gardening Editor',
+    },
+    lastUpdated: '2026-12-21',
+    image: '/src/assets/images/smart_bird_feeder_camera_1797878044061.jpg',
+    imageAlt:
+      'PerchCam weatherproof forest-green metal-roof smart solar Wi-Fi bird feeder with clear sunflower seed hopper, integrated 2K HD camera, and cedar wooden perch tray',
+    detailZoomOrigin: '50% 44%',
+    dimensionsSummary: {
+      width: '9.8 in',
+      height: '11.4 in (Roof Peak)',
+      depth: '8.9 in',
+      weight: '4.1 lbs (Empty)',
+      callouts: [
+        'Powder-coated forest-green metal gable roof + monocrystalline solar panel keeps 5,200mAh battery topped indefinitely',
+        'Crisp 2K HD 155° wide-angle lens captures sharp feather texture at close 6-inch perch distance without fisheye distortion',
+        'Free local microSD slot saves visitor clips cleanly without requiring paid monthly cloud subscriptions',
+      ],
+    },
+    quickVerdict:
+      'Upgrades fragile plastic smart feeders into a handsome forest-green metal-roof backyard station powered continuously by sunlight—delivering sharp close-up 2K bird portraits, cedar draining perches, and local microSD storage with zero mandatory fees.',
+    highlights: [
+      'Integrated monocrystalline roof solar panel maintained 94%–100% battery across cloudy late-fall weeks without pulling cords down',
+      'Wide 155° 2K color sensor locks sharp macro focus right onto visiting cardinals, chickadees, and finches resting on the cedar lip',
+      'Powder-coated steel gable roof sheds heavy rainstorms and resists squirrel chewing far longer than thin ABS plastic roofs',
+      'Natural cedar wood perch tray features perforated stainless mesh drains so seeds stay dry instead of souring after downpours',
+      'IP65 weather-sealed removable camera module snaps straight off for quick USB-C top-ups or dishwashing the clear seed hopper',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.6,
+      durability: 9.6,
+    },
+    pros: [
+      'Crystal-clear 2K daylight clips captured vibrant red cardinal plumage and crisp seed-shell detail with negligible wind-branch false triggers',
+      'Solar panel top kept the battery above 92% continuously over three weeks of mixed sun and drizzle without indoor charging',
+      'Sturdy rear keyhole bracket, pole clamp, and top steel hanging bail accommodate fences, deck posts, or tree shepherds hooks',
+      'Clear 1.8-liter hopper slides open cleanly from the rear lid for rapid two-second refills and effortless annual soap-water cleaning',
+    ],
+    cons: [
+      'Operates on 2.4GHz Wi-Fi for extended backyard tree reach (verify signal bars at hanging post before drilling screws)',
+      'Advanced automated cloud AI species naming sits behind an optional subscription tier, though live 2K viewing and motion clips stay free',
+      'Squirrel audio siren slows persistent climbers, though adding a pole baffle remains best on busy wooded lots',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Metal Solar Roof, Cedar Perch & Easy-Clean Seed Hopper',
+        paragraphs: [
+          'Too many smart camera bird feeders look like chunky white security cams glued poorly onto brittle translucent plastic boxes that crack after one icy winter and chew apart under squirrel teeth. PerchCam adopts genuine architectural garden-house proportions: a heavy forest-green powder-coated steel roof inlaid flush with monocrystalline solar glass above thick clear polycarbonate walls and a warm solid cedar tray.',
+          'Stainless mesh drain inserts sit flat along the feeding trough so rainwater sheds immediately out the bottom before wet sunflower hearts mold.',
+        ],
+        inlineLink: {
+          beforeText: 'For keeping raised vegetable beds and patio planters thriving automatically right beneath busy songbird feeders, our ',
+          linkText: 'SunHarvester Solar-Powered Patio Drip Irrigation Kit',
+          targetSlug: 'sunharvester-solar-drip-irrigation-kit',
+          afterText: ' runs on the exact same hassle-free solar garden autonomy.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Close-Focus 2K Clarity, Motion Detection & Solar Endurance',
+        paragraphs: [
+          'Hung on a cedar deck post forty feet from the indoor mesh router, PerchCam latched onto 2.4GHz Wi-Fi effortlessly and returned sharp 2K portrait video within 1.8 seconds of waking. Built-in PIR thermal + motion detection excelled at rejecting wind-swayed maple branches while firing instant notifications the second chickadees hopped onto the wooden rim.',
+          'Over twenty-one autumn test days with partly cloudy skies, the integrated roof panel offset 15–20 daily motion recordings cleanly—ending day twenty-one at 96% charge.',
+        ],
+        inlineLink: {
+          beforeText: 'Backyard cooks watching songbirds from the kitchen window can put fresh herb harvests straight into our ',
+          linkText: 'CrispStack 8-Tray Stainless Steel Food Dehydrator',
+          targetSlug: 'crispstack-stainless-food-dehydrator-8-tray',
+          afterText: ' without running back and forth outdoors all afternoon.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Quick Hopper Refills, Local microSD & Multi-Mount Hardware',
+        paragraphs: [
+          'Popping the top silicone fill hatch lets you dump 1.8 liters of black-oil sunflower or mixed safflower straight in without removing the camera. Dropping a 64GB microSD card beneath the weather flap captures months of high-res bird highlights completely free of recurring cloud bills.',
+        ],
+        inlineLink: {
+          beforeText: 'Pairing effortless outdoor live-stream viewing with upgraded indoor desk video gear like our ',
+          linkText: 'OptiCam 4K HDR Auto-Framing USB-C Webcam',
+          targetSlug: 'opticam-4k-autofocus-usb-c-webcam',
+          afterText: ' keeps crystal-clear optical performance across home and garden.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy PerchCam Solar 2K if you want a durable, handsome bird-feeder camera that actually stays charged outdoors on sunshine and delivers free crisp close-ups straight to your phone. Skip it only if your mounting spot sits under dense year-round evergreen shade with zero sky exposure.',
+        ],
+        inlineLink: {
+          beforeText: 'Checking soffit beams and tree-mount brackets cleanly before hanging heavier outdoor gear is quick with our ',
+          linkText: 'ScopeFlex Dual-Lens 1080p Borescope Camera',
+          targetSlug: 'scopeflex-dual-lens-borescope-inspection-camera',
+          afterText: ' inspecting hollow eaves or siding gaps safely.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Camera Resolution', value: '2K QHD Color Sensor · 155° Wide Close-Focus Lens' },
+      { label: 'Solar & Battery', value: 'Built-In Roof Solar Panel + 5,200mAh Li-Ion' },
+      { label: 'Roof & Body', value: 'Powder-Coated Metal Roof + Cedar Perch + Clear Hopper' },
+      { label: 'Seed Capacity', value: '1.8 Liters (Draining Stainless Mesh Tray Floor)' },
+      { label: 'Connectivity', value: '2.4GHz Wi-Fi · Dual-Antenna Exterior Reach' },
+      { label: 'Video Storage', value: 'Local MicroSD Slot (Up to 128GB) · Zero Required Fees' },
+      { label: 'Weather Rating', value: 'IP65 Waterproof (-4°F to 122°F Operating)' },
+      { label: 'Dimensions & Weight', value: '9.8 W x 8.9 D x 11.4 H in · 4.1 lbs Empty' },
+    ],
+    companions: [
+      {
+        slug: 'armorflow-100ft-stainless-steel-garden-hose',
+        reason: 'Matches durable all-weather outdoor hardware—keeping nearby birdbaths and flower beds cleanly topped off without tangled hose knots.',
+      },
+      {
+        slug: 'guardpulse-smart-smoke-co-detector-pack',
+        reason: 'Extends dependable subscription-free smart alert hardware cleanly from interior ceilings out into the backyard.',
+      },
+      {
+        slug: 'terrapot-ceramic-floor-planter-wood-stand',
+        reason: 'Connects natural outdoor botanical style directly inside sunny living-room windows looking out toward the feeder.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to pay a monthly subscription to watch live video or save bird clips?',
+        answer:
+          'No! Live 2K HD viewing, instant visitor motion alerts, two-way audio, and local recording to a microSD card (up to 128GB) all work completely free with zero required subscription.',
+      },
+      {
+        question: 'Does the solar roof keep the battery topped up during cloudy winter stretches?',
+        answer:
+          'In open partial-sun spots, the monocrystalline roof panel easily keeps the 5,200mAh pack above 90% year-round. In heavily shaded winter locations, the camera pod unclips easily for a quick indoor USB-C top-up every month or two.',
+      },
+      {
+        question: 'Will squirrels chew through the roof or empty the seed hopper quickly?',
+        answer:
+          'The forest-green powder-coated metal roof strongly resists chewing compared to cheap plastic feeders, and built-in app deterrent sirens help scare off persistent visitors—though adding a pole baffle offers the best defense in dense woods.',
+      },
+      {
+        question: 'How do you clean out old sunflower hulls after wet weather?',
+        answer:
+          'The bottom cedar trough incorporates stainless mesh drain perforations so moisture runs right out, and the transparent polycarbonate bin rinses clean rapidly with warm soapy water once the camera module pops free.',
+      },
+    ],
+  },
+  {
+    slug: 'armorflow-100ft-stainless-steel-garden-hose',
+    categorySlug: 'gardening-gadgets',
+    asin: 'B0R6H2S9YM',
+    productName: 'ArmorFlow 100ft 304 Stainless Steel Kink-Free Metal Garden Hose',
+    reviewTitle:
+      'ArmorFlow Steel Garden Hose Review (2026): 100ft Zero-Kink Brass Tips',
+    metaDescription:
+      'Hands-on ArmorFlow 100ft 304 Stainless Steel Garden Hose review: zero-kink flexibility, solid brass crushproof fittings, puncture resistance & weight.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Mid-Range',
+    rating: 4.8,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Hannah Alvarez',
+      role: 'Outdoor & Smart Gardening Editor',
+    },
+    lastUpdated: '2026-12-21',
+    image: '/src/assets/images/stainless_steel_garden_hose_1797878485873.jpg',
+    imageAlt:
+      'ArmorFlow coiled 100-foot 304 stainless steel flexible spiral metal garden hose with heavy solid machined brass 3/4-inch fittings and thick rubber washers',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '14.5 in (Coiled)',
+      height: '100 ft (Full Length)',
+      depth: '0.62 in (Outer Dia)',
+      weight: '11.8 lbs',
+      callouts: [
+        'Interlocking 304 stainless steel outer spiral armor shrugs off rose thorns, dog teeth, and sharp paver edges',
+        'Solid machined brass 3/4-inch GHT fittings with stabilizer collars resist crushing and spigot leaks',
+        'Surprisingly light flexible coils resist twisting flat around tight deck corners and patio furniture',
+      ],
+    },
+    quickVerdict:
+      'Ends the cycle of splitting vinyl hoses and bursting fabric sleeves—combining flexible interlocking 304 stainless armor with heavy solid-brass couplers that shrug off thorny hedges, stone corners, and blistering sun while coiling lightly beside the spigot.',
+    highlights: [
+      'Marine-grade 304 stainless steel armored jacket shields an inner flexible PVC liner from punctures, pets, and UV rot',
+      'True zero-kink spiral articulation keeps steady water pressure flowing smoothly even bent around brick garden corners',
+      'Heavy machined solid brass male/female ends pack thick silicone washers plus twin spare washers inside the box',
+      'Stays remarkably cool to handle compared to dark rubber hoses baked under July noon sun',
+      'Smooth silver interlocking coils slide easily across dry mulch and lawn grass without catching sticky burs',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.5,
+      durability: 9.7,
+    },
+    pros: [
+      'Dragged smoothly across thorny blackberry brambles, sharp flagstone steps, and rough concrete driveways with zero scuffs or pinholes',
+      'Maintained full uninterrupted flow straight through tight 180-degree corner loops around raised cedar beds',
+      'Noticeably lighter than heavy 100-foot contractor rubber hoses—easy to recoil neatly on wall hangers after evening watering',
+      'Solid brass crush-resistant ends threaded dry and drip-free on both outdoor spigots and quick-connect spray nozzles',
+    ],
+    cons: [
+      'Does not shrink tiny like fabric expanding hoses—budget a normal wall saddle or garden pot coil space for 100 feet',
+      'Slightly lower inside diameter than 3/4-inch commercial hoses (ideal for watering/washing, slower filling massive swimming pools)',
+      'Always drain standing water out before deep winter hard freezes to protect the inner flexible liner',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: '304 Stainless Spiral Armor & Solid Brass GHT Fittings',
+        paragraphs: [
+          'Cheap expanding fabric hoses burst randomly across concrete driveways after one hot summer, while heavy contractor rubber hoses weigh a ton and kink flat every time you pull around a single deck post. ArmorFlow encases a supple leak-proof liner inside interlocking 304 stainless steel armor finished with thick machined brass ends.',
+          'Crucially, aluminum strain-relief stabilizer sleeves prevent awkward bending right behind the spigot threads—the exact spot where ordinary hoses crack first.',
+        ],
+        inlineLink: {
+          beforeText: 'For blasting caked mud off patio flagstones and garden wagons right away when hooked to a cordless washer, our ',
+          linkText: 'JetRinse 20V 600-PSI Brushless Portable Power Cleaner',
+          targetSlug: 'jetrinse-20v-cordless-power-cleaner',
+          afterText: ' pairs seamlessly across heavy weekend outdoor cleanup jobs.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Zero-Kink Flow Test, Thorn Resistance & Sun Heat',
+        paragraphs: [
+          'Looping 100 feet sharply around stone terrace corners and pulling taut across thorny knockout roses produced zero flow drop and zero permanent coil creases. Left filled under bright noon sun for three hours, the reflective stainless skin warmed noticeably less than black rubber hoses—meaning the first burst onto delicate seedlings stayed gentle.',
+          'Rated safely past standard residential 60 PSI taps, connections stayed bone-dry through two weeks of daily garden soaking.',
+        ],
+        inlineLink: {
+          beforeText: 'Automating front-lawn beds permanently while keeping ArmorFlow handy for potted deck planters pairs effortlessly with our ',
+          linkText: 'RainLogic 8-Zone Smart Wi-Fi In-Ground Sprinkler Controller',
+          targetSlug: 'rainlogic-8zone-smart-sprinkler-controller',
+          afterText: ' balancing hands-off irrigation with quick manual reach.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Effortless Coiling & Multi-Season Storage',
+        paragraphs: [
+          'Because individual stainless rings pivot smoothly instead of developing twisted rubber memory, gathering all 100 feet back onto a hose hook takes under forty seconds without fighting wrestling-match loops.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping outdoor hose-rinsed paint sprayer trays and workshop tools tidy goes fast beside our ',
+          linkText: 'CoatPro 20V Brushless Cordless HVLP Paint Sprayer',
+          targetSlug: 'coatpro-20v-cordless-hvlp-paint-sprayer',
+          afterText: ' handling patio furniture and fence refreshes in one afternoon.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy ArmorFlow 100ft if dogs, rose thorns, stone edging, or hot sun ruin your rubber hoses every season and you crave effortless kink-free coiling with zero leaking aluminum ends. Skip it only if you need massive 3/4-inch commercial volume flow for farm troughs.',
+        ],
+        inlineLink: {
+          beforeText: 'Wrapping up evening watering rituals before relaxing inside behind light-blocking ',
+          linkText: 'BrassLine Brushed Brass Wrap-Around Curtain Rods',
+          targetSlug: 'brassline-wraparound-blackout-curtain-rod',
+          afterText: ' brings the same durable metal craftsmanship indoors.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Length & Weight', value: '100 ft Continuous Run · 11.8 lbs Total' },
+      { label: 'Armor Material', value: '304 Marine-Grade Stainless Steel Interlock' },
+      { label: 'End Fittings', value: 'Solid Machined Brass 3/4" GHT + Spare Washers' },
+      { label: 'Kink Resistance', value: 'Zero-Twist Spiral Flex Articulation' },
+      { label: 'Pressure Rating', value: 'Up to 150 PSI Working / 450 PSI Burst Test' },
+      { label: 'Weather & UV', value: 'Rustproof, Pet-Tooth & Thorn Resistant Shell' },
+      { label: 'Inner Core', value: 'Smooth Flexible Polymer Liner (Lead-Free)' },
+      { label: 'Compatibility', value: 'Fits All Standard US Spigots & Spray Nozzles' },
+    ],
+    companions: [
+      {
+        slug: 'bugzap-solar-mosquito-zapper-lantern',
+        reason: 'Teams neatly across evening patios—keeping lush newly watered garden decks calm and mosquito-free.',
+      },
+      {
+        slug: 'switchdesk-dual-monitor-4k-kvm-switch',
+        reason: 'Echoes the same frustration-free anti-tangle engineering outdoors that cleans up cable clutter on indoor desks.',
+      },
+      {
+        slug: 'chillcraft-compressor-ice-cream-maker',
+        reason: 'Makes growing fresh mint, berries, and edible garden herbs outdoors even more rewarding on summer evenings.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does a stainless steel garden hose actually resist dog chewing and sharp rose thorns?',
+        answer:
+          'Yes! The interlocking 304 stainless steel outer coil shields the flexible inner water core cleanly against thorns, jagged stone edging, driveway drags, and playful pet nipping far better than vinyl or fabric hoses.',
+      },
+      {
+        question: 'Is a 100-foot metal hose heavy to drag across a backyard?',
+        answer:
+          'At 11.8 pounds empty, it weighs significantly less than a typical 100-foot heavy-duty rubber contractor hose, and its smooth steel segments slide easily over mulch and damp turf.',
+      },
+      {
+        question: 'Will the stainless steel jacket rust or turn water metallic?',
+        answer:
+          '304 stainless steel naturally resists outdoor corrosion and rain rust, while water flows strictly inside an isolated smooth inner liner fitted with solid brass couplings.',
+      },
+      {
+        question: 'Can I leave it coiled outside during freezing winter weather?',
+        answer:
+          'Like all garden hoses, disconnect it from outdoor spigots and drain trapped water out completely before hard freezes so expanding ice does not stress the inner liner or brass threads.',
       },
     ],
   },

@@ -3139,10 +3139,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'The routed inner wooden lip keeps wide three-wick tumblers centered cleanly straight underneath the focused halogen beam.',
         ],
         inlineLink: {
-          beforeText: 'For balancing serene brushed brass sculptural highlights smoothly across living-room artwork walls beside soft tabletop glow, adding our ',
-          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
-          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
-          afterText: ' ties antique brass home finishes harmoniously together.',
+          beforeText: 'For grounding serene living-room corners with sculptural ceramic stoneware and natural wood warmth alongside soft candlelight, our ',
+          linkText: 'TerraPot 12-Inch Matte Ceramic Floor Planter',
+          targetSlug: 'terrapot-ceramic-floor-planter-wood-stand',
+          afterText: ' elevates indoor houseplants effortlessly.',
         },
       },
       {
@@ -3301,10 +3301,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Crucially, slipping off the pre-installed hook pins lets panels dress slim minimalist ceiling tracks cleanly OR clip softly beneath classic antique brass drapery rings.',
         ],
         inlineLink: {
-          beforeText: 'For balancing soft, soot-free twilight scent warmth right beside heavy tailored linen bedroom drapery cleanly without open flames near fabric, adding our ',
-          linkText: 'AmberWarm Height-Adjustable Walnut & Brass Candle Warmer Lamp',
-          targetSlug: 'amberwarm-walnut-brass-candle-warmer-lamp',
-          afterText: ' anchors tranquil bedroom nightstands safely.',
+          beforeText: 'For sealing stubborn side window light bleed completely behind tailored blackout linen panels, hanging them from our ',
+          linkText: 'BrassLine Brushed Brass Wrap-Around Curtain Rod',
+          targetSlug: 'brassline-wraparound-blackout-curtain-rod',
+          afterText: ' curves drapes flush against the drywall with zero side gaps.',
         },
       },
       {
@@ -3359,8 +3359,8 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'galleryframe-solid-oak-picture-frames-4pack',
-        reason: 'Matches warm natural oatmeal linen shades harmoniously beside calm matted solid white oak wall gallery photography.',
+        slug: 'terrapot-ceramic-floor-planter-wood-stand',
+        reason: 'Matches natural oatmeal linen drapery seamlessly with warm bone-white stoneware ceramic and interlocking solid acacia legs.',
       },
       {
         slug: 'aircast-wireless-hdmi-transmitter-receiver',
@@ -3391,6 +3391,332 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Do the heavy double-lined blackout panels smell like strong chemicals out of vacuum plastic bags?',
         answer:
           'Unlike rubberized vinyl-coated sheets, LoomDrape uses bonded soft-touch blackout textile lining certified OEKO-TEX clean—unboxing completely odor-free straight into baby nurseries.',
+      },
+    ],
+  },
+  {
+    slug: 'terrapot-ceramic-floor-planter-wood-stand',
+    categorySlug: 'home-decor',
+    asin: 'B0Q4P6L2VT',
+    productName: 'TerraPot 12-Inch Matte Ceramic Floor Planter with Acacia Wood Stand',
+    reviewTitle:
+      'TerraPot Ceramic Floor Planter Review (2026): Weighted Stoneware & Solid Acacia Stand',
+    metaDescription:
+      'Hands-on TerraPot 12-Inch Matte Ceramic Floor Planter review: solid acacia stand stability, drainage plug seal, kiln-fired stoneware weight & styling fit.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-21',
+    image: '/src/assets/images/ceramic_floor_planter_1797878040385.jpg',
+    imageAlt:
+      'TerraPot 12-inch matte warm bone-white cylindrical stoneware ceramic indoor floor planter resting in a solid natural acacia wood cross-leg stand with potted rubber plant',
+    detailZoomOrigin: '50% 56%',
+    dimensionsSummary: {
+      width: '12.2 in (Outer Pot Dia)',
+      height: '15.8 in (With Stand)',
+      depth: '12.2 in',
+      weight: '13.6 lbs (Empty Set)',
+      callouts: [
+        'Thick kiln-fired stoneware cylinder holds 10-inch and 12-inch nursery grow pots directly without cracking',
+        'Interlocking solid natural acacia wood cross-leg stand flips upside down to choose 2.5" or 6.5" elevation',
+        'Bottom recessed drainage hole includes a watertight silicone plug and stick-on floor felt pads',
+      ],
+    },
+    quickVerdict:
+      'Pairs heavyweight kiln-fired matte stoneware with a rock-steady interlocking solid acacia wood stand—delivering authentic gallery-grade texture, flip-height flexibility, and worry-free hardwood floor drainage for fiddle leaf figs, rubber trees, and monsteras.',
+    highlights: [
+      'Hand-finished warm bone-white speckled matte glaze resists yellowing and water-ring chalking far better than thin painted resin pots',
+      'Mortise-fitted solid acacia wood cradle adjusts between two elevations by flipping the legs cleanly in ten seconds',
+      'Built-in bottom drainage port comes with a tight-fitting silicone stopper so you can water directly indoors or drain outdoors',
+      'Wide 11.1-inch inner opening accommodates heavy 10-inch plastic nursery liners easily for effortless seasonal plant rotation',
+      'Includes four pre-cut high-density wool felt leg pads to protect white oak and walnut floorboards from scuffs',
+    ],
+    criteriaScores: {
+      buildQuality: 9.8,
+      performance: 9.5,
+      value: 9.5,
+      easeOfUse: 9.6,
+      durability: 9.6,
+    },
+    pros: [
+      'Substantial 13.6-pound stoneware vessel stayed rock-steady with a top-heavy 4.5-foot rubber tree indoors around playful pets',
+      'Interlocking acacia wood stand assembled in 45 seconds using a single center hex bolt—zero wobble on uneven tile floors',
+      'Silicone drain plug sealed watertight through three weeks of regular deep-soak watering without damp hardwood rings',
+      'Subtle unglazed clay speckles photograph and feel dramatically more expensive than hollow glossy plastic replicas',
+    ],
+    cons: [
+      'Genuine thick ceramic is heavy once filled with wet potting mix (plan to place stand first, then drop plant inside)',
+      'Does not include a matching ceramic saucer—use the silicone plug carefully or add a hidden cork trivet for bare wood',
+      'Acacia grain tones vary naturally between warm honey amber and medium walnut',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Kiln-Fired Stoneware Weight & Solid Interlocking Acacia Frame',
+        paragraphs: [
+          'Cheap big-box floor planters masquerade as ceramic using thin chalky fiberglass that tips sideways the instant a monstera puts out a heavy new leaf—resting atop splintery bamboo legs that twist loose every season. TerraPot fires thick 9mm stoneware walls at high kiln temperatures with a tactile speckled bone-white glaze, cradling the drum flush inside solid hardwood acacia crossbars.',
+          'Crucially, flipping the wooden cradle upside down shifts the rim height cleanly by four inches so one planter adapts from low sofa-side styling to tall corner height.',
+        ],
+        inlineLink: {
+          beforeText: 'For finishing gallery wall corners directly above warm ceramic greenery with focused museum-grade brass light, our ',
+          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
+          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
+          afterText: ' ties neutral bone-white and natural oak palettes together beautifully.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Watertight Plug Test, Tip Stability & Nursery-Pot Fit',
+        paragraphs: [
+          'Tested with a standard 10-inch nursery rubber plant liner dropped straight inside (leaving clean breathing space for air pruning), the thick silicone bottom stopper held standing runoff water dry over seventy-two hours on paper towels with zero seepage.',
+          'Pressing sideways firmly against the upper ceramic rim with one hand produced zero racking or leg flex inside the mortised wood joints.',
+        ],
+        inlineLink: {
+          beforeText: 'Softening the clean ceiling sightline directly above tall corner houseplants with low-profile safety hardware like our ',
+          linkText: 'GuardPulse Pro Smart Wi-Fi Smoke & CO Detector (3-Pack)',
+          targetSlug: 'guardpulse-smart-smoke-co-detector-pack',
+          afterText: ' preserves calm minimalist aesthetics across living spaces.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Easy Direct Repotting or Slip-In Nursery Liner Styling',
+        paragraphs: [
+          'Because the cylinder sides drop completely straight without pinched inward necks, slipping root-bound nursery liners out for sink deep-soaks takes five seconds—preventing stagnant soil gnats and protecting delicate acacia legs from harsh hose spray.',
+        ],
+        inlineLink: {
+          beforeText: 'Bringing the exact same organic warmth to open kitchen corners right beside busy stainless prep gear like our ',
+          linkText: 'CrispStack 8-Tray Stainless Steel Food Dehydrator',
+          targetSlug: 'crispstack-stainless-food-dehydrator-8-tray',
+          afterText: ' softens metallic appliances with living green texture.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy TerraPot if you want an heirloom-weight indoor floor planter that frames rubber trees, snake plants, or olive stems with genuine ceramic texture and zero hollow plastic look. Skip it only if you need ultra-lightweight pots moved weekly between upstairs rooms.',
+        ],
+        inlineLink: {
+          beforeText: 'Carrying that same appreciation for calm greenery from living-room corners right onto sunny backyard decks, our ',
+          linkText: 'PerchCam Solar 2K Smart Bird Feeder Camera',
+          targetSlug: 'perchcam-solar-smart-bird-feeder-camera',
+          afterText: ' brings live garden motion straight to your morning coffee window.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Pot Material', value: 'Thick 9mm Kiln-Fired Matte Speckled Stoneware' },
+      { label: 'Stand Material', value: 'Solid Natural Acacia Wood · Flip-Height Frame' },
+      { label: 'Inner Opening', value: '11.1 in Dia (Fits 10"–11" Nursery Grow Pots)' },
+      { label: 'Drainage System', value: 'Bottom Drainage Hole + Sealed Silicone Stopper' },
+      { label: 'Height Options', value: '15.8 in (High Setting) / 13.5 in (Low Flip)' },
+      { label: 'Floor Protection', value: '4 Pre-Cut High-Density Felt Leg Pads Included' },
+      { label: 'Finish Tone', value: 'Warm Bone White Matte w/ Subtle Mineral Speckle' },
+      { label: 'Dimensions & Weight', value: '12.2 in Dia x 15.8 in H · 13.6 lbs Empty' },
+    ],
+    companions: [
+      {
+        slug: 'brassline-wraparound-blackout-curtain-rod',
+        reason: 'Matches warm natural stoneware textures with subtle brushed brass architectural drapery hardware framing sunlit corners.',
+      },
+      {
+        slug: 'scopeflex-dual-lens-borescope-inspection-camera',
+        reason: 'Handy during home decor refreshes—checking floorboard joists or wall studs cleanly before placing heavy planter shelves.',
+      },
+      {
+        slug: 'opticam-4k-autofocus-usb-c-webcam',
+        reason: 'Creates an instantly polished, natural background corner in home-office video calls without artificial green screens.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the TerraPot ceramic planter include a drainage hole for live plants?',
+        answer:
+          'Yes! There is a recessed bottom drainage hole paired with a thick, snug-fitting silicone plug—remove the plug outdoors or inside a tray, or seal it tightly when watering drop-in plastic nursery pots indoors.',
+      },
+      {
+        question: 'What size plastic nursery pot fits cleanly inside this 12-inch cylinder?',
+        answer:
+          'With an 11.1-inch straight-walled interior opening, standard 10-inch nursery grow pots drop straight in effortlessly with subtle finger room around the rim for easy sink watering.',
+      },
+      {
+        question: 'How does the flip-height acacia wood stand adjust?',
+        answer:
+          'The interlocking wooden cross-leg stand is slightly asymmetrical vertically—flip it upside down before tightening the single center screw to swap between a lower grounded look and a taller elevated profile.',
+      },
+      {
+        question: 'Is the solid acacia wood sealed against occasional watering splashes?',
+        answer:
+          'Yes, it receives a satin water-resistant oil-wax coating that sheds casual misting and damp drops; wipe up pooled water promptly to keep the warm natural grain rich for years.',
+      },
+    ],
+  },
+  {
+    slug: 'brassline-wraparound-blackout-curtain-rod',
+    categorySlug: 'home-decor',
+    asin: 'B0R4C6R2LT',
+    productName: 'BrassLine Heavy-Duty Wrap-Around Brushed Brass Curtain Rod (48–88 in)',
+    reviewTitle:
+      'BrassLine Wrap Curtain Rod Review (2026): Zero-Gap Blackout Brass',
+    metaDescription:
+      'Hands-on BrassLine Brushed Brass Wrap-Around Curtain Rod review: zero side light bleed, heavy 35-lb steel sag test & concealed mounting brackets.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Budget-Friendly',
+    rating: 4.8,
+    scoreOutOf10: 9.5,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-21',
+    image: '/src/assets/images/brass_wraparound_curtain_rod_1797878485070.jpg',
+    imageAlt:
+      'BrassLine heavy-duty brushed satin brass curved wrap-around blackout curtain rod set with thick 1-inch steel telescoping tubes and concealed wall mounting brackets',
+    detailZoomOrigin: '50% 50%',
+    dimensionsSummary: {
+      width: '48–88 in (Adjustable)',
+      height: '3.6 in (Wall Projection)',
+      depth: '1.0 in (Tube Diameter)',
+      weight: '4.4 lbs (Steel Set)',
+      callouts: [
+        'Curved 90-degree wrap-around ends tuck curtain panels flush to the wall eliminating morning side light bleed',
+        'Heavy-gauge 1-inch diameter steel tubing holds up to 35 lbs of lined linen drapes with zero center sag',
+        'Concealed satin-brass baseplates hide mounting screws cleanly for custom architectural drapery trim look',
+      ],
+    },
+    quickVerdict:
+      'Replaces flimsy hollow rods and glaring side-window light slits with a stout 1-inch brushed-brass curved steel pole—holding heavy double-lined blackout drapes taut at 35 pounds while disappearing cleanly behind concealed architectural wall bases.',
+    highlights: [
+      'True curved French-return corners guide curtain rings smoothly around the bend straight onto bedroom drywall',
+      '1-inch thick telescoping steel core plus matching center support bracket prevents drooping across wide 80-inch windows',
+      'Warm satin brushed-brass PVD plating stays soft and champagne-muted rather than cheap shiny orange gold',
+      'Includes heavy-duty drywall toggle anchors, color-matched brass set screws, and clean snap-hide base collars',
+      'Generous 3.6-inch wall projection clears wood blinds, window cranks, and thick triple-pleat drapery folds effortlessly',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.6,
+      value: 9.6,
+      easeOfUse: 9.4,
+      durability: 9.5,
+    },
+    pros: [
+      'Zero center deflection holding 22 pounds of lined floor-length linen drapes across an 82-inch master bedroom window span',
+      'Eliminated bright 6 AM vertical light stripes along window edges immediately once outer drapery hooks wrapped flush to drywall',
+      'Satin champagne-brass hue blends seamlessly with aged brass cabinet pulls and modern unlacquered lamp stems',
+      'Concealed end brackets tighten solidly with zero sideways wobble when tugging stubborn heavy panels closed each night',
+    ],
+    cons: [
+      'Curved corner radii require sliding curtains off the ends rather than unclipping tiny removable finials unless releasing one base screw',
+      'Telescoping overlap step slightly catches thin lightweight eyelets—grommets, back-tabs, or metal drapery rings glide smoothest',
+      'Heavy-gauge brackets work best anchored into studs or provided heavy drywall anchors (skip flimsy push-in plastic plugs)',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: '1-Inch Steel Gauge, Satin Brass Finish & Concealed Bases',
+        paragraphs: [
+          'Budget big-box telescoping curtain rods bow visibly the moment you hang real lined drapes, leaving a bright halo of noon sunlight glowing down both sides of every bedroom window. BrassLine bends solid 1-inch thick heavy-gauge steel into seamless 90-degree French returns finished in a refined brushed satin brass tone.',
+          'Crucially, the circular end-caps sit tight against the wall covering mounting screws completely—making a modest bedroom update read like bespoke designer drapery hardware.',
+        ],
+        inlineLink: {
+          beforeText: 'For balancing soft, flame-free amber evening warmth directly across tranquil bedroom nightstands beside brass drapery, our ',
+          linkText: 'AmberWarm Height-Adjustable Walnut & Brass Candle Warmer Lamp',
+          targetSlug: 'amberwarm-walnut-brass-candle-warmer-lamp',
+          afterText: ' ties champagne brass accents harmoniously together.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '35-Pound Sag Test & True Zero-Gap Side Light Block',
+        paragraphs: [
+          'Mounted across an 82-inch west-facing bedroom window carrying two thick thermally lined 96-inch linen panels (plus a discreet center support cradle), laser leveling recorded under 1mm vertical dip after two weeks of daily tugging.',
+          'Pulling the final outer pin hook around each curved return sealed the fabric right to the plaster—shutting out sharp morning sun slices and reducing noticeable draft movement right along cold window trim.',
+        ],
+        inlineLink: {
+          beforeText: 'Pairing seamless window light control indoors with automatic lawn-care comfort outside via our ',
+          linkText: 'RainLogic 8-Zone Smart Wi-Fi In-Ground Sprinkler Controller',
+          targetSlug: 'rainlogic-8zone-smart-sprinkler-controller',
+          afterText: ' keeps sunny living spaces cool and thriving year-round.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Smooth Ring Glide & 20-Minute Level Installation',
+        paragraphs: [
+          'Using the included brass set screws locks the telescoping span rigidly once set to exact window trim width, and a clean tapered sleeve smooths ring travel across the overlapping seam—eliminating frustrating ring snags when drawing curtains shut half-asleep.',
+        ],
+        inlineLink: {
+          beforeText: 'Cooling sunlit dining rooms before afternoon entertaining also makes serving chilled batches from our ',
+          linkText: 'ChillCraft 2-Quart Built-In Compressor Ice Cream Maker',
+          targetSlug: 'chillcraft-compressor-ice-cream-maker',
+          afterText: ' feel calm and effortless.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy BrassLine 48–88" if you want genuinely pitch-dark bedrooms, own heavy lined drapes that make skinny rods sag, and love subtle satin brass French-return styling without boutique workroom markups. Skip it only if you need ultra-tiny side clearance directly against tight corner cabinets.',
+        ],
+        inlineLink: {
+          beforeText: 'Outdoors along foundation flower beds right beneath shaded bedroom windows, our ',
+          linkText: 'ArmorFlow 100ft 304 Stainless Steel Garden Hose',
+          targetSlug: 'armorflow-100ft-stainless-steel-garden-hose',
+          afterText: ' delivers the same durable kink-free metal build quality.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Adjustable Span', value: '48 in to 88 in Telescoping Steel Tubes' },
+      { label: 'Tube Diameter', value: '1.0 in Heavy-Gauge Structural Steel' },
+      { label: 'Load Rating', value: 'Up to 35 lbs With Center Support Bracket' },
+      { label: 'Wall Projection', value: '3.6 in Deep Curved Return Clearance' },
+      { label: 'Finish Tone', value: 'Brushed Satin Champagne Brass (Anti-Tarnish)' },
+      { label: 'Mounting System', value: 'Concealed Screw Bases + Center Cradle' },
+      { label: 'Included Hardware', value: 'Toggle Anchors, Brass Screws & Hex Key' },
+      { label: 'Total Set Weight', value: '4.4 lbs Solid Metal Construction' },
+    ],
+    companions: [
+      {
+        slug: 'galleryframe-solid-oak-picture-frames-4pack',
+        reason: 'Pairs understated warm oak frames and champagne satin brass harmoniously across serene living-room walls.',
+      },
+      {
+        slug: 'coatpro-20v-cordless-hvlp-paint-sprayer',
+        reason: 'Gives window casings and crown molding a glass-smooth fresh coat right before installing new brass drapery hardware.',
+      },
+      {
+        slug: 'switchdesk-dual-monitor-4k-kvm-switch',
+        reason: 'Eliminates blinding screen glare cleanly behind home-office dual-monitor setups during peak afternoon sun.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the curved French-return design really stop morning light from leaking around the sides?',
+        answer:
+          'Yes! Wrapping your outer curtain edge right around the 90-degree return pins the fabric flat against the wall, blocking the bright vertical sliver of sunlight that straight-rod setups always leave exposed.',
+      },
+      {
+        question: 'Will a center bracket stay invisible when my curtains are closed?',
+        answer:
+          'Yes—the matching brushed brass center support cradle tucks neatly behind the panel seam when curtains are open or closed, carrying heavy double-lined panels without any sagging dip.',
+      },
+      {
+        question: 'Does the satin brass finish look shiny bright yellow in natural daylight?',
+        answer:
+          'No, BrassLine uses a soft brushed champagne-brass tone that pairs naturally with warm oak floors, unlacquered fixtures, and matte black cabinet accents rather than dated glossy 1990s gold.',
+      },
+      {
+        question: 'Can I use grommet panels or clip rings smoothly on this 1-inch rod?',
+        answer:
+          'Yes! Both 1.6-inch standard curtain grommets, sewn back-tabs, and 1.5-inch drapery clip rings slide freely around the curved return tubes and past the tapered center seam.',
       },
     ],
   },

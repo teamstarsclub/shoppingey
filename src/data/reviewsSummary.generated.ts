@@ -1329,6 +1329,108 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
     "searchTokens": "shoppingey top pick mid-range b0p1w4n7kt onboard manual pull-ring clutch pin pops loose smoothly so homeowners can still twist the brass lever by hand during dead-power maintenance ip66 gasketed motor housing shrugs off damp basement crawlspace condensation, utility closet splashes, and mechanical water-heater drips local matter automation closed the water supply in under six seconds after wetting a laundry-room smart leak sensor even with cloud internet unplugged built-in 24-hour lifepo4 reserve cell finished scheduled shutoff commands reliably even when main basement breaker circuits tripped outage battery backup built-in lifepo4 cell (24-hr emergency close reserve) manual override bottom quick-pull clutch ring + top open/close button enclosure rating ip66 waterproof sealed chassis (-4°f to 140°f) dimensions & weight 4.8 w x 3.6 d x 5.1 h in · 2.15 lbs installed"
   },
   {
+    "slug": "guardpulse-smart-smoke-co-detector-pack",
+    "categorySlug": "home-tech",
+    "asin": "B0Q1S4M8KT",
+    "productName": "GuardPulse Pro Smart Wi-Fi Smoke & Carbon Monoxide Detector (3-Pack)",
+    "reviewTitle": "GuardPulse Smart Smoke & CO Review (2026): 10-Year Sealed Wi-Fi Interconnect",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Marcus Halvorsen",
+      "role": "Senior Home Tech Editor"
+    },
+    "lastUpdated": "2026-12-21",
+    "image": "/src/assets/images/smart_smoke_co_detector_1797878040453.jpg",
+    "imageAlt": "GuardPulse Pro set of three slim matte white round smart Wi-Fi smoke and carbon monoxide detectors with brushed aluminum trim rings and soft green status LEDs",
+    "quickVerdict": "Replaces aging chirp-prone ceiling alarms with three slim, whisper-quiet smart detectors that interconnect wirelessly across every floor, send instant room-named phone alerts, and run a full decade on sealed lithium cells without monthly monitoring fees.",
+    "highlights": [
+      "Split-spectrum photoelectric smoke chamber distinguishes fast-flaming combustion from harmless shower steam and burnt toast",
+      "Electrochemical carbon monoxide sensor continuously samples ppm spikes down to 30 ppm with pre-alarm app notifications",
+      "Direct 868/915MHz mesh interconnect links basement, hallway, and bedroom alarms together with zero router dependency"
+    ],
+    "pros": [
+      "Wireless interconnect sounded all three hallway, kitchen-adjacent, and basement units within 1.4 seconds during simulated aerosol smoke testing",
+      "Zero nuisance trips across thirty days of high-heat wok searing, baking, and steamy hallway bathroom showers"
+    ],
+    "cons": [
+      "Sealed 10-year lithium design means entire detector units replace at end of decade rather than swapping AA cells",
+      "Hardwired ceiling AC retrofit requires pairing with a separate junction-box adapter plate if you want to retire existing 120V leads"
+    ],
+    "specs": [
+      {
+        "label": "Sensors",
+        "value": "Split-Spectrum Photoelectric Smoke + Electrochemical CO"
+      },
+      {
+        "label": "Battery Life",
+        "value": "10-Year Sealed Lithium Cell (Zero Replacements)"
+      },
+      {
+        "label": "Interconnect",
+        "value": "Sub-GHz Wireless RF Mesh (Up to 24 Units) + Wi-Fi"
+      },
+      {
+        "label": "Siren & Voice",
+        "value": "85 dB @ 10 ft + Named Room Voice Callouts"
+      }
+    ],
+    "searchTokens": "shoppingey top pick mid-range b0q1s4m8kt nighttime-dimmed green status ring stays barely visible over master beds while ramping up bright red emergency strobes during hazards snap-lock anodized aluminum mounting plate retrofits cleanly over standard ceiling drywall anchors in under three minutes per unit clear human voice callout names the exact room and hazard type alongside 85 db tone alerts so sleeping families react faster no subscription required for instant push notifications, weekly automated sensor self-checks, or hush silencing from your phone smart support 2.4ghz wi-fi · matter · app hush & weekly self-test certification ul 217 & ul 2034 compliant · end-of-life warning pack quantity 3 pre-paired detectors + drywall anchor kits dimensions & weight 5.1 in dia x 1.5 in h · 0.58 lbs each"
+  },
+  {
+    "slug": "rainlogic-8zone-smart-sprinkler-controller",
+    "categorySlug": "home-tech",
+    "asin": "B0R1I4C8KT",
+    "productName": "RainLogic 8-Zone Smart Wi-Fi In-Ground Sprinkler Controller",
+    "reviewTitle": "RainLogic 8-Zone Sprinkler Review (2026): Weather-Skip & Easy Wiring",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Marcus Halvorsen",
+      "role": "Senior Home Tech Editor"
+    },
+    "lastUpdated": "2026-12-21",
+    "image": "/src/assets/images/smart_sprinkler_controller_1797878483766.jpg",
+    "imageAlt": "RainLogic matte white and brushed aluminum 8-zone smart Wi-Fi in-ground sprinkler controller mounted cleanly with magnetic cover lifted revealing labeled quick-push terminals",
+    "quickVerdict": "Turns dated dial-wheel garage timers into a hands-off, water-saving irrigation hub—combining snap-in tool-free terminals, accurate local rainfall skips, and crisp multi-zone scheduling with zero required monthly subscription.",
+    "highlights": [
+      "Pull-tab spring-lever wire terminals lock 18-gauge solid irrigation leads cleanly without juggling tiny brass screws",
+      "Hyper-local station blending checks rain radar, wind speed, soil type, and sun exposure to fine-tune each zone automatically",
+      "Instant Quick-Run app mode fires individual valves from the lawn edge during head adjustments or winter blowouts"
+    ],
+    "pros": [
+      "Retrofitted an aging 6-zone Rain Bird garage wall box in twelve minutes flat using just a screwdriver for wall anchors",
+      "Skipped three scheduled morning runs automatically right before sudden afternoon thunderstorms, keeping turf firm instead of soggy"
+    ],
+    "cons": [
+      "Requires 2.4GHz Wi-Fi signal reaching your garage or utility wall (check reception before hard-mounting inside detached sheds)",
+      "Indoor-rated chassis needs a separate weatherproof lockable outdoor enclosure if mounted outside in direct rain"
+    ],
+    "specs": [
+      {
+        "label": "Zone Capacity",
+        "value": "8 Independent Zones + Master Valve / Pump Relay"
+      },
+      {
+        "label": "Wire Terminals",
+        "value": "Tool-Free Spring-Lever Color-Coded Push Clips"
+      },
+      {
+        "label": "Power Input",
+        "value": "24VAC Included Wall Transformer (60Hz)"
+      },
+      {
+        "label": "Smart Connectivity",
+        "value": "2.4GHz Wi-Fi · Apple Home, Alexa, Google Home"
+      }
+    ],
+    "searchTokens": "shoppingey top pick mid-range b0r1i4c8kt magnetic matte white faceplate hides exposed garage wiring behind a flush minimalist architectural shell non-volatile schedule memory preserves custom watering calendars smoothly across brief utility outages per-zone soil and nozzle profiles cycled sloped clay beds into soak-and-cycle pulses preventing wasteful curb runoff zero subscription fee required for weather skips, seasonal duration shifts, or instant mobile zone notifications weather controls rain, wind, freeze & saturation skip (no fee) sensor ports 2 wired rain / flow sensor inputs mounting location indoor wall mount (outdoor box available sep.) dimensions & weight 9.1 w x 5.5 h x 1.6 d in · 1.45 lbs"
+  },
+  {
     "slug": "soundpulse-dolby-atmos-soundbar-subwoofer",
     "categorySlug": "home-electronics",
     "asin": "B09SL7KP4M",
@@ -2451,6 +2553,108 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
     "searchTokens": "editor tested mid-range b0p2h8v3kr supports full extended dual-monitor desktop spaces alongside mirror presentation mode for crisp spreadsheets and cinema cnc anodized charcoal aluminum shells vent converter heat safely without cheap whistling cooling fans audible near couches direct hdcp-compliant handshake streamed encrypted netflix and prime video tabs reliably without dark blocked drm screens fold-flat dual antennas drop pocket-tiny inside travel presentation pouches beside conference usb-c hubs drm compliance full hdcp 1.4 support (netflix, prime video, disney+) power requirement 5v/1a usb-c (twin braided cords included in kit) display modes mirror screen or extended dual-display desktop + one-tap privacy mute module weight & size 2.9 dia x 0.85 h in · 0.28 lbs total matched pair"
   },
   {
+    "slug": "opticam-4k-autofocus-usb-c-webcam",
+    "categorySlug": "home-electronics",
+    "asin": "B0Q2W7K4NP",
+    "productName": "OptiCam 4K HDR Auto-Framing USB-C Webcam with Privacy Cover",
+    "reviewTitle": "OptiCam 4K HDR USB-C Webcam Review (2026): AI Auto-Framing & True-Tone Low Light",
+    "editorialBadge": "Best Value",
+    "priceTier": "Mid-Range",
+    "rating": 4.8,
+    "scoreOutOf10": 9.5,
+    "author": {
+      "name": "Elena Vance",
+      "role": "Senior Home Tech Editor"
+    },
+    "lastUpdated": "2026-12-21",
+    "image": "/src/assets/images/usb_c_4k_webcam_1797878041167.jpg",
+    "imageAlt": "OptiCam space-gray anodized aluminum 4K HDR USB-C webcam on brushed steel monitor clip mount with amber lens ring and sliding privacy shutter",
+    "quickVerdict": "Brings genuinely mirrorless-grade sharpness, fast phase-detect autofocus, and glare-tolerant HDR backlighting to a single plug-and-play USB-C monitor webcam—built inside an all-aluminum body with a tactile mechanical privacy shutter.",
+    "highlights": [
+      "Large 1/1.8-inch back-illuminated 4K sensor preserves shadow texture during dim evening Zoom and Teams meetings without grainy ISO noise",
+      "Hardware HDR balanced bright window glare cleanly behind desks so faces stay properly exposed instead of washing into silhouettes",
+      "Optional AI auto-framing pans smoothly as presenters stand or pace—zero jerky digital cropping jumps"
+    ],
+    "pros": [
+      "Delivered crisp natural skin tones and instant 0.3s autofocus lock switching from close-up product demos back to speaker framing",
+      "Anodized aluminum shell stayed barely lukewarm after four continuous hours of 4K OBS capture with zero frame drops"
+    ],
+    "cons": [
+      "4K at 30fps is silky sharp, though competitive esports streamers wanting 4K at 60fps must step up to HDMI capture cameras",
+      "Included braided USB-C cable is fixed at 5 feet (long standing-desk arm runs may benefit from a quality USB 3.2 extension)"
+    ],
+    "specs": [
+      {
+        "label": "Image Sensor",
+        "value": "1/1.8-Inch Back-Illuminated CMOS · 4K HDR"
+      },
+      {
+        "label": "Video Modes",
+        "value": "4K @ 30fps · 1440p @ 30/60fps · 1080p @ 60fps"
+      },
+      {
+        "label": "Autofocus & FOV",
+        "value": "Phase-Detect AF (0.3s) · 82° Wide / 68° Narrow"
+      },
+      {
+        "label": "Privacy Hardware",
+        "value": "Integrated Mechanical Sliding Lens Cover"
+      }
+    ],
+    "searchTokens": "best value mid-range b0q2w7k4np twin beam-forming mems microphones reject mechanical keyboard clacks and desk fan hum across 6-foot pickup cones weighted folding stainless monitor mount includes a standard 1/4-inch tripod thread underneath for studio desk booms integrated physical privacy shutter clicks solidly shut so you never second-guess software camera mute toggles plug-and-play uvc compatibility works natively on macos, windows 11, linux, and ipados without bloated background drivers microphones dual beam-forming noise-canceling mems connectivity usb-c 3.2 gen 1 (5ft braided cable + usb-a adapter) mounting weighted folding steel clip + 1/4\" tripod thread dimensions & weight 2.9 w x 1.9 d x 1.8 h in · 0.39 lbs"
+  },
+  {
+    "slug": "switchdesk-dual-monitor-4k-kvm-switch",
+    "categorySlug": "home-electronics",
+    "asin": "B0R2K7M4NP",
+    "productName": "SwitchDesk Dual-Monitor 4K60Hz DisplayPort & USB 3.0 KVM Switch",
+    "reviewTitle": "SwitchDesk 4K KVM Switch Review (2026): Dual-Monitor Mac/PC Switching",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Elena Vance",
+      "role": "Senior Home Tech Editor"
+    },
+    "lastUpdated": "2026-12-21",
+    "image": "/src/assets/images/dual_monitor_kvm_switch_1797878484515.jpg",
+    "imageAlt": "SwitchDesk matte charcoal anodized aluminum dual-monitor 4K60Hz DisplayPort and USB 3.0 KVM switch with amber indicator LEDs and wired aluminum desk remote puck",
+    "quickVerdict": "Finally tames dual-computer home-office desks—letting one wired desktop button flip twin crisp 4K 60Hz monitors and four USB 3.0 peripherals between work laptops and gaming PCs in under two seconds without scrambling open window layouts.",
+    "highlights": [
+      "Machined matte charcoal aluminum housing runs cool and stays heavy enough to stay flat under stiff braided DisplayPort cables",
+      "Hardware EDID emulation prevents macOS and Windows from violently dumping open browser tabs onto a single screen mid-switch",
+      "Dedicated 5-foot wired aluminum desktop remote button tucks the main cable box cleanly out of sight underneath desk trays"
+    ],
+    "pros": [
+      "Clean dual 4K 60Hz image clarity matched direct GPU connections with zero flicker, sparkle lines, or washed-out HDR colors",
+      "Window positions stayed intact across twenty back-to-back switches thanks to solid EDID monitor emulation"
+    ],
+    "cons": [
+      "DisplayPort-native inputs mean pure HDMI laptops need a quality HDMI-to-DisplayPort active adapter or USB-C-to-DP lead",
+      "MacBook users running twin extended screens must connect via two separate DP/Thunderbolt outputs (not single-cable MST)"
+    ],
+    "specs": [
+      {
+        "label": "Video Resolution",
+        "value": "Dual 4K @ 60Hz (DP 1.4 / 4:4:4 Uncompressed)"
+      },
+      {
+        "label": "EDID Emulation",
+        "value": "Built-In Window & Display Layout Memory"
+      },
+      {
+        "label": "Shared USB Ports",
+        "value": "4 x USB 3.0 Type-A (5Gbps High-Speed)"
+      },
+      {
+        "label": "Switching Options",
+        "value": "Front Panel Button + 5ft Wired Desk Remote Puck"
+      }
+    ],
+    "searchTokens": "shoppingey top pick mid-range b0r2k7m4np four front/rear usb 3.0 (5gbps) ports power mechanical keyboards, receivers, microphones, and 4k webcams simultaneously external 12v dc wall supply avoids flaky bus-powered disconnects during high-draw audio interface or ssd transfers tactile weighted desk puck hides the octopus of displayport leads completely behind monitor risers plug-and-play driverless support switched smoothly between a windows 11 tower and a docked macbook pro power supply external 12v/2a dc adapter included os compatibility windows 10/11, macos, linux (zero drivers) body material matte charcoal anodized aluminum chassis dimensions & weight 5.8 w x 2.9 d x 1.1 h in · 0.78 lbs"
+  },
+  {
     "slug": "brewcraft-precision-gooseneck-electric-kettle",
     "categorySlug": "home-kitchen",
     "asin": "B07T1CH2HH",
@@ -3520,6 +3724,108 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       }
     ],
     "searchTokens": "best value mid-range b0p3c5l9mt one-touch self-clean steam soak loosens sticky dried oatmeal or fruit jam grime smoothly in fifteen minutes whisper-quiet ~42 db operating hum runs calmly overnight on kitchen corners without buzzing beside open bedrooms high-torque auto-reversing blades backed up and chewed cleanly past stubborn tough avocado pits and corn cobs without jamming removable dark ceramic non-stick pail lifts effortlessly by its steel wire handle straight onto bottom dishwasher racks operating sound whisper quiet ~42 db avg (reverse anti-jam motor) scrap compatibility peels, coffee grounds, eggshells, bread & small scraps cleanup method dishwasher-safe inner pail + built-in steam soak cycle footprint & weight 10.6 dia x 13.2 h in · 11.4 lbs brushed cream chassis"
+  },
+  {
+    "slug": "crispstack-stainless-food-dehydrator-8-tray",
+    "categorySlug": "home-kitchen",
+    "asin": "B0Q3D9M5JR",
+    "productName": "CrispStack 8-Tray Stainless Steel Digital Food & Jerky Dehydrator",
+    "reviewTitle": "CrispStack 8-Tray Food Dehydrator Review (2026): Stainless Jerky & Fruit Evenness",
+    "editorialBadge": "Best Value",
+    "priceTier": "Mid-Range",
+    "rating": 4.8,
+    "scoreOutOf10": 9.5,
+    "author": {
+      "name": "Elena Vance",
+      "role": "Lead Kitchen & Culinary Editor"
+    },
+    "lastUpdated": "2026-12-21",
+    "image": "/src/assets/images/stainless_food_dehydrator_1797878041301.jpg",
+    "imageAlt": "CrispStack brushed stainless steel 8-tray digital countertop food and jerky dehydrator with hinged black tempered-glass door and top amber LED control panel",
+    "quickVerdict": "Replaces noisy stackable plastic dehydrators with a quiet, heavy-gauge 304 stainless horizontal-flow cabinet that dries eight full trays of beef jerky, apple rings, and herbs evenly overnight without rotating trays or imparting plastic odors.",
+    "highlights": [
+      "Food-grade 304 stainless exterior, interior liner, and 8 dishwasher-safe woven trays keep hot acidic tomatoes and marinades plastic-free",
+      "Rear-mounted horizontal fan holds front-to-back tray variance inside +/- 4°F during 10-hour jerky and mango runs",
+      "Tempered-glass front hinged door checks texture crispness visually without dumping cabin heat"
+    ],
+    "pros": [
+      "Zero tray rotation needed—flank steak strips on tray 1 and tray 8 reached identical leathery chewiness in 5 hours at 160°F",
+      "Stainless mesh racks slide straight into the dishwasher with zero warped spokes or lingering garlic-teriyaki smells"
+    ],
+    "cons": [
+      "17.1-inch depth benefits from generous countertop pullback so rear intake louvers keep 3 inches of breathing room",
+      "Fixed 1.1-inch shelf rails suit thin jerky and fruit slices cleanly (tall dog bones or thick blooms require pulling every other tray)"
+    ],
+    "specs": [
+      {
+        "label": "Capacity & Trays",
+        "value": "8 x 304 Stainless Steel Trays (11.8 x 11.4 in Each)"
+      },
+      {
+        "label": "Heating & Airflow",
+        "value": "800W Horizontal Rear Fan · Auto-Shutoff"
+      },
+      {
+        "label": "Temperature Range",
+        "value": "95°F to 165°F (5°F Digital Increments)"
+      },
+      {
+        "label": "Timer & Controls",
+        "value": "24-Hour Digital LED Timer · Top-Slanted Panel"
+      }
+    ],
+    "searchTokens": "best value mid-range b0q3d9m5jr whisper-quiet 46 db motor hum lets overnight runs operate comfortably in open-concept kitchens and apartments includes solid stainless drip tray, 2 fine-mesh herb screens, and 2 nonstick fruit-leather roll sheets top-slanted digital amber readout lets you tweak time and temp standing upright without bending to the floor solid hinged magnetic glass door seals heat snugly while offering instant visual progress checks operating noise 46 db @ 3 ft (overnight quiet) door & liner tempered glass hinged door + 304 stainless interior included extras drip tray, 2 fine herb screens & 2 fruit-roll sheets dimensions & weight 13.4 w x 17.1 d x 12.6 h in · 18.2 lbs"
+  },
+  {
+    "slug": "chillcraft-compressor-ice-cream-maker",
+    "categorySlug": "home-kitchen",
+    "asin": "B0R3G9J5QR",
+    "productName": "ChillCraft 2-Quart Built-In Compressor Ice Cream & Gelato Maker",
+    "reviewTitle": "ChillCraft Ice Cream Maker Review (2026): Built-In Compressor Gelato",
+    "editorialBadge": "Best Value",
+    "priceTier": "Premium",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Elena Vance",
+      "role": "Lead Kitchen & Culinary Editor"
+    },
+    "lastUpdated": "2026-12-21",
+    "image": "/src/assets/images/compressor_ice_cream_maker_1797878485251.jpg",
+    "imageAlt": "ChillCraft brushed stainless steel 2-quart built-in compressor countertop ice cream and gelato maker with clear top pouring lid and cool white digital timer readout",
+    "quickVerdict": "Ends the hassle of bulky freezer bowls forever—wrapping a real 180W compressor inside brushed stainless steel to churn dense vanilla bean gelato, tart sorbet, and back-to-back family batches on spontaneous notice with automatic Keep-Cool holding.",
+    "highlights": [
+      "Self-contained compressor cools down to -22°F internally so back-to-back two-flavor dinner party batches finish in one afternoon",
+      "Four clean preset modes handle Ice Cream, Dense Gelato, Fast Freeze Only, and Mix-Only custard cooling",
+      "Clear hinge-flip ingredient chute lets you rain chopped dark chocolate or toasted pecans inside mid-churn without lifting the lid"
+    ],
+    "pros": [
+      "Churned rich egg-yolk pistachio gelato from 40°F chilled custard to velvet scoopable firmness in 43 minutes flat with zero grainy ice crystals",
+      "Zero freezer real estate needed—stored neatly on a lower pantry shelf ready for spontaneous Saturday dessert cravings"
+    ],
+    "cons": [
+      "Substantial 26.8-pound compressor footprint earns a permanent appliance-garage spot rather than daily overhead-cabinet lifting",
+      "Allow machine to stand upright for 12 hours after delivery so compressor refrigerant settles properly before first batch"
+    ],
+    "specs": [
+      {
+        "label": "Capacity & Bowl",
+        "value": "2-Quart Removable 304 Stainless Steel Pail"
+      },
+      {
+        "label": "Cooling System",
+        "value": "180W Built-In Compressor (Down to -22°F)"
+      },
+      {
+        "label": "Pre-Freeze Required",
+        "value": "None — Ready Immediately Anytime"
+      },
+      {
+        "label": "Program Modes",
+        "value": "Ice Cream, Gelato, Freeze Only & Mix Only"
+      }
+    ],
+    "searchTokens": "best value premium b0r3g9j5qr heavy brushed 304 stainless steel outer housing wipes clean smoothly and resists kitchen smudge marks 60-minute post-churn keep-cool cycle pulses gently every 10 minutes preventing icy rim melt while clearing dinner plates removable stainless inner bowl and locking bail handle simplified scooping into lidded freezer pints cleanly quiet ~54 db compressor hum sounded far gentler than loud gear-grinding plastic countertop churners keep-cool hold automatic 60-minute post-churn chilling acoustic output ~54 db smooth compressor hum exterior finish brushed stainless steel + clear pour-in lid dimensions & weight 10.6 w x 16.5 d x 13.8 h in · 26.8 lbs"
   },
   {
     "slug": "oakridge-floating-walnut-wall-shelves-set",
@@ -4593,6 +4899,108 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
     "searchTokens": "shoppingey top pick mid-range b0p4d6k8ln weighted sewn corner hem pennies anchor thick tailored hems neatly crisp against drafts without puffy floating corners adjustable white pin-hooks slide up or down along stitched buckram tape so panels kiss floorboards down to the quarter-inch zero starchy chemical factory smell and zero loud metallic crinkling sounds whenever bedroom ceiling fans blew gently past windows generous double-turned bottom hems & metal corner weights kept oatmeal linen edges razor straight above wide-plank white oak floors hem detailing weighted sewn lead corners + wide double-fold bottom hem included hardware 2 tailored panels + 18 adjustable ratchet hooks (rod sep.) dimensions covered each panel 40 in finished pleated width (80 in pair span) care instructions cold gentle wash / steam press or dry clean hung"
   },
   {
+    "slug": "terrapot-ceramic-floor-planter-wood-stand",
+    "categorySlug": "home-decor",
+    "asin": "B0Q4P6L2VT",
+    "productName": "TerraPot 12-Inch Matte Ceramic Floor Planter with Acacia Wood Stand",
+    "reviewTitle": "TerraPot Ceramic Floor Planter Review (2026): Weighted Stoneware & Solid Acacia Stand",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Clara Lindqvist",
+      "role": "Home Decor & Lighting Editor"
+    },
+    "lastUpdated": "2026-12-21",
+    "image": "/src/assets/images/ceramic_floor_planter_1797878040385.jpg",
+    "imageAlt": "TerraPot 12-inch matte warm bone-white cylindrical stoneware ceramic indoor floor planter resting in a solid natural acacia wood cross-leg stand with potted rubber plant",
+    "quickVerdict": "Pairs heavyweight kiln-fired matte stoneware with a rock-steady interlocking solid acacia wood stand—delivering authentic gallery-grade texture, flip-height flexibility, and worry-free hardwood floor drainage for fiddle leaf figs, rubber trees, and monsteras.",
+    "highlights": [
+      "Hand-finished warm bone-white speckled matte glaze resists yellowing and water-ring chalking far better than thin painted resin pots",
+      "Mortise-fitted solid acacia wood cradle adjusts between two elevations by flipping the legs cleanly in ten seconds",
+      "Built-in bottom drainage port comes with a tight-fitting silicone stopper so you can water directly indoors or drain outdoors"
+    ],
+    "pros": [
+      "Substantial 13.6-pound stoneware vessel stayed rock-steady with a top-heavy 4.5-foot rubber tree indoors around playful pets",
+      "Interlocking acacia wood stand assembled in 45 seconds using a single center hex bolt—zero wobble on uneven tile floors"
+    ],
+    "cons": [
+      "Genuine thick ceramic is heavy once filled with wet potting mix (plan to place stand first, then drop plant inside)",
+      "Does not include a matching ceramic saucer—use the silicone plug carefully or add a hidden cork trivet for bare wood"
+    ],
+    "specs": [
+      {
+        "label": "Pot Material",
+        "value": "Thick 9mm Kiln-Fired Matte Speckled Stoneware"
+      },
+      {
+        "label": "Stand Material",
+        "value": "Solid Natural Acacia Wood · Flip-Height Frame"
+      },
+      {
+        "label": "Inner Opening",
+        "value": "11.1 in Dia (Fits 10\"–11\" Nursery Grow Pots)"
+      },
+      {
+        "label": "Drainage System",
+        "value": "Bottom Drainage Hole + Sealed Silicone Stopper"
+      }
+    ],
+    "searchTokens": "shoppingey top pick mid-range b0q4p6l2vt wide 11.1-inch inner opening accommodates heavy 10-inch plastic nursery liners easily for effortless seasonal plant rotation includes four pre-cut high-density wool felt leg pads to protect white oak and walnut floorboards from scuffs silicone drain plug sealed watertight through three weeks of regular deep-soak watering without damp hardwood rings subtle unglazed clay speckles photograph and feel dramatically more expensive than hollow glossy plastic replicas height options 15.8 in (high setting) / 13.5 in (low flip) floor protection 4 pre-cut high-density felt leg pads included finish tone warm bone white matte w/ subtle mineral speckle dimensions & weight 12.2 in dia x 15.8 in h · 13.6 lbs empty"
+  },
+  {
+    "slug": "brassline-wraparound-blackout-curtain-rod",
+    "categorySlug": "home-decor",
+    "asin": "B0R4C6R2LT",
+    "productName": "BrassLine Heavy-Duty Wrap-Around Brushed Brass Curtain Rod (48–88 in)",
+    "reviewTitle": "BrassLine Wrap Curtain Rod Review (2026): Zero-Gap Blackout Brass",
+    "editorialBadge": "Best Value",
+    "priceTier": "Budget-Friendly",
+    "rating": 4.8,
+    "scoreOutOf10": 9.5,
+    "author": {
+      "name": "Clara Lindqvist",
+      "role": "Home Decor & Lighting Editor"
+    },
+    "lastUpdated": "2026-12-21",
+    "image": "/src/assets/images/brass_wraparound_curtain_rod_1797878485070.jpg",
+    "imageAlt": "BrassLine heavy-duty brushed satin brass curved wrap-around blackout curtain rod set with thick 1-inch steel telescoping tubes and concealed wall mounting brackets",
+    "quickVerdict": "Replaces flimsy hollow rods and glaring side-window light slits with a stout 1-inch brushed-brass curved steel pole—holding heavy double-lined blackout drapes taut at 35 pounds while disappearing cleanly behind concealed architectural wall bases.",
+    "highlights": [
+      "True curved French-return corners guide curtain rings smoothly around the bend straight onto bedroom drywall",
+      "1-inch thick telescoping steel core plus matching center support bracket prevents drooping across wide 80-inch windows",
+      "Warm satin brushed-brass PVD plating stays soft and champagne-muted rather than cheap shiny orange gold"
+    ],
+    "pros": [
+      "Zero center deflection holding 22 pounds of lined floor-length linen drapes across an 82-inch master bedroom window span",
+      "Eliminated bright 6 AM vertical light stripes along window edges immediately once outer drapery hooks wrapped flush to drywall"
+    ],
+    "cons": [
+      "Curved corner radii require sliding curtains off the ends rather than unclipping tiny removable finials unless releasing one base screw",
+      "Telescoping overlap step slightly catches thin lightweight eyelets—grommets, back-tabs, or metal drapery rings glide smoothest"
+    ],
+    "specs": [
+      {
+        "label": "Adjustable Span",
+        "value": "48 in to 88 in Telescoping Steel Tubes"
+      },
+      {
+        "label": "Tube Diameter",
+        "value": "1.0 in Heavy-Gauge Structural Steel"
+      },
+      {
+        "label": "Load Rating",
+        "value": "Up to 35 lbs With Center Support Bracket"
+      },
+      {
+        "label": "Wall Projection",
+        "value": "3.6 in Deep Curved Return Clearance"
+      }
+    ],
+    "searchTokens": "best value budget-friendly b0r4c6r2lt includes heavy-duty drywall toggle anchors, color-matched brass set screws, and clean snap-hide base collars generous 3.6-inch wall projection clears wood blinds, window cranks, and thick triple-pleat drapery folds effortlessly satin champagne-brass hue blends seamlessly with aged brass cabinet pulls and modern unlacquered lamp stems concealed end brackets tighten solidly with zero sideways wobble when tugging stubborn heavy panels closed each night finish tone brushed satin champagne brass (anti-tarnish) mounting system concealed screw bases + center cradle included hardware toggle anchors, brass screws & hex key total set weight 4.4 lbs solid metal construction"
+  },
+  {
     "slug": "lasersight-digital-laser-distance-measure",
     "categorySlug": "tools",
     "asin": "B076C3TB8P",
@@ -5664,6 +6072,108 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
     "searchTokens": "shoppingey top pick premium b0p5t9r2ir dual visual + thermal fusion edge outline mode prints sharp cabinet/breaker labels cleanly atop raw heat colormaps for easy pdf reports captures instant hi/lo/center auto-tracking temperature targets (-4°f to 1,022°f) onto 32gb onboard storage via trigger pull standalone dedicated ips 3.2-inch gun avoided draining phone batteries or blocking calls while crawling cramped hot attics 6.6-foot drop rating + ip54 sealed silicone lens cover survived concrete shop knocks and sawdust cleanly onboard storage 32gb internal memory (~30,000+ jpg thermal audits) display & battery 3.2-in ips color screen · 11-hr usb-c li-ion pack drop & seal spec ip54 dust/splash resistant · 6.6-foot concrete drop rated size & weight 9.4 h x 3.6 w x 4.1 d in · 1.15 lbs rubberized frame"
   },
   {
+    "slug": "scopeflex-dual-lens-borescope-inspection-camera",
+    "categorySlug": "tools",
+    "asin": "B0Q5B8N3WR",
+    "productName": "ScopeFlex Dual-Lens 1080p Borescope Inspection Camera (16.5ft)",
+    "reviewTitle": "ScopeFlex Dual-Lens Borescope Review (2026): 1080p Pipe View & IP67 Semi-Rigid Probe",
+    "editorialBadge": "Best Value",
+    "priceTier": "Budget-Friendly",
+    "rating": 4.8,
+    "scoreOutOf10": 9.5,
+    "author": {
+      "name": "David Kowalski",
+      "role": "Workshop & Power Tools Editor"
+    },
+    "lastUpdated": "2026-12-21",
+    "image": "/src/assets/images/dual_lens_borescope_camera_1797878043031.jpg",
+    "imageAlt": "ScopeFlex rugged charcoal and amber handheld dual-lens 1080p borescope inspection camera with 4.3-inch IPS display and coiled IP67 steel probe cable",
+    "quickVerdict": "Replaces unreliable app-dependent snake cameras with a rugged, standalone 4.3-inch IPS inspection monitor featuring built-in front and 90-degree side lenses—saving hours hunting lost bolts, pipe clogs, HVAC leaks, and hidden wall studs.",
+    "highlights": [
+      "True dual-lens 8mm stainless probe captures straight-ahead drain clogs and perpendicular 90° pipe-wall cracks seamlessly",
+      "Zero Wi-Fi pairing headaches—flip power on and live 1080p color video lights up immediately inside 2 seconds",
+      "8 adjustable front ring LEDs + dedicated side fill LED prevent washed-out white glare off shiny copper or chrome pipes"
+    ],
+    "pros": [
+      "Crisp side-view lens read cylinder-wall crosshatching and corroded P-trap joints effortlessly without clipping flimsy plastic mirrors",
+      "Standalone 4.3-inch IPS screen stayed bright and sharp from angled crouch positions beneath cramped bathroom sinks"
+    ],
+    "cons": [
+      "Focus sweet spot shines brightest between 1.2 and 4 inches (distant empty attic rafters look softer than close pipe walls)",
+      "Monitor chassis is IP54 splash-resistant only—keep the handheld LCD dry while submerging the waterproof cable probe"
+    ],
+    "specs": [
+      {
+        "label": "Camera Lenses",
+        "value": "Dual Front + 90° Side 1080p CMOS · 8mm Stainless Tip"
+      },
+      {
+        "label": "Display Screen",
+        "value": "4.3-Inch Color IPS LCD (Standalone · Zero App)"
+      },
+      {
+        "label": "Cable Length",
+        "value": "16.5 ft Semi-Rigid Shape-Holding Cable"
+      },
+      {
+        "label": "Water Resistance",
+        "value": "IP67 Probe & Cable (Submersible) · IP54 Monitor"
+      }
+    ],
+    "searchTokens": "best value budget-friendly b0q5b8n3wr includes pre-installed 32gb microsd card recording time-stamped inspection clips & stills for plumbers or mechanics ip67 sealed probe tip submerges cleanly in standing sink p-traps, sump basins, and outdoor downspout drains semi-rigid 16.5ft snake pushed cleanly three bends deep around kitchen drains and dryer ducts without curling back on itself included magnetic retrieval hook, side claw grabber, and protective sleeve handled dropped socket recovery cleanly illumination 8 front ring leds + side lens fill (3 levels) storage & capture 32gb microsd included (jpg stills + video clips) battery & charge 2,600mah usb-c (4.5 hrs runtime) attachments magnetic retrieval tip, hook, hard zippered case"
+  },
+  {
+    "slug": "coatpro-20v-cordless-hvlp-paint-sprayer",
+    "categorySlug": "tools",
+    "asin": "B0R5P8S3WR",
+    "productName": "CoatPro 20V Brushless Cordless HVLP Paint Sprayer Kit",
+    "reviewTitle": "CoatPro HVLP Paint Sprayer Review (2026): Cordless Brass Atomization",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "David Kowalski",
+      "role": "Workshop & Power Tools Editor"
+    },
+    "lastUpdated": "2026-12-21",
+    "image": "/src/assets/images/cordless_hvlp_paint_sprayer_1797878487475.jpg",
+    "imageAlt": "CoatPro matte charcoal and amber 20V brushless cordless HVLP paint sprayer with translucent 1000ml canister, machined brass spray nozzles, and lithium battery pack",
+    "quickVerdict": "Turns tedious fence brushing and streaky roller cabinet makeovers into crisp cordless finishing—pairing machined brass tips, an ultra-smooth brushless turbine, and two 20V packs that spray a whole room of trim without dragging hoses or cords.",
+    "highlights": [
+      "Solid CNC-turned brass nozzle kit (1.0mm, 1.5mm, 2.0mm, 2.5mm) outlasts cheap soft plastic tips that widen and spit blotches",
+      "3-pattern rotating air cap flips smoothly between vertical fan, horizontal fan, and tight circular spindle spray",
+      "Rear flow-control brass thumbwheel dials paint output down for delicate stain coats or wide open for thirsty cedar fences"
+    ],
+    "pros": [
+      "Laid down smooth orange-peel-free satin cabinet enamel through the 1.5mm brass tip comparable to light shop airless rigs",
+      "Zero extension cords catching on fresh baseboards or wet deck boards across forty linear feet of cedar privacy fencing"
+    ],
+    "cons": [
+      "Thick unthinned interior latex requires thinning 10–15% with water (verify drip seconds using the included viscosity cup first)",
+      "Always mask adjacent floors and hardware thoroughly—HVLP turbines still create a light overspray mist indoors"
+    ],
+    "specs": [
+      {
+        "label": "Motor & Power",
+        "value": "20V Brushless HVLP Turbine · 2 x 4.0Ah Packs"
+      },
+      {
+        "label": "Included Nozzles",
+        "value": "4 Solid Brass Tips (1.0, 1.5, 2.0 & 2.5mm)"
+      },
+      {
+        "label": "Container Capacity",
+        "value": "1,000ml Translucent Canister w/ Markings"
+      },
+      {
+        "label": "Spray Patterns",
+        "value": "Horizontal, Vertical & Circular (Adjustable Cap)"
+      }
+    ],
+    "searchTokens": "shoppingey top pick mid-range b0r5p8s3wr translucent 1,000ml threaded canister displays exact remaining paint volume with engraved milliliter hash marks includes viscosity measurement cup, brass cleaning needle, bottle brush, and twin 20v 4.0ah lithium battery packs twin 4.0ah batteries sprayed roughly 2.2 gallons of thinned acrylic latex before swapping packs quick-release motor head locks cleanly so paint canister, pickup tube, and brass tip rinse in the utility sink inside five minutes max viscosity up to 100 din-s (includes test cup) cleanup method detachable wet end + brush & needle kit flow adjustment rear knurled brass volume control dial dimensions & weight 11.4 l x 4.6 w x 10.8 h in · 3.2 lbs empty"
+  },
+  {
     "slug": "terraprobe-4in1-digital-soil-moisture-meter",
     "categorySlug": "gardening-gadgets",
     "asin": "B0H1BLGRX1",
@@ -6733,5 +7243,107 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       }
     ],
     "searchTokens": "best value mid-range b0p6g3m8wd bundled tailored 600d ripstop black drop-in liner holds loose compost dirt & pea gravel cleanly inside open steel diamond mesh pull-pin corner posts drop off in seconds, transforming the enclosed wagon into a wide flatbed hauling full 40-lb topsoil pallets & logs quick-dump latch tripped smoothly under full load without pinching boots—tilting cleanly past 50 degrees to slide damp topsoil out powder-coated forest green baked finish resisted chip scratches cleanly moving jagged granite paver bricks dumping mechanism front quick-release latch + steep tip angle bed steering & handle 180° pivot axles + padded 2-in-1 pull / tractor hitch chassis finish baked rust-resistant forest green powder coating assembled weight 44.5 lbs heavy-gauge tubular frame & mesh"
+  },
+  {
+    "slug": "perchcam-solar-smart-bird-feeder-camera",
+    "categorySlug": "gardening-gadgets",
+    "asin": "B0Q6F2K9YM",
+    "productName": "PerchCam Solar 2K HD Smart Wi-Fi Bird Feeder with Metal Roof",
+    "reviewTitle": "PerchCam Solar Bird Feeder Review (2026): 2K HD Camera & Weatherproof Metal Roof",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Hannah Alvarez",
+      "role": "Outdoor & Smart Gardening Editor"
+    },
+    "lastUpdated": "2026-12-21",
+    "image": "/src/assets/images/smart_bird_feeder_camera_1797878044061.jpg",
+    "imageAlt": "PerchCam weatherproof forest-green metal-roof smart solar Wi-Fi bird feeder with clear sunflower seed hopper, integrated 2K HD camera, and cedar wooden perch tray",
+    "quickVerdict": "Upgrades fragile plastic smart feeders into a handsome forest-green metal-roof backyard station powered continuously by sunlight—delivering sharp close-up 2K bird portraits, cedar draining perches, and local microSD storage with zero mandatory fees.",
+    "highlights": [
+      "Integrated monocrystalline roof solar panel maintained 94%–100% battery across cloudy late-fall weeks without pulling cords down",
+      "Wide 155° 2K color sensor locks sharp macro focus right onto visiting cardinals, chickadees, and finches resting on the cedar lip",
+      "Powder-coated steel gable roof sheds heavy rainstorms and resists squirrel chewing far longer than thin ABS plastic roofs"
+    ],
+    "pros": [
+      "Crystal-clear 2K daylight clips captured vibrant red cardinal plumage and crisp seed-shell detail with negligible wind-branch false triggers",
+      "Solar panel top kept the battery above 92% continuously over three weeks of mixed sun and drizzle without indoor charging"
+    ],
+    "cons": [
+      "Operates on 2.4GHz Wi-Fi for extended backyard tree reach (verify signal bars at hanging post before drilling screws)",
+      "Advanced automated cloud AI species naming sits behind an optional subscription tier, though live 2K viewing and motion clips stay free"
+    ],
+    "specs": [
+      {
+        "label": "Camera Resolution",
+        "value": "2K QHD Color Sensor · 155° Wide Close-Focus Lens"
+      },
+      {
+        "label": "Solar & Battery",
+        "value": "Built-In Roof Solar Panel + 5,200mAh Li-Ion"
+      },
+      {
+        "label": "Roof & Body",
+        "value": "Powder-Coated Metal Roof + Cedar Perch + Clear Hopper"
+      },
+      {
+        "label": "Seed Capacity",
+        "value": "1.8 Liters (Draining Stainless Mesh Tray Floor)"
+      }
+    ],
+    "searchTokens": "shoppingey top pick mid-range b0q6f2k9ym natural cedar wood perch tray features perforated stainless mesh drains so seeds stay dry instead of souring after downpours ip65 weather-sealed removable camera module snaps straight off for quick usb-c top-ups or dishwashing the clear seed hopper sturdy rear keyhole bracket, pole clamp, and top steel hanging bail accommodate fences, deck posts, or tree shepherds hooks clear 1.8-liter hopper slides open cleanly from the rear lid for rapid two-second refills and effortless annual soap-water cleaning connectivity 2.4ghz wi-fi · dual-antenna exterior reach video storage local microsd slot (up to 128gb) · zero required fees weather rating ip65 waterproof (-4°f to 122°f operating) dimensions & weight 9.8 w x 8.9 d x 11.4 h in · 4.1 lbs empty"
+  },
+  {
+    "slug": "armorflow-100ft-stainless-steel-garden-hose",
+    "categorySlug": "gardening-gadgets",
+    "asin": "B0R6H2S9YM",
+    "productName": "ArmorFlow 100ft 304 Stainless Steel Kink-Free Metal Garden Hose",
+    "reviewTitle": "ArmorFlow Steel Garden Hose Review (2026): 100ft Zero-Kink Brass Tips",
+    "editorialBadge": "Best Value",
+    "priceTier": "Mid-Range",
+    "rating": 4.8,
+    "scoreOutOf10": 9.5,
+    "author": {
+      "name": "Hannah Alvarez",
+      "role": "Outdoor & Smart Gardening Editor"
+    },
+    "lastUpdated": "2026-12-21",
+    "image": "/src/assets/images/stainless_steel_garden_hose_1797878485873.jpg",
+    "imageAlt": "ArmorFlow coiled 100-foot 304 stainless steel flexible spiral metal garden hose with heavy solid machined brass 3/4-inch fittings and thick rubber washers",
+    "quickVerdict": "Ends the cycle of splitting vinyl hoses and bursting fabric sleeves—combining flexible interlocking 304 stainless armor with heavy solid-brass couplers that shrug off thorny hedges, stone corners, and blistering sun while coiling lightly beside the spigot.",
+    "highlights": [
+      "Marine-grade 304 stainless steel armored jacket shields an inner flexible PVC liner from punctures, pets, and UV rot",
+      "True zero-kink spiral articulation keeps steady water pressure flowing smoothly even bent around brick garden corners",
+      "Heavy machined solid brass male/female ends pack thick silicone washers plus twin spare washers inside the box"
+    ],
+    "pros": [
+      "Dragged smoothly across thorny blackberry brambles, sharp flagstone steps, and rough concrete driveways with zero scuffs or pinholes",
+      "Maintained full uninterrupted flow straight through tight 180-degree corner loops around raised cedar beds"
+    ],
+    "cons": [
+      "Does not shrink tiny like fabric expanding hoses—budget a normal wall saddle or garden pot coil space for 100 feet",
+      "Slightly lower inside diameter than 3/4-inch commercial hoses (ideal for watering/washing, slower filling massive swimming pools)"
+    ],
+    "specs": [
+      {
+        "label": "Length & Weight",
+        "value": "100 ft Continuous Run · 11.8 lbs Total"
+      },
+      {
+        "label": "Armor Material",
+        "value": "304 Marine-Grade Stainless Steel Interlock"
+      },
+      {
+        "label": "End Fittings",
+        "value": "Solid Machined Brass 3/4\" GHT + Spare Washers"
+      },
+      {
+        "label": "Kink Resistance",
+        "value": "Zero-Twist Spiral Flex Articulation"
+      }
+    ],
+    "searchTokens": "best value mid-range b0r6h2s9ym stays remarkably cool to handle compared to dark rubber hoses baked under july noon sun smooth silver interlocking coils slide easily across dry mulch and lawn grass without catching sticky burs noticeably lighter than heavy 100-foot contractor rubber hoses—easy to recoil neatly on wall hangers after evening watering solid brass crush-resistant ends threaded dry and drip-free on both outdoor spigots and quick-connect spray nozzles pressure rating up to 150 psi working / 450 psi burst test weather & uv rustproof, pet-tooth & thorn resistant shell inner core smooth flexible polymer liner (lead-free) compatibility fits all standard us spigots & spray nozzles"
   }
 ];

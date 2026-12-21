@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
   <url>
     <loc>https://www.shoppingey.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_dual_basket_air_fryer_1795195713278.jpg</image:loc>
       <image:title>Shoppingey.com independent Amazon product reviews and buying guides</image:title>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/gardening-gadgets</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_smart_hose_timer_1795196018612.jpg</image:loc>
       <image:title>Top tested Gardening Gadgets Amazon picks on Shoppingey.com</image:title>
@@ -19,7 +19,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-decor</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_cordless_brass_lamp_1795195740235.jpg</image:loc>
       <image:title>Top tested Home Decor Amazon picks on Shoppingey.com</image:title>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-electronics</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_dolby_atmos_soundbar_1795675239867.jpg</image:loc>
       <image:title>Top tested Home Electronics Amazon picks on Shoppingey.com</image:title>
@@ -35,7 +35,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-kitchen</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_dual_basket_air_fryer_1795195713278.jpg</image:loc>
       <image:title>Top tested Home &amp; Kitchen Amazon picks on Shoppingey.com</image:title>
@@ -43,7 +43,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/home-tech</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_smart_video_doorbell_1795195714291.jpg</image:loc>
       <image:title>Top tested Home &amp; Tech Amazon picks on Shoppingey.com</image:title>
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>https://www.shoppingey.com/category/tools</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_brushless_cordless_drill_1795195759490.jpg</image:loc>
       <image:title>Top tested Tools Amazon picks on Shoppingey.com</image:title>
@@ -247,6 +247,102 @@
     <image:image>
       <image:loc>https://www.shoppingey.com/src/assets/images/product_brushless_impact_driver_1796556935326.jpg</image:loc>
       <image:title>TorqPro 20V Brushless Drill vs. TorqImpact 20V Impact Driver — side-by-side comparison on Shoppingey.com</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/armorflow-100ft-stainless-steel-garden-hose</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/stainless_steel_garden_hose_1797878485873.jpg</image:loc>
+      <image:title>ArmorFlow coiled 100-foot 304 stainless steel flexible spiral metal garden hose with heavy solid machined brass 3/4-inch fittings and thick rubber washers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/brassline-wraparound-blackout-curtain-rod</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/brass_wraparound_curtain_rod_1797878485070.jpg</image:loc>
+      <image:title>BrassLine heavy-duty brushed satin brass curved wrap-around blackout curtain rod set with thick 1-inch steel telescoping tubes and concealed wall mounting brackets</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/chillcraft-compressor-ice-cream-maker</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/compressor_ice_cream_maker_1797878485251.jpg</image:loc>
+      <image:title>ChillCraft brushed stainless steel 2-quart built-in compressor countertop ice cream and gelato maker with clear top pouring lid and cool white digital timer readout</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/coatpro-20v-cordless-hvlp-paint-sprayer</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/cordless_hvlp_paint_sprayer_1797878487475.jpg</image:loc>
+      <image:title>CoatPro matte charcoal and amber 20V brushless cordless HVLP paint sprayer with translucent 1000ml canister, machined brass spray nozzles, and lithium battery pack</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/crispstack-stainless-food-dehydrator-8-tray</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/stainless_food_dehydrator_1797878041301.jpg</image:loc>
+      <image:title>CrispStack brushed stainless steel 8-tray digital countertop food and jerky dehydrator with hinged black tempered-glass door and top amber LED control panel</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/guardpulse-smart-smoke-co-detector-pack</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/smart_smoke_co_detector_1797878040453.jpg</image:loc>
+      <image:title>GuardPulse Pro set of three slim matte white round smart Wi-Fi smoke and carbon monoxide detectors with brushed aluminum trim rings and soft green status LEDs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/opticam-4k-autofocus-usb-c-webcam</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/usb_c_4k_webcam_1797878041167.jpg</image:loc>
+      <image:title>OptiCam space-gray anodized aluminum 4K HDR USB-C webcam on brushed steel monitor clip mount with amber lens ring and sliding privacy shutter</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/perchcam-solar-smart-bird-feeder-camera</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/smart_bird_feeder_camera_1797878044061.jpg</image:loc>
+      <image:title>PerchCam weatherproof forest-green metal-roof smart solar Wi-Fi bird feeder with clear sunflower seed hopper, integrated 2K HD camera, and cedar wooden perch tray</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/rainlogic-8zone-smart-sprinkler-controller</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/smart_sprinkler_controller_1797878483766.jpg</image:loc>
+      <image:title>RainLogic matte white and brushed aluminum 8-zone smart Wi-Fi in-ground sprinkler controller mounted cleanly with magnetic cover lifted revealing labeled quick-push terminals</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/scopeflex-dual-lens-borescope-inspection-camera</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/dual_lens_borescope_camera_1797878043031.jpg</image:loc>
+      <image:title>ScopeFlex rugged charcoal and amber handheld dual-lens 1080p borescope inspection camera with 4.3-inch IPS display and coiled IP67 steel probe cable</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/switchdesk-dual-monitor-4k-kvm-switch</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/dual_monitor_kvm_switch_1797878484515.jpg</image:loc>
+      <image:title>SwitchDesk matte charcoal anodized aluminum dual-monitor 4K60Hz DisplayPort and USB 3.0 KVM switch with amber indicator LEDs and wired aluminum desk remote puck</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.shoppingey.com/review/terrapot-ceramic-floor-planter-wood-stand</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://www.shoppingey.com/src/assets/images/ceramic_floor_planter_1797878040385.jpg</image:loc>
+      <image:title>TerraPot 12-inch matte warm bone-white cylindrical stoneware ceramic indoor floor planter resting in a solid natural acacia wood cross-leg stand with potted rubber plant</image:title>
     </image:image>
   </url>
   <url>

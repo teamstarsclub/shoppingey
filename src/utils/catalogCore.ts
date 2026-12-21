@@ -173,6 +173,22 @@ export const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0P4D6K8LN: 'Memory Trained Pinch Pleat Linen 100% Blackout Curtains',
   B0P5T9R2IR: '256x192 Handheld Infrared Thermal Imaging Camera Home',
   B0P6G3M8WD: '800lb Steel Mesh Dump Garden Cart 10 Inch Flat Free Tires',
+
+  // New R23 Expansion (Untapped Keywords Across All 6 Departments)
+  B0Q1S4M8KT: 'Smart Wi-Fi Interconnected Smoke and Carbon Monoxide Detector 3-Pack',
+  B0Q2W7K4NP: '4K HDR Auto Framing USB-C Webcam Privacy Cover Noise Canceling Mic',
+  B0Q3D9M5JR: '8 Tray Stainless Steel Digital Food Dehydrator Jerky Rear Fan',
+  B0Q4P6L2VT: '12 Inch Matte Ceramic Indoor Floor Planter Acacia Wood Stand',
+  B0Q5B8N3WR: 'Dual Lens 1080p Borescope Inspection Camera 16.5ft Waterproof',
+  B0Q6F2K9YM: 'Solar Smart Bird Feeder with 2K Camera Metal Roof Waterproof',
+
+  // New R24 Expansion (Batch 1 — Untapped Keywords Across All 6 Departments)
+  B0R1I4C8KT: '8 Zone Smart Wi-Fi In Ground Sprinkler Irrigation Controller',
+  B0R2K7M4NP: 'Dual Monitor 4K 60Hz DisplayPort USB 3.0 KVM Switch 2 PC',
+  B0R3G9J5QR: '2 Quart Built In Compressor Ice Cream Gelato Maker Stainless',
+  B0R4C6R2LT: 'Wrap Around Brushed Brass Blackout Curtain Rod 48 88 Inch',
+  B0R5P8S3WR: '20V Brushless Cordless HVLP Paint Sprayer Brass Nozzles',
+  B0R6H2S9YM: '100ft 304 Stainless Steel Flexible Metal Garden Hose Brass Fittings',
 };
 
 export function resolveAmazonSearchQueryCore(
