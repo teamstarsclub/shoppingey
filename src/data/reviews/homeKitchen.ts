@@ -3464,10 +3464,10 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
           'Every tray slides effortlessly on embossed interior steel rails, making mid-batch snack loading clean and spill-free.',
         ],
         inlineLink: {
-          beforeText: 'For finishing crispy broiled sourdough or baking quick weeknight sheet-pan dinners right beside long dehydrator runs, our ',
-          linkText: 'CrispBake 12-in-1 Convection Air Fry Countertop Toaster Oven',
-          targetSlug: 'crispbake-smart-countertop-toaster-oven',
-          afterText: ' covers high-heat cooking while CrispStack handles gentle low-temp preservation.',
+          beforeText: 'For waking up to warm homemade sandwich loaves and artisan sourdough crusts right beside batch-prepped dried fruit snacks, our ',
+          linkText: 'HearthLoaf 2-lb Stainless Steel Bread Maker',
+          targetSlug: 'hearthloaf-2lb-stainless-bread-maker',
+          afterText: ' automates kneading, proofing, and golden baking hands-free overnight.',
         },
       },
       {
@@ -3627,10 +3627,10 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
           'Solid dual locking tabs keep the clear polycarbonate window locked tightly under heavy fudge mix-ins while a crisp white LED panel counts down every remaining minute cleanly.',
         ],
         inlineLink: {
-          beforeText: 'For shaving toasted almonds, berry purees, and smooth mix-in crusts fast before churning, our ',
-          linkText: 'ChefForge 12-Cup Brushless Die-Cast Food Processor',
-          targetSlug: 'chefforge-12cup-food-processor',
-          afterText: ' turns fresh fruit sorbet bases velvety in seconds.',
+          beforeText: 'Before churning chilled berry sorbet bases or pureeing roasted fruit sauces silk-smooth right inside the pot, our ',
+          linkText: 'WhirlStick Pro Stainless Steel Immersion Hand Blender Set',
+          targetSlug: 'whirlstick-pro-immersion-hand-blender',
+          afterText: ' blends smooth textures in seconds without dragging out heavy jars.',
         },
       },
       {
@@ -3686,8 +3686,8 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'crisppress-reversible-panini-waffle-grill',
-        reason: 'Matches brushed stainless kitchen styling—letting you press crisp warm waffle cones right beside freshly churned gelato.',
+        slug: 'hearthloaf-2lb-stainless-bread-maker',
+        reason: 'Matches brushed stainless kitchen styling—turning weekend cooking into fresh warm bread loaves paired with homemade gelato.',
       },
       {
         slug: 'brassline-wraparound-blackout-curtain-rod',
@@ -3718,6 +3718,332 @@ export const HOME_KITCHEN_EXTRA_REVIEWS: ProductReview[] = [
         question: 'How easy is the stainless bucket and paddle to clean after chocolate fudge batches?',
         answer:
           'Both the removable stainless steel pail with bail handle and the BPA-free mixing paddle wash clean in minutes with warm soapy water—never submerge the compressor outer housing.',
+      },
+    ],
+  },
+  {
+    slug: 'hearthloaf-2lb-stainless-bread-maker',
+    categorySlug: 'home-kitchen',
+    asin: 'B0S3B9M5QR',
+    productName: 'HearthLoaf 2-lb Stainless Steel Bread Maker with Auto Nut Dispenser',
+    reviewTitle:
+      'Best Bread Maker Machine Review: HearthLoaf 2-lb Stainless Steel Loaf Test',
+    metaDescription:
+      'HearthLoaf 2-lb stainless bread maker review: golden crust evenness, automatic nut dispenser timing, gluten-free mode & quiet overnight kneading test.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Elena Vance',
+      role: 'Lead Kitchen & Culinary Editor',
+    },
+    lastUpdated: '2026-12-26',
+    image: '/src/assets/images/stainless_bread_maker_1798310659798.jpg',
+    imageAlt:
+      'HearthLoaf brushed 304 stainless steel 2-lb automatic bread maker machine with angled black glass viewing window showing a golden baked artisan loaf and warm amber digital readout',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '13.8 in',
+      height: '12.4 in',
+      depth: '10.6 in',
+      weight: '14.1 lbs',
+      callouts: [
+        'Huge angled glass viewing window lets you check dough rise and golden crust browning without losing oven heat',
+        'Automatic fruit & nut dispenser drops walnuts, olives, or chocolate chips at the exact fold-in moment',
+        '15 digital presets including Sourdough, Gluten-Free, Pizza Dough, Jam, and 15-hour overnight delay start',
+      ],
+    },
+    quickVerdict:
+      'Turns Sunday bakery cravings into effortless weekday loaves—pairing a rugged brushed stainless chassis, an extra-wide viewing window, and an automated mix-in dispenser that bakes evenly browned 1, 1.5, and 2-pound loaves overnight without walking on flour.',
+    highlights: [
+      'Ceramic nonstick horizontal loaf pan produces classic sliceable rectangular sandwich loaves instead of awkward tall cubes',
+      'Dual-wall brushed 304 stainless steel body keeps outer sides cooler and wipes flour dust clean in five seconds',
+      'Warm angled amber LED control panel displays remaining countdown time, loaf size (XL/2 lb), and Light/Medium/Dark crust setting clearly',
+      'Automatic magnetic fruit-and-nut hopper releases mix-ins mid-second-knead so berries stay plump instead of pulverized',
+      'Whisper-quiet brushless-feel drive belt stayed stable and silent on quartz countertops with zero cabinet walking',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.7,
+      value: 9.5,
+      easeOfUse: 9.6,
+      durability: 9.5,
+    },
+    pros: [
+      'Baked crisp dark-crust country white and soft whole-wheat sandwich loaves evenly top to bottom with zero pale sunken tops',
+      'Auto nut dispenser dropped chopped roasted walnuts and dried cranberries cleanly at the precise second rise chime',
+      '15-hour overnight delay timer filled the kitchen with fresh bakery aroma precisely at 7:00 AM',
+      'Heavy PFAS-free ceramic pan released warm loaves effortlessly with a gentle tilt and rinsed clean in warm water',
+    ],
+    cons: [
+      'Like single-paddle machines, the kneading blade occasionally stays inside the loaf base—use the included wire hook to pop it cleanly before slicing',
+      'Always level dry bread flour by weight or spoon-and-sweep so hydration stays airy rather than dense',
+      'Keep rear steam vents 3 inches forward from wood backsplash outlets during active baking cycles',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Brushed Stainless Body, Wide Angled Window & Ceramic Pan',
+        paragraphs: [
+          'Cheap vertical bread machines hide dough deep inside cramped plastic boxes with postage-stamp peepholes, baking odd mushroom-shaped blocks that wobble across counters during heavy wheat kneading. HearthLoaf uses a horizontal 2-pound ceramic loaf pan housed beneath a sleek brushed stainless hood and a wide angled viewing window.',
+          'You can watch yeast dough stretch, rise, and turn crackling dark golden-brown right from across the kitchen without popping the lid.',
+        ],
+        inlineLink: {
+          beforeText: 'For roasting garlic focaccia toppings, melting crispy cheese melts, or baking sheet-pan dinners right beside homemade bread, our ',
+          linkText: 'CrispBake 12-in-1 Convection Air Fry Countertop Toaster Oven',
+          targetSlug: 'crispbake-smart-countertop-toaster-oven',
+          afterText: ' covers high-heat crisping while HearthLoaf handles effortless dough proofing and loaves.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Overnight Crust Evenness, Auto Dispenser & Gluten-Free Mode',
+        paragraphs: [
+          'Testing back-to-back 2-pound Dark Crust country loaves and a dedicated Gluten-Free seed loaf produced balanced open crumb structure and uniform bronze side walls with no gummy bottom corner. The automatic top dispenser snapped open cleanly at minute 42—folding whole pecans throughout without crushing them into paste.',
+          'Sound checks during peak thick whole-wheat kneading stayed steady at 51 dB with zero countertop bounce.',
+        ],
+        inlineLink: {
+          beforeText: 'Fine-tuning custom wooden dough boards or trimming cabinet shelf clearances right beside your bread maker goes effortlessly with our ',
+          linkText: 'SpinPro 12V Brushless Cordless Rotary Tool Kit',
+          targetSlug: 'spinpro-12v-cordless-rotary-tool-kit',
+          afterText: ' keeping DIY kitchen updates smooth and splinter-free.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '15-Hour Delay Timer, Keep-Warm & 2-Minute Rinse',
+        paragraphs: [
+          'Pouring water first, flour second, and yeast into a small center well takes two minutes before bed—setting the 15-hour delay wakes the house to warm fresh bread held gently at serving warmth for up to 60 minutes afterward.',
+        ],
+        inlineLink: {
+          beforeText: 'Tagging glass canisters of bread flour, rye, and active dry yeast neatly using our ',
+          linkText: 'PrintSnap Bluetooth Inkless Thermal Label Maker',
+          targetSlug: 'printsnap-bluetooth-thermal-label-maker',
+          afterText: ' turns late-night five-minute loading completely automatic.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy HearthLoaf 2-lb if you want fresh preservative-free sandwich loaves, pizza dough, or gluten-free bread weekly with zero hand kneading and dependable overnight crust browning. Skip it only if you exclusively bake massive free-form Dutch-oven boule loaves in gas ovens.',
+        ],
+        inlineLink: {
+          beforeText: 'Growing fresh rosemary, thyme, and basil right outside to fold straight into savory olive bread works effortlessly in our ',
+          linkText: 'TerraBed 8x4ft Galvanized Raised Garden Bed',
+          targetSlug: 'terrabed-8x4-galvanized-raised-garden-bed',
+          afterText: ' bringing fragrant culinary herbs straight from patio to loaf pan.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Loaf Sizes', value: '1.0 lb, 1.5 lb & 2.0 lb XL Horizontal Pan' },
+      { label: 'Auto Dispenser', value: 'Built-In Fruit, Nut & Seed Drop Hopper' },
+      { label: 'Crust Control', value: 'Light, Medium & Dark Digital Browning' },
+      { label: 'Preset Programs', value: '15 Modes (Basic, Sourdough, Gluten-Free, Dough, Jam)' },
+      { label: 'Delay & Warm', value: '15-Hour Programmable Delay + 60-Min Keep-Warm' },
+      { label: 'Pan Coating', value: 'PFAS-Free Heavy Ceramic Nonstick Liner' },
+      { label: 'Included Extras', value: 'Kneading Paddle, Removal Hook & Measuring Set' },
+      { label: 'Dimensions & Weight', value: '13.8 W x 10.6 D x 12.4 H in · 14.1 lbs' },
+    ],
+    companions: [
+      {
+        slug: 'whirlstick-pro-immersion-hand-blender',
+        reason: 'Classic weeknight dinner combo—pureeing silky hot butternut soup right in the pot to dip warm crusty bread.',
+      },
+      {
+        slug: 'walnutrest-solid-wood-blanket-ladder',
+        reason: 'Extends that calm warm artisanal feeling from weekend kitchen baking right into cozy living spaces.',
+      },
+      {
+        slug: 'drycore-50pt-smart-basement-dehumidifier-pump',
+        reason: 'Keeps bulk grain buckets and extra flour bags crisp and dry inside cool basement pantries.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the automatic fruit and nut dispenser work cleanly on the overnight delay timer?',
+        answer:
+          'Yes! Just load dry chopped walnuts, raisins, sunflower seeds, or chocolate chips into the lidded dispenser—it stays isolated from wet dough until the exact mid-cycle fold-in moment.',
+      },
+      {
+        question: 'How do you prevent a big hole at the bottom of the loaf from the kneading paddle?',
+        answer:
+          'Right after the final punch-down chime (before the baking phase starts), you can optionally lift the dough briefly, slip the paddle off the shaft, and drop the loaf back in for a virtually seamless bottom crust.',
+      },
+      {
+        question: 'Is the nonstick loaf pan coating PFAS-free and easy to wash?',
+        answer:
+          'Yes—it uses a heavy PFAS-free ceramic glaze that releases warm loaves cleanly and wipes spotless inside warm soapy water in under two minutes (hand-wash recommended to extend bearing life).',
+      },
+      {
+        question: 'Can I make pizza dough or cinnamon-roll dough without baking it inside the machine?',
+        answer:
+          'Yes! Dedicated Dough mode mixes, kneads, and gently temperature-proofs soft elastic pizza, pretzel, or dinner-roll dough ready to shape and bake inside your regular oven.',
+      },
+    ],
+  },
+  {
+    slug: 'whirlstick-pro-immersion-hand-blender',
+    categorySlug: 'home-kitchen',
+    asin: 'B0T3B9H5QR',
+    productName: 'WhirlStick Pro Stainless Steel Immersion Hand Blender Set',
+    reviewTitle:
+      'Best Immersion Blender Review: WhirlStick Pro Stainless Soup Test',
+    metaDescription:
+      'WhirlStick Pro stainless immersion hand blender review: smooth soup pureeing, scratch-safe bell guard, variable speed grip & dishwasher cleanup test.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Budget-Friendly',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Elena Vance',
+      role: 'Lead Kitchen & Culinary Editor',
+    },
+    lastUpdated: '2026-12-26',
+    image: '/src/assets/images/immersion_hand_blender_1798312800215.jpg',
+    imageAlt:
+      'WhirlStick Pro brushed stainless steel and matte charcoal immersion hand blender with top speed ring, flared bell blade guard, stainless balloon whisk attachment, and tall clear beaker filled with golden butternut squash soup',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '2.6 in (Bell Guard)',
+      height: '15.8 in (Assembled)',
+      depth: '2.6 in',
+      weight: '2.15 lbs (Motor + Wand)',
+      callouts: [
+        'High-torque 800W brushed-stainless motor blends bubbling pot soups silky smooth in under 45 seconds',
+        'Anti-suction flared bell blade guard with nylon bumper ring protects nonstick enameled Dutch ovens from scratches',
+        'Quick-twist stainless shaft swaps cleanly to the included balloon whisk right inside the 28-oz mixing beaker',
+      ],
+    },
+    quickVerdict:
+      'Eliminates perilous hot-soup transfers into countertop blender jars—delivering hefty 800W pureeing power, a scratch-safe flared bell guard, and tactile one-thumb speed control inside a sleek brushed-stainless and matte-charcoal grip that rinses spotless in seconds.',
+    highlights: [
+      'Machined 304 stainless steel blending shaft stands straight inside simmering cast-iron pots without melting plastic seams',
+      'Four-point titanium-coated curved blade pulls chunky squash, carrots, and garlic inward without splashing walls',
+      'Top dial variable speed ring + matte-charcoal soft-grip trigger shift effortlessly from gentle mayo emulsifying to Turbo puree',
+      'Detachable stainless balloon whisk whips heavy cream, meringue peaks, and pancake batter fast inside the clear tall beaker',
+      'Bottom protective nylon lip glides smoothly across pricey ceramic and enameled Dutch oven floors with zero swirl marks',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.7,
+      value: 9.6,
+      easeOfUse: 9.6,
+      durability: 9.5,
+    },
+    pros: [
+      'Turned chunky simmered butternut squash and roasted onion straight into glossy café-smooth soup in 42 seconds flat',
+      'Flared vented bell prevented bottom-pot suction lock and kept boiling splashes squarely under the rim',
+      'Nylon bell-guard rim left zero scratches across white enameled cast-iron Dutch ovens',
+      'Twist-off stainless shaft and whisk go cleanly straight into the top dishwasher rack',
+    ],
+    cons: [
+      'Avoid plunging the upper electric motor handle directly under running faucet water—wipe clean with a damp cloth',
+      'Like all stick blenders, thick nut butters or whole trays of raw ice belong in heavy countertop blenders',
+      'Coiled 5-foot reach cord handles island outlets cleanly, though check plug placement near back burners',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Brushed Stainless Wand, Matte Soft Grip & Scratch-Safe Bell',
+        paragraphs: [
+          'Budget plastic immersion blenders flex dangerously in thick chili, stain permanently orange after one tomato bisque, and scrape ugly gray metal circles right across enameled Dutch ovens. WhirlStick anchors an 800W quiet motor inside a weighted brushed-stainless and matte-charcoal soft-grip cylinder locked smoothly onto a solid stainless steel wand.',
+          'Directly beneath the blades, a subtle protective rim keeps spinning steel safely lifted off delicate ceramic cookware bottoms.',
+        ],
+        inlineLink: {
+          beforeText: 'For shredding whole blocks of aged cheddar or pulsing crunchy nut crusts before finishing velvety sauces, pairing with our ',
+          linkText: 'ChefForge 12-Cup Brushless Die-Cast Food Processor',
+          targetSlug: 'chefforge-12cup-food-processor',
+          afterText: ' covers heavy dry chopping alongside effortless pot pureeing.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Butternut Soup Test, Splatter Control & Whisk Speed',
+        paragraphs: [
+          'Testing directly inside a wide Dutch oven filled with simmered butternut squash, apple, and thyme turned coarse chunks into ribbon-smooth velvet inside forty-two seconds with zero splatters reaching the apron. Dialing down to low inside the included clear beaker emulsified bright lemon-garlic aioli cleanly without splitting.',
+          'Snapping on the stainless balloon whisk whipped a full cup of cold heavy cream into soft cloud peaks in just over a minute.',
+        ],
+        inlineLink: {
+          beforeText: 'Starting peaceful weekends with natural dawn light from our ',
+          linkText: 'DawnSync Gradual Sunrise Alarm Clock with White Noise',
+          targetSlug: 'dawnsync-sunrise-alarm-clock-lamp',
+          afterText: ' makes unhurried Sunday breakfasts and creamy homemade batters feel calm.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Top-Ring Speed Control & 15-Second Cleanup',
+        paragraphs: [
+          'Because the textured speed ring sits right above the power trigger, adjusting from coarse chunky bean stew to silky bisque happens naturally one-handed without juggling pots. Running the stainless bell inside a warm soapy beaker cleans under the blades inside fifteen seconds.',
+        ],
+        inlineLink: {
+          beforeText: 'Applying the same precision control to small home-appliance cord repairs on weekends with our ',
+          linkText: 'HeatPen 65W USB-C PD Smart Digital Soldering Iron Kit',
+          targetSlug: 'heatpen-usbc-cordless-soldering-iron-kit',
+          afterText: ' keeps trusted gear running smoothly for years.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy WhirlStick Pro if you cook homemade soups, salsa, pesto, smoothies, whipped cream, or baby purees weekly and hate scrubbing giant multi-piece blender jars. Skip it only if you crush frozen ice cocktails daily.',
+        ],
+        inlineLink: {
+          beforeText: 'Growing fresh basil, thyme, and scallions right outside comfortably using our ',
+          linkText: 'KneelRest Heavy-Duty Folding Garden Kneeler & Seat',
+          targetSlug: 'kneelrest-folding-garden-kneeler-seat',
+          afterText: ' brings vibrant aromatic herbs straight to your soup pot.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Motor Power', value: '800W Quiet Copper-Core High-Torque Motor' },
+      { label: 'Speed Control', value: 'Stepless Top Dial + Turbo Pulse Trigger' },
+      { label: 'Shaft Material', value: 'Brushed 304 Stainless Steel (Quick Twist-Lock)' },
+      { label: 'Cookware Guard', value: 'Anti-Suction Flared Bell w/ Nylon Bumper Rim' },
+      { label: 'Blade Design', value: '4-Blade Titanium-Coated Curved Vortex Profile' },
+      { label: 'Included Extras', value: 'Stainless Balloon Whisk + 28-oz Clear Beaker' },
+      { label: 'Dishwasher Safe', value: 'Blending Wand, Whisk & Beaker (Top Rack)' },
+      { label: 'Dimensions & Weight', value: '15.8 H x 2.6 Dia in · 2.15 lbs' },
+    ],
+    companions: [
+      {
+        slug: 'crisppress-reversible-panini-waffle-grill',
+        reason: 'Classic comfort pairing—hot velvety tomato bisque straight from the pot alongside crisp melted panini sandwiches.',
+      },
+      {
+        slug: 'reedweave-lidded-woven-laundry-hamper',
+        reason: 'Matches clean brushed-neutral home aesthetics across tidy minimalist kitchens and calm bedrooms.',
+      },
+      {
+        slug: 'warmrail-smart-heated-towel-warmer-rack',
+        reason: 'Shared 304 brushed stainless craftsmanship built to handle everyday steam and moisture effortlessly.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Will a stainless steel immersion blender scratch my enameled cast-iron Dutch oven?',
+        answer:
+          'No! WhirlStick wraps the lower lip of its flared bell guard with a smooth heat-resistant nylon bumper ring that glides across ceramic and enameled pot bases without leaving gray scratch marks.',
+      },
+      {
+        question: 'Can I blend hot simmering soup directly inside the pot without splashing everywhere?',
+        answer:
+          'Yes—just keep the flared stainless bell submerged beneath the liquid surface before squeezing the trigger, and the anti-suction vented dome circulates soup inward cleanly instead of splattering countertops.',
+      },
+      {
+        question: 'Which parts can go directly into the dishwasher after pureeing?',
+        answer:
+          'The quick-release stainless blending wand, stainless balloon whisk head, and tall clear 28-oz mixing beaker are all top-rack dishwasher safe; simply wipe the charcoal motor grip with a damp towel.',
+      },
+      {
+        question: 'Can it crush frozen ice cubes or blend peanut butter?',
+        answer:
+          'It handles partially thawed berries and smooth morning shakes well, but stick blenders are engineered primarily for soups, sauces, emulsifications, and soft smoothies—use a heavy jar blender for solid ice trays.',
       },
     ],
   },

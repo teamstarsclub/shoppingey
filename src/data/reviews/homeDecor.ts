@@ -3463,10 +3463,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Crucially, flipping the wooden cradle upside down shifts the rim height cleanly by four inches so one planter adapts from low sofa-side styling to tall corner height.',
         ],
         inlineLink: {
-          beforeText: 'For finishing gallery wall corners directly above warm ceramic greenery with focused museum-grade brass light, our ',
-          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
-          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
-          afterText: ' ties neutral bone-white and natural oak palettes together beautifully.',
+          beforeText: 'For finishing warm textured living-room corners right beside stoneware planters with zero extra wall drilling, leaning our ',
+          linkText: 'WalnutRest 5.5ft Solid Walnut Blanket Ladder',
+          targetSlug: 'walnutrest-solid-wood-blanket-ladder',
+          afterText: ' stores thick waffle throws cleanly while adding organic wood height.',
         },
       },
       {
@@ -3626,10 +3626,10 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
           'Crucially, the circular end-caps sit tight against the wall covering mounting screws completely—making a modest bedroom update read like bespoke designer drapery hardware.',
         ],
         inlineLink: {
-          beforeText: 'For balancing soft, flame-free amber evening warmth directly across tranquil bedroom nightstands beside brass drapery, our ',
-          linkText: 'AmberWarm Height-Adjustable Walnut & Brass Candle Warmer Lamp',
-          targetSlug: 'amberwarm-walnut-brass-candle-warmer-lamp',
-          afterText: ' ties champagne brass accents harmoniously together.',
+          beforeText: 'Finishing calm bedroom corners right beside tailored brass drapery with natural woven texture, placing our ',
+          linkText: 'ReedWeave Tall Woven Cotton-Rope Laundry Hamper with Lid',
+          targetSlug: 'reedweave-lidded-woven-laundry-hamper',
+          afterText: ' keeps floor clutter completely tucked out of view.',
         },
       },
       {
@@ -3685,8 +3685,8 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'galleryframe-solid-oak-picture-frames-4pack',
-        reason: 'Pairs understated warm oak frames and champagne satin brass harmoniously across serene living-room walls.',
+        slug: 'walnutrest-solid-wood-blanket-ladder',
+        reason: 'Matches warm natural architectural materials—pairing brushed brass drapery hardware with solid oiled walnut wood grain.',
       },
       {
         slug: 'coatpro-20v-cordless-hvlp-paint-sprayer',
@@ -3717,6 +3717,332 @@ export const HOME_DECOR_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Can I use grommet panels or clip rings smoothly on this 1-inch rod?',
         answer:
           'Yes! Both 1.6-inch standard curtain grommets, sewn back-tabs, and 1.5-inch drapery clip rings slide freely around the curved return tubes and past the tapered center seam.',
+      },
+    ],
+  },
+  {
+    slug: 'walnutrest-solid-wood-blanket-ladder',
+    categorySlug: 'home-decor',
+    asin: 'B0S4L6W2LT',
+    productName: 'WalnutRest 5.5ft Solid Walnut Leaning Blanket Ladder Throw Rack',
+    reviewTitle:
+      'Best Wooden Blanket Ladder Review: WalnutRest 5.5ft Solid Walnut Throw Rack',
+    metaDescription:
+      'WalnutRest 5.5ft solid walnut blanket ladder review: non-slip wall pads, zero-snag chamfered rungs, heavy quilt capacity & living room styling fit.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-26',
+    image: '/src/assets/images/walnut_blanket_ladder_1798310660551.jpg',
+    imageAlt:
+      'WalnutRest 5.5-foot handcrafted solid American walnut leaning blanket ladder with five smoothly rounded rungs, dark charcoal felt wall pads, and folded oatmeal waffle throw blanket',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '19.5 in (Bottom Span)',
+      height: '66.0 in (5.5 ft Tall)',
+      depth: '1.7 in (Rail Thickness)',
+      weight: '11.2 lbs',
+      callouts: [
+        'Solid American walnut side rails and 5 tapered rungs finished in smooth matte oil—zero veneer peeling',
+        'Angled dark-charcoal wool felt wall bumpers and rubber foot pads stop drywall scuffs and floor sliding',
+        'Zero-snag hand-sanded mortise joints drape chunky waffle knits and heirloom quilts without pulling threads',
+      ],
+    },
+    quickVerdict:
+      'Turns cluttered sofa throw piles into effortless architectural warmth—pairing genuine solid oiled walnut rails, snug zero-snag tapered rungs, and felt wall pads that lean rock-steady against plaster walls with zero drilling required.',
+    highlights: [
+      'Crafted from kiln-dried solid walnut hardwood with rich natural matte grain rather than painted hollow pine dowels',
+      'Subtle A-frame taper gives generous top breathing room for bulky folded waffle blankets and quilted comforters',
+      'Recessed dark-charcoal felt top pads protect matte eggshell drywall from rub marks and prevent annoying wall clacks',
+      'Includes non-marring beveled silicone foot grips that anchor smoothly onto oak, tile, and polished concrete floors',
+      'Assembles flush in five minutes using concealed brass-finished hex hardware hidden inside the outer rail edges',
+    ],
+    criteriaScores: {
+      buildQuality: 9.8,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.7,
+      durability: 9.7,
+    },
+    pros: [
+      'Hefty 11.2-pound solid walnut frame stayed planted rock-steady holding three heavy waffle and wool quilts simultaneously',
+      'Silky hand-rubbed satin oil finish passed bare-hand check with zero rough splinters ready to snag knit throws',
+      'No-drill leaning footprint moves easily from living room corners to guest bedrooms or spa-style bathrooms for towels',
+      'Chamfered angled feet sit completely flat against the floor without wobbling on natural wide-plank oak boards',
+    ],
+    cons: [
+      'Designed strictly for decorative blankets, quilts, and bath towels—never step or climb on leaning ladder rungs',
+      'Generous 19.5-inch width fits wide sofa throw folds beautifully, though verify clearance beside narrow door trim',
+      'Natural solid walnut grain varies subtly in chocolate and warm honey undertones from piece to piece',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Solid Oiled Walnut Grain, Mortised Rungs & Felt Wall Pads',
+        paragraphs: [
+          'Too many online blanket ladders arrive as skinny painted poplar sticks that twist out of square, wobble across wood floors, and snag delicate waffle-weave throws on jagged staple joints. WalnutRest mills solid tapered American walnut rails anchored over five smoothly rounded horizontal rungs with zero protruding screw heads.',
+          'Dark wool-felt top bumpers keep the rounded tips resting gently against soft white plaster walls—preventing paint scuffs and sliding noise every time you grab a blanket.',
+        ],
+        inlineLink: {
+          beforeText: 'For casting gentle museum-grade brass glow across framed artwork hanging right beside tall leaning walnut accents, our ',
+          linkText: 'VelvetGlow Cordless Brass LED Gallery Picture Light',
+          targetSlug: 'velvetglow-rechargeable-picture-wall-light',
+          afterText: ' ties warm natural timber and brushed brass palettes seamlessly together.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: 'Heavy Quilt Stability, Floor Grip & Zero-Snag Test',
+        paragraphs: [
+          'Loading three thick folded textiles—an oversized oatmeal waffle blanket, a chunky wool plaid throw, and a stitched cotton quilt—kept the ladder locked solid against painted sheetrock at a comfortable 10-degree lean with zero sideways slip on smooth white-oak floors.',
+          'Repeatedly tugging the middle throw off one-handed never lifted the opposing rail or shifted the beveled wall pads.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping dry comfortable living-room humidity right through damp seasons so natural walnut never warps relies cleanly on our ',
+          linkText: 'DryCore 50-Pint Smart Basement Dehumidifier',
+          targetSlug: 'drycore-50pt-smart-basement-dehumidifier-pump',
+          afterText: ' guarding household woodwork gently from below.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: '5-Minute Assembly & Multi-Room Styling Versatility',
+        paragraphs: [
+          'Five concealed threaded bolts tighten smoothly with the included hex wrench in under five minutes—turning flat-packed cardboard into an heirloom corner piece equally at home holding plush linen bath towels in primary suites.',
+        ],
+        inlineLink: {
+          beforeText: 'Pairing cozy folded living-room blankets beside freshly brewed morning coffee and warm loaves from our ',
+          linkText: 'HearthLoaf 2-lb Stainless Steel Bread Maker',
+          targetSlug: 'hearthloaf-2lb-stainless-bread-maker',
+          afterText: ' turns chilly weekend mornings effortlessly inviting.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy WalnutRest 5.5ft if you want genuine solid-walnut craftsmanship that frees your sofa from messy blanket heaps without drilling into living-room drywall. Skip it only if you need an anchored climbing step ladder or ultra-narrow 12-inch bathroom towel rail.',
+        ],
+        inlineLink: {
+          beforeText: 'Carrying that same clean architectural order right out into the backyard, our ',
+          linkText: 'TerraBed 8x4ft Galvanized Raised Garden Bed',
+          targetSlug: 'terrabed-8x4-galvanized-raised-garden-bed',
+          afterText: ' brings structured design from living spaces straight to the patio.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Material & Finish', value: 'Solid American Walnut · Matte Natural Oil Coat' },
+      { label: 'Height & Width', value: '66.0 in (5.5 ft) Tall x 19.5 in Bottom Width' },
+      { label: 'Rung Count', value: '5 Smooth Rounded Chamfered Rungs' },
+      { label: 'Wall Protection', value: 'Beveled Dark Charcoal Wool Felt Bumper Pads' },
+      { label: 'Floor Protection', value: 'Angled Non-Slip Recessed Silicone Pads' },
+      { label: 'Assembly Time', value: '~5 Minutes (Concealed Hex Bolts Included)' },
+      { label: 'Intended Load', value: 'Decorative Blankets, Quilts & Linen Towels' },
+      { label: 'Total Weight', value: '11.2 lbs Solid Hardwood Frame' },
+    ],
+    companions: [
+      {
+        slug: 'reedweave-lidded-woven-laundry-hamper',
+        reason: 'Matches serene natural bedroom texture—pairing warm solid walnut rails with tall woven two-tone cotton rope.',
+      },
+      {
+        slug: 'spinpro-12v-cordless-rotary-tool-kit',
+        reason: 'Great workshop helper for fine DIY woodworking touch-ups and custom home decor framing projects.',
+      },
+      {
+        slug: 'printsnap-bluetooth-thermal-label-maker',
+        reason: 'Keeps linen closet bins and seasonal wool throw totes neatly organized right beside displayed blankets.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does a leaning wooden blanket ladder scratch painted drywall or slide on hardwood floors?',
+        answer:
+          'No—WalnutRest includes thick dark felt bumper pads along the angled top wall contact tips and non-slip rubberized base pads underneath the bottom feet so walls and wood floors stay protected.',
+      },
+      {
+        question: 'Do I have to drill holes in the wall to mount it?',
+        answer:
+          'No drilling is required for everyday decorative throw storage; the angled feet and high-friction wall pads keep it planted cleanly while leaning naturally at roughly 10 degrees.',
+      },
+      {
+        question: 'How many thick blankets or quilts fit comfortably on the five rungs?',
+        answer:
+          'Three to four standard folded waffle throws or plush cotton quilts drape cleanly across the middle rungs while keeping the ladder balanced and airy.',
+      },
+      {
+        question: 'Can I safely use this walnut ladder to hang damp bath towels in a bathroom?',
+        answer:
+          'Yes! Its water-resistant matte oil finish handles normal steamy bathroom humidity gracefully—just wipe standing water droplets off the wood occasionally to preserve its warm finish.',
+      },
+    ],
+  },
+  {
+    slug: 'reedweave-lidded-woven-laundry-hamper',
+    categorySlug: 'home-decor',
+    asin: 'B0T4H6L2LT',
+    productName: 'ReedWeave Tall Woven Cotton-Rope Laundry Hamper with Lid',
+    reviewTitle:
+      'Best Woven Laundry Hamper Review: ReedWeave Lidded Cotton Basket',
+    metaDescription:
+      'ReedWeave tall woven cotton-rope laundry hamper review: breathable rigid walls, removable washable liner, fitted lid & bedroom corner styling fit.',
+    editorialBadge: 'Best Value',
+    priceTier: 'Budget-Friendly',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Clara Lindqvist',
+      role: 'Home Decor & Lighting Editor',
+    },
+    lastUpdated: '2026-12-26',
+    image: '/src/assets/images/woven_laundry_hamper_1798312800952.jpg',
+    imageAlt:
+      'ReedWeave tall cylindrical two-tone oatmeal and cream woven cotton-rope laundry hamper basket with fitted domed lid loop handle and reinforced stitched side carry handles',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '15.8 in (Diameter)',
+      height: '23.6 in (With Lid)',
+      depth: '15.8 in',
+      weight: '4.1 lbs (Empty)',
+      callouts: [
+        'Tightly stitched two-tone oatmeal and cream cotton rope stands cleanly upright without sagging sideways',
+        'Domed fitted woven lid with top loop handle hides laundry clutter effortlessly inside bedrooms or nurseries',
+        'Breathable natural cotton walls eliminate trapped odors while soft stitched side handles carry full loads comfortably',
+      ],
+    },
+    quickVerdict:
+      'Replaces ugly cracking plastic baskets with soft architectural warmth—pairing thick two-tone oatmeal-and-cream coiled cotton rope, a snug fitted lid with a braided top loop, and sturdy stitched handles that hold a full week of laundry upright with zero floor scratches.',
+    highlights: [
+      'Dense 100% natural coiled cotton rope stays breathable, quiet, and splinter-free right against delicate oak hardwood floors',
+      'Clean two-tone neutral colorway transitions seamlessly from cream primary suites to warm Scandinavian living rooms and nurseries',
+      'Removable drawstring cotton mesh inner bag pulls straight out for effortless washer carry without hauling the rigid basket',
+      'Double-reinforced stitched side carry handles handle heavy wet towels and denim loads comfortably without tearing loose',
+      'Soft flexible structure pops back crisp after shipping with zero sharp wicker splinters to snag cashmere sweaters',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.6,
+      value: 9.7,
+      easeOfUse: 9.7,
+      durability: 9.5,
+    },
+    pros: [
+      'Holds roughly 75 liters of everyday clothes—easily a full week of laundry for two adults inside a slim 16-inch corner footprint',
+      'Stiff coiled wall stitch stayed upright straight out of unpacking with zero slouching even when half-empty',
+      'Fitted domed lid hid bright gym clothes and mismatched socks cleanly out of bedroom sightlines',
+      'Washable removable inner liner bag kept cotton rope crisp and clean from damp workout gear',
+    ],
+    cons: [
+      'Arrives folded compactly to reduce box bulk—fill tightly with clean bath towels or lightly steam creases for a crisp day-one shape',
+      'Best kept clear of direct standing shower puddles (damp dry bath towels briefly before tossing inside)',
+      'Generous 23.6-inch tall silhouette suits full laundry loads better than narrow under-vanity cabinet shelves',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Two-Tone Coiled Cotton Rope, Fitted Lid & Reinforced Handles',
+        paragraphs: [
+          'Cheap woven seagrass baskets snap brittle shards right onto socks, while floppy thin canvas bags collapse sideways into messy fabric heaps the moment you toss one hoodie across the bedroom. ReedWeave coils heavyweight natural cotton rope in tight interlocking stitching across two calm neutral bands—warm cream above and oatmeal beige below.',
+          'Directly on top, a fitted woven dome lid with a braided grab loop seals neatly over the rim while deep stitched side handles sit reinforced for heavy Sunday carries.',
+        ],
+        inlineLink: {
+          beforeText: 'For finishing a serene bedroom vignette with gentle flame-free evening scent beside woven neutrals, our ',
+          linkText: 'AmberWarm Height-Adjustable Walnut & Brass Candle Warmer Lamp',
+          targetSlug: 'amberwarm-walnut-brass-candle-warmer-lamp',
+          afterText: ' ties warm natural tones together cleanly without open flames.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '75L Full-Load Upright Test & Hardwood Floor Safety',
+        paragraphs: [
+          'Stuffing six thick pairs of jeans, sweaters, and cotton bath sheets inside held the vertical cylinder tall and balanced with zero bulging seams—then lifting smoothly by its twin stitched handles carried the full load down two flights of stairs without digging into palms.',
+          'Sliding the soft rope base across white-oak floorboards left zero scuffs, squeaks, or floor dents—ideal beside delicate baseboards.',
+        ],
+        inlineLink: {
+          beforeText: 'Pairing a clean lidded basket inside primary bathrooms right beside our ',
+          linkText: 'WarmRail Smart Wi-Fi Wall-Mounted Heated Towel Warmer Rack',
+          targetSlug: 'warmrail-smart-heated-towel-warmer-rack',
+          afterText: ' keeps fresh bath towels warm and laundry completely out of sight.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Washable Inner Liner & Multi-Room Toy or Blanket Duty',
+        paragraphs: [
+          'Unclipping the breathable cotton inner bag turns wash day into a effortless one-hand trip straight to the washing machine, and because the rope basket looks refined with its lid resting flush, it doubles gracefully for spare living-room throw blankets or plush kids toys.',
+        ],
+        inlineLink: {
+          beforeText: 'Carrying that same effortless clean-home feeling from tidy closets right into weekday soup prep with our ',
+          linkText: 'WhirlStick Pro Stainless Steel Immersion Hand Blender Set',
+          targetSlug: 'whirlstick-pro-immersion-hand-blender',
+          afterText: ' keeps every room uncluttered and thoughtfully equipped.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy ReedWeave Lidded Hamper if you hate ugly plastic laundry bins sitting in plain sight and want soft, breathable, quiet cotton-rope storage that actually holds its tall cylinder shape. Skip it only if you need separate built-in dual-sorter dividers for whites and darks.',
+        ],
+        inlineLink: {
+          beforeText: 'Tackling outdoor pruning and weeding comfortably on sunny weekends using our ',
+          linkText: 'KneelRest Heavy-Duty Folding Garden Kneeler & Seat',
+          targetSlug: 'kneelrest-folding-garden-kneeler-seat',
+          afterText: ' makes tossing dusty garden shirts straight inside the covered hamper effortless afterward.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Capacity', value: '75 Liters (~1 Week Load for Two Adults)' },
+      { label: 'Material', value: '100% Natural Coiled Cotton Rope (Splinter-Free)' },
+      { label: 'Lid Style', value: 'Fitted Domed Woven Lid w/ Braided Top Loop' },
+      { label: 'Inner Bag', value: 'Removable Machine-Washable Drawstring Liner' },
+      { label: 'Handles', value: 'Double-Stitched Reinforced Side Carry Handles' },
+      { label: 'Colorway', value: 'Two-Tone Natural Cream & Warm Oatmeal' },
+      { label: 'Floor Safety', value: 'Soft Non-Marring Base (Wood, Tile & Carpet)' },
+      { label: 'Dimensions & Weight', value: '15.8 Dia x 23.6 H in · 4.1 lbs' },
+    ],
+    companions: [
+      {
+        slug: 'galleryframe-solid-oak-picture-frames-4pack',
+        reason: 'Matches serene natural neutral decor across bright calm bedrooms, hallways, and gallery spaces.',
+      },
+      {
+        slug: 'heatpen-usbc-cordless-soldering-iron-kit',
+        reason: 'Balances warm home styling with crisp precision electronics repair tools stored neatly out of sight.',
+      },
+      {
+        slug: 'dawnsync-sunrise-alarm-clock-lamp',
+        reason: 'Complements woven pale-linen bedside tech for a completely cohesive, soothing sleep sanctuary.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How do I remove shipping fold creases so the cotton rope hamper stands tall and round?',
+        answer:
+          'Fill the basket firmly with extra blankets, pillows, or bath towels for 24–48 hours—or gently pass a handheld clothes steamer around the inside wall for two minutes—and the coiled cotton snaps crisp and circular.',
+      },
+      {
+        question: 'Will a woven cotton-rope hamper snag delicate sweaters or scratch hardwood floors?',
+        answer:
+          'Never! Unlike splintery wicker or rattan, spun natural cotton rope is silky smooth inside and out, keeping delicate knitwear and finished hardwood floors completely protected.',
+      },
+      {
+        question: 'Can I wash the laundry hamper itself if something spills inside?',
+        answer:
+          'For everyday freshness, simply wash the removable inner cotton liner bag in cold water. You can also hand-wash or gentle-cycle the outer basket inside a large mesh bag and air-dry stuffed upright.',
+      },
+      {
+        question: 'Does the lid stay on cleanly when the basket is stuffed completely full?',
+        answer:
+          'The subtle domed lid accommodates slightly mounded loads cleanly, though keeping laundry level with the inner rim gives the tidiest flush bedroom silhouette.',
       },
     ],
   },

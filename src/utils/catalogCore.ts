@@ -189,6 +189,22 @@ export const AMAZON_SEARCH_QUERIES: Record<string, string> = {
   B0R4C6R2LT: 'Wrap Around Brushed Brass Blackout Curtain Rod 48 88 Inch',
   B0R5P8S3WR: '20V Brushless Cordless HVLP Paint Sprayer Brass Nozzles',
   B0R6H2S9YM: '100ft 304 Stainless Steel Flexible Metal Garden Hose Brass Fittings',
+
+  // New R25 Expansion (Search-Intent SEO Titles Across All 6 Departments)
+  B0S1D4H8KT: '50 Pint Smart Wi-Fi Basement Dehumidifier Built In Drain Pump',
+  B0S2L7P4NP: 'Portable Bluetooth Inkless Thermal Label Maker Waterproof Tape',
+  B0S3B9M5QR: '2 lb Stainless Steel Automatic Bread Maker Fruit Nut Dispenser',
+  B0S4L6W2LT: '5.5ft Solid Walnut Wood Leaning Blanket Ladder Throw Holder',
+  B0S5R8T3WR: '12V Brushless Cordless Rotary Tool Kit Variable Speed 85 Piece',
+  B0S6G2R9YM: '8x4ft Galvanized Steel Raised Garden Bed Kit Safety Edge',
+
+  // New R26 Expansion (Batch 1 of 6 — Search-Intent SEO Titles Across All 6 Departments)
+  B0T1T4W8KT: 'Wall Mounted Smart Wi-Fi Heated Towel Warmer Rack Brushed Steel',
+  B0T2S7C4NP: 'Sunrise Alarm Clock Wake Up Light White Noise Dimmable Bedside',
+  B0T3B9H5QR: 'Stainless Steel Immersion Hand Blender Set Whisk Chopper Bell Guard',
+  B0T4H6L2LT: 'Tall Woven Cotton Rope Laundry Hamper Basket with Lid Liner',
+  B0T5S8I3WR: '65W USB-C PD Smart Digital OLED Soldering Iron Kit Precision Tips',
+  B0T6K2N9YM: 'Heavy Duty Folding Garden Kneeler and Seat EVA Foam Pad Tool Pouch',
 };
 
 export function resolveAmazonSearchQueryCore(

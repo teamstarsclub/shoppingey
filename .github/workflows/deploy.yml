@@ -35,8 +35,20 @@ jobs:
 
       - name: Build production site
         env:
+          CI: 'true'
           VITE_BASE_PATH: ${{ steps.pages.outputs.base_path || '/' }}
         run: npm run build
+
+      - name: Verify SEO & Pages output
+        run: |
+          for file in dist/index.html dist/sitemap.xml dist/sitemap.xsl dist/robots.txt dist/ads.txt dist/rss.xml dist/CNAME; do
+            test -s "$file" || { echo "Missing or empty build artifact: $file"; exit 1; }
+          done
+          test -e dist/.nojekyll || { echo "Missing dist/.nojekyll"; exit 1; }
+          if grep -q '/src/main.tsx' dist/index.html; then
+            echo "dist/index.html still references raw /src/main.tsx"
+            exit 1
+          fi
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3

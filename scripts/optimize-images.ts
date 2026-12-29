@@ -35,8 +35,25 @@ export function getImageStem(fileName: string): string {
   return fileName.slice(0, fileName.length - ext.length);
 }
 
-async function generateVariant(sourcePath: string, targetPath: string, spec: VariantSpec): Promise<void> {
-  await execFileAsync('convert', [
+async function detectImageMagickBin(): Promise<string | null> {
+  for (const bin of ['magick', 'convert']) {
+    try {
+      await execFileAsync(bin, ['-version']);
+      return bin;
+    } catch {
+      // Try next binary
+    }
+  }
+  return null;
+}
+
+async function generateVariant(
+  bin: string,
+  sourcePath: string,
+  targetPath: string,
+  spec: VariantSpec
+): Promise<void> {
+  await execFileAsync(bin, [
     sourcePath,
     '-strip',
     '-resize',
@@ -51,6 +68,7 @@ async function generateVariant(sourcePath: string, targetPath: string, spec: Var
 
 async function main(): Promise<void> {
   const force = process.argv.includes('--force');
+  const isCi = process.env.CI === 'true';
   const entries = fs.readdirSync(IMAGES_DIR, { withFileTypes: true });
   const sourceFiles = entries
     .filter((entry) => {
@@ -61,6 +79,7 @@ async function main(): Promise<void> {
     .map((entry) => entry.name)
     .sort();
 
+  let imageMagickBin: string | null | undefined;
   let generatedCount = 0;
   let skippedCount = 0;
   let originalBytesTotal = 0;
@@ -81,14 +100,26 @@ async function main(): Promise<void> {
 
       for (const spec of VARIANTS) {
         const targetPath = path.join(IMAGES_DIR, `${stem}${spec.suffix}`);
-        const needsBuild =
-          force ||
-          !fs.existsSync(targetPath) ||
-          fs.statSync(targetPath).mtimeMs < sourceStat.mtimeMs ||
-          fs.statSync(targetPath).size === 0;
+        const targetExists = fs.existsSync(targetPath);
+        const targetStat = targetExists ? fs.statSync(targetPath) : null;
+        const isMissingOrEmpty = !targetStat || targetStat.size === 0;
+        const isStaleLocal = !isCi && targetStat !== null && targetStat.mtimeMs < sourceStat.mtimeMs;
+        const needsBuild = force || isMissingOrEmpty || isStaleLocal;
 
         if (needsBuild) {
-          await generateVariant(sourcePath, targetPath, spec);
+          if (imageMagickBin === undefined) {
+            imageMagickBin = await detectImageMagickBin();
+          }
+          if (!imageMagickBin) {
+            if (!isMissingOrEmpty) {
+              skippedCount += 1;
+              continue;
+            }
+            throw new Error(
+              `Missing WebP variant (${path.basename(targetPath)}) and neither "magick" nor "convert" (ImageMagick) is installed.`
+            );
+          }
+          await generateVariant(imageMagickBin, sourcePath, targetPath, spec);
           generatedCount += 1;
         } else {
           skippedCount += 1;

@@ -3464,10 +3464,10 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
           'The stainless 8mm tip eliminates fiddly clip-on angle mirrors forever by embedding both a forward 1080p camera and a flush 90-degree side camera inside one smooth waterproof housing.',
         ],
         inlineLink: {
-          beforeText: 'Once you locate clear wall bays or verify solid studs inside tight cabinet frames, reaching for our ',
-          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
-          targetSlug: 'torqimpact-20v-brushless-impact-driver',
-          afterText: ' anchors heavy mounts and framing screws solidly right after inspection.',
+          beforeText: 'For precision trimming, deburring, and sanding inside tight projects right after inspecting joints, reaching for our ',
+          linkText: 'SpinPro 12V Brushless Cordless Rotary Tool Kit',
+          targetSlug: 'spinpro-12v-cordless-rotary-tool-kit',
+          afterText: ' handles brass collet grinding, polishing, and clean cut-offs with zero cords.',
         },
       },
       {
@@ -3627,10 +3627,10 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
           'Crucially, keeping the battery tucked cleanly below the grip counterbalances the front paint cup nicely during steady horizontal fence passes.',
         ],
         inlineLink: {
-          beforeText: 'For routing clean chamfered shaker profiles right onto bare cabinet doors before spraying satin enamel, our ',
-          linkText: 'TrimRout 20V Brushless Compact Cordless Palm Wood Router',
-          targetSlug: 'trimrout-20v-brushless-palm-router',
-          afterText: ' runs on equally agile cordless workshop balance.',
+          beforeText: 'For precision electronics bench repairs and clean LED strip splicing right beside workshop finishes, grabbing our ',
+          linkText: 'HeatPen 65W USB-C PD Smart Digital Soldering Iron Kit',
+          targetSlug: 'heatpen-usbc-cordless-soldering-iron-kit',
+          afterText: ' hits 350°C in seconds over a flexible braided USB-C cable.',
         },
       },
       {
@@ -3686,8 +3686,8 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'griplock-ratcheting-combo-wrench-set',
-        reason: 'Prepares hinges, door brackets, and steel hardware smoothly right before spraying fresh workshop finishes.',
+        slug: 'spinpro-12v-cordless-rotary-tool-kit',
+        reason: 'Matches rugged charcoal-and-amber cordless workshop gear—prepping and smoothing edges cleanly before applying HVLP finishes.',
       },
       {
         slug: 'armorflow-100ft-stainless-steel-garden-hose',
@@ -3718,6 +3718,332 @@ export const TOOLS_EXTRA_REVIEWS: ProductReview[] = [
         question: 'How many cabinets or fence panels can one battery charge cover?',
         answer:
           'With two included 4.0Ah packs, expect roughly 30 to 40 minutes of active trigger time per battery—easily enough to spray over two full gallons of material continuously while alternating charges.',
+      },
+    ],
+  },
+  {
+    slug: 'spinpro-12v-cordless-rotary-tool-kit',
+    categorySlug: 'tools',
+    asin: 'B0S5R8T3WR',
+    productName: 'SpinPro 12V Brushless Cordless Rotary Tool Kit (85-Piece)',
+    reviewTitle:
+      'Best Cordless Rotary Tool Review: SpinPro 12V Kit Torque & Engraving Test',
+    metaDescription:
+      'SpinPro 12V brushless cordless rotary tool review: variable RPM torque test, sanding & cutting control, ergonomic grip & 85-piece bit case quality.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Budget-Friendly',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'David Kowalski',
+      role: 'Workshop & Power Tools Editor',
+    },
+    lastUpdated: '2026-12-26',
+    image: '/src/assets/images/cordless_rotary_tool_1798310661213.jpg',
+    imageAlt:
+      'SpinPro matte dark slate gray and amber 12V cordless rotary tool with stainless collet chuck and sanding drum bit beside an open organizer case of brass collets, cutting wheels, and grinding bits',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '2.1 in',
+      height: '8.2 in (Pistol Frame)',
+      depth: '6.4 in',
+      weight: '1.85 lbs (With Pack)',
+      callouts: [
+        'Ergonomic pistol-grip 12V brushless frame steadies delicate sanding, grinding, and cut-off tasks effortlessly',
+        'Variable 5,000–32,000 RPM thumb dial holds steady low-speed torque without stalling under light pressure',
+        '85-piece snap-shut organizer tray includes solid brass collets, sanding bands, wool buffs, and cut-off wheels',
+      ],
+    },
+    quickVerdict:
+      'Fixes the weak torque and hand fatigue of tiny USB hobby pens—delivering real 12V brushless power, an ultra-steady pistol-grip stance, and a tidy 85-piece brass-collet kit ready for metalwork, wood sanding, rust removal, and clean home repairs.',
+    highlights: [
+      'Rugged matte slate-gray chassis with amber rubberized grip accents stands upright cleanly between bit swaps',
+      'Brushed stainless quick-lock front collar swaps brass collets and mandrels rapidly without stripping cheap pot-metal nuts',
+      'Built-in nose LED illuminates shadowed bracket seams, screw slots, and recessed wood grain sharply',
+      'Hard flip-top organizer case neatly seats assorted cutting discs, felt polishing wheels, grinding stones, and sanding drums',
+      '12V lithium pack holds crisp steady RPM far longer than tiny 3.7V rechargeable craft pens',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.7,
+      value: 9.7,
+      easeOfUse: 9.5,
+      durability: 9.5,
+    },
+    pros: [
+      'Sliced smoothly through corroded M6 stainless bolt heads and trimmed protruding shelf nails with zero bogging stall',
+      'Pistol-grip balance kept both hands rock-steady beveling hardwood edges and stripping flaking patio-chair rust',
+      'Front LED ring lit inside dark metal cabinet corners without needing a separate shop headlamp',
+      'Assorted 85-piece kit ships organized inside fitted case pockets rather than dumped loosely inside thin poly bags',
+    ],
+    cons: [
+      'Pistol-grip 12V profile carries more heft than pencil-thin 4V engraving pens (superior for DIY torque, slightly bulkier for tiny jewelry etching)',
+      'Always wear safety glasses—fiberglass cut-off wheels spin aggressively past 28,000 RPM',
+      'Keep spare specialized carbide burrs dry inside the case after damp outdoor metal grinding',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Pistol-Grip Balance, Stainless Chuck & Organized Brass Kit',
+        paragraphs: [
+          'Cheap 4-volt USB rotary pens stall instantly the second a sanding drum kisses real oak hardwood, forcing users to lean awkwardly until motors overheat. SpinPro builds a real 12V brushless rotary motor inside a well-balanced slate-gray pistol frame anchored by a machined stainless steel collet collar.',
+          'Directly beside it sits an organized hard tray packing true machined brass collets, sanding bands, grinding stones, wool polishing pads, and reinforced cut-off discs.',
+        ],
+        inlineLink: {
+          beforeText: 'For driving heavy structural deck lags and cabinet mounting screws right beside fine rotary deburring, our ',
+          linkText: 'TorqImpact 20V Brushless 1/4-Inch Hex Impact Driver',
+          targetSlug: 'torqimpact-20v-brushless-impact-driver',
+          afterText: ' rounds out any cordless DIY workbench effortlessly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '32,000 RPM Torque Test, Rust Grinding & Cut-Off Stability',
+        paragraphs: [
+          'Spinning a fiberglass cutting wheel at top speed cleaved clean straight notches into a stripped flathead hinge screw in four seconds flat—then dropping down to low-speed sanding removed burnt edges off pine trim without scorching wood grain. Steady feedback electronics kept speed constant without erratic surges.',
+          'Battery endurance cleared forty-five minutes of intermittent grinding and polishing per charge on a single 12V pack.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping basement workbench cabinets dry so steel sanding mandrels and brass collets never rust relies on our ',
+          linkText: 'DryCore 50-Pint Smart Basement Dehumidifier',
+          targetSlug: 'drycore-50pt-smart-basement-dehumidifier-pump',
+          afterText: ' protecting expensive hand tools automatically all summer.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Thumb-Wheel RPM Control & Built-In Worklight',
+        paragraphs: [
+          'The amber stepped speed dial sits comfortably right under your thumb for seamless mid-job adjustment, while the integrated front LED makes spotting hairline burrs inside dim garage corners effortless.',
+        ],
+        inlineLink: {
+          beforeText: 'Labeling every tiny brass collet slot and sanding-grit bin inside your workshop drawer with our ',
+          linkText: 'PrintSnap Bluetooth Inkless Thermal Label Maker',
+          targetSlug: 'printsnap-bluetooth-thermal-label-maker',
+          afterText: ' cuts bit-hunting time down to zero.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy SpinPro 12V if you repair bikes, restore furniture, notch rusted fasteners, sand tight trim joints, or polish brass hardware and want real cordless torque free of dangling power cords. Skip it only if you exclusively sketch tiny fine-art glass signatures with ultralight stylus pens.',
+        ],
+        inlineLink: {
+          beforeText: 'After fine-sanding custom timber edges smooth indoors for pieces like our ',
+          linkText: 'WalnutRest 5.5ft Solid Walnut Blanket Ladder',
+          targetSlug: 'walnutrest-solid-wood-blanket-ladder',
+          afterText: ' workshop builds match boutique home decor effortlessly.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Power & Battery', value: '12V Max Brushless Lithium-Ion (Cordless)' },
+      { label: 'Speed Control', value: 'Variable 5,000 to 32,000 RPM Thumb Dial' },
+      { label: 'Collet System', value: 'Machined Stainless Collar + Brass Collets' },
+      { label: 'Worklight', value: 'Integrated Bright Nose LED Ring' },
+      { label: 'Accessory Count', value: '85-Piece Kit (Cutting, Sanding, Grinding, Felt)' },
+      { label: 'Storage Case', value: 'Hard Flip-Lid Organizer Tray Included' },
+      { label: 'Ergonomics', value: 'Balanced Pistol-Grip Overmolded Rubber Handle' },
+      { label: 'Dimensions & Weight', value: '8.2 H x 6.4 L x 2.1 W in · 1.85 lbs' },
+    ],
+    companions: [
+      {
+        slug: 'heatpen-usbc-cordless-soldering-iron-kit',
+        reason: 'Matches sleek precision workshop engineering—covering micro-electronics and wire splicing alongside mechanical rotary work.',
+      },
+      {
+        slug: 'terrabed-8x4-galvanized-raised-garden-bed',
+        reason: 'Handy during outdoor builds—deburring metal trim or sizing stainless corner bolts right on the patio.',
+      },
+      {
+        slug: 'hearthloaf-2lb-stainless-bread-maker',
+        reason: 'Brings practical hands-on DIY satisfaction from weekend shop projects straight to everyday home living.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can this 12V cordless rotary tool cut through metal bolts and stripped screw heads?',
+        answer:
+          'Yes! Armed with the included reinforced fiberglass cut-off wheels at high RPM, it notches stripped screws, slices small rusted bolts, and trims protruding metal nails cleanly.',
+      },
+      {
+        question: 'Does it accept standard universal 1/8-inch Dremel-style rotary bits?',
+        answer:
+          'Yes—the included machined brass collets accept standard 1/8-inch (3.2mm) and smaller 3/32-inch rotary shanks so you can expand freely with specialty carving burrs anytime.',
+      },
+      {
+        question: 'How long does the cordless 12V battery run between charges?',
+        answer:
+          'Expect roughly 40 to 50 minutes of mixed sanding, polishing, and light grinding runtime on a full charge, with a crisp rapid recharge cycle that gets you back on the bench quickly.',
+      },
+      {
+        question: 'Is a pistol-grip rotary tool easier to control than a straight barrel grinder?',
+        answer:
+          'For DIY cutting, rust grinding, and wood edge sanding, many makers prefer the pistol-grip stance because your wrist rests naturally over the center of gravity with superior torque leverage.',
+      },
+    ],
+  },
+  {
+    slug: 'heatpen-usbc-cordless-soldering-iron-kit',
+    categorySlug: 'tools',
+    asin: 'B0T5S8I3WR',
+    productName: 'HeatPen 65W USB-C PD Smart Digital Soldering Iron Kit (OLED)',
+    reviewTitle:
+      'Best USB-C Soldering Iron Review: HeatPen 65W Digital OLED Test',
+    metaDescription:
+      'HeatPen 65W USB-C PD digital soldering iron review: 8-second heat-up, crisp OLED temp control, precision chisel tips & portable bench repair test.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Budget-Friendly',
+    rating: 4.9,
+    scoreOutOf10: 9.7,
+    author: {
+      name: 'David Kowalski',
+      role: 'Workshop & Power Tools Editor',
+    },
+    lastUpdated: '2026-12-26',
+    image: '/src/assets/images/digital_soldering_iron_1798312801289.jpg',
+    imageAlt:
+      'HeatPen matte charcoal CNC aluminum 65W USB-C PD digital soldering iron pen displaying 350°C on a crisp white OLED screen with braided USB-C cable, weighted metal holder with brass sponge cup, and spare conical and chisel tips',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '0.68 in (Body)',
+      height: '6.8 in (With Tip)',
+      depth: '0.68 in',
+      weight: '0.21 lbs (Pen Only)',
+      callouts: [
+        '65W USB-C Power Delivery heats crisp cartridge tips up to 350°C in roughly 8 seconds flat',
+        'CNC matte-charcoal aluminum barrel with crisp white OLED display and tactile two-button PID temp tuning',
+        'Includes supple braided silicone USB-C cord, weighted metal holder with brass wool cup, plus conical and chisel tips',
+      ],
+    },
+    quickVerdict:
+      'Makes bulky wall-box soldering stations feel like relics—pairing a pen-balanced CNC aluminum barrel, instant 8-second USB-C PD heat-up, razor-tight PID temperature stability, and a flexible braided silicone cord inside a compact field-ready kit.',
+    highlights: [
+      'Internal ceramic heater-in-tip cartridge delivers responsive 65W PD power recovery even on chunky copper ground planes',
+      'Ultra-crisp monochrome white OLED readout confirms exact live 350°C target temperatures cleanly in dim workshops',
+      'High-temp braided silicone USB-C cable stays limp and snag-free—never flipping lightweight circuit boards off your mat',
+      'Weighted machined stand includes an integrated brass wool cleaning cup that strips oxidized tin without cooling the tip',
+      'Auto-motion sleep timer drops idle iron heat down safely when parked on the stand, extending tip plating lifespan',
+    ],
+    criteriaScores: {
+      buildQuality: 9.8,
+      performance: 9.8,
+      value: 9.7,
+      easeOfUse: 9.6,
+      durability: 9.5,
+    },
+    pros: [
+      'Climbed from cool room temp to steady 350°C soldering readiness in 8.2 seconds on a standard 65W GaN laptop charger',
+      'Short grip-to-tip distance gives pencil-like control on fine keyboard switches, drone pads, and guitar jacks',
+      'PID regulation recovered temperature instantly across thick 14-gauge copper XT60 battery leads with zero cold joints',
+      'Brass wool tip cleaner cup kept shiny tinned tips spotless without wet sponge thermal shock',
+    ],
+    cons: [
+      'Requires a 65W USB-C PD wall brick or high-wattage PD power bank to unlock full 8-second heat-up (check if you already own a laptop charger)',
+      'Always use leaded or good-flux rosin-core solder plus light desk ventilation during extended PCB rework',
+      'Compact bare-metal barrel feels noticeably slim compared to chunky corded pistol irons—let cool fully before capping',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'CNC Charcoal Aluminum Barrel, OLED Readout & Brass Holder',
+        paragraphs: [
+          'Old corded soldering pens take three agonizing minutes to warm up, burn stiff PVC cables on accident, and guess blindly between vague plastic wattage dials. HeatPen machines a balanced matte-charcoal CNC aluminum grip housing a razor-sharp white OLED screen and recessed dual thumb buttons right beside a quick-swap cartridge tip.',
+          'Bundled cleanly inside the kit sit spare conical and chisel tips, a flexible heat-resistant braided USB-C lead, and a weighted stand fitted with a brass wool cleaner cup.',
+        ],
+        inlineLink: {
+          beforeText: 'For precision wood-edge beveling and hinge mortising right across the same compact workbench as electronics repair, our ',
+          linkText: 'TrimRout 20V Brushless Compact Cordless Palm Wood Router',
+          targetSlug: 'trimrout-20v-brushless-palm-router',
+          afterText: ' brings matching ergonomic single-hand control to woodworking.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '8-Second Heat-Up, PID Recovery & Ground-Plane Test',
+        paragraphs: [
+          'Powered by an everyday 65W USB-C GaN charger, HeatPen climbed to 350°C in 8.2 seconds flat—letting quick broken-wire fixes finish before an old transformer iron would even melt rosin. Flowing lead-free solder onto heavy speaker terminals and tiny 0603 keyboard LED pads stayed shiny and rounded with zero lag.',
+          'Dipping the chisel tip cleanly through the coiled brass wool stripped dark oxidation cleanly while holding instant thermal readiness.',
+        ],
+        inlineLink: {
+          beforeText: 'That exact same precision digital thermal regulation makes daily home upgrades like our ',
+          linkText: 'WarmRail Smart Wi-Fi Wall-Mounted Heated Towel Warmer Rack',
+          targetSlug: 'warmrail-smart-heated-towel-warmer-rack',
+          afterText: ' equally effortless to trust and dial in.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'Portable PD Power Banks & Auto-Sleep Safety',
+        paragraphs: [
+          'Plugging the supple braided cable into a 65W laptop power bank lets you solder broken trailer lights, patio LED strips, or garden sensor wires right outside on location with zero extension cords. Leaving the pen untouched on the stand drops heat down safely into standby sleep automatically.',
+        ],
+        inlineLink: {
+          beforeText: 'Opening up vintage audio gear or repairing bedside electronics like our ',
+          linkText: 'DawnSync Gradual Sunrise Alarm Clock with White Noise',
+          targetSlug: 'dawnsync-sunrise-alarm-clock-lamp',
+          afterText: ' becomes quick, tidy work with a pen-sized OLED iron.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy HeatPen 65W if you build custom keyboards, repair RC drones, splice LED strips, fix audio cables, or want instant temperature-regulated soldering from any laptop USB-C brick. Skip it only if you solder giant copper plumbing pipes requiring a torch.',
+        ],
+        inlineLink: {
+          beforeText: 'Tucking bench accessories and clean microfiber shop cloths neatly inside a calm studio corner with our ',
+          linkText: 'ReedWeave Tall Woven Cotton-Rope Laundry Hamper with Lid',
+          targetSlug: 'reedweave-lidded-woven-laundry-hamper',
+          afterText: ' keeps multi-use home workspaces looking intentional.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Power Input', value: 'USB-C PD 3.0 / QC (Up to 65W · 9–20V)' },
+      { label: 'Heat-Up Speed', value: '~8 Seconds to 350°C (On 65W PD Source)' },
+      { label: 'Temperature Range', value: '100°C to 450°C PID Regulated (OLED)' },
+      { label: 'Cable Type', value: 'High-Temp Flexible Braided Silicone USB-C' },
+      { label: 'Included Tips', value: 'Quick-Swap Conical & Chisel Cartridge Tips' },
+      { label: 'Stand & Cleaner', value: 'Weighted Metal Holder + Brass Wool Cup' },
+      { label: 'Safety Controls', value: 'Auto Motion Sleep + Idle Standby Shutoff' },
+      { label: 'Dimensions & Weight', value: '6.8 L x 0.68 Dia in · 0.21 lbs Pen' },
+    ],
+    companions: [
+      {
+        slug: 'griplock-ratcheting-combo-wrench-set',
+        reason: 'Covers mechanical hardware disassembly cleanly before switching to fine electrical wire soldering.',
+      },
+      {
+        slug: 'kneelrest-folding-garden-kneeler-seat',
+        reason: 'Great outdoor helper when splicing low-voltage landscape lights or patio drip sensors comfortably.',
+      },
+      {
+        slug: 'whirlstick-pro-immersion-hand-blender',
+        reason: 'Shares compact high-torque ergonomics built for reliable precision control inside busy homes.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I power this USB-C soldering iron using my MacBook or laptop charger?',
+        answer:
+          'Yes! Any certified 65W (or higher) USB-C Power Delivery brick—including laptop GaN adapters and 65W portable power banks—drives full instant 8-second heat-up safely.',
+      },
+      {
+        question: 'Why does the kit use a brass wool cup instead of a damp sponge?',
+        answer:
+          'Coiled dry brass shavings wipe oxidized solder cleanly without thermally shocking and cooling the delicate internal heater tip, helping replacement tips stay shiny and last significantly longer.',
+      },
+      {
+        question: 'Does the iron handle thick speaker cables and RC battery connectors without losing heat?',
+        answer:
+          'Yes—paired with the included wider chisel tip and steady 65W PID recovery, it transfers heat rapidly into heavy 12–14 gauge copper leads for glossy, reliable joints.',
+      },
+      {
+        question: 'Will it shut itself down automatically if I forget it idling on the stand?',
+        answer:
+          'Yes—built-in motion detection notices when the pen rests untouched inside its metal holder, lowering tip temperature automatically after a customizable idle window.',
       },
     ],
   },

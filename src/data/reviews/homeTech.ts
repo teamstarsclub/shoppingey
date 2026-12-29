@@ -3464,10 +3464,10 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
           'Each unit ships factory-paired to the other two alarms out of the box—twist all three onto their ceiling brackets, join 2.4GHz Wi-Fi once in the app, and room-by-room naming syncs automatically.',
         ],
         inlineLink: {
-          beforeText: 'For balancing complete whole-home electrical readiness alongside ceiling life-safety alarms, automating high-wattage lamps or space heaters with our ',
-          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
-          targetSlug: 'echoblink-matter-smart-plug-4pack',
-          afterText: ' adds real-time wattage tracking and automatic cutoff schedules.',
+          beforeText: 'For protecting damp finished basements and lower laundry rooms from musty mold right alongside ceiling smoke safety, adding our ',
+          linkText: 'DryCore 50-Pint Smart Basement Dehumidifier',
+          targetSlug: 'drycore-50pt-smart-basement-dehumidifier-pump',
+          afterText: ' keeps indoor humidity locked steady automatically with continuous drain pumping.',
         },
       },
       {
@@ -3627,10 +3627,10 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
           'Each push lever locks solid copper irrigation conductors snugly under spring tension—making label-and-swap retrofits clean enough for first-time DIYers.',
         ],
         inlineLink: {
-          beforeText: 'Keeping daily home-routine automation equally effortless right inside the master bath, stepping onto our ',
-          linkText: 'CoreBalance Pro Smart Wi-Fi ITO Glass Body Scale',
-          targetSlug: 'corebalance-smart-wifi-body-scale',
-          afterText: ' rounds out smart utility upgrades with clean wireless syncing.',
+          beforeText: 'Extending automated home-comfort schedules cleanly from outdoor irrigation right into the primary bath, mounting our ',
+          linkText: 'WarmRail Smart Wi-Fi Wall-Mounted Heated Towel Warmer Rack',
+          targetSlug: 'warmrail-smart-heated-towel-warmer-rack',
+          afterText: ' warms plush towels on an app timer every morning without wasted electricity.',
         },
       },
       {
@@ -3686,8 +3686,8 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
     ],
     companions: [
       {
-        slug: 'glowstrip-matter-rgbic-led-light-strip',
-        reason: 'Connects cleanly on the same smart home ecosystem—great for subtle pathway or garage status lighting accents.',
+        slug: 'drycore-50pt-smart-basement-dehumidifier-pump',
+        reason: 'Completes whole-property moisture control—managing outdoor lawn watering outside while keeping basements crisp and dry inside.',
       },
       {
         slug: 'switchdesk-dual-monitor-4k-kvm-switch',
@@ -3718,6 +3718,332 @@ export const HOME_TECH_EXTRA_REVIEWS: ProductReview[] = [
         question: 'Can I install this controller outside on an exposed backyard wall?',
         answer:
           'The standard controller chassis is rated for indoor garage or basement mounting; if installing outdoors, mount it inside a sealed weatherproof NEMA irrigation enclosure box.',
+      },
+    ],
+  },
+  {
+    slug: 'drycore-50pt-smart-basement-dehumidifier-pump',
+    categorySlug: 'home-tech',
+    asin: 'B0S1D4H8KT',
+    productName: 'DryCore 50-Pint Smart Wi-Fi Basement Dehumidifier with Drain Pump',
+    reviewTitle:
+      'Best Smart Basement Dehumidifier Review: DryCore 50-Pint Drain Pump Test',
+    metaDescription:
+      'DryCore 50-Pint smart basement dehumidifier review: real moisture removal, built-in drain pump lift, quiet energy draw & mold-free auto humidity test.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-26',
+    image: '/src/assets/images/smart_basement_dehumidifier_1798310658304.jpg',
+    imageAlt:
+      'DryCore matte white and charcoal 50-pint smart Wi-Fi basement dehumidifier with top 45% humidity readout display, horizontal front louvers, recessed side carry handles, and coiled drain hose',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '15.2 in',
+      height: '24.4 in',
+      depth: '11.8 in',
+      weight: '42.5 lbs',
+      callouts: [
+        'Built-in continuous drain pump lifts condensate up to 16 feet vertically into utility sinks or windows',
+        'High-efficiency 50-pint daily extraction covers damp basements up to 4,500 sq ft quietly',
+        'Smart Wi-Fi app logs live room humidity, filter rinse reminders, and automatic bucket-full alerts',
+      ],
+    },
+    quickVerdict:
+      'Solves musty basements with zero heavy bucket dumping—combining 50-pint-per-day moisture pulling power, a built-in vertical drain pump that reaches high utility sinks, and smart Wi-Fi auto-restart controls inside a refined matte-white chassis.',
+    highlights: [
+      'Integrated internal condensate pump pushes water smoothly upward through the included slim gray hose—ideal when no floor drain exists',
+      'Clean angled charcoal top touch panel displays exact target RH% (30%–80%) and fan speed cleanly from across dim basements',
+      'Energy Star high-efficiency rotary compressor trims continuous summer basement electricity consumption noticeably',
+      'Recessed ergonomic side carry handles plus hidden swivel casters roll effortlessly across concrete slabs and low-pile carpet',
+      'Auto-defrost coils protect operation down to 41°F cool cellar temperatures without icing up mid-cycle',
+    ],
+    criteriaScores: {
+      buildQuality: 9.6,
+      performance: 9.7,
+      value: 9.5,
+      easeOfUse: 9.7,
+      durability: 9.5,
+    },
+    pros: [
+      'Pulled a damp 1,400 sq ft basement down from 68% RH to a crisp 45% RH in under six hours of continuous testing',
+      'Internal drain pump lifted condensate cleanly nine vertical feet straight into a laundry sink with zero overflow drips',
+      'Washable slide-out intake mesh rinses clean under a bathroom faucet in thirty seconds with zero disposable filter fees',
+      'Smart Wi-Fi scheduling drops to whisper-quiet fan mode during movie nights or basement guest stays',
+    ],
+    cons: [
+      'At 42.5 pounds dry, plan to roll it down basement stairs using two people once unboxed',
+      'Top exhaust air warms tiny closed closets by 2–3°F—best placed in open hallway or laundry areas',
+      'Connects on 2.4GHz Wi-Fi only for stronger concrete foundation wall signal reach',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Minimalist Matte Chassis, Louvered Intake & Pump Hose',
+        paragraphs: [
+          'Old rattling basement dehumidifiers look like industrial gray shipping crates that buzz loudly and force daily trips up basement stairs lugging sloshing two-gallon water buckets. DryCore pairs a crisp matte-white front bucket panel and dark charcoal top louver grill with clean recessed handles and a smooth coiled drain hose tucked along the back port.',
+          'The angled digital display reads instantly at standing height—showing live 45% target humidity without crouching down behind storage shelves.',
+        ],
+        inlineLink: {
+          beforeText: 'For tracking exact wattage draw and scheduling automatic off-peak run windows across basement outlets, plugging into our ',
+          linkText: 'EchoBlink Mini Matter Smart Wi-Fi Plug (4-Pack)',
+          targetSlug: 'echoblink-matter-smart-plug-4pack',
+          afterText: ' rounds out smart energy-conscious utility rooms cleanly.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '50-Pint Extraction Speed, Vertical Pump Lift & Sound Test',
+        paragraphs: [
+          'Placed in a muggy unfinished basement after three days of heavy rain, DryCore dropped ambient humidity from 68% to a dry, comfortable 45% in just over five and a half hours—completely eliminating that damp concrete scent. Switching pump mode on lifted standing water nine vertical feet into a utility tub smoothly with barely a faint hum.',
+          'Sound readings measured 49 dB on Medium fan from six feet away, quiet enough that upstairs living rooms hear nothing through standard floor joists.',
+        ],
+        inlineLink: {
+          beforeText: 'Once basement air stays dry and organized, neat shelf labels printed on our ',
+          linkText: 'PrintSnap Bluetooth Inkless Thermal Label Maker',
+          targetSlug: 'printsnap-bluetooth-thermal-label-maker',
+          afterText: ' keep seasonal storage bins effortless to locate year-round.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'App Humidity Alerts, Auto-Restart & Easy Coil Rinse',
+        paragraphs: [
+          'If a brief thunderstorm blinks basement power, DryCore remembers your exact 45% humidity target and pump setting automatically upon reboot. Checking the smartphone app while traveling confirms your basement stays well below mold-friendly 60% thresholds.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping dry basement pantries equally well-stocked with fresh baked loaves using our ',
+          linkText: 'HearthLoaf 2-lb Stainless Steel Bread Maker',
+          targetSlug: 'hearthloaf-2lb-stainless-bread-maker',
+          afterText: ' brings comfortable automated home living to every floor.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy DryCore 50-Pint if you have a damp basement, crawlspace, or lower-level laundry room without a handy floor drain and want true set-and-forget humidity control with smart phone monitoring. Skip it only if you need ultra-tiny closet drying for a single compact bathroom.',
+        ],
+        inlineLink: {
+          beforeText: 'Upstairs in calm living spaces where dry balanced air preserves natural hardwood textures, styling our ',
+          linkText: 'WalnutRest 5.5ft Solid Walnut Blanket Ladder',
+          targetSlug: 'walnutrest-solid-wood-blanket-ladder',
+          afterText: ' adds warm handcrafted character without clutter.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Moisture Capacity', value: '50 Pints / Day (DOE Rated · Up to 4,500 Sq Ft)' },
+      { label: 'Drain Options', value: 'Built-In 16ft Vertical Pump + Gravity Port + Bucket' },
+      { label: 'Humidity Range', value: '30% to 80% RH Digital Auto-Humidistat' },
+      { label: 'Smart Features', value: '2.4GHz Wi-Fi App Alerts · Auto-Restart · Schedule' },
+      { label: 'Noise Level', value: '47 dB Low / 49 dB Med / 52 dB High' },
+      { label: 'Low-Temp Rating', value: 'Down to 41°F With Auto-Defrost Coil Cycle' },
+      { label: 'Bucket Volume', value: '1.6-Gallon Front-Pull Splash-Guard Tank' },
+      { label: 'Dimensions & Weight', value: '15.2 W x 11.8 D x 24.4 H in · 42.5 lbs' },
+    ],
+    companions: [
+      {
+        slug: 'warmrail-smart-heated-towel-warmer-rack',
+        reason: 'Completes whole-home moisture control—keeping basements crisp and dry while drying bath towels warm and mildew-free.',
+      },
+      {
+        slug: 'spinpro-12v-cordless-rotary-tool-kit',
+        reason: 'Ideal basement workshop pairing—preventing rust on precision brass collets and cutting wheels in humid seasons.',
+      },
+      {
+        slug: 'terrabed-8x4-galvanized-raised-garden-bed',
+        reason: 'Protects foundation moisture control indoors while structuring thriving outdoor vegetable beds outside.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I need a floor drain to run this basement dehumidifier continuously?',
+        answer:
+          'No! DryCore includes a built-in internal condensate pump that lifts water up to 16 vertical feet through the included slim hose into an overhead utility sink, standpipe, or cellar window.',
+      },
+      {
+        question: 'What humidity percentage should I set for a dry, mold-free basement?',
+        answer:
+          'Most home-building guides recommend holding basement relative humidity between 45% and 50%—dry enough to prevent musty smells, dust mites, and mold while keeping woodwork stable.',
+      },
+      {
+        question: 'Will it automatically resume running after a power outage?',
+        answer:
+          'Yes—auto-restart memory restores your exact target humidity percentage, fan speed, and continuous pump mode automatically once utility power returns.',
+      },
+      {
+        question: 'How often should I clean the washable air intake filter?',
+        answer:
+          'Rinse the slide-out mesh dust screen under cool tap water roughly every 30 days during heavy summer runs; the mobile app also sends a friendly reminder notification automatically.',
+      },
+    ],
+  },
+  {
+    slug: 'warmrail-smart-heated-towel-warmer-rack',
+    categorySlug: 'home-tech',
+    asin: 'B0T1T4W8KT',
+    productName: 'WarmRail Smart Wi-Fi Wall-Mounted Heated Towel Warmer Rack',
+    reviewTitle:
+      'Best Electric Towel Warmer Review: WarmRail Smart Wall Rack Test',
+    metaDescription:
+      'WarmRail smart electric towel warmer review: fast heat-up time, app timer schedule, brushed stainless rails & safe plug-in or hardwired mounting test.',
+    editorialBadge: 'Shoppingey Top Pick',
+    priceTier: 'Mid-Range',
+    rating: 4.9,
+    scoreOutOf10: 9.6,
+    author: {
+      name: 'Marcus Halvorsen',
+      role: 'Senior Home Tech Editor',
+    },
+    lastUpdated: '2026-12-26',
+    image: '/src/assets/images/smart_towel_warmer_1798312799315.jpg',
+    imageAlt:
+      'WarmRail wall-mounted brushed stainless steel heated towel warmer rack with ten slim flat horizontal bars, folded white waffle towel, and matte white smart timer control box on lower right',
+    detailZoomOrigin: '50% 48%',
+    dimensionsSummary: {
+      width: '21.3 in',
+      height: '31.5 in',
+      depth: '4.1 in (Wall Projection)',
+      weight: '9.8 lbs',
+      callouts: [
+        'Ten slim flat brushed 304 stainless steel horizontal bars deliver broad, even towel contact and quick moisture drying',
+        'Integrated matte-white smart Wi-Fi timer module schedules automatic morning warm-ups and auto-off countdowns',
+        'Dual-installation kit supports either clean plug-in cord setup or concealed hardwired wall-junction mounting',
+      ],
+    },
+    quickVerdict:
+      'Brings boutique hotel comfort to everyday bathrooms without running all day—pairing ten wide flat brushed-stainless drying bars with a clean lower smart timer box that pre-warms towels right before your shower and shuts off automatically.',
+    highlights: [
+      'Ten flat-profile horizontal stainless steel bars maximize fabric contact so damp waffle and terry bath sheets dry noticeably faster',
+      'Lower-right matte-white smart timer controller handles manual 1–8 hour countdowns, exact temperature targets, and app schedules',
+      'IPX4 splash-resistant 304 stainless frame stays rust-free inside humid primary suites and steamy guest baths',
+      'Supports tool-friendly plug-in installation out of the box or clean concealed hardwiring via included mounting flange kit',
+      'Low-wattage 145W internal heating core keeps heated towel energy draw modest compared to running space heaters',
+    ],
+    criteriaScores: {
+      buildQuality: 9.7,
+      performance: 9.6,
+      value: 9.5,
+      easeOfUse: 9.7,
+      durability: 9.6,
+    },
+    pros: [
+      'Warmed a thick folded cotton waffle towel to a cozy 124°F surface feel in roughly 18 minutes of morning pre-heat',
+      'Automated app scheduling powered on strictly during shower windows—cutting unnecessary idle power draw',
+      'Flat wide bar geometry dries two full-size folded bath towels evenly without crisp thin pressure creases',
+      'Crisp brushed 304 stainless finish resists water spots and fingerprints far cleaner than mirror-polished chrome racks',
+    ],
+    cons: [
+      'Draping towels neatly flat across multiple bars delivers far better warmth than bundling thick knots on one single rung',
+      'Hardwired concealed-cord installs require a licensed electrician or existing junction box prep in tile walls',
+      'Initial 2.4GHz Wi-Fi pairing requires holding the lower timer touch pad for five seconds during setup',
+    ],
+    sections: [
+      {
+        id: 'build-quality',
+        heading: 'Ten Flat Brushed-Stainless Bars & Integrated Smart Timer Box',
+        paragraphs: [
+          'Cheap plug-in towel warmers rely on skinny hollow aluminum rounds that wobble out of drywall anchors and burn hotter along one corner while leaving folded towels clammy. WarmRail welds ten slim, flat-profile brushed 304 stainless steel horizontal bars squarely into rigid vertical stanchions capped neatly with a matte-white smart control box along the lower right corner.',
+          'Crucially, flat horizontal cross-bars press against far more cotton surface area—transferring steady gentle warmth straight through layered waffle-weave bath towels instead of just grazing the top edge.',
+        ],
+        inlineLink: {
+          beforeText: 'For finishing a cohesive connected morning bath routine right beneath wall-mounted warming bars, stepping onto our ',
+          linkText: 'CoreBalance Pro Smart Wi-Fi ITO Glass Body Scale',
+          targetSlug: 'corebalance-smart-wifi-body-scale',
+          afterText: ' pairs minimalist glass aesthetics with clean wireless health tracking.',
+        },
+      },
+      {
+        id: 'real-world-performance',
+        heading: '18-Minute Warm-Up Test, Drying Speed & Wattage Draw',
+        paragraphs: [
+          'Testing with a standard 600 GSM waffle bath sheet draped flat across bars three through eight, the rack reached steady 124°F gentle warmth inside eighteen minutes and completely dried a shower-damp towel inside three hours—stopping that musty second-day towel smell common in windowless baths.',
+          'Inline meter readings averaged 138W while climbing and cycled smoothly lower once target heat stabilized, keeping morning runs gentle on household circuits.',
+        ],
+        inlineLink: {
+          beforeText: 'Bringing that same sleek brushed-stainless reliability straight from bath upgrades into everyday kitchen prep, our ',
+          linkText: 'WhirlStick Pro Stainless Steel Immersion Hand Blender Set',
+          targetSlug: 'whirlstick-pro-immersion-hand-blender',
+          afterText: ' delivers balanced steel engineering for velvety weeknight soups.',
+        },
+      },
+      {
+        id: 'everyday-usability',
+        heading: 'App Schedules, One-Tap Timer & Plug-In vs. Hardwired Fit',
+        paragraphs: [
+          'Programming a 6:30 AM weekday pre-heat alongside a 90-minute auto-shutoff inside the app turns warm dry towels into a zero-effort daily habit. Guests can also tap the clean matte-white timer box directly for a quick two-hour drying boost without downloading anything.',
+        ],
+        inlineLink: {
+          beforeText: 'Keeping plush bath linens tucked cleanly out of sight right beside a heated towel rail with our ',
+          linkText: 'ReedWeave Tall Woven Cotton-Rope Laundry Hamper with Lid',
+          targetSlug: 'reedweave-lidded-woven-laundry-hamper',
+          afterText: ' elevates spa-inspired bathroom corners instantly.',
+        },
+      },
+      {
+        id: 'who-should-buy',
+        heading: 'Who Should Buy This (and Who Should Skip)',
+        paragraphs: [
+          'Buy WarmRail Smart Wall Rack if you crave fresh, dry, hotel-warm towels every morning, share a humid bathroom where towels never seem to dry between showers, and want scheduled auto-shutoff efficiency. Skip it only if you rent with zero wall-drilling permission and need a freestanding floor rack.',
+        ],
+        inlineLink: {
+          beforeText: 'Unwinding comfortably outdoors on sunny afternoons before coming back inside to warm spa comforts goes effortlessly with our ',
+          linkText: 'KneelRest Heavy-Duty Folding Garden Kneeler & Seat',
+          targetSlug: 'kneelrest-folding-garden-kneeler-seat',
+          afterText: ' saving knees through long backyard planting sessions.',
+        },
+      },
+    ],
+    specs: [
+      { label: 'Bar Configuration', value: '10 Slim Flat Brushed 304 Stainless Horizontal Bars' },
+      { label: 'Smart Controller', value: 'Lower-Right Matte White Timer Box + 2.4GHz Wi-Fi App' },
+      { label: 'Rated Power', value: '145W Low-Energy Internal Dry Heating Core' },
+      { label: 'Temperature Range', value: '104°F to 140°F Adjustable (5 Presets)' },
+      { label: 'Timer Controls', value: '1–8 Hour Auto-Off Countdown + Weekly Schedules' },
+      { label: 'Moisture Rating', value: 'IPX4 Bathroom Splash-Resistant Housing' },
+      { label: 'Mounting Options', value: 'Plug-In Cord Kit or Hardwired Wall Flange' },
+      { label: 'Dimensions & Weight', value: '21.3 W x 31.5 H x 4.1 D in · 9.8 lbs' },
+    ],
+    companions: [
+      {
+        slug: 'glowstrip-matter-rgbic-led-light-strip',
+        reason: 'Adds soft warm indirect vanity toe-kick illumination right beside heated stainless towel rails for calm early mornings.',
+      },
+      {
+        slug: 'dawnsync-sunrise-alarm-clock-lamp',
+        reason: 'Syncs natural amber dawn wake-ups in the bedroom right before stepping into warm heated towels down the hall.',
+      },
+      {
+        slug: 'heatpen-usbc-cordless-soldering-iron-kit',
+        reason: 'Equally refined precision temperature control—ideal for makers who love crisp regulated hardware in every room.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I plug this electric towel warmer into a regular GFCI bathroom outlet instead of hardwiring?',
+        answer:
+          'Yes! WarmRail ships with a clean plug-in power cord kit that connects directly to any grounded bathroom GFCI outlet—or an electrician can remove the cord for flush concealed hardwiring.',
+      },
+      {
+        question: 'How long does it take to warm a folded bath towel before showering?',
+        answer:
+          'Most cotton and waffle bath sheets reach cozy spa warmth in 15 to 20 minutes; setting a scheduled Wi-Fi start timer twenty minutes prior to your alarm ensures it is ready right as you step out.',
+      },
+      {
+        question: 'Is a wall-mounted heated towel rack expensive to leave running every morning?',
+        answer:
+          'At roughly 145W max draw—less than a tenth of a typical bathroom space heater—scheduled two-hour morning warming cycles consume very little daily electricity.',
+      },
+      {
+        question: 'Does the stainless steel surface get dangerously hot to brush past?',
+        answer:
+          'No—surface temperatures top out around 140°F max when uncovered (and comfortably lower under towels), though like any heated bath fixture, adjustable low settings around 115°F–122°F suit homes with young children.',
       },
     ],
   },

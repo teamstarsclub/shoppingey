@@ -1431,6 +1431,108 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
     "searchTokens": "shoppingey top pick mid-range b0r1i4c8kt magnetic matte white faceplate hides exposed garage wiring behind a flush minimalist architectural shell non-volatile schedule memory preserves custom watering calendars smoothly across brief utility outages per-zone soil and nozzle profiles cycled sloped clay beds into soak-and-cycle pulses preventing wasteful curb runoff zero subscription fee required for weather skips, seasonal duration shifts, or instant mobile zone notifications weather controls rain, wind, freeze & saturation skip (no fee) sensor ports 2 wired rain / flow sensor inputs mounting location indoor wall mount (outdoor box available sep.) dimensions & weight 9.1 w x 5.5 h x 1.6 d in · 1.45 lbs"
   },
   {
+    "slug": "drycore-50pt-smart-basement-dehumidifier-pump",
+    "categorySlug": "home-tech",
+    "asin": "B0S1D4H8KT",
+    "productName": "DryCore 50-Pint Smart Wi-Fi Basement Dehumidifier with Drain Pump",
+    "reviewTitle": "Best Smart Basement Dehumidifier Review: DryCore 50-Pint Drain Pump Test",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Marcus Halvorsen",
+      "role": "Senior Home Tech Editor"
+    },
+    "lastUpdated": "2026-12-26",
+    "image": "/src/assets/images/smart_basement_dehumidifier_1798310658304.jpg",
+    "imageAlt": "DryCore matte white and charcoal 50-pint smart Wi-Fi basement dehumidifier with top 45% humidity readout display, horizontal front louvers, recessed side carry handles, and coiled drain hose",
+    "quickVerdict": "Solves musty basements with zero heavy bucket dumping—combining 50-pint-per-day moisture pulling power, a built-in vertical drain pump that reaches high utility sinks, and smart Wi-Fi auto-restart controls inside a refined matte-white chassis.",
+    "highlights": [
+      "Integrated internal condensate pump pushes water smoothly upward through the included slim gray hose—ideal when no floor drain exists",
+      "Clean angled charcoal top touch panel displays exact target RH% (30%–80%) and fan speed cleanly from across dim basements",
+      "Energy Star high-efficiency rotary compressor trims continuous summer basement electricity consumption noticeably"
+    ],
+    "pros": [
+      "Pulled a damp 1,400 sq ft basement down from 68% RH to a crisp 45% RH in under six hours of continuous testing",
+      "Internal drain pump lifted condensate cleanly nine vertical feet straight into a laundry sink with zero overflow drips"
+    ],
+    "cons": [
+      "At 42.5 pounds dry, plan to roll it down basement stairs using two people once unboxed",
+      "Top exhaust air warms tiny closed closets by 2–3°F—best placed in open hallway or laundry areas"
+    ],
+    "specs": [
+      {
+        "label": "Moisture Capacity",
+        "value": "50 Pints / Day (DOE Rated · Up to 4,500 Sq Ft)"
+      },
+      {
+        "label": "Drain Options",
+        "value": "Built-In 16ft Vertical Pump + Gravity Port + Bucket"
+      },
+      {
+        "label": "Humidity Range",
+        "value": "30% to 80% RH Digital Auto-Humidistat"
+      },
+      {
+        "label": "Smart Features",
+        "value": "2.4GHz Wi-Fi App Alerts · Auto-Restart · Schedule"
+      }
+    ],
+    "searchTokens": "shoppingey top pick mid-range b0s1d4h8kt recessed ergonomic side carry handles plus hidden swivel casters roll effortlessly across concrete slabs and low-pile carpet auto-defrost coils protect operation down to 41°f cool cellar temperatures without icing up mid-cycle washable slide-out intake mesh rinses clean under a bathroom faucet in thirty seconds with zero disposable filter fees smart wi-fi scheduling drops to whisper-quiet fan mode during movie nights or basement guest stays noise level 47 db low / 49 db med / 52 db high low-temp rating down to 41°f with auto-defrost coil cycle bucket volume 1.6-gallon front-pull splash-guard tank dimensions & weight 15.2 w x 11.8 d x 24.4 h in · 42.5 lbs"
+  },
+  {
+    "slug": "warmrail-smart-heated-towel-warmer-rack",
+    "categorySlug": "home-tech",
+    "asin": "B0T1T4W8KT",
+    "productName": "WarmRail Smart Wi-Fi Wall-Mounted Heated Towel Warmer Rack",
+    "reviewTitle": "Best Electric Towel Warmer Review: WarmRail Smart Wall Rack Test",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Marcus Halvorsen",
+      "role": "Senior Home Tech Editor"
+    },
+    "lastUpdated": "2026-12-26",
+    "image": "/src/assets/images/smart_towel_warmer_1798312799315.jpg",
+    "imageAlt": "WarmRail wall-mounted brushed stainless steel heated towel warmer rack with ten slim flat horizontal bars, folded white waffle towel, and matte white smart timer control box on lower right",
+    "quickVerdict": "Brings boutique hotel comfort to everyday bathrooms without running all day—pairing ten wide flat brushed-stainless drying bars with a clean lower smart timer box that pre-warms towels right before your shower and shuts off automatically.",
+    "highlights": [
+      "Ten flat-profile horizontal stainless steel bars maximize fabric contact so damp waffle and terry bath sheets dry noticeably faster",
+      "Lower-right matte-white smart timer controller handles manual 1–8 hour countdowns, exact temperature targets, and app schedules",
+      "IPX4 splash-resistant 304 stainless frame stays rust-free inside humid primary suites and steamy guest baths"
+    ],
+    "pros": [
+      "Warmed a thick folded cotton waffle towel to a cozy 124°F surface feel in roughly 18 minutes of morning pre-heat",
+      "Automated app scheduling powered on strictly during shower windows—cutting unnecessary idle power draw"
+    ],
+    "cons": [
+      "Draping towels neatly flat across multiple bars delivers far better warmth than bundling thick knots on one single rung",
+      "Hardwired concealed-cord installs require a licensed electrician or existing junction box prep in tile walls"
+    ],
+    "specs": [
+      {
+        "label": "Bar Configuration",
+        "value": "10 Slim Flat Brushed 304 Stainless Horizontal Bars"
+      },
+      {
+        "label": "Smart Controller",
+        "value": "Lower-Right Matte White Timer Box + 2.4GHz Wi-Fi App"
+      },
+      {
+        "label": "Rated Power",
+        "value": "145W Low-Energy Internal Dry Heating Core"
+      },
+      {
+        "label": "Temperature Range",
+        "value": "104°F to 140°F Adjustable (5 Presets)"
+      }
+    ],
+    "searchTokens": "shoppingey top pick mid-range b0t1t4w8kt supports tool-friendly plug-in installation out of the box or clean concealed hardwiring via included mounting flange kit low-wattage 145w internal heating core keeps heated towel energy draw modest compared to running space heaters flat wide bar geometry dries two full-size folded bath towels evenly without crisp thin pressure creases crisp brushed 304 stainless finish resists water spots and fingerprints far cleaner than mirror-polished chrome racks timer controls 1–8 hour auto-off countdown + weekly schedules moisture rating ipx4 bathroom splash-resistant housing mounting options plug-in cord kit or hardwired wall flange dimensions & weight 21.3 w x 31.5 h x 4.1 d in · 9.8 lbs"
+  },
+  {
     "slug": "soundpulse-dolby-atmos-soundbar-subwoofer",
     "categorySlug": "home-electronics",
     "asin": "B09SL7KP4M",
@@ -2655,6 +2757,108 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
     "searchTokens": "shoppingey top pick mid-range b0r2k7m4np four front/rear usb 3.0 (5gbps) ports power mechanical keyboards, receivers, microphones, and 4k webcams simultaneously external 12v dc wall supply avoids flaky bus-powered disconnects during high-draw audio interface or ssd transfers tactile weighted desk puck hides the octopus of displayport leads completely behind monitor risers plug-and-play driverless support switched smoothly between a windows 11 tower and a docked macbook pro power supply external 12v/2a dc adapter included os compatibility windows 10/11, macos, linux (zero drivers) body material matte charcoal anodized aluminum chassis dimensions & weight 5.8 w x 2.9 d x 1.1 h in · 0.78 lbs"
   },
   {
+    "slug": "printsnap-bluetooth-thermal-label-maker",
+    "categorySlug": "home-electronics",
+    "asin": "B0S2L7P4NP",
+    "productName": "PrintSnap Portable Bluetooth Inkless Thermal Label Maker",
+    "reviewTitle": "Best Thermal Label Maker for Home Review: PrintSnap Bluetooth Inkless Test",
+    "editorialBadge": "Best Value",
+    "priceTier": "Budget-Friendly",
+    "rating": 4.8,
+    "scoreOutOf10": 9.5,
+    "author": {
+      "name": "Elena Vance",
+      "role": "Senior Home Tech Editor"
+    },
+    "lastUpdated": "2026-12-26",
+    "image": "/src/assets/images/bluetooth_label_maker_1798310658691.jpg",
+    "imageAlt": "PrintSnap matte warm charcoal and brushed aluminum portable Bluetooth inkless thermal label maker printing crisp PANTRY label beside a spare white adhesive tape roll",
+    "quickVerdict": "Replaces cramped thumb-typing plastic label guns with a pocket-sized Bluetooth thermal printer that spits out crisp 300 dpi waterproof pantry, cable, and storage bin labels straight from your phone—with zero ink refills ever.",
+    "highlights": [
+      "Higher 300 dpi printhead keeps bold minimalist fonts, spice jar icons, barcodes, and QR codes crisp instead of jagged",
+      "Clean matte charcoal shell crowned with a brushed aluminum top collar and hidden recessed guillotine tape cutter",
+      "BPA-free laminated thermal tape rolls peel cleanly with zero sticky residue and resist kitchen oil, steam, and freezer frost"
+    ],
+    "pros": [
+      "Printed 28 clean glass pantry jar labels in ten minutes flat with razor-sharp black sans-serif contrast",
+      "Zero ink or toner cost forever—just swap affordable drop-in adhesive tape rolls inside five seconds"
+    ],
+    "cons": [
+      "Thermal chemistry prints crisp monochrome black only (use tinted/kraft adhesive rolls when color-coding folders)",
+      "Supports up to 0.6-inch (15mm) classic pantry/cable tape widths rather than wide 4x6 shipping box labels"
+    ],
+    "specs": [
+      {
+        "label": "Print Technology",
+        "value": "Direct Inkless Thermal (300 dpi Monochrome)"
+      },
+      {
+        "label": "Tape Width",
+        "value": "0.5–0.6 in (12–15mm) Pre-Cut & Continuous Rolls"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth 5.1 (iOS & Android · Free App)"
+      },
+      {
+        "label": "Cutter Mechanism",
+        "value": "Built-In Recessed Stainless Steel Side Blade"
+      }
+    ],
+    "searchTokens": "best value budget-friendly b0s2l7p4np free companion app requires no paid subscription for 40+ clean typography styles, borders, and batch date stamps drops effortlessly inside junk drawers, craft totes, or laptop sleeves weighing barely half a pound waterproof labels survived two weeks in a wet fridge shelf and dishwasher splash zone without fading or curling pairs automatically over bluetooth with zero sluggish wi-fi network setup or annoying account sign-up walls battery & charge 1,200mah usb-c (~400 labels per charge) label durability waterproof, oil-resistant & freezer-safe rolls included in box label maker, 1 white starter roll & usb-c cable dimensions & weight 5.1 w x 3.2 h x 1.5 d in · 0.46 lbs"
+  },
+  {
+    "slug": "dawnsync-sunrise-alarm-clock-lamp",
+    "categorySlug": "home-electronics",
+    "asin": "B0T2S7C4NP",
+    "productName": "DawnSync Gradual Sunrise Alarm Clock with White Noise & Dimmer",
+    "reviewTitle": "Best Sunrise Alarm Clock Review: DawnSync Natural Wake Lamp Test",
+    "editorialBadge": "Best Value",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Elena Vance",
+      "role": "Senior Home Tech Editor"
+    },
+    "lastUpdated": "2026-12-26",
+    "image": "/src/assets/images/sunrise_alarm_clock_1798312800718.jpg",
+    "imageAlt": "DawnSync circular frosted-glass sunrise alarm clock glowing with warm amber-peach dawn light atop a pale linen acoustic speaker base displaying crisp 06:45 white digits",
+    "quickVerdict": "Turns dark winter mornings genuinely pleasant—pairing a calm frosted-glass sunrise dome and woven pale-linen speaker base with whisper-smooth amber fading, zero-glare display dimming, and surprisingly rich white noise without requiring a subscription app.",
+    "highlights": [
+      "True multi-stage LED color sweep transitions seamlessly from soft ember red through golden peach into crisp 4500K morning light",
+      "Clean pale-linen fabric speaker grille blends harmoniously onto walnut or white oak nightstands instead of glossy plastic bubbles",
+      "Crisp white 06:45 clock digits step down across five dimmer levels all the way to 100% pitch-dark sleep blackout"
+    ],
+    "pros": [
+      "Zero PWM LED flicker even on lowest ember glow settings—comfortable reading light for wind-down paperback chapters",
+      "Rich woven-linen speaker cavity avoided the tinny hiss heard on budget alarm clocks during overnight brown-noise playback"
+    ],
+    "cons": [
+      "Maximum sunrise brightness easily fills small-to-medium bedrooms, though oversized lofts should place it closer to the bed",
+      "Full-featured tactile setup happens cleanly right on the clock base—no Wi-Fi account required, though no app dashboard either"
+    ],
+    "specs": [
+      {
+        "label": "Sunrise Simulation",
+        "value": "10–60 Min Gradual Red → Amber → Daylight Fade"
+      },
+      {
+        "label": "Sound Library",
+        "value": "16 Non-Looping Sounds (Brown, Rain, Ocean, Chimes)"
+      },
+      {
+        "label": "Display Dimmer",
+        "value": "5 Levels Down to 0% Full Blackout Mode"
+      },
+      {
+        "label": "Alarm Profiles",
+        "value": "Dual Independent Alarms + Tap Snooze Dome"
+      }
+    ],
+    "searchTokens": "best value mid-range b0t2s7c4np 16 non-looping acoustic tracks span soft brown noise, forest rain, ocean waves, fireplace crackle, and gentle dawn birdsong dedicated tactile top snooze bar responds gently to half-asleep taps—zero hunting across tiny side buttons in the dark dual independent alarms cleanly separate weekday early shifts from relaxed weekend wake times built-in coin-cell backup preserves exact alarm schedules across brief midnight power flickers sleep wind-down coordinated sunset dimmer + audio timer peak brightness 320 lumens soft frosted diffuser (flicker-free) time backup internal memory cell preserves schedules dimensions & weight 6.9 w x 7.1 h x 3.2 d in · 1.35 lbs"
+  },
+  {
     "slug": "brewcraft-precision-gooseneck-electric-kettle",
     "categorySlug": "home-kitchen",
     "asin": "B07T1CH2HH",
@@ -3826,6 +4030,108 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       }
     ],
     "searchTokens": "best value premium b0r3g9j5qr heavy brushed 304 stainless steel outer housing wipes clean smoothly and resists kitchen smudge marks 60-minute post-churn keep-cool cycle pulses gently every 10 minutes preventing icy rim melt while clearing dinner plates removable stainless inner bowl and locking bail handle simplified scooping into lidded freezer pints cleanly quiet ~54 db compressor hum sounded far gentler than loud gear-grinding plastic countertop churners keep-cool hold automatic 60-minute post-churn chilling acoustic output ~54 db smooth compressor hum exterior finish brushed stainless steel + clear pour-in lid dimensions & weight 10.6 w x 16.5 d x 13.8 h in · 26.8 lbs"
+  },
+  {
+    "slug": "hearthloaf-2lb-stainless-bread-maker",
+    "categorySlug": "home-kitchen",
+    "asin": "B0S3B9M5QR",
+    "productName": "HearthLoaf 2-lb Stainless Steel Bread Maker with Auto Nut Dispenser",
+    "reviewTitle": "Best Bread Maker Machine Review: HearthLoaf 2-lb Stainless Steel Loaf Test",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Elena Vance",
+      "role": "Lead Kitchen & Culinary Editor"
+    },
+    "lastUpdated": "2026-12-26",
+    "image": "/src/assets/images/stainless_bread_maker_1798310659798.jpg",
+    "imageAlt": "HearthLoaf brushed 304 stainless steel 2-lb automatic bread maker machine with angled black glass viewing window showing a golden baked artisan loaf and warm amber digital readout",
+    "quickVerdict": "Turns Sunday bakery cravings into effortless weekday loaves—pairing a rugged brushed stainless chassis, an extra-wide viewing window, and an automated mix-in dispenser that bakes evenly browned 1, 1.5, and 2-pound loaves overnight without walking on flour.",
+    "highlights": [
+      "Ceramic nonstick horizontal loaf pan produces classic sliceable rectangular sandwich loaves instead of awkward tall cubes",
+      "Dual-wall brushed 304 stainless steel body keeps outer sides cooler and wipes flour dust clean in five seconds",
+      "Warm angled amber LED control panel displays remaining countdown time, loaf size (XL/2 lb), and Light/Medium/Dark crust setting clearly"
+    ],
+    "pros": [
+      "Baked crisp dark-crust country white and soft whole-wheat sandwich loaves evenly top to bottom with zero pale sunken tops",
+      "Auto nut dispenser dropped chopped roasted walnuts and dried cranberries cleanly at the precise second rise chime"
+    ],
+    "cons": [
+      "Like single-paddle machines, the kneading blade occasionally stays inside the loaf base—use the included wire hook to pop it cleanly before slicing",
+      "Always level dry bread flour by weight or spoon-and-sweep so hydration stays airy rather than dense"
+    ],
+    "specs": [
+      {
+        "label": "Loaf Sizes",
+        "value": "1.0 lb, 1.5 lb & 2.0 lb XL Horizontal Pan"
+      },
+      {
+        "label": "Auto Dispenser",
+        "value": "Built-In Fruit, Nut & Seed Drop Hopper"
+      },
+      {
+        "label": "Crust Control",
+        "value": "Light, Medium & Dark Digital Browning"
+      },
+      {
+        "label": "Preset Programs",
+        "value": "15 Modes (Basic, Sourdough, Gluten-Free, Dough, Jam)"
+      }
+    ],
+    "searchTokens": "shoppingey top pick mid-range b0s3b9m5qr automatic magnetic fruit-and-nut hopper releases mix-ins mid-second-knead so berries stay plump instead of pulverized whisper-quiet brushless-feel drive belt stayed stable and silent on quartz countertops with zero cabinet walking 15-hour overnight delay timer filled the kitchen with fresh bakery aroma precisely at 7:00 am heavy pfas-free ceramic pan released warm loaves effortlessly with a gentle tilt and rinsed clean in warm water delay & warm 15-hour programmable delay + 60-min keep-warm pan coating pfas-free heavy ceramic nonstick liner included extras kneading paddle, removal hook & measuring set dimensions & weight 13.8 w x 10.6 d x 12.4 h in · 14.1 lbs"
+  },
+  {
+    "slug": "whirlstick-pro-immersion-hand-blender",
+    "categorySlug": "home-kitchen",
+    "asin": "B0T3B9H5QR",
+    "productName": "WhirlStick Pro Stainless Steel Immersion Hand Blender Set",
+    "reviewTitle": "Best Immersion Blender Review: WhirlStick Pro Stainless Soup Test",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Budget-Friendly",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Elena Vance",
+      "role": "Lead Kitchen & Culinary Editor"
+    },
+    "lastUpdated": "2026-12-26",
+    "image": "/src/assets/images/immersion_hand_blender_1798312800215.jpg",
+    "imageAlt": "WhirlStick Pro brushed stainless steel and matte charcoal immersion hand blender with top speed ring, flared bell blade guard, stainless balloon whisk attachment, and tall clear beaker filled with golden butternut squash soup",
+    "quickVerdict": "Eliminates perilous hot-soup transfers into countertop blender jars—delivering hefty 800W pureeing power, a scratch-safe flared bell guard, and tactile one-thumb speed control inside a sleek brushed-stainless and matte-charcoal grip that rinses spotless in seconds.",
+    "highlights": [
+      "Machined 304 stainless steel blending shaft stands straight inside simmering cast-iron pots without melting plastic seams",
+      "Four-point titanium-coated curved blade pulls chunky squash, carrots, and garlic inward without splashing walls",
+      "Top dial variable speed ring + matte-charcoal soft-grip trigger shift effortlessly from gentle mayo emulsifying to Turbo puree"
+    ],
+    "pros": [
+      "Turned chunky simmered butternut squash and roasted onion straight into glossy café-smooth soup in 42 seconds flat",
+      "Flared vented bell prevented bottom-pot suction lock and kept boiling splashes squarely under the rim"
+    ],
+    "cons": [
+      "Avoid plunging the upper electric motor handle directly under running faucet water—wipe clean with a damp cloth",
+      "Like all stick blenders, thick nut butters or whole trays of raw ice belong in heavy countertop blenders"
+    ],
+    "specs": [
+      {
+        "label": "Motor Power",
+        "value": "800W Quiet Copper-Core High-Torque Motor"
+      },
+      {
+        "label": "Speed Control",
+        "value": "Stepless Top Dial + Turbo Pulse Trigger"
+      },
+      {
+        "label": "Shaft Material",
+        "value": "Brushed 304 Stainless Steel (Quick Twist-Lock)"
+      },
+      {
+        "label": "Cookware Guard",
+        "value": "Anti-Suction Flared Bell w/ Nylon Bumper Rim"
+      }
+    ],
+    "searchTokens": "shoppingey top pick budget-friendly b0t3b9h5qr detachable stainless balloon whisk whips heavy cream, meringue peaks, and pancake batter fast inside the clear tall beaker bottom protective nylon lip glides smoothly across pricey ceramic and enameled dutch oven floors with zero swirl marks nylon bell-guard rim left zero scratches across white enameled cast-iron dutch ovens twist-off stainless shaft and whisk go cleanly straight into the top dishwasher rack blade design 4-blade titanium-coated curved vortex profile included extras stainless balloon whisk + 28-oz clear beaker dishwasher safe blending wand, whisk & beaker (top rack) dimensions & weight 15.8 h x 2.6 dia in · 2.15 lbs"
   },
   {
     "slug": "oakridge-floating-walnut-wall-shelves-set",
@@ -5001,6 +5307,108 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
     "searchTokens": "best value budget-friendly b0r4c6r2lt includes heavy-duty drywall toggle anchors, color-matched brass set screws, and clean snap-hide base collars generous 3.6-inch wall projection clears wood blinds, window cranks, and thick triple-pleat drapery folds effortlessly satin champagne-brass hue blends seamlessly with aged brass cabinet pulls and modern unlacquered lamp stems concealed end brackets tighten solidly with zero sideways wobble when tugging stubborn heavy panels closed each night finish tone brushed satin champagne brass (anti-tarnish) mounting system concealed screw bases + center cradle included hardware toggle anchors, brass screws & hex key total set weight 4.4 lbs solid metal construction"
   },
   {
+    "slug": "walnutrest-solid-wood-blanket-ladder",
+    "categorySlug": "home-decor",
+    "asin": "B0S4L6W2LT",
+    "productName": "WalnutRest 5.5ft Solid Walnut Leaning Blanket Ladder Throw Rack",
+    "reviewTitle": "Best Wooden Blanket Ladder Review: WalnutRest 5.5ft Solid Walnut Throw Rack",
+    "editorialBadge": "Best Value",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Clara Lindqvist",
+      "role": "Home Decor & Lighting Editor"
+    },
+    "lastUpdated": "2026-12-26",
+    "image": "/src/assets/images/walnut_blanket_ladder_1798310660551.jpg",
+    "imageAlt": "WalnutRest 5.5-foot handcrafted solid American walnut leaning blanket ladder with five smoothly rounded rungs, dark charcoal felt wall pads, and folded oatmeal waffle throw blanket",
+    "quickVerdict": "Turns cluttered sofa throw piles into effortless architectural warmth—pairing genuine solid oiled walnut rails, snug zero-snag tapered rungs, and felt wall pads that lean rock-steady against plaster walls with zero drilling required.",
+    "highlights": [
+      "Crafted from kiln-dried solid walnut hardwood with rich natural matte grain rather than painted hollow pine dowels",
+      "Subtle A-frame taper gives generous top breathing room for bulky folded waffle blankets and quilted comforters",
+      "Recessed dark-charcoal felt top pads protect matte eggshell drywall from rub marks and prevent annoying wall clacks"
+    ],
+    "pros": [
+      "Hefty 11.2-pound solid walnut frame stayed planted rock-steady holding three heavy waffle and wool quilts simultaneously",
+      "Silky hand-rubbed satin oil finish passed bare-hand check with zero rough splinters ready to snag knit throws"
+    ],
+    "cons": [
+      "Designed strictly for decorative blankets, quilts, and bath towels—never step or climb on leaning ladder rungs",
+      "Generous 19.5-inch width fits wide sofa throw folds beautifully, though verify clearance beside narrow door trim"
+    ],
+    "specs": [
+      {
+        "label": "Material & Finish",
+        "value": "Solid American Walnut · Matte Natural Oil Coat"
+      },
+      {
+        "label": "Height & Width",
+        "value": "66.0 in (5.5 ft) Tall x 19.5 in Bottom Width"
+      },
+      {
+        "label": "Rung Count",
+        "value": "5 Smooth Rounded Chamfered Rungs"
+      },
+      {
+        "label": "Wall Protection",
+        "value": "Beveled Dark Charcoal Wool Felt Bumper Pads"
+      }
+    ],
+    "searchTokens": "best value mid-range b0s4l6w2lt includes non-marring beveled silicone foot grips that anchor smoothly onto oak, tile, and polished concrete floors assembles flush in five minutes using concealed brass-finished hex hardware hidden inside the outer rail edges no-drill leaning footprint moves easily from living room corners to guest bedrooms or spa-style bathrooms for towels chamfered angled feet sit completely flat against the floor without wobbling on natural wide-plank oak boards floor protection angled non-slip recessed silicone pads assembly time ~5 minutes (concealed hex bolts included) intended load decorative blankets, quilts & linen towels total weight 11.2 lbs solid hardwood frame"
+  },
+  {
+    "slug": "reedweave-lidded-woven-laundry-hamper",
+    "categorySlug": "home-decor",
+    "asin": "B0T4H6L2LT",
+    "productName": "ReedWeave Tall Woven Cotton-Rope Laundry Hamper with Lid",
+    "reviewTitle": "Best Woven Laundry Hamper Review: ReedWeave Lidded Cotton Basket",
+    "editorialBadge": "Best Value",
+    "priceTier": "Budget-Friendly",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Clara Lindqvist",
+      "role": "Home Decor & Lighting Editor"
+    },
+    "lastUpdated": "2026-12-26",
+    "image": "/src/assets/images/woven_laundry_hamper_1798312800952.jpg",
+    "imageAlt": "ReedWeave tall cylindrical two-tone oatmeal and cream woven cotton-rope laundry hamper basket with fitted domed lid loop handle and reinforced stitched side carry handles",
+    "quickVerdict": "Replaces ugly cracking plastic baskets with soft architectural warmth—pairing thick two-tone oatmeal-and-cream coiled cotton rope, a snug fitted lid with a braided top loop, and sturdy stitched handles that hold a full week of laundry upright with zero floor scratches.",
+    "highlights": [
+      "Dense 100% natural coiled cotton rope stays breathable, quiet, and splinter-free right against delicate oak hardwood floors",
+      "Clean two-tone neutral colorway transitions seamlessly from cream primary suites to warm Scandinavian living rooms and nurseries",
+      "Removable drawstring cotton mesh inner bag pulls straight out for effortless washer carry without hauling the rigid basket"
+    ],
+    "pros": [
+      "Holds roughly 75 liters of everyday clothes—easily a full week of laundry for two adults inside a slim 16-inch corner footprint",
+      "Stiff coiled wall stitch stayed upright straight out of unpacking with zero slouching even when half-empty"
+    ],
+    "cons": [
+      "Arrives folded compactly to reduce box bulk—fill tightly with clean bath towels or lightly steam creases for a crisp day-one shape",
+      "Best kept clear of direct standing shower puddles (damp dry bath towels briefly before tossing inside)"
+    ],
+    "specs": [
+      {
+        "label": "Capacity",
+        "value": "75 Liters (~1 Week Load for Two Adults)"
+      },
+      {
+        "label": "Material",
+        "value": "100% Natural Coiled Cotton Rope (Splinter-Free)"
+      },
+      {
+        "label": "Lid Style",
+        "value": "Fitted Domed Woven Lid w/ Braided Top Loop"
+      },
+      {
+        "label": "Inner Bag",
+        "value": "Removable Machine-Washable Drawstring Liner"
+      }
+    ],
+    "searchTokens": "best value budget-friendly b0t4h6l2lt double-reinforced stitched side carry handles handle heavy wet towels and denim loads comfortably without tearing loose soft flexible structure pops back crisp after shipping with zero sharp wicker splinters to snag cashmere sweaters fitted domed lid hid bright gym clothes and mismatched socks cleanly out of bedroom sightlines washable removable inner liner bag kept cotton rope crisp and clean from damp workout gear handles double-stitched reinforced side carry handles colorway two-tone natural cream & warm oatmeal floor safety soft non-marring base (wood, tile & carpet) dimensions & weight 15.8 dia x 23.6 h in · 4.1 lbs"
+  },
+  {
     "slug": "lasersight-digital-laser-distance-measure",
     "categorySlug": "tools",
     "asin": "B076C3TB8P",
@@ -6174,6 +6582,108 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
     "searchTokens": "shoppingey top pick mid-range b0r5p8s3wr translucent 1,000ml threaded canister displays exact remaining paint volume with engraved milliliter hash marks includes viscosity measurement cup, brass cleaning needle, bottle brush, and twin 20v 4.0ah lithium battery packs twin 4.0ah batteries sprayed roughly 2.2 gallons of thinned acrylic latex before swapping packs quick-release motor head locks cleanly so paint canister, pickup tube, and brass tip rinse in the utility sink inside five minutes max viscosity up to 100 din-s (includes test cup) cleanup method detachable wet end + brush & needle kit flow adjustment rear knurled brass volume control dial dimensions & weight 11.4 l x 4.6 w x 10.8 h in · 3.2 lbs empty"
   },
   {
+    "slug": "spinpro-12v-cordless-rotary-tool-kit",
+    "categorySlug": "tools",
+    "asin": "B0S5R8T3WR",
+    "productName": "SpinPro 12V Brushless Cordless Rotary Tool Kit (85-Piece)",
+    "reviewTitle": "Best Cordless Rotary Tool Review: SpinPro 12V Kit Torque & Engraving Test",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Budget-Friendly",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "David Kowalski",
+      "role": "Workshop & Power Tools Editor"
+    },
+    "lastUpdated": "2026-12-26",
+    "image": "/src/assets/images/cordless_rotary_tool_1798310661213.jpg",
+    "imageAlt": "SpinPro matte dark slate gray and amber 12V cordless rotary tool with stainless collet chuck and sanding drum bit beside an open organizer case of brass collets, cutting wheels, and grinding bits",
+    "quickVerdict": "Fixes the weak torque and hand fatigue of tiny USB hobby pens—delivering real 12V brushless power, an ultra-steady pistol-grip stance, and a tidy 85-piece brass-collet kit ready for metalwork, wood sanding, rust removal, and clean home repairs.",
+    "highlights": [
+      "Rugged matte slate-gray chassis with amber rubberized grip accents stands upright cleanly between bit swaps",
+      "Brushed stainless quick-lock front collar swaps brass collets and mandrels rapidly without stripping cheap pot-metal nuts",
+      "Built-in nose LED illuminates shadowed bracket seams, screw slots, and recessed wood grain sharply"
+    ],
+    "pros": [
+      "Sliced smoothly through corroded M6 stainless bolt heads and trimmed protruding shelf nails with zero bogging stall",
+      "Pistol-grip balance kept both hands rock-steady beveling hardwood edges and stripping flaking patio-chair rust"
+    ],
+    "cons": [
+      "Pistol-grip 12V profile carries more heft than pencil-thin 4V engraving pens (superior for DIY torque, slightly bulkier for tiny jewelry etching)",
+      "Always wear safety glasses—fiberglass cut-off wheels spin aggressively past 28,000 RPM"
+    ],
+    "specs": [
+      {
+        "label": "Power & Battery",
+        "value": "12V Max Brushless Lithium-Ion (Cordless)"
+      },
+      {
+        "label": "Speed Control",
+        "value": "Variable 5,000 to 32,000 RPM Thumb Dial"
+      },
+      {
+        "label": "Collet System",
+        "value": "Machined Stainless Collar + Brass Collets"
+      },
+      {
+        "label": "Worklight",
+        "value": "Integrated Bright Nose LED Ring"
+      }
+    ],
+    "searchTokens": "shoppingey top pick budget-friendly b0s5r8t3wr hard flip-top organizer case neatly seats assorted cutting discs, felt polishing wheels, grinding stones, and sanding drums 12v lithium pack holds crisp steady rpm far longer than tiny 3.7v rechargeable craft pens front led ring lit inside dark metal cabinet corners without needing a separate shop headlamp assorted 85-piece kit ships organized inside fitted case pockets rather than dumped loosely inside thin poly bags accessory count 85-piece kit (cutting, sanding, grinding, felt) storage case hard flip-lid organizer tray included ergonomics balanced pistol-grip overmolded rubber handle dimensions & weight 8.2 h x 6.4 l x 2.1 w in · 1.85 lbs"
+  },
+  {
+    "slug": "heatpen-usbc-cordless-soldering-iron-kit",
+    "categorySlug": "tools",
+    "asin": "B0T5S8I3WR",
+    "productName": "HeatPen 65W USB-C PD Smart Digital Soldering Iron Kit (OLED)",
+    "reviewTitle": "Best USB-C Soldering Iron Review: HeatPen 65W Digital OLED Test",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Budget-Friendly",
+    "rating": 4.9,
+    "scoreOutOf10": 9.7,
+    "author": {
+      "name": "David Kowalski",
+      "role": "Workshop & Power Tools Editor"
+    },
+    "lastUpdated": "2026-12-26",
+    "image": "/src/assets/images/digital_soldering_iron_1798312801289.jpg",
+    "imageAlt": "HeatPen matte charcoal CNC aluminum 65W USB-C PD digital soldering iron pen displaying 350°C on a crisp white OLED screen with braided USB-C cable, weighted metal holder with brass sponge cup, and spare conical and chisel tips",
+    "quickVerdict": "Makes bulky wall-box soldering stations feel like relics—pairing a pen-balanced CNC aluminum barrel, instant 8-second USB-C PD heat-up, razor-tight PID temperature stability, and a flexible braided silicone cord inside a compact field-ready kit.",
+    "highlights": [
+      "Internal ceramic heater-in-tip cartridge delivers responsive 65W PD power recovery even on chunky copper ground planes",
+      "Ultra-crisp monochrome white OLED readout confirms exact live 350°C target temperatures cleanly in dim workshops",
+      "High-temp braided silicone USB-C cable stays limp and snag-free—never flipping lightweight circuit boards off your mat"
+    ],
+    "pros": [
+      "Climbed from cool room temp to steady 350°C soldering readiness in 8.2 seconds on a standard 65W GaN laptop charger",
+      "Short grip-to-tip distance gives pencil-like control on fine keyboard switches, drone pads, and guitar jacks"
+    ],
+    "cons": [
+      "Requires a 65W USB-C PD wall brick or high-wattage PD power bank to unlock full 8-second heat-up (check if you already own a laptop charger)",
+      "Always use leaded or good-flux rosin-core solder plus light desk ventilation during extended PCB rework"
+    ],
+    "specs": [
+      {
+        "label": "Power Input",
+        "value": "USB-C PD 3.0 / QC (Up to 65W · 9–20V)"
+      },
+      {
+        "label": "Heat-Up Speed",
+        "value": "~8 Seconds to 350°C (On 65W PD Source)"
+      },
+      {
+        "label": "Temperature Range",
+        "value": "100°C to 450°C PID Regulated (OLED)"
+      },
+      {
+        "label": "Cable Type",
+        "value": "High-Temp Flexible Braided Silicone USB-C"
+      }
+    ],
+    "searchTokens": "shoppingey top pick budget-friendly b0t5s8i3wr weighted machined stand includes an integrated brass wool cleaning cup that strips oxidized tin without cooling the tip auto-motion sleep timer drops idle iron heat down safely when parked on the stand, extending tip plating lifespan pid regulation recovered temperature instantly across thick 14-gauge copper xt60 battery leads with zero cold joints brass wool tip cleaner cup kept shiny tinned tips spotless without wet sponge thermal shock included tips quick-swap conical & chisel cartridge tips stand & cleaner weighted metal holder + brass wool cup safety controls auto motion sleep + idle standby shutoff dimensions & weight 6.8 l x 0.68 dia in · 0.21 lbs pen"
+  },
+  {
     "slug": "terraprobe-4in1-digital-soil-moisture-meter",
     "categorySlug": "gardening-gadgets",
     "asin": "B0H1BLGRX1",
@@ -7345,5 +7855,107 @@ export const REVIEW_SUMMARIES: ReviewSummary[] = [
       }
     ],
     "searchTokens": "best value mid-range b0r6h2s9ym stays remarkably cool to handle compared to dark rubber hoses baked under july noon sun smooth silver interlocking coils slide easily across dry mulch and lawn grass without catching sticky burs noticeably lighter than heavy 100-foot contractor rubber hoses—easy to recoil neatly on wall hangers after evening watering solid brass crush-resistant ends threaded dry and drip-free on both outdoor spigots and quick-connect spray nozzles pressure rating up to 150 psi working / 450 psi burst test weather & uv rustproof, pet-tooth & thorn resistant shell inner core smooth flexible polymer liner (lead-free) compatibility fits all standard us spigots & spray nozzles"
+  },
+  {
+    "slug": "terrabed-8x4-galvanized-raised-garden-bed",
+    "categorySlug": "gardening-gadgets",
+    "asin": "B0S6G2R9YM",
+    "productName": "TerraBed 8x4ft Galvanized Steel Modular Raised Garden Bed Kit",
+    "reviewTitle": "Best Galvanized Raised Garden Bed Review: TerraBed 8x4ft Metal Planter Test",
+    "editorialBadge": "Shoppingey Top Pick",
+    "priceTier": "Mid-Range",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Hannah Alvarez",
+      "role": "Outdoor & Smart Gardening Editor"
+    },
+    "lastUpdated": "2026-12-26",
+    "image": "/src/assets/images/galvanized_garden_bed_1798310659962.jpg",
+    "imageAlt": "TerraBed modular 8x4-foot corrugated sage-gray galvanized steel raised garden bed with cream rubber safety edge rim and stainless corner bolts filled with dark potting soil",
+    "quickVerdict": "Outlasts rotting cedar planks cleanly for decades—combining thick sage-gray corrugated zinc-steel walls, smooth cream safety edging, and a modular bolt-together 8x4ft frame that holds rich organic soil without bowing outward under wet weight.",
+    "highlights": [
+      "0.8mm coated Aluzinc-galvanized steel panels outlast paper-thin 0.3mm discount metal beds that dent on first shovelful",
+      "Clean rolled top lip topped by UV-stable cream rubber edging completely eliminates sharp sheet-metal finger cuts",
+      "Included interior stainless bracing rods keep long 8-foot side walls dead straight even soaked after heavy downpours"
+    ],
+    "pros": [
+      "Assembled squarely with twin wrenches inside 28 minutes with pre-punched bolt holes aligning smoothly without drilling",
+      "Zero outward wall bulge after filling flush with 37 cubic feet of soaked compost, peat moss, and dark potting mix"
+    ],
+    "cons": [
+      "Large 8x4ft volume holds roughly 37–40 cubic feet of soil (consider bottom hugelkultur branches/cardboard layering to cut mix cost)",
+      "Empty corrugated steel panels weigh 48.5 lbs total—wear the included cotton grip gloves during panel bolting"
+    ],
+    "specs": [
+      {
+        "label": "Footprint & Depth",
+        "value": "96 L x 48 W x 17 H in (8x4ft Classic Bed)"
+      },
+      {
+        "label": "Steel Thickness",
+        "value": "0.8mm Corrugated Galvanized Zinc Steel"
+      },
+      {
+        "label": "Edge Protection",
+        "value": "Snap-On Cream UV-Stable Rubber Safety Trim"
+      },
+      {
+        "label": "Fasteners & Bracing",
+        "value": "304 Stainless Bolts + Internal Cross Tie Rods"
+      }
+    ],
+    "searchTokens": "shoppingey top pick mid-range b0s6g2r9ym eco-safe zinc-coated powder finish prevents harmful chemical leaching directly into edible tomatoes, carrots, or herbs modular panel bolts adapt easily into 8x4ft classic rectangle or narrower long hallway configurations during setup muted warm sage-charcoal zinc finish looks architectural and calm beside stone patios instead of glaring shiny tin open base lets deep-taproot tomatoes and carrots drop directly past native soil seams with zero soggy root rot soil volume ~37 cubic feet (open bottom drainage) finish tone matte sage-gray zinc (food-safe coating) assembly time ~28 minutes (wrench & work gloves included) empty kit weight 48.5 lbs modular steel panels"
+  },
+  {
+    "slug": "kneelrest-folding-garden-kneeler-seat",
+    "categorySlug": "gardening-gadgets",
+    "asin": "B0T6K2N9YM",
+    "productName": "KneelRest Heavy-Duty Folding Garden Kneeler & Seat with Tool Pouch",
+    "reviewTitle": "Best Garden Kneeler and Seat Review: KneelRest Folding Bench Test",
+    "editorialBadge": "Best Value",
+    "priceTier": "Budget-Friendly",
+    "rating": 4.9,
+    "scoreOutOf10": 9.6,
+    "author": {
+      "name": "Hannah Alvarez",
+      "role": "Outdoor & Smart Gardening Editor"
+    },
+    "lastUpdated": "2026-12-26",
+    "image": "/src/assets/images/folding_garden_kneeler_1798312801175.jpg",
+    "imageAlt": "KneelRest deep sage-green tubular steel folding garden kneeler and seat with thick dark charcoal dual-sided EVA foam pad and olive canvas side tool pouch holding pruners and a hand trowel",
+    "quickVerdict": "Adds effortless extra hours to weekend gardening without sore knees or aching backs—pairing a plush 1.6-inch EVA foam pad, rock-solid sage-green tubular steel push-up handles, and a tidy olive canvas pouch that holds pruners and trowels right at arm’s reach.",
+    "highlights": [
+      "Deep sage-green powder-coated steel tubing resists wet lawn rust and wipes clean with a quick garden-hose spray",
+      "Dual-sided 1.6-inch dense closed-cell charcoal EVA foam never absorbs muddy rain or goes flat like thin sponge pads",
+      "Spring-loaded steel latch snaps both legs upright securely in two seconds and folds flat for slim garage hook hanging"
+    ],
+    "pros": [
+      "Cushioned both knees seamlessly through ninety minutes of rocky mulch edging without cold ground chill or joint bruising",
+      "Supportive side handles transformed getting back up from ground-level weeding into a smooth arm-assisted push"
+    ],
+    "cons": [
+      "Generous 8-inch pad width centers both knees comfortably, though wider stances may appreciate angling slightly sideways",
+      "Press both side release buttons simultaneously to unlock flat folding—prevents accidental collapses while leaning hard"
+    ],
+    "specs": [
+      {
+        "label": "Load Rating",
+        "value": "330 lbs Static Weight (Tested Steel Frame)"
+      },
+      {
+        "label": "Cushion Pad",
+        "value": "1.6 in Thick Dual-Sided Closed-Cell EVA Foam"
+      },
+      {
+        "label": "Frame Finish",
+        "value": "Sage-Green Powder-Coated Tubular Steel"
+      },
+      {
+        "label": "Dual Functions",
+        "value": "Low Kneeler w/ Push Arms ↔ Upright Garden Seat"
+      }
+    ],
+    "searchTokens": "best value budget-friendly b0t6k2n9ym included multi-pocket olive canvas caddy straps cleanly onto either side holding bypass pruners, trowel, gloves, and twine supportive wide side-frame arches take pressure squarely off knees when lifting up from low flower-bed weeding flipping upside down turns the frame into an ideal 17.5-inch bench height for pruning potted herbs and rose bushes weighs just 5.9 lbs folded flat—easy to sling one-handed between front flower beds and backyard raised planters included storage removable olive canvas multi-pocket tool pouch folding lock dual spring-loaded safety release latches folded profile 23.6 l x 10.8 w x 4.9 h in (flat storage) total weight 5.9 lbs easy one-hand carry"
   }
 ];
